@@ -32,7 +32,7 @@ test('import : garde les anciens risques et un danger immédiat non coté', () =
 });
 test('module 2 : volumes et tirage', () => {
   const ex = lire('m02/examen.json');
-  assert.equal(lire('m02/cours.json').length, 5); assert.equal(lire('m02/tp.json').length, 3); assert.equal(ex.length, 30);
+  assert.equal(lire('m02/cours.json').length, 5); assert.equal(lire('m02/tp.json').length, 3); assert.equal(ex.length, 40);
   assert.ok(ex.every((q) => q.options.length === 4 && new Set(q.options).size === 4 && q.explication));
   assert.equal(tirer(ex).length, 20); assert.equal(lire('m02/epreuve.json').criteres.reduce((n, c) => n + c.points, 0), 20);
 });

@@ -18,7 +18,7 @@
   "Construis un plan d'action de 3 lignes : responsable, échéance, indicateur, preuve d'efficacité."
  ],
  "corrige": [
-  "Immédiat : retirer la chaîne et garantir une issue ouvrable de l'intérieur ; fermer et interdire l'accès à l'armoire, faire intervenir une personne habilitée ; arrêter le travail depuis l'escabeau. Alerter le responsable présent.",
+  "Immédiat : retirer la chaîne et garantir une issue ouvrable de l'intérieur ; empêcher l'accès à la zone dangereuse sans toucher ni fermer l'armoire si l'on n'est pas habilité, et alerter la personne habilitée ; arrêter le travail depuis l'escabeau. Alerter le responsable présent.",
   "Registre : par unité de travail (atelier, maintenance, nettoyage de nuit). Issue enchaînée et conducteurs accessibles : gravité 4. Ajouter le prestataire dans les personnes exposées.",
   "Prévention : supprimer ou substituer d'abord (solvant moins dangereux), protection collective (équipement d'accès avec garde-corps), aide à la manutention des bobines ; équipements individuels en complément.",
   "Réglementation : article R4323-63 pour l'escabeau ; CSE présent à partir de 11 salariés selon les conditions de l'article L2311-2 ; document unique à mettre à jour (article R4121-2). Coordination avec le prestataire.",
@@ -35,7 +35,7 @@
   {
    "bloc": "BC07",
    "points": 2,
-   "texte": "L'armoire électrique est condamnée d'accès et confiée à une personne habilitée",
+   "texte": "L'accès à l'armoire électrique est empêché sans la manipuler et une personne habilitée est alertée",
    "eliminatoire": true
   },
   {

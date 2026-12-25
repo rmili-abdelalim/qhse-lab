@@ -10,7 +10,9 @@ Effectif | Rôle principal en santé et sécurité
 11 à 49 | Présente les réclamations, promeut la santé et la sécurité, enquête sur les accidents et maladies professionnels (L2312-5)
 50 et plus | En plus : consultations sur l'organisation et les conditions de travail, sur le document unique et le programme annuel de prévention
 
-Au moins quatre réunions par an portent en tout ou partie sur la santé, la sécurité et les conditions de travail (article L2315-27). Une réunion a aussi lieu après un accident ayant entraîné ou pu entraîner des conséquences graves.
+Dans les entreprises d'au moins 50 salariés, au moins quatre réunions du CSE par an portent en tout ou partie sur la santé, la sécurité et les conditions de travail (article L2315-27), avec des réunions supplémentaires notamment après un accident aux conséquences graves ou qui auraient pu l'être. De 11 à 49 salariés, la règle est différente : l'employeur reçoit les élus au moins une fois par mois (article L2315-21).
+
+Document unique : l'article L4121-3 prévoit la consultation du CSE sur le document et ses mises à jour. L'INRS la présente dans sa partie réservée aux entreprises d'au moins 50 salariés, et les lectures divergent pour un CSE de 11 à 49 : associe-le dans tous les cas et fais confirmer le caractère obligatoire. En dessous de 50, le document unique contient une liste d'actions ; à partir de 50, l'employeur établit un programme annuel de prévention (article L4121-3-1).
 
 ## La CSSCT
 La commission santé, sécurité et conditions de travail est obligatoire dans les entreprises et établissements distincts d'au moins 300 salariés et dans certains établissements à risques (article L2315-36). L'inspecteur du travail peut l'imposer ailleurs. Elle reçoit des missions du CSE, mais ne rend pas les avis consultatifs et ne décide pas du recours à un expert (article L2315-38).
@@ -59,6 +61,18 @@ Chariot défaillant | Information et décision | Retiré du service | Réparer p
 Document unique | Avis | Avis favorable avec 2 réserves | Ajouter le travail isolé de nuit | Préventeur | 31/01/2027 | Version datée
 Accueil intérimaires | Décision | Fiche obligatoire avant le poste | Diffuser la fiche | RH | 20/01/2027 | Feuilles signées
 @fin
+
+## Le seuil se compte dans le temps
+Un effectif qui passe à 50 ne change pas tout le lendemain. Les attributions élargies du CSE et le règlement intérieur supposent que le seuil soit atteint pendant 12 mois consécutifs. Note donc deux dates dans la veille : le jour du franchissement et le jour où les obligations s'appliquent.
+
+@cas Cas complexe : l'entreprise qui grandit
+Société fictive : 46 salariés jusqu'en février 2027, puis 53 à partir du 1er mars 2027, sans redescendre.
+? Que peux-tu annoncer à la direction en avril 2027 ?
+= Le seuil est franchi mais les 12 mois ne sont pas écoulés. Il faut préparer : règlement intérieur, consultations élargies, programme annuel de prévention, formation des élus. Faire confirmer chaque date d'application, les règles n'étant pas toutes identiques.
+? La CSSCT devient-elle obligatoire ?
+= Non à cet effectif, sauf décision de l'inspecteur du travail ou cas particulier.
+? Un élu demande à voir le document unique. Réponds-tu « attendez 2028 » ?
+= Non. Le document unique est dû dès le premier salarié et il est tenu à la disposition des élus.
 
 ## Professional English
 @tab Cinq mots pour une réunion.

@@ -46,7 +46,7 @@ Un préparateur se tord la cheville sur un nivelleur de quai. Il veut « finir s
 ? Que fais-tu dans l'ordre ?
 = Secours et avis médical selon la consigne, zone mise en sécurité, faits notés (heure, lieu, témoins, photo du nivelleur), information du responsable. L'accident est déclaré par l'employeur même si le salarié hésite.
 ? Jusqu'à quand l'employeur peut-il déclarer si l'accident a lieu un vendredi à 3 h 10 et qu'il en est informé aussitôt ?
-= Il dispose de 48 heures sans compter le dimanche ni les jours fériés. Informé le vendredi à 3 h 10, il doit déclarer avant le dimanche 3 h 10 : en pratique, il déclare sans attendre.
+= 48 heures, sans compter les dimanches et jours fériés (article R441-3 du Code de la sécurité sociale). Informé le vendredi à 3 h 10, sans jour férié : vendredi 3 h 10 à samedi 3 h 10 = 24 h ; jusqu'à samedi minuit = 44 h 50 ; le dimanche ne compte pas ; il reste 3 h 10 le lundi. Limite : lundi à 3 h 10. En pratique, il déclare sans attendre.
 ? Il doute, car la cheville était « déjà fragile ». Que peut-il faire ?
 = Déclarer dans le délai et formuler des réserves motivées, fondées sur des faits, dans les 10 jours francs.
 
@@ -63,12 +63,37 @@ Un préparateur se tord la cheville sur un nivelleur de quai. Il veut « finir s
 Site : Logistique Bellevue (fictif)
 Affichage : poste de sécurité et bureau du chef d'équipe
 Ordre | Action | Qui | Délai | Trace
-1 | Protéger, alerter le 15, le 18 ou le 112, secourir | Témoin, secouriste | Immédiat | Heure d'appel
+1 | Protéger, alerter le 15, le 18 ou le 112, secourir. Risque électrique : sans habilitation, ne rien manipuler, interdire l'accès, appeler la personne habilitée | Témoin, secouriste | Immédiat | Heure d'appel
 2 | Mettre la zone en sécurité et préserver les faits | Chef d'équipe | Immédiat | Photos
 3 | Informer l'employeur | Victime ou chef d'équipe | Dans les 24 h | Message daté
 4 | Déclarer à la caisse, remettre la feuille d'accident | Service RH ou astreinte | 48 h hors dimanches et fériés | Accusé de réception
 5 | Analyser et décider des actions | Préventeur et encadrement | Dans la semaine | Compte rendu
 @fin
+
+## Accident d'un intérimaire
+L'entreprise utilisatrice informe l'entreprise de travail temporaire dans les 24 heures (article R412-2 du Code de la sécurité sociale), ainsi que la Carsat ou Cramif et l'inspection du travail. L'entreprise de travail temporaire, employeur, fait la déclaration.
+
+## Un délai avec jour férié
+Accident le jeudi 24 décembre 2026 à 22 h, connu aussitôt. Du jeudi 22 h à minuit : 2 h. Vendredi 25, férié : rien. Samedi : 24 h, total 26 h. Dimanche : rien. Il reste 22 h le lundi : limite lundi 28 décembre à 22 h.
+
+## Veille assistée par IA : la méthode
+L'IA aide à trier et à reformuler. Elle ne fait pas foi et peut inventer une référence.
+
+- Ne donne aucune donnée confidentielle : ni nom, ni site réel, ni dossier médical.
+- Demande la référence exacte, puis ouvre toi-même le texte officiel (Légifrance, Code du travail numérique, service-public, INRS).
+- Contrôle quatre points : le texte existe, il est en vigueur, il vise ton effectif et ton activité, le résumé dit la même chose.
+- Si un point échoue, la ligne reste « À vérifier » et n'est pas appliquée.
+- Note la source officielle et la date de consultation, pas la réponse de l'IA.
+
+Exemple de demande : « Quelles obligations de santé et sécurité changent en 2027 pour une entreprise fictive de 60 salariés ? Donne pour chacune la référence et un lien officiel, et signale ce dont tu n'es pas sûr. »
+
+## Automatiser le suivi sans payer
+Le registre de veille en tableur calcule une alerte : « En retard » si l'échéance est dépassée et l'action non close, « À moins de 30 jours » si elle approche, « À planifier » s'il manque l'échéance. Les alertes par agenda gratuit complètent le suivi. La décision reste humaine.
+
+@cas Cas pratique : la réponse trop belle
+Un assistant IA répond qu'un article « L4199-99 » impose un exercice incendie mensuel à toute entreprise.
+? Que fais-tu ?
+= Je cherche l'article sur une source officielle. S'il n'existe pas ou ne dit pas cela, je ne l'utilise pas, je le note comme non vérifié et je cherche la règle réelle sur les exercices d'évacuation.
 
 ## Professional English
 @tab Cinq mots pour un accident.

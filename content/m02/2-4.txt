@@ -14,7 +14,9 @@ Pour les délits non intentionnels (article 121-3 du Code pénal), la loi distin
 @tab Atteintes involontaires : peines maximales pour une personne physique.
 Infraction | Peine | Si violation manifestement délibérée
 Homicide involontaire (221-6) | 3 ans et 45 000 euros | 5 ans et 75 000 euros
-Blessures avec incapacité de plus de 3 mois (222-19) | 2 ans et 30 000 euros | 3 ans et 45 000 euros
+Blessures avec ITT pénale de plus de 3 mois (222-19) | 2 ans et 30 000 euros | 3 ans et 45 000 euros
+
+Attention : l'incapacité totale de travail (ITT) du Code pénal n'est pas l'arrêt de travail. Un médecin l'évalue pour mesurer la gêne dans les actes de la vie courante, même chez une personne sans emploi. Une victime peut avoir un long arrêt et une ITT plus courte, ou l'inverse.
 
 La personne morale (l'entreprise) peut aussi être condamnée (article 121-2) ; pour une amende, son maximum est le quintuple de celui d'une personne physique (article 131-38).
 
@@ -36,7 +38,7 @@ La jurisprudence la retient quand l'employeur avait ou aurait dû avoir conscien
 Un signalement n'est jamais un papier de plus. Il faut le dater, répondre, agir et prouver ce qui a été fait. Ne modifie et n'antidate jamais un document après un accident : c'est une faute grave.
 
 @cas Étude de cas : la mezzanine
-Chez Logistique Bellevue, un garde-corps de mezzanine manque depuis deux mois. Un élu l'a signalé par courriel. Un préparateur chute et subit une incapacité de quatre mois.
+Chez Logistique Bellevue, un garde-corps de mezzanine manque depuis deux mois. Un élu l'a signalé par courriel. Un préparateur chute et est blessé ; un médecin fixe une ITT pénale de quatre mois.
 ? Quelles voies peuvent s'ouvrir ?
 = Une voie pénale (blessures involontaires, infractions aux règles de sécurité), une réparation par l'assurance avec une demande de faute inexcusable, et un examen interne des décisions prises.
 ? Quel effet a le courriel ?
@@ -62,6 +64,20 @@ Décision | 04/02/2027 | Directeur du site | Commande du garde-corps | Bon de co
 Vérification | 11/02/2027 | Préventeur | Pose contrôlée, accès rouvert | Fiche signée
 Retour | 11/02/2027 | Préventeur | Réponse à l'élue | Courriel
 @fin
+
+## Deux employeurs sur le même lieu
+Après l'accident d'un salarié d'un prestataire, on examine les fautes de chacun : l'employeur de la victime (évaluation, formation, moyens) et l'entreprise qui accueille (coordination, état des lieux, informations données). Le contrat commercial répartit des coûts entre entreprises ; il ne fait pas disparaître une responsabilité pénale personnelle.
+
+@cas Cas complexe : la trappe de toiture
+Un technicien d'un prestataire chute par une trappe non protégée. L'agent de site avait noté « trappe fragile » dans la main courante trois semaines plus tôt. Aucune inspection commune n'a été faite. Le responsable du site a une délégation écrite, avec un budget de 500 euros par an.
+? Quels manquements examiner côté site ?
+= Absence de coordination et d'inspection commune, signalement connu et non traité, protection absente, information du prestataire.
+? Et côté prestataire ?
+= Évaluation du travail en toiture, formation, équipements, mode opératoire.
+? La délégation protège-t-elle le directeur ?
+= Pas sûr : 500 euros et aucun pouvoir précisé sur les travaux rendent les moyens contestables. Seul un juge tranche.
+? La main courante crée-t-elle automatiquement la faute inexcusable de droit (L4131-4) ?
+= Pas automatiquement : l'article vise le risque signalé par le travailleur victime ou par un élu du CSE. Ici l'auteur est un agent du site et la victime un salarié d'un autre employeur. La note reste un indice sérieux de connaissance du danger.
 
 ## Professional English
 @tab Cinq mots pour les responsabilités.

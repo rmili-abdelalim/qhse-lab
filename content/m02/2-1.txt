@@ -38,7 +38,7 @@ Attention : un guide INRS ou une recommandation n'est pas une loi. Il sert pourt
 - Écris dans ton livrable la référence et la date de consultation.
 
 ## Le règlement intérieur
-Il est obligatoire à partir de 50 salariés (article L1311-2). Il fixe notamment les mesures d'application des règles de santé et de sécurité (article L1321-1). Une consigne utile dit qui fait quoi, quand, et ce qu'il faut faire en cas de problème.
+Il est obligatoire dans les entreprises ou établissements d'au moins 50 salariés, au terme de 12 mois consécutifs à ce seuil (article L1311-2). Il fixe notamment les mesures d'application des règles de santé et de sécurité (article L1321-1). Une consigne utile dit qui fait quoi, quand, et ce qu'il faut faire en cas de problème.
 
 @cas Cas : « la norme nous oblige »
 Chez Logistique Bellevue (entreprise fictive), un chef d'équipe affirme : « ISO 45001 nous oblige à avoir un document unique. »
@@ -60,10 +60,29 @@ Chez Logistique Bellevue (entreprise fictive), un chef d'équipe affirme : « IS
 Site : Logistique Bellevue (fictif)
 Revue : chaque mois, par le préventeur
 Référence | Sujet | Applicable ? | Ce que ça demande | Écart constaté | Action, responsable, échéance | Preuve
-L1311-2 | Règlement intérieur | Oui, 62 salariés | Établir un règlement intérieur | Consignes de sécurité anciennes | Réviser, RH, 31/03/2027 | Version datée
+L1311-2 | Règlement intérieur | Oui, plus de 50 salariés depuis plus de 12 mois | Établir un règlement intérieur | Consignes de sécurité anciennes | Réviser, RH, 31/03/2027 | Version datée
 R4323-63 | Escabeaux | Oui | Ne pas en faire un poste de travail | Escabeau utilisé au stock | Plateforme, chef de stock, immédiat | Photo, bon de commande
 Norme ISO 45001 | Système de management | Non, pas de certification visée | Rien d'obligatoire | Sans objet | Revoir si un client l'exige | Courriel direction
 @fin
+
+## Quand deux textes disent des choses différentes
+On ne choisit pas le texte le plus confortable. On regarde son niveau, son champ d'application et sa date. Un contrat, une consigne ou un accord ne peuvent pas retirer une protection prévue par la loi ou le décret ; ils peuvent demander davantage.
+
+@tab Exemples réglementaires à connaître.
+Texte | Ce qu'il demande
+L4121-2 | Les neuf principes généraux de prévention
+R4121-2 | Mettre à jour le document unique, notamment lors d'un aménagement important
+R4323-63 | Ne pas utiliser échelles, escabeaux et marchepieds comme postes de travail, sauf exceptions encadrées
+R4512-7 | Plan de prévention écrit avec une entreprise extérieure : au moins 400 heures sur 12 mois ou travaux dangereux listés
+
+@cas Cas complexe : quatre textes pour un néon
+Résidence Les Peupliers : remplacer un tube au plafond. Le contrat client exige une intervention « sous 2 heures ». La consigne interne autorise « l'escabeau jusqu'à 2 mètres ». Il est 3 h, l'agent est seul.
+? Quel texte pèse le plus sur la question de l'escabeau ?
+= Le Code du travail (R4323-63). La consigne interne ne peut pas créer une autorisation plus large que la règle ; elle est à corriger.
+? Le délai du contrat permet-il de passer outre ?
+= Non. Un engagement envers un client ne supprime pas une obligation de sécurité. On sécurise la zone et on planifie avec un moyen adapté.
+? Que notes-tu au registre de veille ?
+= La référence, l'écart entre consigne et règle, la nouvelle consigne, le responsable, l'échéance, et le sujet du travail isolé à traiter avec le travail en hauteur.
 
 ## Professional English
 @tab Cinq mots pour parler du droit.

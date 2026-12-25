@@ -13,7 +13,7 @@
    "L, R, D disent la nature ; la partie 4 traite santé et sécurité.",
    "Toujours noter la référence et la date de consultation."
   ],
-  "refs": "numerique l1311-2 l1321-1 l4121-3",
+  "refs": "numerique l1311-2 l1321-1 l4121-3 l4121-2 r4121-2 r4323-63 r4512-7",
   "duree": "2 h 30",
   "temps": [
    [
@@ -52,6 +52,26 @@
    {
     "titre": "Code du travail, article L4121-3",
     "url": "https://code.travail.gouv.fr/code-du-travail/l4121-3",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4121-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4121-2",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4121-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4121-2",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4323-63",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4323-63",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4512-7",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4512-7",
     "date": "consulté le 25/12/2026"
    }
   ],
@@ -173,7 +193,7 @@
    },
    {
     "t": "p",
-    "x": "Il est obligatoire à partir de 50 salariés (article L1311-2). Il fixe notamment les mesures d'application des règles de santé et de sécurité (article L1321-1). Une consigne utile dit qui fait quoi, quand, et ce qu'il faut faire en cas de problème."
+    "x": "Il est obligatoire dans les entreprises ou établissements d'au moins 50 salariés, au terme de 12 mois consécutifs à ce seuil (article L1311-2). Il fixe notamment les mesures d'application des règles de santé et de sécurité (article L1321-1). Une consigne utile dit qui fait quoi, quand, et ce qu'il faut faire en cas de problème."
    },
    {
     "t": "cas",
@@ -233,7 +253,7 @@
      [
       "L1311-2",
       "Règlement intérieur",
-      "Oui, 62 salariés",
+      "Oui, plus de 50 salariés depuis plus de 12 mois",
       "Établir un règlement intérieur",
       "Consignes de sécurité anciennes",
       "Réviser, RH, 31/03/2027",
@@ -259,6 +279,59 @@
      ]
     ],
     "fichier": "modeles/livrable-2-1.docx"
+   },
+   {
+    "t": "h",
+    "x": "Quand deux textes disent des choses différentes"
+   },
+   {
+    "t": "p",
+    "x": "On ne choisit pas le texte le plus confortable. On regarde son niveau, son champ d'application et sa date. Un contrat, une consigne ou un accord ne peuvent pas retirer une protection prévue par la loi ou le décret ; ils peuvent demander davantage."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Texte",
+     "Ce qu'il demande"
+    ],
+    "lignes": [
+     [
+      "L4121-2",
+      "Les neuf principes généraux de prévention"
+     ],
+     [
+      "R4121-2",
+      "Mettre à jour le document unique, notamment lors d'un aménagement important"
+     ],
+     [
+      "R4323-63",
+      "Ne pas utiliser échelles, escabeaux et marchepieds comme postes de travail, sauf exceptions encadrées"
+     ],
+     [
+      "R4512-7",
+      "Plan de prévention écrit avec une entreprise extérieure : au moins 400 heures sur 12 mois ou travaux dangereux listés"
+     ]
+    ],
+    "legende": "Exemples réglementaires à connaître."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas complexe : quatre textes pour un néon",
+    "x": "Résidence Les Peupliers : remplacer un tube au plafond. Le contrat client exige une intervention « sous 2 heures ». La consigne interne autorise « l'escabeau jusqu'à 2 mètres ». Il est 3 h, l'agent est seul.",
+    "qr": [
+     [
+      "Quel texte pèse le plus sur la question de l'escabeau ?",
+      "Le Code du travail (R4323-63). La consigne interne ne peut pas créer une autorisation plus large que la règle ; elle est à corriger."
+     ],
+     [
+      "Le délai du contrat permet-il de passer outre ?",
+      "Non. Un engagement envers un client ne supprime pas une obligation de sécurité. On sécurise la zone et on planifie avec un moyen adapté."
+     ],
+     [
+      "Que notes-tu au registre de veille ?",
+      "La référence, l'écart entre consigne et règle, la nouvelle consigne, le responsable, l'échéance, et le sujet du travail isolé à traiter avec le travail en hauteur."
+     ]
+    ]
    },
    {
     "t": "h",
@@ -322,7 +395,7 @@
    "Les devoirs du salarié ne retirent rien à ceux de l’employeur.",
    "Retrait : motif raisonnable de danger grave et imminent, sans créer de danger pour autrui."
   ],
-  "refs": "l4121-1 l4121-4 l4122-1 l4122-2 l4141-2 l4154-2 l1251-21 l4131-1 l4132-1 l4741-1 passeport",
+  "refs": "l4121-1 l4121-4 l4122-1 l4122-2 l4141-2 l4154-2 l1251-21 l4131-1 l4132-1 l4741-1 passeport r4512-7",
   "duree": "2 h 30",
   "temps": [
    [
@@ -397,6 +470,11 @@
     "titre": "Service-public, passeport de prévention : obligations de l’employeur",
     "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F39616",
     "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4512-7",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4512-7",
+    "date": "consulté le 25/12/2026"
    }
   ],
   "blocs": [
@@ -441,8 +519,44 @@
     "x": "L'article L4141-2 prévoit une formation pratique et appropriée pour les nouveaux embauchés, les salariés qui changent de poste ou de technique, les salariés temporaires, et, à la demande du médecin du travail, ceux qui reprennent après un arrêt d'au moins 21 jours. Les CDD, intérimaires et stagiaires sur des postes à risques particuliers reçoivent une formation renforcée (L4154-2)."
    },
    {
+    "t": "h",
+    "x": "Le passeport de prévention"
+   },
+   {
     "t": "p",
-    "x": "Passeport de prévention : l'employeur déclare depuis le 16 mars 2026 certaines formations santé et sécurité ; à partir du 1er janvier 2027, toutes les catégories sont à déclarer, avec un délai de 6 mois. Vérifie le calendrier avant d'agir : il a déjà évolué."
+    "x": "L'espace employeur est ouvert depuis le 16 mars 2026. Jusqu'au 31 décembre 2026, seules deux catégories de formations sont à déclarer : les formations obligatoires entièrement encadrées par la réglementation, et celles exigées pour des postes qui demandent une autorisation ou une habilitation. À partir du 1er janvier 2027, toutes les formations santé et sécurité concernées le sont."
+   },
+   {
+    "t": "p",
+    "x": "Le délai ne part pas du jour de la formation : il part de la fin du trimestre civil pendant lequel la formation s'est terminée (attestation de présence) ou la preuve de réussite est devenue valable. Il est de 9 mois pendant la période de transition, puis de 6 mois à partir de 2027."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Formation terminée",
+     "Fin du trimestre",
+     "Délai",
+     "Date limite"
+    ],
+    "lignes": [
+     [
+      "15 mai 2026",
+      "30 juin 2026",
+      "9 mois",
+      "31 mars 2027"
+     ],
+     [
+      "10 février 2027",
+      "31 mars 2027",
+      "6 mois",
+      "30 septembre 2027"
+     ]
+    ],
+    "legende": "Deux exemples calculés, à contrôler avec le simulateur officiel."
+   },
+   {
+    "t": "p",
+    "x": "Cas particulier : les formations terminées entre le 16 et le 31 mars 2026 sont à déclarer avant le 1er avril 2027. L'employeur vérifie aussi que les organismes ont bien déclaré les formations qu'ils ont dispensées."
    },
    {
     "t": "h",
@@ -480,7 +594,7 @@
      [
       "Câble sous tension dénudé à côté du poste",
       "Motif raisonnable probable",
-      "Couper, isoler, alerter, tracer"
+      "Sans habilitation : ne touche ni à l'équipement, ni au tableau, ni au disjoncteur ; empêche l'accès à la zone dangereuse et alerte la personne habilitée, puis trace"
      ],
      [
       "Chaise inconfortable",
@@ -588,6 +702,33 @@
    },
    {
     "t": "h",
+    "x": "Quand une entreprise extérieure intervient"
+   },
+   {
+    "t": "p",
+    "x": "L'entreprise qui accueille et l'entreprise qui intervient restent chacune responsables de leurs salariés. Elles coordonnent la prévention : inspection commune des lieux et analyse des risques liés à la rencontre des activités. Un plan de prévention écrit est exigé si les travaux atteignent au moins 400 heures prévues sur 12 mois, ou s'ils figurent sur la liste des travaux dangereux (article R4512-7)."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas complexe : la maintenance du soir",
+    "x": "Immeuble tertiaire fictif. Une société intervient 3 soirs par semaine, 2 techniciens pendant 3 heures, toute l'année, sur les installations de ventilation. Un agent de sécurité de ton équipe les accompagne en toiture.",
+    "qr": [
+     [
+      "Le seuil de 400 heures est-il atteint ?",
+      "3 soirs × 2 techniciens × 3 heures = 18 heures par semaine. Même avec 46 semaines : 828 heures. Oui : plan de prévention écrit avant le début."
+     ],
+     [
+      "Si le volume n'était que de 100 heures, l'écrit serait-il toujours inutile ?",
+      "Non : certains travaux dangereux imposent l'écrit quelle que soit leur durée. Il faut consulter la liste. Et la coordination reste due même sans écrit."
+     ],
+     [
+      "Qui protège ton agent en toiture ?",
+      "Son employeur, qui doit avoir évalué ce risque et le former, en coordination avec l'entreprise intervenante. Accompagner n'est pas un geste neutre : accès, protections collectives et conduite à tenir doivent être écrits."
+     ]
+    ]
+   },
+   {
+    "t": "h",
     "x": "Professional English"
    },
    {
@@ -648,7 +789,7 @@
    "CSSCT obligatoire à partir de 300 et dans certains sites à risques.",
    "L’employeur décide ; les autres représentent, conseillent ou contrôlent."
   ],
-  "refs": "l2311-2 l2312-5 l2315-27 l2315-36 l2315-38 l4132-2 l4132-3 l4644-1 cse cssct elus",
+  "refs": "l2311-2 l2312-5 l2315-27 l2315-36 l2315-38 l4132-2 l4132-3 l4644-1 cse cssct elus l4121-3 l4121-3-1 l2315-21 inrscse l1311-2",
   "duree": "2 h 30",
   "temps": [
    [
@@ -723,6 +864,31 @@
     "titre": "DREETS PACA, formations des membres du CSE",
     "url": "https://paca.dreets.gouv.fr/les-formations-des-membres-du-cse",
     "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4121-3",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4121-3",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4121-3-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4121-3-1",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L2315-21",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l2315-21",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "INRS TJ 30, santé et sécurité : missions du CSE",
+    "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-TJ-30.pdf",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L1311-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l1311-2",
+    "date": "consulté le 25/12/2026"
    }
   ],
   "blocs": [
@@ -764,7 +930,11 @@
    },
    {
     "t": "p",
-    "x": "Au moins quatre réunions par an portent en tout ou partie sur la santé, la sécurité et les conditions de travail (article L2315-27). Une réunion a aussi lieu après un accident ayant entraîné ou pu entraîner des conséquences graves."
+    "x": "Dans les entreprises d'au moins 50 salariés, au moins quatre réunions du CSE par an portent en tout ou partie sur la santé, la sécurité et les conditions de travail (article L2315-27), avec des réunions supplémentaires notamment après un accident aux conséquences graves ou qui auraient pu l'être. De 11 à 49 salariés, la règle est différente : l'employeur reçoit les élus au moins une fois par mois (article L2315-21)."
+   },
+   {
+    "t": "p",
+    "x": "Document unique : l'article L4121-3 prévoit la consultation du CSE sur le document et ses mises à jour. L'INRS la présente dans sa partie réservée aux entreprises d'au moins 50 salariés, et les lectures divergent pour un CSE de 11 à 49 : associe-le dans tous les cas et fais confirmer le caractère obligatoire. En dessous de 50, le document unique contient une liste d'actions ; à partir de 50, l'employeur établit un programme annuel de prévention (article L4121-3-1)."
    },
    {
     "t": "h",
@@ -907,6 +1077,33 @@
    },
    {
     "t": "h",
+    "x": "Le seuil se compte dans le temps"
+   },
+   {
+    "t": "p",
+    "x": "Un effectif qui passe à 50 ne change pas tout le lendemain. Les attributions élargies du CSE et le règlement intérieur supposent que le seuil soit atteint pendant 12 mois consécutifs. Note donc deux dates dans la veille : le jour du franchissement et le jour où les obligations s'appliquent."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas complexe : l'entreprise qui grandit",
+    "x": "Société fictive : 46 salariés jusqu'en février 2027, puis 53 à partir du 1er mars 2027, sans redescendre.",
+    "qr": [
+     [
+      "Que peux-tu annoncer à la direction en avril 2027 ?",
+      "Le seuil est franchi mais les 12 mois ne sont pas écoulés. Il faut préparer : règlement intérieur, consultations élargies, programme annuel de prévention, formation des élus. Faire confirmer chaque date d'application, les règles n'étant pas toutes identiques."
+     ],
+     [
+      "La CSSCT devient-elle obligatoire ?",
+      "Non à cet effectif, sauf décision de l'inspecteur du travail ou cas particulier."
+     ],
+     [
+      "Un élu demande à voir le document unique. Réponds-tu « attendez 2028 » ?",
+      "Non. Le document unique est dû dès le premier salarié et il est tenu à la disposition des élus."
+     ]
+    ]
+   },
+   {
+    "t": "h",
     "x": "Professional English"
    },
    {
@@ -967,7 +1164,7 @@
    "Délégation : compétence, autorité, moyens.",
    "Un risque signalé puis réalisé rend la faute inexcusable de droit."
   ],
-  "refs": "penal p2216 l4741-1 l4131-4 fie",
+  "refs": "penal p2216 l4741-1 l4131-4 fie itt",
   "duree": "2 h 30",
   "temps": [
    [
@@ -1011,6 +1208,11 @@
    {
     "titre": "INRS, la faute inexcusable de l’employeur (mai 2026)",
     "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/TS/TI-TS881page46.pdf",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "CHU de Lille, incapacité totale de travail au sens pénal",
+    "url": "https://www.chu-lille.fr/wp-content/uploads/2023/10/infographie_incapacite_totale_travail.pdf",
     "date": "consulté le 25/12/2026"
    }
   ],
@@ -1073,12 +1275,16 @@
       "5 ans et 75 000 euros"
      ],
      [
-      "Blessures avec incapacité de plus de 3 mois (222-19)",
+      "Blessures avec ITT pénale de plus de 3 mois (222-19)",
       "2 ans et 30 000 euros",
       "3 ans et 45 000 euros"
      ]
     ],
     "legende": "Atteintes involontaires : peines maximales pour une personne physique."
+   },
+   {
+    "t": "p",
+    "x": "Attention : l'incapacité totale de travail (ITT) du Code pénal n'est pas l'arrêt de travail. Un médecin l'évalue pour mesurer la gêne dans les actes de la vie courante, même chez une personne sans emploi. Une victime peut avoir un long arrêt et une ITT plus courte, ou l'inverse."
    },
    {
     "t": "p",
@@ -1127,7 +1333,7 @@
    {
     "t": "cas",
     "titre": "Étude de cas : la mezzanine",
-    "x": "Chez Logistique Bellevue, un garde-corps de mezzanine manque depuis deux mois. Un élu l'a signalé par courriel. Un préparateur chute et subit une incapacité de quatre mois.",
+    "x": "Chez Logistique Bellevue, un garde-corps de mezzanine manque depuis deux mois. Un élu l'a signalé par courriel. Un préparateur chute et est blessé ; un médecin fixe une ITT pénale de quatre mois.",
     "qr": [
      [
       "Quelles voies peuvent s'ouvrir ?",
@@ -1220,6 +1426,37 @@
    },
    {
     "t": "h",
+    "x": "Deux employeurs sur le même lieu"
+   },
+   {
+    "t": "p",
+    "x": "Après l'accident d'un salarié d'un prestataire, on examine les fautes de chacun : l'employeur de la victime (évaluation, formation, moyens) et l'entreprise qui accueille (coordination, état des lieux, informations données). Le contrat commercial répartit des coûts entre entreprises ; il ne fait pas disparaître une responsabilité pénale personnelle."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas complexe : la trappe de toiture",
+    "x": "Un technicien d'un prestataire chute par une trappe non protégée. L'agent de site avait noté « trappe fragile » dans la main courante trois semaines plus tôt. Aucune inspection commune n'a été faite. Le responsable du site a une délégation écrite, avec un budget de 500 euros par an.",
+    "qr": [
+     [
+      "Quels manquements examiner côté site ?",
+      "Absence de coordination et d'inspection commune, signalement connu et non traité, protection absente, information du prestataire."
+     ],
+     [
+      "Et côté prestataire ?",
+      "Évaluation du travail en toiture, formation, équipements, mode opératoire."
+     ],
+     [
+      "La délégation protège-t-elle le directeur ?",
+      "Pas sûr : 500 euros et aucun pouvoir précisé sur les travaux rendent les moyens contestables. Seul un juge tranche."
+     ],
+     [
+      "La main courante crée-t-elle automatiquement la faute inexcusable de droit (L4131-4) ?",
+      "Pas automatiquement : l'article vise le risque signalé par le travailleur victime ou par un élu du CSE. Ici l'auteur est un agent du site et la victime un salarié d'un autre employeur. La note reste un indice sérieux de connaissance du danger."
+     ]
+    ]
+   },
+   {
+    "t": "h",
     "x": "Professional English"
    },
    {
@@ -1280,7 +1517,7 @@
    "48 heures pour l’employeur, sans dimanches ni jours fériés.",
    "La veille finit par une action ou une décision tracée."
   ],
-  "refs": "at mp decrets numerique",
+  "refs": "at r4123 r4122 mp decrets numerique",
   "duree": "2 h 30",
   "temps": [
    [
@@ -1304,6 +1541,16 @@
    {
     "titre": "Service-public, réagir en cas d’accident du travail",
     "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F39640",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "OPPBTP, article R441-3 du Code de la sécurité sociale (délai de déclaration)",
+    "url": "https://content.preventionbtp.fr/pdf/droit_de_la_prevention/article-r441-3-du-code-de-la-securite-sociale-declarations-et-formalites-at.pdf",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "OPPBTP, article R412-2 du Code de la sécurité sociale (intérim)",
+    "url": "https://content.preventionbtp.fr/pdf/droit_de_la_prevention/article-r412-2-du-code-de-la-securite-sociale.pdf",
     "date": "consulté le 25/12/2026"
    },
    {
@@ -1438,7 +1685,7 @@
      ],
      [
       "Jusqu'à quand l'employeur peut-il déclarer si l'accident a lieu un vendredi à 3 h 10 et qu'il en est informé aussitôt ?",
-      "Il dispose de 48 heures sans compter le dimanche ni les jours fériés. Informé le vendredi à 3 h 10, il doit déclarer avant le dimanche 3 h 10 : en pratique, il déclare sans attendre."
+      "48 heures, sans compter les dimanches et jours fériés (article R441-3 du Code de la sécurité sociale). Informé le vendredi à 3 h 10, sans jour férié : vendredi 3 h 10 à samedi 3 h 10 = 24 h ; jusqu'à samedi minuit = 44 h 50 ; le dimanche ne compte pas ; il reste 3 h 10 le lundi. Limite : lundi à 3 h 10. En pratique, il déclare sans attendre."
      ],
      [
       "Il doute, car la cheville était « déjà fragile ». Que peut-il faire ?",
@@ -1486,7 +1733,7 @@
     "lignes": [
      [
       "1",
-      "Protéger, alerter le 15, le 18 ou le 112, secourir",
+      "Protéger, alerter le 15, le 18 ou le 112, secourir. Risque électrique : sans habilitation, ne rien manipuler, interdire l'accès, appeler la personne habilitée",
       "Témoin, secouriste",
       "Immédiat",
       "Heure d'appel"
@@ -1521,6 +1768,63 @@
      ]
     ],
     "fichier": "modeles/livrable-2-5.docx"
+   },
+   {
+    "t": "h",
+    "x": "Accident d'un intérimaire"
+   },
+   {
+    "t": "p",
+    "x": "L'entreprise utilisatrice informe l'entreprise de travail temporaire dans les 24 heures (article R412-2 du Code de la sécurité sociale), ainsi que la Carsat ou Cramif et l'inspection du travail. L'entreprise de travail temporaire, employeur, fait la déclaration."
+   },
+   {
+    "t": "h",
+    "x": "Un délai avec jour férié"
+   },
+   {
+    "t": "p",
+    "x": "Accident le jeudi 24 décembre 2026 à 22 h, connu aussitôt. Du jeudi 22 h à minuit : 2 h. Vendredi 25, férié : rien. Samedi : 24 h, total 26 h. Dimanche : rien. Il reste 22 h le lundi : limite lundi 28 décembre à 22 h."
+   },
+   {
+    "t": "h",
+    "x": "Veille assistée par IA : la méthode"
+   },
+   {
+    "t": "p",
+    "x": "L'IA aide à trier et à reformuler. Elle ne fait pas foi et peut inventer une référence."
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Ne donne aucune donnée confidentielle : ni nom, ni site réel, ni dossier médical.",
+     "Demande la référence exacte, puis ouvre toi-même le texte officiel (Légifrance, Code du travail numérique, service-public, INRS).",
+     "Contrôle quatre points : le texte existe, il est en vigueur, il vise ton effectif et ton activité, le résumé dit la même chose.",
+     "Si un point échoue, la ligne reste « À vérifier » et n'est pas appliquée.",
+     "Note la source officielle et la date de consultation, pas la réponse de l'IA."
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Exemple de demande : « Quelles obligations de santé et sécurité changent en 2027 pour une entreprise fictive de 60 salariés ? Donne pour chacune la référence et un lien officiel, et signale ce dont tu n'es pas sûr. »"
+   },
+   {
+    "t": "h",
+    "x": "Automatiser le suivi sans payer"
+   },
+   {
+    "t": "p",
+    "x": "Le registre de veille en tableur calcule une alerte : « En retard » si l'échéance est dépassée et l'action non close, « À moins de 30 jours » si elle approche, « À planifier » s'il manque l'échéance. Les alertes par agenda gratuit complètent le suivi. La décision reste humaine."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas pratique : la réponse trop belle",
+    "x": "Un assistant IA répond qu'un article « L4199-99 » impose un exercice incendie mensuel à toute entreprise.",
+    "qr": [
+     [
+      "Que fais-tu ?",
+      "Je cherche l'article sur une source officielle. S'il n'existe pas ou ne dit pas cela, je ne l'utilise pas, je le note comme non vérifié et je cherche la règle réelle sur les exercices d'évacuation."
+     ]
+    ]
    },
    {
     "t": "h",

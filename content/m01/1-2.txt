@@ -64,7 +64,7 @@ Commence par écouter : la règle contournée répond souvent à un problème r�
 @cas Les Trois Quais, mercredi soir
 Une salariée du prestataire de ménage glisse dans le couloir du bâtiment C, près du restaurant. Elle se relève avec une douleur au poignet. Le sol était mouillé par une fuite d'un meuble réfrigéré, signalée oralement deux fois la semaine précédente. L'agent de sûreté prévient la personne d'astreinte.
 ? Quelles actions dans la première heure, et par qui ?
-= Secourir et faire évaluer la douleur (secouriste, puis soins), sécuriser la zone et couper la cause si c'est possible sans danger (astreinte, maintenance), informer l'employeur de la salariée, qui est le prestataire, et le responsable du site, noter l'heure, le lieu, les témoins et l'état du sol.
+= Secourir et faire évaluer la douleur (secouriste, puis soins), empêcher l'accès à la zone et faire supprimer la cause par une personne compétente (astreinte, maintenance), sans manipuler soi-même une installation électrique, informer l'employeur de la salariée, qui est le prestataire, et le responsable du site, noter l'heure, le lieu, les témoins et l'état du sol.
 ? Qui est concerné par l'analyse ?
 = Le prestataire (employeur de la victime) et l'entreprise utilisatrice (le site), avec leurs représentants du personnel selon leur rôle, le préventeur, la maintenance, le responsable du restaurant et le service de santé au travail en appui.
 ? Que révèlent les deux signalements oraux ?

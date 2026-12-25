@@ -41,7 +41,7 @@
    "11 salariés",
    "20 salariés",
    "300 salariés",
-   "50 salariés"
+   "50 salariés, atteints pendant 12 mois consécutifs"
   ],
   "bonne": 3,
   "explication": "Article L1311-2.",
@@ -168,7 +168,7 @@
   "cours": "2-3"
  },
  {
-  "q": "Au moins combien de réunions du CSE par an portent sur la santé et la sécurité ?",
+  "q": "Entreprise d’au moins 50 salariés : au moins combien de réunions du CSE par an portent sur la santé et la sécurité ?",
   "options": [
    "1",
    "2",
@@ -357,6 +357,126 @@
   ],
   "bonne": 1,
   "explication": "Présomption d’origine.",
+  "cours": "2-5"
+ },
+ {
+  "q": "Un contrat client demande d’aller vite malgré une règle de sécurité. Que vaut-il ?",
+  "options": [
+   "Il prime sur le décret",
+   "Il annule la règle la nuit",
+   "Il ne supprime pas l’obligation légale",
+   "Il transfère toute la responsabilité au salarié"
+  ],
+  "bonne": 2,
+  "explication": "Un contrat peut demander plus, pas retirer une protection.",
+  "cours": "2-1"
+ },
+ {
+  "q": "Une IA cite un article de loi. Avant de l’utiliser, tu :",
+  "options": [
+   "le recopies au registre",
+   "demandes à l’IA si elle est sûre",
+   "le diffuses à l’équipe",
+   "vérifies le texte sur une source officielle"
+  ],
+  "bonne": 3,
+  "explication": "L’IA ne fait pas foi.",
+  "cours": "2-1"
+ },
+ {
+  "q": "Plan de prévention écrit avec une entreprise extérieure : seuil d’heures sur 12 mois ?",
+  "options": [
+   "40 heures",
+   "1 000 heures",
+   "400 heures",
+   "1 607 heures"
+  ],
+  "bonne": 2,
+  "explication": "Article R4512-7, hors travaux dangereux listés.",
+  "cours": "2-2"
+ },
+ {
+  "q": "Le délai de déclaration au passeport de prévention part :",
+  "options": [
+   "du jour de l’embauche",
+   "du 1er janvier suivant",
+   "de la demande du salarié",
+   "de la fin du trimestre concerné"
+  ],
+  "bonne": 3,
+  "explication": "9 mois en transition, 6 mois à partir de 2027.",
+  "cours": "2-2"
+ },
+ {
+  "q": "Dans une entreprise de 11 à 49 salariés, l’employeur reçoit les élus au moins :",
+  "options": [
+   "une fois par an",
+   "une fois par trimestre",
+   "une fois par mois",
+   "tous les six mois"
+  ],
+  "bonne": 2,
+  "explication": "Article L2315-21.",
+  "cours": "2-3"
+ },
+ {
+  "q": "À partir de 50 salariés, l’évaluation des risques débouche notamment sur :",
+  "options": [
+   "une certification ISO",
+   "la suppression du document unique",
+   "un règlement préfectoral",
+   "un programme annuel de prévention"
+  ],
+  "bonne": 3,
+  "explication": "Article L4121-3-1.",
+  "cours": "2-3"
+ },
+ {
+  "q": "L’ITT au sens pénal est :",
+  "options": [
+   "toujours égale à l’arrêt de travail",
+   "fixée par l’employeur",
+   "évaluée par un médecin, distincte de l’arrêt de travail",
+   "un taux de rente"
+  ],
+  "bonne": 2,
+  "explication": "Elle mesure la gêne dans la vie courante.",
+  "cours": "2-4"
+ },
+ {
+  "q": "Un contrat entre deux entreprises peut-il effacer une responsabilité pénale personnelle ?",
+  "options": [
+   "Oui, s’il est signé",
+   "Oui, s’il prévoit un prix",
+   "Oui, avant minuit",
+   "Non"
+  ],
+  "bonne": 3,
+  "explication": "La responsabilité pénale ne se transfère pas par contrat commercial.",
+  "cours": "2-4"
+ },
+ {
+  "q": "Accident d’un intérimaire : l’entreprise utilisatrice informe l’entreprise de travail temporaire sous :",
+  "options": [
+   "8 jours",
+   "1 mois",
+   "24 heures",
+   "72 heures"
+  ],
+  "bonne": 2,
+  "explication": "Article R412-2 du Code de la sécurité sociale.",
+  "cours": "2-5"
+ },
+ {
+  "q": "Accident connu un vendredi à 3 h 10, sans jour férié : limite de déclaration ?",
+  "options": [
+   "Dimanche à 3 h 10",
+   "Samedi à 3 h 10",
+   "Mardi à 18 h",
+   "Lundi à 3 h 10"
+  ],
+  "bonne": 3,
+  "explication": "Le dimanche ne compte pas dans les 48 heures.",
   "cours": "2-5"
  }
 ]

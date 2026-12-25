@@ -15,7 +15,17 @@ L'article L4121-1 lui impose de prendre les mesures nécessaires pour assurer la
 ## La formation à la sécurité
 L'article L4141-2 prévoit une formation pratique et appropriée pour les nouveaux embauchés, les salariés qui changent de poste ou de technique, les salariés temporaires, et, à la demande du médecin du travail, ceux qui reprennent après un arrêt d'au moins 21 jours. Les CDD, intérimaires et stagiaires sur des postes à risques particuliers reçoivent une formation renforcée (L4154-2).
 
-Passeport de prévention : l'employeur déclare depuis le 16 mars 2026 certaines formations santé et sécurité ; à partir du 1er janvier 2027, toutes les catégories sont à déclarer, avec un délai de 6 mois. Vérifie le calendrier avant d'agir : il a déjà évolué.
+## Le passeport de prévention
+L'espace employeur est ouvert depuis le 16 mars 2026. Jusqu'au 31 décembre 2026, seules deux catégories de formations sont à déclarer : les formations obligatoires entièrement encadrées par la réglementation, et celles exigées pour des postes qui demandent une autorisation ou une habilitation. À partir du 1er janvier 2027, toutes les formations santé et sécurité concernées le sont.
+
+Le délai ne part pas du jour de la formation : il part de la fin du trimestre civil pendant lequel la formation s'est terminée (attestation de présence) ou la preuve de réussite est devenue valable. Il est de 9 mois pendant la période de transition, puis de 6 mois à partir de 2027.
+
+@tab Deux exemples calculés, à contrôler avec le simulateur officiel.
+Formation terminée | Fin du trimestre | Délai | Date limite
+15 mai 2026 | 30 juin 2026 | 9 mois | 31 mars 2027
+10 février 2027 | 31 mars 2027 | 6 mois | 30 septembre 2027
+
+Cas particulier : les formations terminées entre le 16 et le 31 mars 2026 sont à déclarer avant le 1er avril 2027. L'employeur vérifie aussi que les organismes ont bien déclaré les formations qu'ils ont dispensées.
 
 ## Les devoirs du salarié
 Selon l'article L4122-1, chaque travailleur prend soin de sa santé et de sa sécurité, et de celles des personnes concernées par ses actes ou ses oublis, selon ses instructions, sa formation et ses possibilités. Cela ne retire rien à la responsabilité de l'employeur.
@@ -30,7 +40,7 @@ Un manquement peut être sanctionné par la discipline prévue au règlement int
 
 @tab Trois situations, trois réactions.
 Situation | Droit de retrait ? | Réaction du préventeur
-Câble sous tension dénudé à côté du poste | Motif raisonnable probable | Couper, isoler, alerter, tracer
+Câble sous tension dénudé à côté du poste | Motif raisonnable probable | Sans habilitation : ne touche ni à l'équipement, ni au tableau, ni au disjoncteur ; empêche l'accès à la zone dangereuse et alerte la personne habilitée, puis trace
 Chaise inconfortable | Non, pas de danger grave et imminent | Inscrire, évaluer le poste
 Agent seul face à une odeur de gaz | Oui | Évacuer, alerter, ne pas intervenir seul
 
@@ -64,6 +74,18 @@ Manutention | Aides disponibles, charge, posture | 05/01/2027 | Démonstration
 Urgence | Alarme, issue, point de rassemblement, secouristes de nuit | 05/01/2027 | Parcours réel
 Droits et devoirs | Signaler, se retirer en cas de danger grave et imminent | 05/01/2027 | Signature
 @fin
+
+## Quand une entreprise extérieure intervient
+L'entreprise qui accueille et l'entreprise qui intervient restent chacune responsables de leurs salariés. Elles coordonnent la prévention : inspection commune des lieux et analyse des risques liés à la rencontre des activités. Un plan de prévention écrit est exigé si les travaux atteignent au moins 400 heures prévues sur 12 mois, ou s'ils figurent sur la liste des travaux dangereux (article R4512-7).
+
+@cas Cas complexe : la maintenance du soir
+Immeuble tertiaire fictif. Une société intervient 3 soirs par semaine, 2 techniciens pendant 3 heures, toute l'année, sur les installations de ventilation. Un agent de sécurité de ton équipe les accompagne en toiture.
+? Le seuil de 400 heures est-il atteint ?
+= 3 soirs × 2 techniciens × 3 heures = 18 heures par semaine. Même avec 46 semaines : 828 heures. Oui : plan de prévention écrit avant le début.
+? Si le volume n'était que de 100 heures, l'écrit serait-il toujours inutile ?
+= Non : certains travaux dangereux imposent l'écrit quelle que soit leur durée. Il faut consulter la liste. Et la coordination reste due même sans écrit.
+? Qui protège ton agent en toiture ?
+= Son employeur, qui doit avoir évalué ce risque et le former, en coordination avec l'entreprise intervenante. Accompagner n'est pas un geste neutre : accès, protections collectives et conduite à tenir doivent être écrits.
 
 ## Professional English
 @tab Cinq expressions utiles.
