@@ -61,3 +61,6 @@ pre{background:var(--feuille);border:1px solid var(--contour);padding:12px;margi
 summary{min-height:44px;padding:10px 0;cursor:pointer;color:var(--bleu);font-weight:700}
 @media(max-width:600px){.livrable,.feuillet{padding:12px}th,td{padding:6px 8px;font-size:14px}.table table:has(th:nth-child(3)){min-width:440px}}
 @media print{img{max-height:130mm}pre{break-inside:avoid}}
+#theme{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0}
+#theme .soleil,:root[data-theme=nuit] #theme .lune{display:none}
+:root[data-theme=nuit] #theme .soleil{display:block}
