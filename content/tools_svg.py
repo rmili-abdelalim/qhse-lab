@@ -1,0 +1,78 @@
+"""Génère les schémas img/*.svg (360 px de large, lisibles sur téléphone)."""
+import pathlib, textwrap
+from xml.sax.saxutils import escape
+ROOT = pathlib.Path(__file__).parent.parent / 'img'; ROOT.mkdir(exist_ok=True)
+E, D, B, R, V, J, O, N = '#14213D', '#46536F', '#1747C2', '#B3261E', '#8FD3AE', '#F2B705', '#F08A35', '#FFFFFF'
+def txt(x, y, s, size=13, fill=E, anchor='start', bold=False, w=None):
+    lines = textwrap.wrap(s, w) if w else [s]
+    return ''.join(f'<text x="{x}" y="{y+i*size*1.25:.0f}" font-size="{size}" fill="{fill}" text-anchor="{anchor}" font-weight="{700 if bold else 400}">{escape(l)}</text>' for i, l in enumerate(lines))
+def box(x, y, w, h, fill=N, stroke=E, sw=1): return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"/>'
+def line(x1, y1, x2, y2, c=E, sw=1.5, dash=''): return f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{c}" stroke-width="{sw}" stroke-dasharray="{dash}"/>'
+def down(x, y1, y2): return line(x, y1, x, y2-6) + f'<path d="M{x-5} {y2-7}L{x} {y2}L{x+5} {y2-7}Z" fill="{E}"/>'
+def save(nom, h, body): (ROOT / f'{nom}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 {h}" width="360" height="{h}" font-family="Verdana, sans-serif">{box(0,0,360,h,N,N)}{body}</svg>')
+
+s = box(80, 135, 200, 60, E) + txt(180, 160, 'Fuite de produit', 14, N, 'middle', True) + txt(180, 180, 'dans un local technique', 12, N, 'middle')
+for x, y, t, q, lx, ly in [(10, 10, 'Qualité', 'La prestation est-elle conforme ?', 130, 135), (190, 10, 'Santé', 'Quelqu’un respire-t-il le produit ?', 230, 135), (10, 240, 'Sécurité', 'Quelqu’un peut-il glisser ?', 130, 195), (190, 240, 'Environnement', 'Le produit rejoint-il l’eau ?', 230, 195)]:
+    s += box(x, y, 160, 80, N, B, 2) + txt(x+10, y+24, t, 15, B, bold=True) + txt(x+10, y+46, q, 12, w=21) + line(lx, ly, x+80, y+80 if y < 100 else y)
+save('domaines', 330, s)
+
+s = ''
+for i, (t, c, q) in enumerate([('Décider', E, 'Employeur, et encadrement avec délégation'), ('Conseiller', B, 'Préventeur, service de santé au travail, INRS, Carsat ou Cramif'), ('Représenter', '#146B44', 'CSE : le personnel'), ('Contrôler', R, 'Inspection du travail, Carsat ou Cramif ; certificateur pour un système volontaire')]):
+    y = 10 + i*86
+    s += box(10, y, 340, 76, N, c, 2) + box(10, y, 110, 76, c, c) + txt(65, y+43, t, 14, N, 'middle', True) + txt(130, y+24, q, 12, w=30)
+save('acteurs', 354, s)
+
+s = ''
+for i, (t, q) in enumerate([('Danger', 'Un bidon de solvant'), ('Exposition', 'Un agent l’utilise, fenêtre fermée'), ('Événement', 'Les vapeurs s’accumulent'), ('Dommage', 'Malaise, intoxication')]):
+    y = 10 + i*100
+    s += box(50, y, 200, 58, N, R if i == 3 else E, 2) + txt(150, y+25, t, 15, R if i == 3 else E, 'middle', True) + txt(150, y+45, q, 12, D, 'middle')
+    if i < 3: s += down(150, y+58, y+100)
+for i, t in enumerate(['Substituer le produit', 'Ventiler', 'Détecter, secourir']):
+    y = 88 + i*100
+    s += line(125, y, 175, y, B, 6) + txt(185, y+4, t, 12, B, bold=True)
+save('risque', 372, s)
+
+s = txt(180, 20, 'Gravité (vers le haut) × fréquence (vers la droite)', 11, D, 'middle')
+for g in range(4, 0, -1):
+    for f in range(1, 5):
+        n = g*f; c = R if n >= 12 else O if n >= 8 else J if n >= 4 else V
+        x, y = 20+(f-1)*80, 32+(4-g)*44
+        s += box(x, y, 80, 44, c, N, 2) + txt(x+10, y+28, str(n), 18, N if n >= 12 else E, bold=True)
+for x, y, l in [(75, 54, 'A'), (315, 186, 'B')]:
+    s += f'<circle cx="{x}" cy="{y}" r="14" fill="{N}" stroke="{E}" stroke-width="3"/>' + txt(x, y+5, l, 14, E, 'middle', True)
+s += txt(20, 232, 'A : chute mortelle très rare, 4 × 1 = 4', 12) + txt(20, 252, 'B : coupure bénigne chaque jour, 1 × 4 = 4', 12) + txt(20, 278, 'Gravité 4 : à examiner en premier.', 13, R, bold=True)
+save('limites', 292, s)
+
+s = box(10, 10, 340, 240, '#F3F6FA', E, 3) + txt(20, 32, 'Atelier, bâtiment C', 13, bold=True)
+s += box(230, 20, 110, 80, N) + txt(285, 82, 'Compresseurs', 11, D, 'middle') + box(20, 180, 110, 55, N) + txt(75, 220, 'Établi', 11, D, 'middle')
+s += line(20, 140, 340, 140, E, 3, '8 5') + txt(245, 158, 'Rallonge', 11, D) + txt(190, 205, 'Allée', 11, D) + box(90, 55, 40, 40, J) + txt(110, 112, 'Escabeau, 3 m', 11, D, 'middle')
+for x, y, n in [(110, 75, 1), (75, 192, 2), (180, 140, 3), (285, 55, 4)]:
+    s += f'<circle cx="{x}" cy="{y}" r="13" fill="{R}"/>' + txt(x, y+5, str(n), 14, N, 'middle', True)
+s += txt(20, 272, '1 hauteur   2 dégraissant   3 rallonge   4 bruit', 12)
+save('plan', 284, s)
+
+s = txt(10, 20, 'Le plus efficace', 13, '#146B44', bold=True)
+for i, (t, q) in enumerate([('Supprimer le risque', 'Commande depuis le sol'), ('Remplacer', 'Produit moins dangereux'), ('Protéger tout le monde', 'Garde-corps, capotage'), ('Organiser et instruire', 'Consigne, formation, rotation'), ('Protéger la personne', 'Lunettes, harnais')]):
+    y, x = 32+i*58, 10+i*22
+    s += box(x, y, 340-i*22, 52, N, B, 2) + box(x, y, 8, 52, B, B) + txt(x+18, y+22, t, 14, E, bold=True) + txt(x+18, y+41, q, 12, D)
+s += txt(10, 342, 'Le plus dépendant des comportements', 13, R, bold=True)
+save('hierarchie', 356, s)
+
+s = f'<path d="M10 300L350 190L350 300Z" fill="#C3CEE0"/>'
+cx, cy, r = 165, 130, 112
+for (dx, dy, c, t, q, tx, ty) in [(0, -1, B, 'Planifier', 'P', -52, -52), (1, 0, E, 'Faire', 'D', 52, -52), (0, 1, '#146B44', 'Vérifier', 'C', 52, 52), (-1, 0, R, 'Agir', 'A', -52, 52)]:
+    p = {'P': (-r, 0, 0, -r), 'D': (0, -r, r, 0), 'C': (r, 0, 0, r), 'A': (0, r, -r, 0)}[q]
+    s += f'<path d="M{cx} {cy}L{cx+p[0]} {cy+p[1]}A{r} {r} 0 0 1 {cx+p[2]} {cy+p[3]}Z" fill="{c}" stroke="{N}" stroke-width="4"/>' + txt(cx+tx, cy+ty+5, t, 14, N, 'middle', True)
+s += f'<path d="M196 248L252 230L240 262Z" fill="{J}" stroke="{E}" stroke-width="2"/>' + txt(256, 255, 'Standard', 13, E, bold=True) + txt(180, 324, 'Puis on recommence un cran plus haut.', 12, D, 'middle')
+save('pdca', 336, s)
+
+def n(x, y, w, t, c=E): return box(x, y, w, 56, N, c, 2) + txt(x+w/2, y+23, t, 12, E, 'middle', False, int(w/8))
+s = n(100, 10, 160, 'Chute avec douleur au poignet', R)
+s += line(180, 66, 180, 86) + line(90, 86, 270, 86) + line(90, 86, 90, 106) + line(270, 86, 270, 106)
+s += n(10, 106, 160, 'Sol mouillé') + n(190, 106, 160, 'Passage emprunté par la salariée')
+s += line(90, 162, 90, 186) + line(90, 186, 270, 186) + line(90, 186, 90, 206) + line(270, 186, 270, 206)
+s += n(10, 206, 160, 'Fuite du meuble réfrigéré') + n(190, 206, 160, 'Fuite non réparée')
+s += line(270, 262, 270, 306) + line(90, 262, 90, 306)
+s += n(10, 306, 160, 'Joint usé, non contrôlé') + n(190, 306, 160, 'Signalements oraux sans trace')
+s += txt(180, 386, 'Du dommage vers les faits antérieurs.', 12, D, 'middle')
+save('arbre', 398, s)

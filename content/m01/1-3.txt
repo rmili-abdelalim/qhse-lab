@@ -1,0 +1,139 @@
+Toute l'évaluation des risques repose sur quatre mots qu'on confond sans cesse. Ce cours t'apprend à les distinguer, à formuler un risque utile, à le coter, puis à voir où la cotation te trompe.
+
+@img risque | Chaîne du danger au dommage : un solvant, une personne exposée, un événement, une intoxication, avec des barrières de prévention placées entre les étapes | Une barrière agit entre deux étapes.
+
+## Les quatre mots
+- Danger : ce qui a le potentiel de nuire. Un solvant, une hauteur, une machine, une organisation du travail.
+- Exposition : une personne est au contact du danger, avec une durée, une fréquence et une intensité.
+- Risque : la combinaison de la probabilité d'un dommage et de sa gravité, pour des personnes exposées.
+- Dommage : l'atteinte elle-même, à la santé, aux biens ou à l'environnement.
+
+Sans exposition, le danger existe mais personne n'est menacé pour l'instant. Attention aux expositions rares mais réelles : la maintenance, le nettoyage, la nuit, les intervenants extérieurs.
+
+## Bien formuler un risque
+« Électricité » ne dit rien. « Contact avec un conducteur nu lors du remplacement d'un éclairage, pouvant provoquer une électrisation » indique la source, la situation d'exposition et la conséquence. Cette précision oriente directement la prévention.
+
+@tab Du mot vague au risque exploitable.
+Mot vague | Risque formulé
+Chute | Chute de hauteur depuis un escabeau lors du rangement en haut des rayonnages, pouvant provoquer une fracture
+Bruit | Exposition au bruit des équipements dans le local technique pendant les rondes, pouvant altérer l'audition
+Produit | Projection de dégraissant dans les yeux lors du transvasement, pouvant provoquer une lésion oculaire
+
+## Observer avant de coter
+Évalue le travail réel, pas la procédure. Regarde une tâche du début à la fin, demande ce qui change certains jours, ce qui gêne, ce qui a déjà failli arriver. Le document unique organise l'inventaire par unité de travail : un ensemble de personnes qui partagent des expositions proches (accueil, maintenance, sûreté de nuit).
+
+## Avant toute note : mettre en sécurité
+Une situation dangereuse qui exige une mise en sécurité immédiate n'attend jamais un classement numérique ni une décision budgétaire. On arrête ou on isole, on alerte la personne qui peut agir, on trace. La cotation vient ensuite, pour organiser la solution durable.
+
+Travail en hauteur : il est interdit d'utiliser les échelles, escabeaux et marchepieds comme poste de travail (article R4323-63). Le texte prévoit des exceptions limitées : impossibilité technique de recourir à une protection collective, ou risque évalué comme faible pour des travaux de courte durée sans caractère répétitif.
+
+## Coter pour hiérarchiser
+La loi impose d'évaluer les risques (article L4121-3), pas d'utiliser une grille précise. L'INRS indique que les critères d'appréciation se définissent dans l'entreprise. La grille ci-dessous est celle de QHSE Lab, à but pédagogique.
+
+@tab Note = gravité × fréquence d'exposition.
+Niveau | Gravité | Fréquence d'exposition
+1 | Soins légers | Rare
+2 | Arrêt de travail court | Quelques fois par an
+3 | Séquelles possibles | Chaque semaine
+4 | Décès ou invalidité | Chaque jour
+
+## Les limites de gravité × fréquence
+@img limites | Matrice quatre par quatre montrant que deux risques très différents, rare mais mortel et fréquent mais bénin, obtiennent la même note de 4 | Même note, réalités opposées.
+
+### 1. Des notes égales pour des risques opposés
+Une chute mortelle très rare (4 × 1) et une petite coupure quotidienne (1 × 4) valent toutes deux 4. Les traiter à égalité serait une faute.
+
+### 2. Des chiffres qui n'en sont pas
+1, 2, 3, 4 sont des rangs, pas des mesures. Une gravité 4 ne vaut pas « deux fois » une gravité 2. La multiplication donne une apparence de précision. D'ailleurs la grille ne produit que neuf notes : 1, 2, 3, 4, 6, 8, 9, 12 et 16.
+
+### 3. La maîtrise est absente
+Un même danger avec ou sans garde-corps reçoit la même note si on ne regarde pas les protections en place.
+
+### 4. La fréquence n'est pas la probabilité
+Être exposé chaque jour ne dit pas la chance que le dommage survienne. L'état du matériel, la formation, la fatigue ou la coactivité comptent aussi.
+
+### 5. Le nombre de personnes et la durée
+Un risque qui touche un agent ou cent personnes peut avoir la même note.
+
+### 6. La subjectivité
+Deux évaluateurs cotent souvent différemment. Cotez à plusieurs, avec les personnes qui font le travail, et écrivez la justification.
+
+### 7. Certains risques demandent une autre méthode
+Bruit, produits chimiques, vibrations ou risques psychosociaux s'évaluent avec des méthodes propres : mesures, fiches de données de sécurité, outils dédiés comme Seirich pour le chimique, démarches collectives pour les risques psychosociaux.
+
+## Trois garde-fous
+- Règle de priorité : toute gravité 4 est examinée en premier, quelle que soit la note.
+- Maîtrise : note aussi les mesures existantes, puis le risque résiduel.
+- Justification : une ligne qui explique la gravité et la fréquence retenues.
+
+@tab Maîtrise : convention pédagogique de QHSE Lab. Ni norme, ni méthode officielle.
+Maîtrise | Description | Coefficient
+Faible | Consigne orale seule | 1
+Partielle | Protection individuelle et formation | 0,75
+Bonne | Protection collective vérifiée | 0,5
+
+Pour une note brute de 12 avec une bonne maîtrise, le résiduel vaut 6. Dans QHSE Lab, ce résiduel informe mais ne fait jamais descendre la priorité : elle reste fondée sur la gravité et la note brute. La gravité, elle, ne baisse pas : si la protection cède, la chute reste aussi grave.
+
+## Une démarche d'évaluation en cinq temps
+- Préparer : découper en unités de travail, réunir les accidents, incidents, fiches de données de sécurité, notices.
+- Identifier : observer le travail et interroger ceux qui le font, y compris la nuit et pendant la maintenance.
+- Analyser : préciser qui est exposé, combien de temps, à quelle intensité, avec quelles protections.
+- Hiérarchiser : appliquer la méthode choisie et les garde-fous. Ordre QHSE Lab : 0 mise en sécurité immédiate, 1 gravité 4, puis 2 critique, 3 élevé, 4 modéré, 5 faible.
+- Agir et suivre : décider des mesures, vérifier, mettre à jour le document unique.
+
+## Exposition : durée, intensité, voie
+Pour un produit chimique, demande par où il entre (inhalation, peau, yeux, ingestion), en quelle quantité, à quelle température, dans quel volume et avec quelle ventilation. Pour un effort, demande le poids, la fréquence, la posture, la distance. Pour le travail de nuit, regarde le rythme, les pauses, la succession des vacations et l'isolement. L'évaluation tient compte des différences d'exposition entre les femmes et les hommes, comme le demande l'article L4121-3.
+
+## Coter à plusieurs
+Fais coter chacun seul, puis compare. Un écart important n'est pas une erreur : il révèle une information que l'un a et pas l'autre. Discutez les faits, pas les chiffres. Notez la valeur retenue et la raison. Ne négociez jamais une note à la baisse pour faire disparaître une action coûteuse.
+
+@exo Repérer les pièges de cotation
+? Un évaluateur note la chute d'escalier 1 en gravité « parce que personne n'est jamais tombé ».
+= Il confond gravité et fréquence des accidents passés. Une chute dans un escalier peut avoir des conséquences graves ; l'absence d'accident ne supprime pas le danger.
+? Après distribution de gants, la gravité d'une coupure passe de 3 à 1 dans le tableau.
+= La gravité possible ne change pas si le gant manque ou cède. On améliore la maîtrise, pas la gravité, et on vérifie que les gants sont adaptés et portés.
+? Deux risques valent 8 : électrisation (4 × 2) et posture assise (2 × 4).
+= On examine d'abord l'électrisation (gravité 4). La posture reste à traiter : elle agit lentement et concerne peut-être plus de personnes.
+
+## Étude de cas 3 : coter Les Trois Quais
+@img plan | Plan simplifié de l'atelier du bâtiment C avec quatre points numérotés : escabeau, bidon de dégraissant, rallonge au sol et local bruyant | Atelier de maintenance, bâtiment C (plan fictif).
+
+@cas Quatre situations à évaluer
+1. Un escabeau sert à changer des luminaires à 3 m, environ une fois par mois. 2. Un dégraissant est utilisé chaque jour sans lunettes, transvasé à la main. 3. Une rallonge traverse l'allée toute la journée. 4. Le local des compresseurs, bruyant, est visité 10 minutes chaque jour.
+? Propose une note brute pour les situations 1 à 3 et justifie.
+= Une proposition défendable : 1 : gravité 4, fréquence 2, note 8. 2 : gravité 3, fréquence 4, note 12. 3 : gravité 2, fréquence 4, note 8. Une autre cote est acceptable si elle est justifiée.
+? 1 et 3 ont la même note. Laquelle passe en premier ?
+= La 1 : gravité 4, règle de priorité. Elle demande en plus une mise en sécurité immédiate : on cesse de travailler depuis l'escabeau, sans attendre le devis. La rallonge se supprime toutefois en une heure : une action simple se fait tout de suite, sans attendre son rang.
+? Pourquoi ne pas coter le bruit avec la seule grille ?
+= Parce que le niveau sonore et la durée cumulée décident de l'effet sur l'audition. Il faut une estimation ou un mesurage, pas une impression.
+
+## Exercice : dix mots à classer
+@exo Danger, exposition, risque ou dommage ?
+? 1. Une cuve d'acide. 2. Un agent remplit la cuve chaque matin. 3. Une brûlure de la main. 4. Probabilité de projection combinée à la brûlure possible. 5. Une trémie ouverte.
+= 1 danger ; 2 exposition ; 3 dommage ; 4 risque ; 5 danger.
+? 6. Une surdité. 7. Un vigile reste 8 h près d'une porte en courant d'air froid. 8. Le courant électrique. 9. Une entorse. 10. Éventualité d'une entorse en descendant un escalier mal éclairé la nuit.
+= 6 dommage ; 7 exposition ; 8 danger ; 9 dommage ; 10 risque.
+
+## Livrable professionnel : un extrait de document unique
+@liv Extrait de DUERP, unité de travail « maintenance »
+Site : Les Trois Quais (fictif)
+Mise à jour : 12/01/2027, évaluation faite avec deux agents
+Personnes exposées : 2 agents de maintenance ; passants de l'atelier pour la rallonge
+Priorité | Risque | G, F, note | Justification | Existant et maîtrise | Résiduel (convention) | Action, responsable, échéance
+0. Mise en sécurité immédiate | Chute de hauteur à l'escabeau lors du relamping | 4, 2, 8 | 3 m, environ une fois par mois | Consigne orale, faible | 8 | Arrêt immédiat du travail depuis l'escabeau ; plateforme avec garde-corps avant toute nouvelle intervention, chef maintenance
+2. Critique | Projection de dégraissant aux yeux | 3, 4, 12 | Transvasement quotidien à la main | Aucune, faible | 12 | Lunettes dès aujourd'hui ; substitution étudiée, préventeur, 31/01/2027
+3. Élevé | Trébuchement sur une rallonge | 2, 4, 8 | Allée empruntée toute la journée | Aucune, faible | 8 | Retrait immédiat de la traversée ; prise fixe, électricien, 20/01/2027
+@fin
+Le document unique répertorie l'ensemble des risques (article L4121-3-1). Sa mise à jour est au moins annuelle à partir de 11 salariés, et aussi lors d'un aménagement important ou d'une information nouvelle (article R4121-2). Ses versions sont conservées 40 ans.
+
+## Atelier numérique : la cotation dans un tableur
+@code Note brute (G en B, F en C, note en D) puis priorité (mise en sécurité « oui » en E)
+=SI(B2="";"";B2*C2)
+=SI(E2="oui";"0. Mise en sécurité immédiate";SI(B2="";"";SI(B2=4;"1. Gravité 4";SI(D2>=12;"2. Critique";SI(D2>=8;"3. Élevé";SI(D2>=4;"4. Modéré";"5. Faible"))))))
+@fin
+Ajoute une mise en couleur conditionnelle, sans retirer le texte : la couleur seule ne suffit pas, notamment à l'impression. Une IA peut proposer une liste de dangers à vérifier pour une tâche ; elle n'a pas vu ton site. Ne recopie jamais sa cotation.
+
+## Production personnelle (25 min)
+- Reformule 5 risques vagues de ton métier (données anonymes).
+- Cote-les dans le simulateur, puis justifie chaque note en une ligne.
+- Trouve un cas où la note te paraît fausse et explique pourquoi.

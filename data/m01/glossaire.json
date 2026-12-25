@@ -1,0 +1,106 @@
+[
+ {
+  "terme": "Accident du travail",
+  "definition": "Accident survenu par le fait ou à l'occasion du travail."
+ },
+ {
+  "terme": "Action corrective",
+  "definition": "Action qui supprime la cause d'un écart pour éviter qu'il revienne."
+ },
+ {
+  "terme": "Arbre des causes",
+  "definition": "Représentation des faits qui ont été nécessaires à la survenue d’un accident, sans jugement."
+ },
+ {
+  "terme": "Aspect environnemental",
+  "definition": "Élément d’une activité qui interagit avec l’environnement."
+ },
+ {
+  "terme": "Coactivité",
+  "definition": "Présence d’activités de plusieurs entreprises dont les risques se croisent."
+ },
+ {
+  "terme": "Correction",
+  "definition": "Action immédiate qui traite l'écart constaté."
+ },
+ {
+  "terme": "CSE",
+  "definition": "Comité social et économique, instance de représentation du personnel."
+ },
+ {
+  "terme": "Danger",
+  "definition": "Ce qui a la capacité de causer un dommage."
+ },
+ {
+  "terme": "Dommage",
+  "definition": "Atteinte à une personne, à un bien ou à l'environnement."
+ },
+ {
+  "terme": "Droit de retrait",
+  "definition": "Droit de se retirer d’une situation dont on pense, avec un motif raisonnable, qu’elle présente un danger grave et imminent."
+ },
+ {
+  "terme": "DUERP",
+  "definition": "Document unique d'évaluation des risques professionnels."
+ },
+ {
+  "terme": "EPI",
+  "definition": "Équipement de protection individuelle."
+ },
+ {
+  "terme": "Exposition",
+  "definition": "Situation où une personne peut être atteinte par un danger."
+ },
+ {
+  "terme": "Impact environnemental",
+  "definition": "Modification de l’environnement résultant d’un aspect."
+ },
+ {
+  "terme": "Non-conformité",
+  "definition": "Non-respect d’une exigence, établi par un fait."
+ },
+ {
+  "terme": "Norme",
+  "definition": "Référentiel d'application volontaire, sauf si un texte ou un contrat l'impose."
+ },
+ {
+  "terme": "Partie intéressée",
+  "definition": "Personne ou organisme qui peut influencer une activité ou être affecté par elle."
+ },
+ {
+  "terme": "PDCA",
+  "definition": "Planifier, réaliser, vérifier, agir."
+ },
+ {
+  "terme": "Prévention",
+  "definition": "Mesures qui évitent un dommage ou réduisent sa probabilité ou sa gravité."
+ },
+ {
+  "terme": "Protection collective",
+  "definition": "Mesure qui protège plusieurs personnes sans dépendre de leur geste."
+ },
+ {
+  "terme": "Risque",
+  "definition": "Combinaison de la probabilité d'un dommage et de sa gravité."
+ },
+ {
+  "terme": "Risque résiduel",
+  "definition": "Risque qui demeure après les mesures de prévention."
+ },
+ {
+  "terme": "Taux de fréquence",
+  "definition": "Accidents avec arrêt × 1 000 000, divisés par les heures travaillées."
+ },
+ {
+  "terme": "Taux de gravité",
+  "definition": "Journées perdues indemnisées × 1 000, divisées par les heures travaillées."
+ },
+ {
+  "terme": "Unité de travail",
+  "definition": "Ensemble de personnes ou de situations partageant des expositions proches."
+ },
+ {
+  "terme": "Veille réglementaire",
+  "definition": "Suivi organisé des textes applicables et de leurs évolutions."
+ }
+]

@@ -1,1 +1,49 @@
-# qhse-lab
+# QHSE Lab
+
+Plateforme personnelle d'apprentissage QHSE. Un produit 3RM Lab.
+
+Formation non diplômante, sans affiliation avec un établissement. Elle ne garantit aucune conformité réglementaire. Toutes les données d'exercice sont fictives.
+
+## Contenu
+
+- Tableau de bord, navigation des 12 modules (2 à 12 « à venir »)
+- Module 1 : 5 cours, glossaire, fiches, 3 TP corrigés, examen de 20 questions tirées parmi 40
+- Matrice des risques avec registre et export CSV
+- Progression locale (LocalStorage), export et import JSON, historique
+- Recherche, thème nuit, reprise de la dernière leçon, PDF par l'impression du navigateur
+
+## Modifier les cours
+
+Textes : `content/m01/*.txt`, puis `python3 content/tools_build.py`. Schémas : `python3 content/tools_svg.py` (dossier `img/`).
+
+## Lancer en local
+
+    python3 -m http.server 8765
+
+puis ouvrir http://localhost:8765 (ouvrir index.html par double-clic ne fonctionne pas).
+
+## Tests
+
+    node --test tests/logique.test.mjs
+    python3 tests/e2e.py        # serveur local lancé, Playwright et Chromium installés
+
+## Mise en ligne sur GitHub Pages (gratuit, dépôt public)
+
+Publier seulement après la recette validée.
+
+1. Créer le dépôt `rmili-abdelalim/qhse-lab`.
+2. Envoyer le contenu de ce dossier à la racine de la branche `main`.
+3. Settings > Pages > Source : « Deploy from a branch », branche `main`, dossier `/ (root)`.
+
+Avec un dépôt public, les corrigés et les réponses de l'examen sont lisibles par tous.
+
+## Ajouter un module
+
+Créer `data/m02/` sur le modèle de `data/m01/`, puis adapter le chargement dans `js/app.js` et les vues du module dans `js/vues.js` (la V1 ne gère que le module 1).
+
+Créé par Abdelalim Rmili — tous droits réservés
+
+## Version 1.2
+
+- `modeles/` : modèles DOCX et XLSX, régénérés par `python3 content/tools_modeles.py` (nécessite python-docx et openpyxl).
+- `data/m01/epreuve.json` : épreuve pratique et barème. `data/referentiel.json` : correspondance RNCP40331 et Cnam.

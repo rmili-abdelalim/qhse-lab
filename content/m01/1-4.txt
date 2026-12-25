@@ -1,0 +1,105 @@
+L'article L4121-2 du Code du travail donne à l'employeur neuf principes pour mettre en œuvre son obligation. Ils forment une méthode de choix : devant un risque, ils t'indiquent quoi chercher en premier.
+
+@img hierarchie | Escalier de cinq niveaux de mesures, de la plus efficace à la moins efficace : supprimer, remplacer, protéger collectivement, organiser et instruire, protéger individuellement | Commence par le haut.
+
+## Les neuf principes
+@tab Formulations résumées ; le texte exact est à lire sur Légifrance.
+N° | Principe | Exemple
+1 | Éviter les risques | Commander une vanne depuis le sol au lieu de monter
+2 | Évaluer les risques qui ne peuvent pas être évités | Coter les risques restants par unité de travail
+3 | Combattre les risques à la source | Capoter une machine bruyante
+4 | Adapter le travail à l'homme | Régler la hauteur d'un poste de surveillance
+5 | Tenir compte de l'évolution de la technique | Remplacer un équipement dépassé
+6 | Remplacer le dangereux par ce qui l'est moins | Choisir un détergent sans solvant
+7 | Planifier la prévention | Intégrer technique, organisation, conditions de travail, relations sociales
+8 | Donner la priorité à la protection collective | Un garde-corps avant un harnais
+9 | Donner les instructions appropriées | Une consigne claire et comprise
+
+## La logique d'efficacité
+Plus une mesure dépend du comportement de chacun à chaque instant, moins elle est fiable. Une trémie obturée protège tout le monde, la nuit comme le jour. Une affiche protège ceux qui la lisent, la comprennent et y pensent au bon moment.
+
+Cela ne rend pas l'information inutile : elle accompagne les autres mesures. Les équipements de protection individuelle restent nécessaires quand le risque résiduel l'exige ; ils ne doivent pas être le premier réflexe.
+
+## Vérifier qu'une mesure ne déplace pas le risque
+Avant de retenir une solution, pose quatre questions.
+- Crée-t-elle un autre risque ? Un capotage peut gêner la maintenance ou retenir la chaleur.
+- Sera-t-elle utilisée ? Une protection gênante est vite contournée.
+- Tient-elle dans le temps ? Qui la contrôle et à quelle fréquence ?
+- Couvre-t-elle les situations inhabituelles : panne, nuit, remplaçant, prestataire ?
+
+## Comparer des solutions
+@tab Exemple fictif : bruit d'un local technique traversé par les rondes.
+Solution | Principe mobilisé | Effet attendu | Limite
+Déplacer le point de ronde hors du local | Éviter | Supprime l'exposition de l'agent | Vérifier que le contrôle reste possible
+Capoter le compresseur | Combattre à la source | Réduit le bruit pour tous | Coût, ventilation à prévoir
+Limiter la durée de présence | Adapter l'organisation | Réduit la dose | Dépend du respect des horaires
+Fournir des bouchons | Protection individuelle | Protège si bien portés | Gêne l'écoute des alarmes
+
+La dernière ligne montre pourquoi un choix se discute avec le terrain : pour un agent de sûreté, ne plus entendre une alarme est un risque nouveau.
+
+## Planifier : de la liste d'idées au programme
+À partir de 50 salariés, l'évaluation débouche sur un programme annuel de prévention des risques professionnels et d'amélioration des conditions de travail. En dessous, sur une liste d'actions consignée dans le document unique (article L4121-3-1). Dans les deux cas, une action sans responsable ni date reste une intention.
+
+## Trois situations où la hiérarchie se discute
+La mesure la plus haute n'est pas toujours immédiatement possible. On combine alors une mesure provisoire et une mesure durable, avec une date pour la seconde.
+
+@tab Provisoire aujourd'hui, durable ensuite.
+Situation fictive | Mesure immédiate | Mesure durable | Point de contrôle
+Garde-corps absent en toiture | Interdire et condamner l'accès | Poser un garde-corps | Accès réellement fermé
+Extraction en panne à l'atelier | Arrêter l'opération au solvant | Réparer et planifier la maintenance | Débit vérifié
+Sol abîmé à l'accueil | Baliser et dévier | Refaire le revêtement | Déviation compatible avec l'évacuation
+
+## Protection individuelle : les conditions pour qu'elle serve
+Un équipement doit être adapté au risque et à la personne, fourni, entretenu, remplacé, et son usage expliqué. Il peut lui-même créer une gêne : chaleur, vision réduite, communication difficile. Demande aux porteurs de participer au choix et observe l'usage réel.
+
+## Instructions : rédiger une consigne qui se lit
+Une consigne utile tient sur une page : situation concernée, gestes dans l'ordre, interdits essentiels, conduite en cas d'incident, contact. Phrases courtes, verbes à l'infinitif ou à l'impératif, pictogrammes si nécessaire. Fais-la tester par quelqu'un qui ne connaît pas la tâche, et vérifie la compréhension, notamment des nouveaux et des prestataires.
+
+@exo Corriger une consigne
+? « Il convient d'être particulièrement vigilant lors de la manipulation éventuelle de produits. » Réécris-la pour le transvasement d'un dégraissant fictif.
+= « Avant de transvaser : mettre les lunettes et les gants prévus, vérifier l'étiquette du récipient, utiliser la pompe. Ne jamais utiliser une bouteille alimentaire. En cas de projection dans les yeux : rincer immédiatement et longuement, alerter le secouriste. » Le contenu exact se vérifie dans la fiche de données de sécurité.
+? Cette consigne suffit-elle ?
+= Non. La substitution et le système de transvasement passent avant ; la consigne complète ces mesures.
+
+## Étude de cas 4 : choisir pour l'atelier
+@cas Les Trois Quais, budget limité
+Le responsable du site dispose de 4 000 euros ce trimestre. Trois risques de l'atelier : chute à l'escabeau lors du relamping (note 8, gravité 4), projection de dégraissant (note 12), rallonge au sol (note 8). Devis fictifs : plateforme roulante 1 900 euros ; passage en luminaires à longue durée de vie 3 500 euros ; dégraissant moins dangereux 300 euros par an ; prise fixe 250 euros ; lunettes 80 euros ; affiches 60 euros.
+? Que fais-tu avant même de parler budget ?
+= J'arrête le travail depuis l'escabeau (article R4323-63) et je fais retirer la rallonge du passage. La mise en sécurité n'attend ni le devis ni l'arbitrage. Le relamping reprend quand un équipement adapté est là.
+? Construis un plan qui respecte le budget et la hiérarchie.
+= Proposition : substitution du dégraissant (300), prise fixe (250), plateforme roulante (1 900), lunettes en complément pour le transvasement (80). Total 2 530 euros. Le solde finance un distributeur adapté contre le transvasement à la main, à chiffrer. Les affiches seules ne traitent aucun des trois risques.
+? Le directeur préfère les luminaires longue durée. Que réponds-tu ?
+= Ils réduisent le nombre d'interventions, donc la fréquence, mais ne suppriment pas le travail en hauteur : il restera des pannes. Ils peuvent venir ensuite ; la plateforme sécurise dès maintenant toutes les interventions en hauteur.
+? Comment vérifier l'efficacité dans deux mois ?
+= Observer deux interventions réelles, contrôler que la plateforme est utilisée et accessible, vérifier l'absence de rallonge au sol, demander aux agents si le nouveau produit fait le travail sans gêne.
+
+## Exercice : classer les mesures
+@exo Du plus efficace au moins efficace
+? Risque de chute en toiture terrasse : harnais ; garde-corps permanent ; panneau « danger » ; équipement déplacé au sol.
+= Équipement au sol (éviter), garde-corps (collectif), harnais (individuel), panneau (information).
+? Associe un principe : « remplacer une colle à solvant par une colle à l'eau » et « adapter la cadence des rondes au travail de nuit ».
+= Principe 6 (remplacer le dangereux) ; principe 4 (adapter le travail à l'homme).
+
+## Livrable professionnel : la note d'aide à la décision
+@liv Note d'une page adressée au responsable de site
+Objet : sécuriser les interventions en hauteur à l'atelier
+Constat : relamping à 3 m depuis un escabeau, environ une fois par mois
+Risque : chute pouvant causer une blessure grave ou un décès
+Option | Coût estimé | Ce qu'elle règle | Ce qui reste
+Plateforme roulante avec garde-corps | 1 900 euros | Chute pendant le travail | Accès et manutention
+Luminaires longue durée | 3 500 euros | Moins d'interventions | Chaque intervention restante
+Statu quo | 0 | Rien | Non acceptable : risque grave et usage interdit de l'escabeau comme poste de travail
+@fin
+Termine toujours par une demande claire : « Le travail depuis l'escabeau est arrêté dès aujourd'hui. Je propose la plateforme ; décision souhaitée avant le 31 janvier. » La mesure immédiate s'annonce, elle ne se négocie pas.
+
+## Atelier numérique : suivre un budget de prévention
+@code Total des actions retenues (coût en C, décision en D) et reste sur 4 000 euros
+=SOMME.SI(D:D;"Retenue";C:C)
+=4000-SOMME.SI(D:D;"Retenue";C:C)
+@fin
+Une IA peut t'aider à raccourcir ta note. Vérifie ensuite chaque chiffre et chaque référence : un outil d'IA peut inventer un article de loi avec assurance.
+
+## Production personnelle (25 min)
+- Choisis un risque fictif et propose une mesure pour quatre niveaux de la hiérarchie.
+- Indique pour chacune le risque qu'elle pourrait créer.
+- Rédige la note d'aide à la décision en 10 lignes.

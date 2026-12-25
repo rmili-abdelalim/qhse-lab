@@ -1,0 +1,69 @@
+# Lancer d'abord : python3 -m http.server 8765   puis : python3 tests/e2e.py
+import json, tempfile, os
+from playwright.sync_api import sync_playwright
+U = 'http://localhost:8765/'
+ex = json.load(open(os.path.join(os.path.dirname(__file__), '../data/m01/examen.json')))
+routes = ['', 'module/1', *[f'cours/1-{i}' for i in range(1, 6)], 'tp/tp1', 'tp/tp2', 'tp/tp3', 'examen', 'matrice', 'epreuve', 'referentiel', 'glossaire', 'fiches', 'historique', 'recherche/risque', 'inconnue', 'module/7', '__proto__']
+with sync_playwright() as p:
+    b = p.chromium.launch()
+    for largeur in (1280, 768, 360):
+        c = b.new_context(viewport={'width': largeur, 'height': 800}, accept_downloads=True)
+        pg = c.new_page(); erreurs = []
+        pg.on('pageerror', lambda e: erreurs.append(str(e)))
+        pg.on('console', lambda m: m.type == 'error' and 'fonts.g' not in (m.location or {}).get('url', '') and erreurs.append(m.text))
+        pg.on('dialog', lambda d: d.accept())
+        pg.goto(U); pg.wait_for_selector('h1')
+        for theme in (0, 1):
+            for r in routes:
+                pg.goto(U + '#/' + r); pg.wait_for_timeout(60)
+                assert pg.locator('main h1').count() == 1, r
+                assert pg.evaluate('document.documentElement.scrollWidth') <= largeur, f'débordement {r} {largeur}'
+            pg.click('#theme')
+        pg.goto(U + '#/cours/1-3'); pg.click('text=Marquer comme lu'); pg.reload(); pg.wait_for_selector('text=Cours marqué comme lu')
+        pg.goto(U + '#/'); pg.wait_for_selector('text=1 cours sur 5 lus')
+        pg.goto(U + '#/tp/tp1'); pg.click('text=Voir le corrigé'); assert 'Rédige' in pg.inner_text('#annonce')
+        pg.fill('#reponse', 'Employeur décide, le préventeur conseille, l\'inspection contrôle.'); pg.click('text=Voir le corrigé'); pg.wait_for_selector('text=Corrigé proposé'); pg.locator('input[type=checkbox]').first.check()
+        pg.goto(U + '#/examen'); pg.click('text=Corriger mon examen'); assert 'question 1' in pg.inner_text('#annonce')
+        bonnes = {q['q']: q['options'][q['bonne']] for q in ex}
+        for i in range(20):
+            f = pg.locator('fieldset').nth(i)
+            f.get_by_label(bonnes[f.locator('legend').inner_text().split('. ', 1)[1]], exact=True).check()
+        pg.click('text=Corriger mon examen'); pg.wait_for_selector('text=Note : 20 sur 20')
+        pg.goto(U + '#/epreuve'); pg.fill('#reponse', 'Je retire la chaîne, je condamne l’armoire et j’alerte le responsable.'); pg.click('text=Voir le corrigé et le barème')
+        boites = pg.locator('main input[type=checkbox]')
+        for i in range(2, boites.count()): boites.nth(i).check()
+        assert 'Non validé' in pg.inner_text('main')
+        boites.nth(0).check(); boites.nth(1).check(); pg.wait_for_selector('text=20 sur 20'); pg.wait_for_selector('text=Épreuve validée')
+        for f in ['registre-risques.xlsx', 'epreuve-pratique.docx', *[f'livrable-1-{i}.docx' for i in range(1, 6)]]:
+            assert pg.request.get(U + 'modeles/' + f).ok, f
+        pg.goto(U + '#/matrice'); pg.click('text=Ajouter au registre'); assert 'Écris' in pg.inner_text('#annonce')
+        pg.fill('#risque', '=HYPERLINK("x") <img src=x onerror=alert(1)>'); pg.click('[aria-label^="Gravité 4, fréquence 2"]'); pg.click('text=Ajouter au registre'); assert 'Justifie' in pg.inner_text('#annonce')
+        pg.fill('#justif', 'test'); pg.select_option('#maitrise', 'bonne'); pg.fill('#echeance', '2027-01-31'); pg.click('text=Ajouter au registre')
+        assert pg.input_value('#risque') == '' and pg.input_value('#justif') == '' and pg.input_value('#maitrise') == ''
+        assert pg.locator('.matrice [aria-pressed=true]').count() == 0
+        pg.fill('#risque', 'Issue fermée'); pg.click('#immediat'); pg.click('text=Ajouter au registre'); assert 'mise en sécurité' in pg.inner_text('#annonce')
+        pg.fill('#mesure', 'Ouvrir'); pg.click('text=Ajouter au registre')
+        assert 'Mise en sécurité' in pg.locator('main .registre li').first.inner_text()
+        assert pg.locator('main img').count() == 0
+        with pg.expect_download() as d: pg.click('text=Exporter en CSV')
+        assert "\"'=HYPERLINK" in open(d.value.path(), encoding='utf-8-sig').read()
+        pg.goto(U + '#/')
+        with pg.expect_download() as d: pg.click('text=Exporter ma progression')
+        sauvegarde = d.value.path(); copie = tempfile.mktemp(suffix='.json'); open(copie, 'w').write(open(sauvegarde).read())
+        pg.evaluate('localStorage.clear()'); pg.reload(); pg.wait_for_selector('text=0 cours sur 5 lus')
+        pg.set_input_files('#fichier', copie); pg.click('text=Remplacer ma progression'); pg.wait_for_selector('text=1 cours sur 5 lus, examen 20 sur 20')
+        mauvais = tempfile.mktemp(suffix='.json'); open(mauvais, 'w').write('{pas du json')
+        pg.set_input_files('#fichier', mauvais); pg.wait_for_timeout(100); assert 'illisible' in pg.inner_text('#annonce')
+        pg.evaluate("localStorage.setItem('qhselab.v1','abîmé')"); pg.reload(); pg.wait_for_selector('h1')
+        pg.fill('#q', 'exposition'); pg.press('#q', 'Enter'); pg.wait_for_selector('text=Recherche : exposition')
+        for i in range(1, 6):
+            pg.goto(U + f'#/cours/1-{i}'); pg.wait_for_selector('h1')
+            for img in pg.locator('main img').all():
+                img.scroll_into_view_if_needed(); assert img.evaluate('e => e.complete && e.naturalWidth > 0')
+        assert not erreurs, erreurs
+        print('OK', largeur)
+        if largeur == 360:
+            pg.goto(U + '#/cours/1-3'); pg.screenshot(path='/tmp/s1.png', full_page=True)
+            pg.goto(U + '#/'); pg.screenshot(path='/tmp/s2.png')
+            pg.goto(U + '#/matrice'); pg.click('#theme'); pg.screenshot(path='/tmp/s3.png')
+    b.close()

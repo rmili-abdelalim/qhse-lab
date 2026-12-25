@@ -1,0 +1,58 @@
+import { el } from './ui.js';
+import { etat, sauver } from './store.js';
+import * as v from './vues.js';
+import { vueMatrice } from './matrice.js';
+
+const main = document.getElementById('contenu');
+const bTheme = document.getElementById('theme');
+const json = (p) => fetch(p).then((r) => { if (!r.ok) throw new Error(p); return r.json(); });
+let donnees, premier = true;
+
+function theme() {
+  const t = etat.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'nuit' : 'jour');
+  document.documentElement.dataset.theme = t;
+  bTheme.setAttribute('aria-pressed', String(t === 'nuit'));
+}
+bTheme.addEventListener('click', () => { etat.theme = document.documentElement.dataset.theme === 'nuit' ? 'jour' : 'nuit'; sauver(); theme(); });
+
+function route() {
+  if (location.hash === '#contenu') { main.focus(); return; }
+  let parts;
+  try { parts = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent); } catch { parts = ['?']; }
+  const [page, arg] = parts;
+  const vues = {
+    '': () => v.accueil(donnees, route), module: () => (arg === '1' ? v.module1(donnees) : null), cours: () => v.cours(donnees, arg),
+    tp: () => v.tp(donnees, arg), examen: () => v.examen(donnees), glossaire: () => v.glossaire(donnees), fiches: () => v.fiches(donnees),
+    matrice: () => vueMatrice(), epreuve: () => v.epreuve(donnees), referentiel: () => v.referentiel(donnees), historique: () => v.historique(), recherche: () => v.recherche(donnees, arg || '')
+  };
+  const contenu = (Object.hasOwn(vues, page) && vues[page]()) || [el('h1', {}, 'Page introuvable'), el('p', {}, el('a', { href: '#/' }, 'Revenir à l\'accueil'))];
+  main.replaceChildren(...contenu.flat(Infinity).filter(Boolean));
+  document.querySelectorAll('nav a').forEach((a) => {
+    const p = a.getAttribute('href').split('/')[1];
+    const actif = p === page || (p === 'module' && ['cours', 'tp', 'examen', 'epreuve', 'referentiel'].includes(page));
+    if (actif) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+  });
+  document.title = (main.querySelector('h1')?.textContent || 'Accueil') + ' | QHSE Lab';
+  if (!premier) { window.scrollTo(0, 0); main.focus({ preventScroll: true }); }
+  premier = false;
+}
+
+document.getElementById('recherche').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const h = '#/recherche/' + encodeURIComponent(document.getElementById('q').value);
+  if (location.hash === h) route(); else location.hash = h;
+});
+
+theme();
+try {
+  const [modules, referentiel, cours, glossaire, fiches, tp, examen, epreuve] = await Promise.all(['data/modules.json', 'data/referentiel.json', ...['cours', 'glossaire', 'fiches', 'tp', 'examen', 'epreuve'].map((n) => `data/m01/${n}.json`)].map(json));
+  donnees = { modules, referentiel, cours, glossaire, fiches, tp, examen, epreuve };
+  addEventListener('hashchange', route);
+  route();
+} catch {
+  main.replaceChildren(el('h1', {}, 'Les cours ne se chargent pas'), el('p', {}, 'Vérifie ta connexion puis recharge la page. En local, lance un serveur : python3 -m http.server'));
+}
+// Les corrigés repliés sont ouverts le temps d'une impression.
+let fermes = [];
+addEventListener('beforeprint', () => { fermes = [...document.querySelectorAll('details:not([open])')]; fermes.forEach((x) => (x.open = true)); });
+addEventListener('afterprint', () => fermes.forEach((x) => (x.open = false)));

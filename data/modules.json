@@ -1,0 +1,158 @@
+[
+ {
+  "n": 1,
+  "titre": "Fondamentaux du QHSE",
+  "heures": 16,
+  "cours": [
+   "Qualité, santé, sécurité, environnement : les quatre domaines",
+   "Les acteurs et le rôle du préventeur",
+   "Danger, risque, dommage et exposition",
+   "Les neuf principes généraux de prévention",
+   "L'amélioration continue et le métier QHSE"
+  ],
+  "disponible": true
+ },
+ {
+  "n": 2,
+  "titre": "Droit du travail, réglementation et responsabilités",
+  "heures": 22,
+  "cours": [
+   "Les sources du droit et le Code du travail",
+   "Obligations de l'employeur et du salarié",
+   "Les instances de prévention",
+   "Responsabilités civile et pénale, délégation",
+   "Accident, maladie professionnelle et veille"
+  ],
+  "disponible": false
+ },
+ {
+  "n": 3,
+  "titre": "Évaluation des risques et DUERP",
+  "heures": 24,
+  "cours": [
+   "La démarche d'évaluation et les unités de travail",
+   "Observer le travail réel",
+   "Coter et hiérarchiser",
+   "Construire et mettre à jour le DUERP",
+   "Du DUERP au programme de prévention"
+  ],
+  "disponible": false
+ },
+ {
+  "n": 4,
+  "titre": "Santé au travail, ergonomie et RPS",
+  "heures": 20,
+  "cours": [
+   "Santé au travail et suivi des salariés",
+   "Ergonomie et analyse de l'activité",
+   "Troubles musculosquelettiques",
+   "Risques psychosociaux et qualité de vie au travail",
+   "Travail de nuit, horaires atypiques et fatigue"
+  ],
+  "disponible": false
+ },
+ {
+  "n": 5,
+  "titre": "Risques techniques, expositions et santé",
+  "heures": 26,
+  "cours": [
+   "Risque chimique",
+   "Risques physiques",
+   "Risques biologiques et épidémiques",
+   "Électricité, machines, chutes et circulation",
+   "Mesure des expositions et épidémiologie"
+  ],
+  "disponible": false
+ },
+ {
+  "n": 6,
+  "titre": "Sécurité incendie, bâtiments et gestion de crise",
+  "heures": 16,
+  "cours": [
+   "Du poste de sécurité à la prévention",
+   "ERP, IGH et Code du travail",
+   "Évaluer le risque incendie et explosion",
+   "Permis de feu et entreprises extérieures",
+   "Plan d'urgence et cellule de crise"
+  ],
+  "disponible": false
+ },
+ {
+  "n": 7,
+  "titre": "Management de la qualité et ISO 9001",
+  "heures": 20,
+  "cours": [
+   "Principes de la qualité",
+   "ISO 9001:2026",
+   "Processus et maîtrise documentaire",
+   "Non-conformités et coût de la non-qualité",
+   "Système de management intégré QSE"
+  ],
+  "disponible": false
+ },
+ {
+  "n": 8,
+  "titre": "Santé-sécurité au travail et ISO 45001",
+  "heures": 20,
+  "cours": [
+   "Structure commune et contexte",
+   "Leadership et participation",
+   "Planification et exigences légales",
+   "Maîtrise opérationnelle et sous-traitance",
+   "Analyse des accidents"
+  ],
+  "disponible": false
+ },
+ {
+  "n": 9,
+  "titre": "Environnement, ISO 14001 et RSE",
+  "heures": 22,
+  "cours": [
+   "Aspects et impacts",
+   "Droit de l'environnement et installations classées",
+   "Déchets, eau, air, sols et énergie",
+   "ISO 14001:2026 et cycle de vie",
+   "RSE, climat et durabilité"
+  ],
+  "disponible": false
+ },
+ {
+  "n": 10,
+  "titre": "Audit, conformité et amélioration continue",
+  "heures": 18,
+  "cours": [
+   "ISO 19011:2026 et programme d'audit",
+   "Préparer un audit",
+   "Conduire un entretien",
+   "Constats, rapport et suivi",
+   "Conformité et revue de direction"
+  ],
+  "disponible": false
+ },
+ {
+  "n": 11,
+  "titre": "Statistiques, indicateurs, animation et projet",
+  "heures": 22,
+  "cours": [
+   "Statistiques appliquées et indicateurs",
+   "Pareto, Ishikawa et résolution de problèmes",
+   "Sensibiliser et former",
+   "Communiquer et conduire le changement",
+   "Gérer un projet"
+  ],
+  "disponible": false
+ },
+ {
+  "n": 12,
+  "titre": "QHSE digital, IA et automatisation",
+  "heures": 30,
+  "cours": [
+   "Données QHSE et RGPD",
+   "Tableur avancé et tableaux de bord",
+   "Python pour analyser des données",
+   "IA : usages, limites et vérification",
+   "Automatiser un suivi"
+  ],
+  "disponible": false
+ }
+]

@@ -1,0 +1,2043 @@
+[
+ {
+  "id": "1-1",
+  "titre": "Qualité, santé, sécurité, environnement : les quatre domaines",
+  "duree": "1 h 45",
+  "objectifs": [
+   "Définir en une phrase chacun des quatre domaines",
+   "Classer 8 situations de travail dans le bon domaine, avec au moins 6 réponses justes",
+   "Citer la norme de système de management associée à la qualité, à la santé-sécurité et à l'environnement"
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "QHSE désigne quatre préoccupations qu'une organisation gère ensemble : la qualité, la santé (avec l'hygiène), la sécurité et l'environnement. On rencontre aussi HSE (sans la qualité), QSE, et QHSSE, qui écrit séparément santé et sécurité."
+   },
+   {
+    "t": "p",
+    "x": "Ce cours t'apprend à lire une même situation sous quatre angles. C'est le réflexe de base du métier : un fait observé sur le terrain concerne rarement un seul domaine."
+   },
+   {
+    "t": "img",
+    "src": "img/domaines.svg",
+    "alt": "Un même événement, une fuite dans un local, relié aux quatre domaines qualité, santé, sécurité et environnement, chacun avec sa question",
+    "legende": "Un fait, quatre lectures."
+   },
+   {
+    "t": "h",
+    "x": "Les quatre domaines, un par un"
+   },
+   {
+    "t": "h3",
+    "x": "La qualité"
+   },
+   {
+    "t": "p",
+    "x": "La qualité est l'aptitude d'un produit ou d'un service à répondre aux besoins et aux attentes. Elle ne veut pas dire « luxe » : un nettoyage simple fait à l'heure, partout, comme prévu au contrat, est de bonne qualité."
+   },
+   {
+    "t": "p",
+    "x": "Ses mots clés : client, exigence, processus, non-conformité, satisfaction. Une non-conformité est le non-respect d'une exigence. On la constate, on la corrige, puis on cherche sa cause."
+   },
+   {
+    "t": "h3",
+    "x": "La santé"
+   },
+   {
+    "t": "p",
+    "x": "Elle vise l'atteinte progressive autant que l'atteinte immédiate : troubles musculo-squelettiques, surdité liée au bruit, effets des produits chimiques, fatigue du travail de nuit, risques psychosociaux. Le délai entre l'exposition et la maladie peut se compter en années, ce qui rend le lien difficile à voir."
+   },
+   {
+    "t": "h3",
+    "x": "La sécurité"
+   },
+   {
+    "t": "p",
+    "x": "Elle vise l'événement soudain : chute, choc, coupure, incendie, contact électrique. Sa trace est visible et datée. C'est pourquoi elle occupe souvent toute la place, au détriment de la santé."
+   },
+   {
+    "t": "h3",
+    "x": "L'environnement"
+   },
+   {
+    "t": "p",
+    "x": "Il regarde les effets de l'activité sur l'extérieur. Deux notions à distinguer : l'aspect environnemental est l'élément de l'activité qui interagit avec l'environnement (rejeter de l'eau de lavage) ; l'impact est la modification qui en résulte (pollution d'un cours d'eau)."
+   },
+   {
+    "t": "h",
+    "x": "Système de management : de quoi parle-t-on ?"
+   },
+   {
+    "t": "p",
+    "x": "Un système de management est l'organisation qui permet de fixer des objectifs et de les atteindre : des responsabilités, des règles, des moyens, des preuves et une revue régulière. Une PME peut en avoir un sans certificat. La certification est une démarche volontaire : un organisme indépendant vérifie que le système répond à la norme."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Domaine",
+     "Norme",
+     "Ce qu'elle organise"
+    ],
+    "lignes": [
+     [
+      "Qualité",
+      "ISO 9001:2026",
+      "Satisfaction des clients et maîtrise des processus"
+     ],
+     [
+      "Santé-sécurité",
+      "ISO 45001:2018 et amendement 1:2024",
+      "Prévention des traumatismes et pathologies"
+     ],
+     [
+      "Environnement",
+      "ISO 14001:2026",
+      "Maîtrise des aspects et impacts"
+     ],
+     [
+      "Audit",
+      "ISO 19011:2026",
+      "Lignes directrices pour auditer un système"
+     ]
+    ],
+    "legende": "La loi s'impose. La norme se choisit, sauf si un contrat l'exige."
+   },
+   {
+    "t": "h3",
+    "x": "Ce que disent les éditions"
+   },
+   {
+    "t": "p",
+    "x": "ISO 9001:2026 a été publiée le 16 septembre 2026. Les certificats ISO 9001:2015 ont une période de transition qui court jusqu'au 30 septembre 2029. ISO 14001:2026 date d'avril 2026 et remplace l'édition 2015, retirée. ISO 45001:2018 reste en vigueur avec son amendement de 2024 sur le changement climatique ; sa révision est encore un projet (ISO/DIS 45001), attendu au premier semestre 2027. N'enseigne pas et n'audite pas un projet comme une norme publiée."
+   },
+   {
+    "t": "h",
+    "x": "La santé-sécurité : d'abord une obligation"
+   },
+   {
+    "t": "p",
+    "x": "L'article L4121-1 du Code du travail impose à l'employeur de prendre les mesures nécessaires pour assurer la sécurité et protéger la santé physique et mentale des travailleurs. Ces mesures comprennent des actions de prévention, des actions d'information et de formation, et une organisation avec des moyens adaptés. Aucun certificat ne remplace cette obligation."
+   },
+   {
+    "t": "h",
+    "x": "Atelier d'analyse : relier exigence, preuve et écart"
+   },
+   {
+    "t": "p",
+    "x": "Dans les quatre domaines, le raisonnement d'audit est le même : quelle était l'exigence, quel est le fait observé, quel est l'écart, quelle preuve le montre ? Sans exigence identifiée, on a une remarque, pas une non-conformité. Sans fait observé, on a une opinion."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Exigence (source)",
+     "Fait observé",
+     "Preuve",
+     "Conclusion"
+    ],
+    "lignes": [
+     [
+      "Contrat de nettoyage : sanitaires à 7 h et 14 h",
+      "Aucun passage noté à 14 h trois jours de suite",
+      "Feuille de passage",
+      "Non-conformité qualité"
+     ],
+     [
+      "Consigne interne : circulations libres",
+      "6 cartons devant une porte",
+      "Photo autorisée, heure, lieu",
+      "Écart de sécurité"
+     ],
+     [
+      "Fiche de données de sécurité : produit étiqueté",
+      "Bouteille sans étiquette",
+      "Observation directe",
+      "Écart santé-sécurité"
+     ],
+     [
+      "Aucune exigence trouvée",
+      "Odeur jugée désagréable au local déchets",
+      "Aucune mesure",
+      "Observation à investiguer"
+     ]
+    ],
+    "legende": "La même grille pour les quatre domaines."
+   },
+   {
+    "t": "p",
+    "x": "La dernière ligne n'est pas inutile : elle déclenche une recherche (ventilation prévue ? fréquence d'enlèvement ?) avant tout jugement."
+   },
+   {
+    "t": "h",
+    "x": "Penser en parties intéressées"
+   },
+   {
+    "t": "p",
+    "x": "Un même site doit répondre à plusieurs attentes : salariés (travailler sans être blessés ni usés), clients ou occupants (un service conforme), voisins (pas de nuisance), autorités (respect des textes), assureur (maîtrise des sinistres), direction (coûts et continuité). Ces attentes peuvent se contredire : fermer une porte pour la sûreté peut gêner une évacuation si le dispositif est mal conçu. Le rôle du préventeur est de rendre la contradiction visible et de proposer une solution qui respecte d'abord la sécurité des personnes et la loi."
+   },
+   {
+    "t": "h",
+    "x": "Système intégré : une seule démarche"
+   },
+   {
+    "t": "p",
+    "x": "Beaucoup d'organisations réunissent les trois normes dans un système intégré : une seule politique, un seul registre d'actions, un seul calendrier d'audits, des revues communes. L'avantage est d'éviter trois paperasses parallèles. Le risque est de noyer la santé-sécurité sous des indicateurs de qualité. Garde des priorités visibles pour les risques graves."
+   },
+   {
+    "t": "cas",
+    "titre": "Exigence, observation ou opinion ?",
+    "x": "",
+    "qr": [
+     [
+      "« Le local n'est pas propre. » « La poubelle du local déborde, le 12/01 à 8 h. » « Les déchets sont enlevés chaque jour selon le contrat. »",
+      "Opinion (critère non dit) ; observation (fait daté) ; exigence (avec sa source)."
+     ],
+     [
+      "Rédige l'écart à partir des deux dernières phrases.",
+      "« Le 12/01 à 8 h, la poubelle du local déborde alors que le contrat prévoit un enlèvement quotidien. » Vérifie ensuite l'heure prévue de l'enlèvement : s'il a lieu à 10 h, l'écart n'est pas établi."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Étude de cas 1 : découvrir Les Trois Quais"
+   },
+   {
+    "t": "cas",
+    "titre": "Un site fictif que tu suivras jusqu'à la fin du module",
+    "x": "Les Trois Quais est un site tertiaire inventé pour l'exercice : 180 salariés, trois bâtiments. A : accueil et bureaux. B : bureaux et archives. C : locaux techniques, atelier de maintenance et restaurant. Un prestataire assure le ménage le soir, un autre la sûreté la nuit. Lundi matin, tu relèves quatre faits : des cartons d'archives dans une circulation du bâtiment B ; un agent de maintenance qui transvase un dégraissant dans une bouteille sans étiquette ; des réclamations sur des sanitaires non nettoyés ; des huiles de cuisson stockées près d'une grille d'évacuation au bâtiment C.",
+    "qr": [
+     [
+      "Classe chaque fait dans un domaine principal, puis cite un domaine secondaire.",
+      "Cartons : sécurité (évacuation, chute) ; secondaire qualité (règle d'archivage non suivie). Dégraissant : santé (exposition chimique, confusion) ; secondaire environnement et sécurité. Sanitaires : qualité (prestation non conforme) ; secondaire santé (hygiène). Huiles : environnement (rejet possible) ; secondaire sécurité (glissade)."
+     ],
+     [
+      "Lequel traites-tu en premier, et pourquoi ?",
+      "La bouteille sans étiquette : une ingestion ou un mélange par erreur peut avoir des conséquences graves et immédiates, et la correction est rapide (retirer, identifier, rappeler la règle). Les cartons dans la circulation suivent de près. L'ordre se justifie par la gravité possible, pas par ce qui se voit le plus."
+     ],
+     [
+      "Quelle information te manque avant de conclure ?",
+      "La fiche de données de sécurité du dégraissant, la largeur restante du passage, le contrat de nettoyage (fréquence prévue) et la destination de la grille (réseau d'eaux usées ou pluviales)."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Exercice : huit situations"
+   },
+   {
+    "t": "cas",
+    "titre": "Classe chaque situation dans son domaine principal",
+    "x": "",
+    "qr": [
+     [
+      "1. Un écran mal placé fatigue les yeux. 2. Un colis est livré au mauvais service. 3. Un escalier a une marche descellée. 4. Des piles usagées vont à la poubelle ordinaire.",
+      "1 santé ; 2 qualité ; 3 sécurité ; 4 environnement."
+     ],
+     [
+      "5. Un veilleur enchaîne les nuits sans pauses prévues. 6. Un robinet fuit depuis un mois. 7. Une rallonge traverse un passage. 8. Un rapport de ronde est rendu incomplet.",
+      "5 santé ; 6 environnement (ressource) ; 7 sécurité ; 8 qualité."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel : le relevé de visite"
+   },
+   {
+    "t": "livrable",
+    "titre": "Relevé de visite, exemple rempli",
+    "champs": [
+     "Site : Les Trois Quais (fictif), bâtiment B, 2e étage",
+     "Date et auteur : 12/01/2027, animateur QHSE",
+     "Périmètre : circulations et archives"
+    ],
+    "tete": [
+     "N°",
+     "Constat (fait observé)",
+     "Domaine",
+     "Action immédiate",
+     "Suite"
+    ],
+    "lignes": [
+     [
+      "1",
+      "6 cartons dans la circulation, passage réduit à environ 0,80 m",
+      "Sécurité",
+      "Cartons déplacés",
+      "Règle d'archivage à rappeler"
+     ],
+     [
+      "2",
+      "Éclairage éteint au palier nord",
+      "Sécurité",
+      "Signalé à la maintenance",
+      "Vérifier sous 48 h"
+     ],
+     [
+      "3",
+      "Poubelle papier contenant des piles",
+      "Environnement",
+      "Piles retirées",
+      "Point de collecte à créer"
+     ]
+    ],
+    "fichier": "modeles/livrable-1-1.docx"
+   },
+   {
+    "t": "p",
+    "x": "Un bon constat décrit un fait daté et localisé. « Archives mal gérées » est un jugement ; « 6 cartons dans la circulation » est un constat."
+   },
+   {
+    "t": "h",
+    "x": "Atelier numérique : ton premier registre"
+   },
+   {
+    "t": "p",
+    "x": "Dans un tableur gratuit, crée les colonnes : date, lieu, constat, domaine, action immédiate, responsable, échéance, état. Pour la colonne domaine, ajoute une liste déroulante (Données, puis Validation) avec Qualité, Santé, Sécurité, Environnement. Une saisie guidée permet ensuite de compter et de filtrer."
+   },
+   {
+    "t": "code",
+    "titre": "Compter les constats de sécurité (colonne D)",
+    "x": "=NB.SI(D:D;\"Sécurité\")"
+   },
+   {
+    "t": "p",
+    "x": "Avec une IA : tu peux lui demander de reformuler un jugement en constat factuel. Ne lui donne jamais de nom, de site réel ni de donnée confidentielle, et relis sa proposition : elle peut ajouter un détail que tu n'as pas observé."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Note trois événements de ton poste, sans nom de personne ni de site.",
+     "Pour chacun, écris le constat en une phrase factuelle, les domaines touchés et la première action.",
+     "Relis : quelqu'un qui n'était pas là peut-il comprendre et agir ?"
+    ]
+   }
+  ],
+  "retenir": [
+   "Quatre domaines, une même démarche : prévoir, maîtriser, améliorer.",
+   "La sécurité regarde le soudain, la santé aussi le lent.",
+   "Norme : volontaire. Loi : obligatoire."
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, articles L4121-1 à L4122-2",
+    "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000006160774/",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "ISO 9001:2026, fiche officielle ISO",
+    "url": "https://www.iso.org/standard/9001",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "ISO 14001:2026, fiche officielle ISO",
+    "url": "https://www.iso.org/standard/14001",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "ISO 45001:2018, fiche officielle ISO",
+    "url": "https://www.iso.org/standard/63787.html",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "ISO 45001:2018/Amd 1:2024, fiche officielle ISO",
+    "url": "https://www.iso.org/standard/88428.html",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "ISO/DIS 45001, révision en préparation (non applicable)",
+    "url": "https://www.iso.org/standard/45001/rev",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "ISO 19011:2026, fiche officielle ISO",
+    "url": "https://www.iso.org/standard/19011",
+    "date": "consulté le 25/12/2026"
+   }
+  ],
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "30 min"
+   ],
+   [
+    "Exercices et étude de cas, réponses écrites avant le corrigé",
+    "30 min"
+   ],
+   [
+    "Livrable à refaire et atelier numérique",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ]
+ },
+ {
+  "id": "1-2",
+  "titre": "Les acteurs internes et externes, et le rôle du préventeur",
+  "duree": "1 h 45",
+  "objectifs": [
+   "Citer au moins 4 acteurs internes et 3 acteurs externes",
+   "Associer à chaque acteur une mission principale",
+   "Expliquer en 5 lignes la différence entre conseiller et décider"
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "La prévention n'appartient pas à un seul service. L'employeur en porte l'obligation. D'autres conseillent, représentent, contrôlent ou assurent. Savoir qui fait quoi évite deux erreurs : attendre qu'un autre agisse, ou décider à la place de celui qui répond."
+   },
+   {
+    "t": "img",
+    "src": "img/acteurs.svg",
+    "alt": "Schéma des acteurs de la prévention répartis en quatre groupes : ceux qui décident, ceux qui conseillent, ceux qui représentent et ceux qui contrôlent",
+    "legende": "Quatre fonctions différentes."
+   },
+   {
+    "t": "h",
+    "x": "Les acteurs internes"
+   },
+   {
+    "t": "h3",
+    "x": "L'employeur"
+   },
+   {
+    "t": "p",
+    "x": "Il décide, donne les moyens et répond de la santé et de la sécurité (article L4121-1). Il évalue les risques et transcrit les résultats dans le document unique."
+   },
+   {
+    "t": "h3",
+    "x": "L'encadrement"
+   },
+   {
+    "t": "p",
+    "x": "Il organise le travail réel : consignes, plannings, matériel disponible. C'est souvent lui qui voit l'écart entre la règle écrite et la pratique. Avec une délégation de pouvoirs en bonne et due forme (compétence, autorité et moyens), une partie de la responsabilité peut lui être transférée."
+   },
+   {
+    "t": "h3",
+    "x": "Les salariés"
+   },
+   {
+    "t": "p",
+    "x": "Chacun prend soin de sa santé et de sa sécurité, et de celles des personnes concernées par ses actes, selon sa formation et ses possibilités (article L4122-1). Ce devoir ne retire rien à la responsabilité de l'employeur."
+   },
+   {
+    "t": "h3",
+    "x": "Le CSE"
+   },
+   {
+    "t": "p",
+    "x": "Le comité social et économique est mis en place dans les entreprises d'au moins 11 salariés ; sa mise en place n'est obligatoire que si cet effectif est atteint pendant 12 mois consécutifs (article L2311-2). Il représente le personnel et participe aux questions de santé, sécurité et conditions de travail ; ses moyens varient avec l'effectif et l'organisation."
+   },
+   {
+    "t": "h",
+    "x": "Les acteurs externes"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Acteur",
+     "Ce qu'il fait",
+     "Ce qu'il ne fait pas"
+    ],
+    "lignes": [
+     [
+      "Service de prévention et de santé au travail",
+      "Suivi de l'état de santé, conseil, actions en milieu de travail",
+      "Décider des investissements"
+     ],
+     [
+      "Inspection du travail",
+      "Contrôle l'application du droit du travail",
+      "Rédiger ton document unique"
+     ],
+     [
+      "Carsat, ou Cramif en Île-de-France",
+      "Assure le risque professionnel, conseille, contrôle",
+      "Certifier un système ISO"
+     ],
+     [
+      "INRS",
+      "Études, brochures, formations",
+      "Sanctionner une entreprise"
+     ],
+     [
+      "Organisme certificateur",
+      "Audite un système volontaire",
+      "Attester le respect de toute la loi"
+     ],
+     [
+      "SDIS (sapeurs-pompiers)",
+      "Secours, avis de prévention incendie pour certains établissements",
+      "Gérer la prévention quotidienne"
+     ]
+    ],
+    "legende": "Chacun a sa mission : ne les confonds pas."
+   },
+   {
+    "t": "h",
+    "x": "Le préventeur"
+   },
+   {
+    "t": "p",
+    "x": "L'article L4644-1 prévoit que l'employeur désigne un ou plusieurs salariés compétents pour les activités de protection et de prévention. Ils bénéficient d'une formation en santé au travail. À défaut de compétences internes, l'employeur peut faire appel à des intervenants extérieurs. La désignation intervient après avis du CSE s'il existe, et la personne désignée dispose du temps et des moyens nécessaires (article R4644-1)."
+   },
+   {
+    "t": "p",
+    "x": "Au quotidien, un animateur QHSE observe le travail, recueille des faits, analyse, propose, suit les actions, forme et rend compte. Sa force tient à trois choses : la précision de ses constats, la proximité avec le terrain et la trace écrite."
+   },
+   {
+    "t": "h3",
+    "x": "Conseiller, alerter, décider"
+   },
+   {
+    "t": "p",
+    "x": "Conseiller : proposer des solutions avec leurs effets et leurs coûts. Alerter : signaler par écrit un risque à la personne qui peut agir, avec un délai souhaité. Décider : arbitrer et engager des moyens. Le préventeur fait les deux premiers. Face à un danger grave et immédiat, il applique les consignes d'urgence sans attendre : la mise en sécurité ne dépend ni d'une cotation ni d'une décision budgétaire."
+   },
+   {
+    "t": "h",
+    "x": "Les entreprises extérieures"
+   },
+   {
+    "t": "p",
+    "x": "Quand un prestataire intervient dans une entreprise, les risques se croisent : ses salariés ne connaissent pas les lieux, et son activité peut exposer les tiens. Le Code du travail organise une coordination, avec une inspection commune préalable et, dans certains cas, un plan de prévention écrit. Ce sujet est approfondi plus loin dans le programme."
+   },
+   {
+    "t": "h",
+    "x": "Le droit de retrait et l'alerte"
+   },
+   {
+    "t": "p",
+    "x": "Un travailleur qui a un motif raisonnable de penser qu'une situation présente un danger grave et imminent pour sa vie ou sa santé alerte immédiatement l'employeur et peut se retirer (articles L4131-1 et suivants). Ce retrait doit s'exercer sans créer pour autrui une nouvelle situation de danger grave et imminent (article L4132-1) : on ne quitte pas une opération en laissant, par exemple, une charge suspendue au-dessus d'un collègue si l'on peut la poser sans se mettre en danger. Le préventeur ne juge pas la personne : il aide à mettre la situation en sécurité, à vérifier les faits et à tracer. Le CSE dispose aussi d'un droit d'alerte."
+   },
+   {
+    "t": "h",
+    "x": "Préparer une réunion utile"
+   },
+   {
+    "t": "p",
+    "x": "Une réunion de prévention produit des décisions, pas seulement un compte rendu. Avant : envoie trois sujets classés par gravité, avec les faits et une proposition. Pendant : pour chaque sujet, obtiens une décision, un responsable, une date. Après : diffuse un relevé d'une page sous 48 heures et ouvre la réunion suivante par les actions en cours."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Interlocuteur",
+     "Ce qu'il doit savoir",
+     "Ce qu'il doit décider"
+    ],
+    "lignes": [
+     [
+      "Directeur",
+      "Gravité, obligation, coût, délai",
+      "Budget et priorité"
+     ],
+     [
+      "Chef d'équipe",
+      "Geste attendu, matériel, raison",
+      "Organisation du travail"
+     ],
+     [
+      "Salarié",
+      "Risque concret et conduite à tenir",
+      "Signaler et appliquer"
+     ],
+     [
+      "CSE",
+      "Faits, analyse, options",
+      "Avis et propositions"
+     ],
+     [
+      "Prestataire",
+      "Zones, risques, règles d'accès, urgence",
+      "Mesures communes"
+     ]
+    ],
+    "legende": "Adapter le message à l'interlocuteur."
+   },
+   {
+    "t": "h",
+    "x": "Obtenir l'adhésion sans pouvoir hiérarchique"
+   },
+   {
+    "t": "p",
+    "x": "Commence par écouter : la règle contournée répond souvent à un problème réel (porte calée parce que le chariot ne passe pas). Montre un fait, pas un reproche. Propose un essai court avec ceux qui font le travail. Rends ensuite compte du résultat, même négatif."
+   },
+   {
+    "t": "cas",
+    "titre": "Rédiger le bon message",
+    "x": "",
+    "qr": [
+     [
+      "Une porte coupe-feu du bâtiment C est calée chaque matin pendant les livraisons. Écris la première phrase de ton message au directeur, puis au livreur.",
+      "Au directeur : « La porte coupe-feu du bâtiment C est calée ouverte chaque matin pendant les livraisons, ce qui supprime le compartimentage ; je propose de la traiter avant le 31/01. » Au livreur : « Cette porte doit rester fermée car elle retient les fumées ; voici comment passer avec le chariot. »"
+     ],
+     [
+      "Que fais-tu si la pratique continue ?",
+      "Tu vérifies d'abord que la solution proposée est praticable, puis tu alertes par écrit le responsable du site et, via lui, l'employeur du livreur. La répétition est un fait à tracer."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Étude de cas 2 : qui fait quoi après l'incident ?"
+   },
+   {
+    "t": "cas",
+    "titre": "Les Trois Quais, mercredi soir",
+    "x": "Une salariée du prestataire de ménage glisse dans le couloir du bâtiment C, près du restaurant. Elle se relève avec une douleur au poignet. Le sol était mouillé par une fuite d'un meuble réfrigéré, signalée oralement deux fois la semaine précédente. L'agent de sûreté prévient la personne d'astreinte.",
+    "qr": [
+     [
+      "Quelles actions dans la première heure, et par qui ?",
+      "Secourir et faire évaluer la douleur (secouriste, puis soins), sécuriser la zone et couper la cause si c'est possible sans danger (astreinte, maintenance), informer l'employeur de la salariée, qui est le prestataire, et le responsable du site, noter l'heure, le lieu, les témoins et l'état du sol."
+     ],
+     [
+      "Qui est concerné par l'analyse ?",
+      "Le prestataire (employeur de la victime) et l'entreprise utilisatrice (le site), avec leurs représentants du personnel selon leur rôle, le préventeur, la maintenance, le responsable du restaurant et le service de santé au travail en appui."
+     ],
+     [
+      "Que révèlent les deux signalements oraux ?",
+      "Il n'existe pas de circuit fiable de remontée : rien n'est tracé, personne n'est responsable de la suite. L'action à proposer porte sur le système (un registre avec responsable et délai), pas seulement sur le meuble."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Exercice : conseiller ou décider ?"
+   },
+   {
+    "t": "cas",
+    "titre": "Trois situations",
+    "x": "",
+    "qr": [
+     [
+      "Tu veux faire remplacer un sol glissant à 18 000 euros.",
+      "Tu conseilles : constats, risques, options (traitement, tapis, remplacement), coût et délai. La direction décide."
+     ],
+     [
+      "Une porte coupe-feu est calée ouverte avec un extincteur.",
+      "Tu fais retirer la cale tout de suite (consigne existante), puis tu traites la cause : pourquoi est-elle calée ? Si l'usage l'exige, propose une porte asservie à la détection."
+     ],
+     [
+      "Un salarié refuse de porter une protection prévue.",
+      "Tu rappelles la règle et cherches la raison (gêne, taille, information), tu alertes l'encadrement. La suite disciplinaire ne relève pas du préventeur."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel : la matrice des rôles"
+   },
+   {
+    "t": "livrable",
+    "titre": "Qui fait quoi pour le traitement d'un signalement",
+    "champs": [
+     "Site : Les Trois Quais (fictif)",
+     "Légende : R réalise, A décide et répond, C est consulté, I est informé"
+    ],
+    "tete": [
+     "Étape",
+     "Déclarant",
+     "Maintenance",
+     "Responsable de site",
+     "Préventeur"
+    ],
+    "lignes": [
+     [
+      "Signaler",
+      "R",
+      "I",
+      "I",
+      "I"
+     ],
+     [
+      "Mettre en sécurité",
+      "C",
+      "R",
+      "A",
+      "C"
+     ],
+     [
+      "Analyser la cause",
+      "C",
+      "C",
+      "A",
+      "R"
+     ],
+     [
+      "Financer la solution",
+      "I",
+      "C",
+      "A, R",
+      "C"
+     ],
+     [
+      "Vérifier l'efficacité",
+      "C",
+      "C",
+      "A",
+      "R"
+     ]
+    ],
+    "fichier": "modeles/livrable-1-2.docx"
+   },
+   {
+    "t": "p",
+    "x": "Une règle utile : une seule lettre A par ligne. Deux décideurs, c'est souvent aucun."
+   },
+   {
+    "t": "h",
+    "x": "Atelier numérique : un signalement qui ne se perd pas"
+   },
+   {
+    "t": "p",
+    "x": "Crée un formulaire avec un outil gratuit : lieu (liste), nature, description, urgence (oui ou non), date automatique. Les réponses arrivent dans un tableur. Ajoute les colonnes responsable, échéance et état. Ne demande pas de donnée de santé et dis aux utilisateurs qui lira leurs réponses : les données personnelles sont protégées."
+   },
+   {
+    "t": "code",
+    "titre": "Repérer les signalements en retard (échéance en F, état en G)",
+    "x": "=SI(ET(F2<>\"\";F2<AUJOURDHUI();G2<>\"Soldé\");\"En retard\";\"\")"
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Dessine l'organisation de prévention d'une entreprise fictive de 80 personnes avec un prestataire.",
+     "Marque ceux qui décident, ceux qui conseillent, ceux qui contrôlent.",
+     "Rédige en 5 lignes une alerte écrite sur une issue encombrée : fait, lieu, risque, demande, délai."
+    ]
+   }
+  ],
+  "retenir": [
+   "L'employeur porte l'obligation de sécurité.",
+   "Chaque salarié a aussi des devoirs.",
+   "Le préventeur éclaire la décision et suit son application."
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, articles L4121-1 à L4122-2",
+    "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000006160774/",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L2311-2 (mise en place du CSE)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035609353",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4644-1 (salariés compétents)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043893856/2022-03-31/",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4644-1 (version en vigueur depuis le 01/01/2018)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036483822",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, droits d’alerte et de retrait (L4131-1 et suivants)",
+    "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000006160775/",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4132-1 (exercice du droit de retrait)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006903159",
+    "date": "consulté le 25/12/2026"
+   }
+  ],
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "30 min"
+   ],
+   [
+    "Exercices et étude de cas, réponses écrites avant le corrigé",
+    "30 min"
+   ],
+   [
+    "Livrable à refaire et atelier numérique",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ]
+ },
+ {
+  "id": "1-3",
+  "titre": "Danger, risque, dommage et exposition",
+  "duree": "1 h 45",
+  "objectifs": [
+   "Distinguer danger, exposition, risque et dommage sur 10 situations, avec au moins 8 réponses justes",
+   "Rédiger un risque sous la forme : source, exposition, conséquence",
+   "Coter 3 risques avec une matrice gravité × fréquence et justifier chaque note"
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Toute l'évaluation des risques repose sur quatre mots qu'on confond sans cesse. Ce cours t'apprend à les distinguer, à formuler un risque utile, à le coter, puis à voir où la cotation te trompe."
+   },
+   {
+    "t": "img",
+    "src": "img/risque.svg",
+    "alt": "Chaîne du danger au dommage : un solvant, une personne exposée, un événement, une intoxication, avec des barrières de prévention placées entre les étapes",
+    "legende": "Une barrière agit entre deux étapes."
+   },
+   {
+    "t": "h",
+    "x": "Les quatre mots"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Danger : ce qui a le potentiel de nuire. Un solvant, une hauteur, une machine, une organisation du travail.",
+     "Exposition : une personne est au contact du danger, avec une durée, une fréquence et une intensité.",
+     "Risque : la combinaison de la probabilité d'un dommage et de sa gravité, pour des personnes exposées.",
+     "Dommage : l'atteinte elle-même, à la santé, aux biens ou à l'environnement."
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Sans exposition, le danger existe mais personne n'est menacé pour l'instant. Attention aux expositions rares mais réelles : la maintenance, le nettoyage, la nuit, les intervenants extérieurs."
+   },
+   {
+    "t": "h",
+    "x": "Bien formuler un risque"
+   },
+   {
+    "t": "p",
+    "x": "« Électricité » ne dit rien. « Contact avec un conducteur nu lors du remplacement d'un éclairage, pouvant provoquer une électrisation » indique la source, la situation d'exposition et la conséquence. Cette précision oriente directement la prévention."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Mot vague",
+     "Risque formulé"
+    ],
+    "lignes": [
+     [
+      "Chute",
+      "Chute de hauteur depuis un escabeau lors du rangement en haut des rayonnages, pouvant provoquer une fracture"
+     ],
+     [
+      "Bruit",
+      "Exposition au bruit des équipements dans le local technique pendant les rondes, pouvant altérer l'audition"
+     ],
+     [
+      "Produit",
+      "Projection de dégraissant dans les yeux lors du transvasement, pouvant provoquer une lésion oculaire"
+     ]
+    ],
+    "legende": "Du mot vague au risque exploitable."
+   },
+   {
+    "t": "h",
+    "x": "Observer avant de coter"
+   },
+   {
+    "t": "p",
+    "x": "Évalue le travail réel, pas la procédure. Regarde une tâche du début à la fin, demande ce qui change certains jours, ce qui gêne, ce qui a déjà failli arriver. Le document unique organise l'inventaire par unité de travail : un ensemble de personnes qui partagent des expositions proches (accueil, maintenance, sûreté de nuit)."
+   },
+   {
+    "t": "h",
+    "x": "Avant toute note : mettre en sécurité"
+   },
+   {
+    "t": "p",
+    "x": "Une situation dangereuse qui exige une mise en sécurité immédiate n'attend jamais un classement numérique ni une décision budgétaire. On arrête ou on isole, on alerte la personne qui peut agir, on trace. La cotation vient ensuite, pour organiser la solution durable."
+   },
+   {
+    "t": "p",
+    "x": "Travail en hauteur : il est interdit d'utiliser les échelles, escabeaux et marchepieds comme poste de travail (article R4323-63). Le texte prévoit des exceptions limitées : impossibilité technique de recourir à une protection collective, ou risque évalué comme faible pour des travaux de courte durée sans caractère répétitif."
+   },
+   {
+    "t": "h",
+    "x": "Coter pour hiérarchiser"
+   },
+   {
+    "t": "p",
+    "x": "La loi impose d'évaluer les risques (article L4121-3), pas d'utiliser une grille précise. L'INRS indique que les critères d'appréciation se définissent dans l'entreprise. La grille ci-dessous est celle de QHSE Lab, à but pédagogique."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Niveau",
+     "Gravité",
+     "Fréquence d'exposition"
+    ],
+    "lignes": [
+     [
+      "1",
+      "Soins légers",
+      "Rare"
+     ],
+     [
+      "2",
+      "Arrêt de travail court",
+      "Quelques fois par an"
+     ],
+     [
+      "3",
+      "Séquelles possibles",
+      "Chaque semaine"
+     ],
+     [
+      "4",
+      "Décès ou invalidité",
+      "Chaque jour"
+     ]
+    ],
+    "legende": "Note = gravité × fréquence d'exposition."
+   },
+   {
+    "t": "h",
+    "x": "Les limites de gravité × fréquence"
+   },
+   {
+    "t": "img",
+    "src": "img/limites.svg",
+    "alt": "Matrice quatre par quatre montrant que deux risques très différents, rare mais mortel et fréquent mais bénin, obtiennent la même note de 4",
+    "legende": "Même note, réalités opposées."
+   },
+   {
+    "t": "h3",
+    "x": "1. Des notes égales pour des risques opposés"
+   },
+   {
+    "t": "p",
+    "x": "Une chute mortelle très rare (4 × 1) et une petite coupure quotidienne (1 × 4) valent toutes deux 4. Les traiter à égalité serait une faute."
+   },
+   {
+    "t": "h3",
+    "x": "2. Des chiffres qui n'en sont pas"
+   },
+   {
+    "t": "p",
+    "x": "1, 2, 3, 4 sont des rangs, pas des mesures. Une gravité 4 ne vaut pas « deux fois » une gravité 2. La multiplication donne une apparence de précision. D'ailleurs la grille ne produit que neuf notes : 1, 2, 3, 4, 6, 8, 9, 12 et 16."
+   },
+   {
+    "t": "h3",
+    "x": "3. La maîtrise est absente"
+   },
+   {
+    "t": "p",
+    "x": "Un même danger avec ou sans garde-corps reçoit la même note si on ne regarde pas les protections en place."
+   },
+   {
+    "t": "h3",
+    "x": "4. La fréquence n'est pas la probabilité"
+   },
+   {
+    "t": "p",
+    "x": "Être exposé chaque jour ne dit pas la chance que le dommage survienne. L'état du matériel, la formation, la fatigue ou la coactivité comptent aussi."
+   },
+   {
+    "t": "h3",
+    "x": "5. Le nombre de personnes et la durée"
+   },
+   {
+    "t": "p",
+    "x": "Un risque qui touche un agent ou cent personnes peut avoir la même note."
+   },
+   {
+    "t": "h3",
+    "x": "6. La subjectivité"
+   },
+   {
+    "t": "p",
+    "x": "Deux évaluateurs cotent souvent différemment. Cotez à plusieurs, avec les personnes qui font le travail, et écrivez la justification."
+   },
+   {
+    "t": "h3",
+    "x": "7. Certains risques demandent une autre méthode"
+   },
+   {
+    "t": "p",
+    "x": "Bruit, produits chimiques, vibrations ou risques psychosociaux s'évaluent avec des méthodes propres : mesures, fiches de données de sécurité, outils dédiés comme Seirich pour le chimique, démarches collectives pour les risques psychosociaux."
+   },
+   {
+    "t": "h",
+    "x": "Trois garde-fous"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Règle de priorité : toute gravité 4 est examinée en premier, quelle que soit la note.",
+     "Maîtrise : note aussi les mesures existantes, puis le risque résiduel.",
+     "Justification : une ligne qui explique la gravité et la fréquence retenues."
+    ]
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Maîtrise",
+     "Description",
+     "Coefficient"
+    ],
+    "lignes": [
+     [
+      "Faible",
+      "Consigne orale seule",
+      "1"
+     ],
+     [
+      "Partielle",
+      "Protection individuelle et formation",
+      "0,75"
+     ],
+     [
+      "Bonne",
+      "Protection collective vérifiée",
+      "0,5"
+     ]
+    ],
+    "legende": "Maîtrise : convention pédagogique de QHSE Lab. Ni norme, ni méthode officielle."
+   },
+   {
+    "t": "p",
+    "x": "Pour une note brute de 12 avec une bonne maîtrise, le résiduel vaut 6. Dans QHSE Lab, ce résiduel informe mais ne fait jamais descendre la priorité : elle reste fondée sur la gravité et la note brute. La gravité, elle, ne baisse pas : si la protection cède, la chute reste aussi grave."
+   },
+   {
+    "t": "h",
+    "x": "Une démarche d'évaluation en cinq temps"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Préparer : découper en unités de travail, réunir les accidents, incidents, fiches de données de sécurité, notices.",
+     "Identifier : observer le travail et interroger ceux qui le font, y compris la nuit et pendant la maintenance.",
+     "Analyser : préciser qui est exposé, combien de temps, à quelle intensité, avec quelles protections.",
+     "Hiérarchiser : appliquer la méthode choisie et les garde-fous. Ordre QHSE Lab : 0 mise en sécurité immédiate, 1 gravité 4, puis 2 critique, 3 élevé, 4 modéré, 5 faible.",
+     "Agir et suivre : décider des mesures, vérifier, mettre à jour le document unique."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Exposition : durée, intensité, voie"
+   },
+   {
+    "t": "p",
+    "x": "Pour un produit chimique, demande par où il entre (inhalation, peau, yeux, ingestion), en quelle quantité, à quelle température, dans quel volume et avec quelle ventilation. Pour un effort, demande le poids, la fréquence, la posture, la distance. Pour le travail de nuit, regarde le rythme, les pauses, la succession des vacations et l'isolement. L'évaluation tient compte des différences d'exposition entre les femmes et les hommes, comme le demande l'article L4121-3."
+   },
+   {
+    "t": "h",
+    "x": "Coter à plusieurs"
+   },
+   {
+    "t": "p",
+    "x": "Fais coter chacun seul, puis compare. Un écart important n'est pas une erreur : il révèle une information que l'un a et pas l'autre. Discutez les faits, pas les chiffres. Notez la valeur retenue et la raison. Ne négociez jamais une note à la baisse pour faire disparaître une action coûteuse."
+   },
+   {
+    "t": "cas",
+    "titre": "Repérer les pièges de cotation",
+    "x": "",
+    "qr": [
+     [
+      "Un évaluateur note la chute d'escalier 1 en gravité « parce que personne n'est jamais tombé ».",
+      "Il confond gravité et fréquence des accidents passés. Une chute dans un escalier peut avoir des conséquences graves ; l'absence d'accident ne supprime pas le danger."
+     ],
+     [
+      "Après distribution de gants, la gravité d'une coupure passe de 3 à 1 dans le tableau.",
+      "La gravité possible ne change pas si le gant manque ou cède. On améliore la maîtrise, pas la gravité, et on vérifie que les gants sont adaptés et portés."
+     ],
+     [
+      "Deux risques valent 8 : électrisation (4 × 2) et posture assise (2 × 4).",
+      "On examine d'abord l'électrisation (gravité 4). La posture reste à traiter : elle agit lentement et concerne peut-être plus de personnes."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Étude de cas 3 : coter Les Trois Quais"
+   },
+   {
+    "t": "img",
+    "src": "img/plan.svg",
+    "alt": "Plan simplifié de l'atelier du bâtiment C avec quatre points numérotés : escabeau, bidon de dégraissant, rallonge au sol et local bruyant",
+    "legende": "Atelier de maintenance, bâtiment C (plan fictif)."
+   },
+   {
+    "t": "cas",
+    "titre": "Quatre situations à évaluer",
+    "x": "1. Un escabeau sert à changer des luminaires à 3 m, environ une fois par mois. 2. Un dégraissant est utilisé chaque jour sans lunettes, transvasé à la main. 3. Une rallonge traverse l'allée toute la journée. 4. Le local des compresseurs, bruyant, est visité 10 minutes chaque jour.",
+    "qr": [
+     [
+      "Propose une note brute pour les situations 1 à 3 et justifie.",
+      "Une proposition défendable : 1 : gravité 4, fréquence 2, note 8. 2 : gravité 3, fréquence 4, note 12. 3 : gravité 2, fréquence 4, note 8. Une autre cote est acceptable si elle est justifiée."
+     ],
+     [
+      "1 et 3 ont la même note. Laquelle passe en premier ?",
+      "La 1 : gravité 4, règle de priorité. Elle demande en plus une mise en sécurité immédiate : on cesse de travailler depuis l'escabeau, sans attendre le devis. La rallonge se supprime toutefois en une heure : une action simple se fait tout de suite, sans attendre son rang."
+     ],
+     [
+      "Pourquoi ne pas coter le bruit avec la seule grille ?",
+      "Parce que le niveau sonore et la durée cumulée décident de l'effet sur l'audition. Il faut une estimation ou un mesurage, pas une impression."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Exercice : dix mots à classer"
+   },
+   {
+    "t": "cas",
+    "titre": "Danger, exposition, risque ou dommage ?",
+    "x": "",
+    "qr": [
+     [
+      "1. Une cuve d'acide. 2. Un agent remplit la cuve chaque matin. 3. Une brûlure de la main. 4. Probabilité de projection combinée à la brûlure possible. 5. Une trémie ouverte.",
+      "1 danger ; 2 exposition ; 3 dommage ; 4 risque ; 5 danger."
+     ],
+     [
+      "6. Une surdité. 7. Un vigile reste 8 h près d'une porte en courant d'air froid. 8. Le courant électrique. 9. Une entorse. 10. Éventualité d'une entorse en descendant un escalier mal éclairé la nuit.",
+      "6 dommage ; 7 exposition ; 8 danger ; 9 dommage ; 10 risque."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel : un extrait de document unique"
+   },
+   {
+    "t": "livrable",
+    "titre": "Extrait de DUERP, unité de travail « maintenance »",
+    "champs": [
+     "Site : Les Trois Quais (fictif)",
+     "Mise à jour : 12/01/2027, évaluation faite avec deux agents",
+     "Personnes exposées : 2 agents de maintenance ; passants de l'atelier pour la rallonge"
+    ],
+    "tete": [
+     "Priorité",
+     "Risque",
+     "G, F, note",
+     "Justification",
+     "Existant et maîtrise",
+     "Résiduel (convention)",
+     "Action, responsable, échéance"
+    ],
+    "lignes": [
+     [
+      "0. Mise en sécurité immédiate",
+      "Chute de hauteur à l'escabeau lors du relamping",
+      "4, 2, 8",
+      "3 m, environ une fois par mois",
+      "Consigne orale, faible",
+      "8",
+      "Arrêt immédiat du travail depuis l'escabeau ; plateforme avec garde-corps avant toute nouvelle intervention, chef maintenance"
+     ],
+     [
+      "2. Critique",
+      "Projection de dégraissant aux yeux",
+      "3, 4, 12",
+      "Transvasement quotidien à la main",
+      "Aucune, faible",
+      "12",
+      "Lunettes dès aujourd'hui ; substitution étudiée, préventeur, 31/01/2027"
+     ],
+     [
+      "3. Élevé",
+      "Trébuchement sur une rallonge",
+      "2, 4, 8",
+      "Allée empruntée toute la journée",
+      "Aucune, faible",
+      "8",
+      "Retrait immédiat de la traversée ; prise fixe, électricien, 20/01/2027"
+     ]
+    ],
+    "fichier": "modeles/livrable-1-3.docx"
+   },
+   {
+    "t": "p",
+    "x": "Le document unique répertorie l'ensemble des risques (article L4121-3-1). Sa mise à jour est au moins annuelle à partir de 11 salariés, et aussi lors d'un aménagement important ou d'une information nouvelle (article R4121-2). Ses versions sont conservées 40 ans."
+   },
+   {
+    "t": "h",
+    "x": "Atelier numérique : la cotation dans un tableur"
+   },
+   {
+    "t": "code",
+    "titre": "Note brute (G en B, F en C, note en D) puis priorité (mise en sécurité « oui » en E)",
+    "x": "=SI(B2=\"\";\"\";B2*C2)\n=SI(E2=\"oui\";\"0. Mise en sécurité immédiate\";SI(B2=\"\";\"\";SI(B2=4;\"1. Gravité 4\";SI(D2>=12;\"2. Critique\";SI(D2>=8;\"3. Élevé\";SI(D2>=4;\"4. Modéré\";\"5. Faible\"))))))"
+   },
+   {
+    "t": "p",
+    "x": "Ajoute une mise en couleur conditionnelle, sans retirer le texte : la couleur seule ne suffit pas, notamment à l'impression. Une IA peut proposer une liste de dangers à vérifier pour une tâche ; elle n'a pas vu ton site. Ne recopie jamais sa cotation."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Reformule 5 risques vagues de ton métier (données anonymes).",
+     "Cote-les dans le simulateur, puis justifie chaque note en une ligne.",
+     "Trouve un cas où la note te paraît fausse et explique pourquoi."
+    ]
+   }
+  ],
+  "retenir": [
+   "Danger : potentiel de nuire. Risque : probabilité et gravité du dommage pour des personnes exposées.",
+   "Un risque bien écrit dit la source, l'exposition et la conséquence.",
+   "Une note sert à classer les priorités, pas à prouver une conformité."
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, article L4121-3 (version en vigueur depuis le 31/03/2022)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043893923",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4121-3-1",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043893919",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4121-2 (mise à jour du document unique)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045386446",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4323-63 (échelles, escabeaux, marchepieds)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018531385",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "INRS, document unique : ce qu’il faut retenir",
+    "url": "https://www.inrs.fr/demarche/document-unique/ce-qu-il-faut-retenir.html",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "INRS ED 840, évaluation des risques professionnels",
+    "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-840.pdf",
+    "date": "consulté le 25/12/2026"
+   }
+  ],
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "30 min"
+   ],
+   [
+    "Exercices et étude de cas, réponses écrites avant le corrigé",
+    "30 min"
+   ],
+   [
+    "Livrable à refaire et atelier numérique",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ]
+ },
+ {
+  "id": "1-4",
+  "titre": "Les neuf principes généraux de prévention",
+  "duree": "1 h 45",
+  "objectifs": [
+   "Restituer au moins 7 des 9 principes",
+   "Associer une action concrète à chaque principe",
+   "Classer des mesures de la plus efficace à la moins efficace"
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "L'article L4121-2 du Code du travail donne à l'employeur neuf principes pour mettre en œuvre son obligation. Ils forment une méthode de choix : devant un risque, ils t'indiquent quoi chercher en premier."
+   },
+   {
+    "t": "img",
+    "src": "img/hierarchie.svg",
+    "alt": "Escalier de cinq niveaux de mesures, de la plus efficace à la moins efficace : supprimer, remplacer, protéger collectivement, organiser et instruire, protéger individuellement",
+    "legende": "Commence par le haut."
+   },
+   {
+    "t": "h",
+    "x": "Les neuf principes"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "N°",
+     "Principe",
+     "Exemple"
+    ],
+    "lignes": [
+     [
+      "1",
+      "Éviter les risques",
+      "Commander une vanne depuis le sol au lieu de monter"
+     ],
+     [
+      "2",
+      "Évaluer les risques qui ne peuvent pas être évités",
+      "Coter les risques restants par unité de travail"
+     ],
+     [
+      "3",
+      "Combattre les risques à la source",
+      "Capoter une machine bruyante"
+     ],
+     [
+      "4",
+      "Adapter le travail à l'homme",
+      "Régler la hauteur d'un poste de surveillance"
+     ],
+     [
+      "5",
+      "Tenir compte de l'évolution de la technique",
+      "Remplacer un équipement dépassé"
+     ],
+     [
+      "6",
+      "Remplacer le dangereux par ce qui l'est moins",
+      "Choisir un détergent sans solvant"
+     ],
+     [
+      "7",
+      "Planifier la prévention",
+      "Intégrer technique, organisation, conditions de travail, relations sociales"
+     ],
+     [
+      "8",
+      "Donner la priorité à la protection collective",
+      "Un garde-corps avant un harnais"
+     ],
+     [
+      "9",
+      "Donner les instructions appropriées",
+      "Une consigne claire et comprise"
+     ]
+    ],
+    "legende": "Formulations résumées ; le texte exact est à lire sur Légifrance."
+   },
+   {
+    "t": "h",
+    "x": "La logique d'efficacité"
+   },
+   {
+    "t": "p",
+    "x": "Plus une mesure dépend du comportement de chacun à chaque instant, moins elle est fiable. Une trémie obturée protège tout le monde, la nuit comme le jour. Une affiche protège ceux qui la lisent, la comprennent et y pensent au bon moment."
+   },
+   {
+    "t": "p",
+    "x": "Cela ne rend pas l'information inutile : elle accompagne les autres mesures. Les équipements de protection individuelle restent nécessaires quand le risque résiduel l'exige ; ils ne doivent pas être le premier réflexe."
+   },
+   {
+    "t": "h",
+    "x": "Vérifier qu'une mesure ne déplace pas le risque"
+   },
+   {
+    "t": "p",
+    "x": "Avant de retenir une solution, pose quatre questions."
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Crée-t-elle un autre risque ? Un capotage peut gêner la maintenance ou retenir la chaleur.",
+     "Sera-t-elle utilisée ? Une protection gênante est vite contournée.",
+     "Tient-elle dans le temps ? Qui la contrôle et à quelle fréquence ?",
+     "Couvre-t-elle les situations inhabituelles : panne, nuit, remplaçant, prestataire ?"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Comparer des solutions"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Solution",
+     "Principe mobilisé",
+     "Effet attendu",
+     "Limite"
+    ],
+    "lignes": [
+     [
+      "Déplacer le point de ronde hors du local",
+      "Éviter",
+      "Supprime l'exposition de l'agent",
+      "Vérifier que le contrôle reste possible"
+     ],
+     [
+      "Capoter le compresseur",
+      "Combattre à la source",
+      "Réduit le bruit pour tous",
+      "Coût, ventilation à prévoir"
+     ],
+     [
+      "Limiter la durée de présence",
+      "Adapter l'organisation",
+      "Réduit la dose",
+      "Dépend du respect des horaires"
+     ],
+     [
+      "Fournir des bouchons",
+      "Protection individuelle",
+      "Protège si bien portés",
+      "Gêne l'écoute des alarmes"
+     ]
+    ],
+    "legende": "Exemple fictif : bruit d'un local technique traversé par les rondes."
+   },
+   {
+    "t": "p",
+    "x": "La dernière ligne montre pourquoi un choix se discute avec le terrain : pour un agent de sûreté, ne plus entendre une alarme est un risque nouveau."
+   },
+   {
+    "t": "h",
+    "x": "Planifier : de la liste d'idées au programme"
+   },
+   {
+    "t": "p",
+    "x": "À partir de 50 salariés, l'évaluation débouche sur un programme annuel de prévention des risques professionnels et d'amélioration des conditions de travail. En dessous, sur une liste d'actions consignée dans le document unique (article L4121-3-1). Dans les deux cas, une action sans responsable ni date reste une intention."
+   },
+   {
+    "t": "h",
+    "x": "Trois situations où la hiérarchie se discute"
+   },
+   {
+    "t": "p",
+    "x": "La mesure la plus haute n'est pas toujours immédiatement possible. On combine alors une mesure provisoire et une mesure durable, avec une date pour la seconde."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Situation fictive",
+     "Mesure immédiate",
+     "Mesure durable",
+     "Point de contrôle"
+    ],
+    "lignes": [
+     [
+      "Garde-corps absent en toiture",
+      "Interdire et condamner l'accès",
+      "Poser un garde-corps",
+      "Accès réellement fermé"
+     ],
+     [
+      "Extraction en panne à l'atelier",
+      "Arrêter l'opération au solvant",
+      "Réparer et planifier la maintenance",
+      "Débit vérifié"
+     ],
+     [
+      "Sol abîmé à l'accueil",
+      "Baliser et dévier",
+      "Refaire le revêtement",
+      "Déviation compatible avec l'évacuation"
+     ]
+    ],
+    "legende": "Provisoire aujourd'hui, durable ensuite."
+   },
+   {
+    "t": "h",
+    "x": "Protection individuelle : les conditions pour qu'elle serve"
+   },
+   {
+    "t": "p",
+    "x": "Un équipement doit être adapté au risque et à la personne, fourni, entretenu, remplacé, et son usage expliqué. Il peut lui-même créer une gêne : chaleur, vision réduite, communication difficile. Demande aux porteurs de participer au choix et observe l'usage réel."
+   },
+   {
+    "t": "h",
+    "x": "Instructions : rédiger une consigne qui se lit"
+   },
+   {
+    "t": "p",
+    "x": "Une consigne utile tient sur une page : situation concernée, gestes dans l'ordre, interdits essentiels, conduite en cas d'incident, contact. Phrases courtes, verbes à l'infinitif ou à l'impératif, pictogrammes si nécessaire. Fais-la tester par quelqu'un qui ne connaît pas la tâche, et vérifie la compréhension, notamment des nouveaux et des prestataires."
+   },
+   {
+    "t": "cas",
+    "titre": "Corriger une consigne",
+    "x": "",
+    "qr": [
+     [
+      "« Il convient d'être particulièrement vigilant lors de la manipulation éventuelle de produits. » Réécris-la pour le transvasement d'un dégraissant fictif.",
+      "« Avant de transvaser : mettre les lunettes et les gants prévus, vérifier l'étiquette du récipient, utiliser la pompe. Ne jamais utiliser une bouteille alimentaire. En cas de projection dans les yeux : rincer immédiatement et longuement, alerter le secouriste. » Le contenu exact se vérifie dans la fiche de données de sécurité."
+     ],
+     [
+      "Cette consigne suffit-elle ?",
+      "Non. La substitution et le système de transvasement passent avant ; la consigne complète ces mesures."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Étude de cas 4 : choisir pour l'atelier"
+   },
+   {
+    "t": "cas",
+    "titre": "Les Trois Quais, budget limité",
+    "x": "Le responsable du site dispose de 4 000 euros ce trimestre. Trois risques de l'atelier : chute à l'escabeau lors du relamping (note 8, gravité 4), projection de dégraissant (note 12), rallonge au sol (note 8). Devis fictifs : plateforme roulante 1 900 euros ; passage en luminaires à longue durée de vie 3 500 euros ; dégraissant moins dangereux 300 euros par an ; prise fixe 250 euros ; lunettes 80 euros ; affiches 60 euros.",
+    "qr": [
+     [
+      "Que fais-tu avant même de parler budget ?",
+      "J'arrête le travail depuis l'escabeau (article R4323-63) et je fais retirer la rallonge du passage. La mise en sécurité n'attend ni le devis ni l'arbitrage. Le relamping reprend quand un équipement adapté est là."
+     ],
+     [
+      "Construis un plan qui respecte le budget et la hiérarchie.",
+      "Proposition : substitution du dégraissant (300), prise fixe (250), plateforme roulante (1 900), lunettes en complément pour le transvasement (80). Total 2 530 euros. Le solde finance un distributeur adapté contre le transvasement à la main, à chiffrer. Les affiches seules ne traitent aucun des trois risques."
+     ],
+     [
+      "Le directeur préfère les luminaires longue durée. Que réponds-tu ?",
+      "Ils réduisent le nombre d'interventions, donc la fréquence, mais ne suppriment pas le travail en hauteur : il restera des pannes. Ils peuvent venir ensuite ; la plateforme sécurise dès maintenant toutes les interventions en hauteur."
+     ],
+     [
+      "Comment vérifier l'efficacité dans deux mois ?",
+      "Observer deux interventions réelles, contrôler que la plateforme est utilisée et accessible, vérifier l'absence de rallonge au sol, demander aux agents si le nouveau produit fait le travail sans gêne."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Exercice : classer les mesures"
+   },
+   {
+    "t": "cas",
+    "titre": "Du plus efficace au moins efficace",
+    "x": "",
+    "qr": [
+     [
+      "Risque de chute en toiture terrasse : harnais ; garde-corps permanent ; panneau « danger » ; équipement déplacé au sol.",
+      "Équipement au sol (éviter), garde-corps (collectif), harnais (individuel), panneau (information)."
+     ],
+     [
+      "Associe un principe : « remplacer une colle à solvant par une colle à l'eau » et « adapter la cadence des rondes au travail de nuit ».",
+      "Principe 6 (remplacer le dangereux) ; principe 4 (adapter le travail à l'homme)."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel : la note d'aide à la décision"
+   },
+   {
+    "t": "livrable",
+    "titre": "Note d'une page adressée au responsable de site",
+    "champs": [
+     "Objet : sécuriser les interventions en hauteur à l'atelier",
+     "Constat : relamping à 3 m depuis un escabeau, environ une fois par mois",
+     "Risque : chute pouvant causer une blessure grave ou un décès"
+    ],
+    "tete": [
+     "Option",
+     "Coût estimé",
+     "Ce qu'elle règle",
+     "Ce qui reste"
+    ],
+    "lignes": [
+     [
+      "Plateforme roulante avec garde-corps",
+      "1 900 euros",
+      "Chute pendant le travail",
+      "Accès et manutention"
+     ],
+     [
+      "Luminaires longue durée",
+      "3 500 euros",
+      "Moins d'interventions",
+      "Chaque intervention restante"
+     ],
+     [
+      "Statu quo",
+      "0",
+      "Rien",
+      "Non acceptable : risque grave et usage interdit de l'escabeau comme poste de travail"
+     ]
+    ],
+    "fichier": "modeles/livrable-1-4.docx"
+   },
+   {
+    "t": "p",
+    "x": "Termine toujours par une demande claire : « Le travail depuis l'escabeau est arrêté dès aujourd'hui. Je propose la plateforme ; décision souhaitée avant le 31 janvier. » La mesure immédiate s'annonce, elle ne se négocie pas."
+   },
+   {
+    "t": "h",
+    "x": "Atelier numérique : suivre un budget de prévention"
+   },
+   {
+    "t": "code",
+    "titre": "Total des actions retenues (coût en C, décision en D) et reste sur 4 000 euros",
+    "x": "=SOMME.SI(D:D;\"Retenue\";C:C)\n=4000-SOMME.SI(D:D;\"Retenue\";C:C)"
+   },
+   {
+    "t": "p",
+    "x": "Une IA peut t'aider à raccourcir ta note. Vérifie ensuite chaque chiffre et chaque référence : un outil d'IA peut inventer un article de loi avec assurance."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Choisis un risque fictif et propose une mesure pour quatre niveaux de la hiérarchie.",
+     "Indique pour chacune le risque qu'elle pourrait créer.",
+     "Rédige la note d'aide à la décision en 10 lignes."
+    ]
+   }
+  ],
+  "retenir": [
+   "Éviter d'abord, protéger la personne en dernier.",
+   "Le collectif passe avant l'individuel.",
+   "Une consigne seule est rarement suffisante."
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, article L4121-2",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033019913",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "INRS, les neuf principes généraux de prévention",
+    "url": "https://www.inrs.fr/demarche/principes-generaux/introduction.html",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4121-3-1",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043893919",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4323-63 (échelles, escabeaux, marchepieds)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018531385",
+    "date": "consulté le 25/12/2026"
+   }
+  ],
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "30 min"
+   ],
+   [
+    "Exercices et étude de cas, réponses écrites avant le corrigé",
+    "30 min"
+   ],
+   [
+    "Livrable à refaire et atelier numérique",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ]
+ },
+ {
+  "id": "1-5",
+  "titre": "L'amélioration continue (PDCA) et le métier QHSE",
+  "duree": "1 h 45",
+  "objectifs": [
+   "Placer 8 actions dans la bonne étape du cycle PDCA",
+   "Construire une fiche action avec responsable, échéance et preuve d'efficacité",
+   "Décrire 4 activités du métier d'animateur QHSE"
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "La prévention n'est jamais terminée. Le cycle PDCA, associé à William Deming, donne un rythme : planifier, faire, vérifier, agir. La structure des normes de management repose sur cette logique d'amélioration continue."
+   },
+   {
+    "t": "img",
+    "src": "img/pdca.svg",
+    "alt": "Roue en quatre quarts planifier, faire, vérifier, agir, posée sur une pente et retenue par une cale représentant le standard",
+    "legende": "La cale, c'est le standard : sans lui, on redescend."
+   },
+   {
+    "t": "h",
+    "x": "Les quatre étapes"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Étape",
+     "Question",
+     "Preuve attendue"
+    ],
+    "lignes": [
+     [
+      "Planifier",
+      "Quel problème, quelle cause, quel objectif ?",
+      "Analyse et plan d'action"
+     ],
+     [
+      "Faire",
+      "L'action est-elle réalisée comme prévu ?",
+      "Bon de travaux, feuille de formation"
+     ],
+     [
+      "Vérifier",
+      "L'effet attendu est-il obtenu ?",
+      "Observation, mesure, indicateur"
+     ],
+     [
+      "Agir",
+      "Que généralise-t-on ou corrige-t-on ?",
+      "Consigne mise à jour, nouvelle action"
+     ]
+    ],
+    "legende": "Ce qu'on doit pouvoir montrer à chaque étape."
+   },
+   {
+    "t": "p",
+    "x": "L'erreur la plus courante consiste à clore une action quand elle est faite. Faite ne veut pas dire efficace."
+   },
+   {
+    "t": "h",
+    "x": "Correction, action corrective, prévention"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Correction : on supprime l'écart constaté (on essuie la flaque).",
+     "Action corrective : on supprime sa cause pour éviter qu'il revienne (on répare et on contrôle le meuble qui fuit).",
+     "Action préventive : on agit avant que l'écart se produise ailleurs (on contrôle les autres meubles)."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Analyser un événement avant d'agir"
+   },
+   {
+    "t": "p",
+    "x": "L'INRS cite les « 5 pourquoi » et le QQOQCCP parmi les techniques possibles, et recommande la méthode de l'arbre des causes pour les accidents du travail. Son principe : partir du dommage et remonter aux faits qui ont été nécessaires, en demandant « qu'a-t-il fallu pour que cela arrive ? ». On écrit des faits, pas des jugements : « l'agent portait deux cartons », jamais « l'agent a été imprudent ». Un accident résulte d'une combinaison de facteurs, pas d'une cause unique."
+   },
+   {
+    "t": "img",
+    "src": "img/arbre.svg",
+    "alt": "Arbre des causes de la chute : la chute résulte d'un sol mouillé et d'un passage emprunté ; le sol mouillé résulte d'une fuite et d'un signalement resté sans suite",
+    "legende": "Se lit de droite à gauche, ou ici de haut en bas."
+   },
+   {
+    "t": "h",
+    "x": "Des indicateurs qui disent quelque chose"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Famille",
+     "Exemples",
+     "Ce qu'ils disent"
+    ],
+    "lignes": [
+     [
+      "De résultat",
+      "Accidents avec arrêt, taux de fréquence, taux de gravité",
+      "Ce qui s'est déjà passé"
+     ],
+     [
+      "D'action",
+      "Actions soldées à l'heure, signalements traités, visites faites",
+      "Ce qui est fait pour éviter la suite"
+     ]
+    ],
+    "legende": "Deux familles complémentaires."
+   },
+   {
+    "t": "p",
+    "x": "Taux de fréquence = nombre d'accidents avec arrêt × 1 000 000 ÷ heures travaillées."
+   },
+   {
+    "t": "p",
+    "x": "Taux de gravité = nombre de journées perdues indemnisées × 1 000 ÷ heures travaillées."
+   },
+   {
+    "t": "p",
+    "x": "Sur un petit effectif, un seul accident fait bondir un taux : compare des tendances sur plusieurs années. Un nombre de signalements en hausse peut être une bonne nouvelle : les gens parlent. Un objectif « zéro accident » mal utilisé peut pousser à taire les faits."
+   },
+   {
+    "t": "h",
+    "x": "Une action vérifiable"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Champ",
+     "Exemple"
+    ],
+    "lignes": [
+     [
+      "Constat",
+      "Sol mouillé devant le restaurant, une chute le 14/01"
+     ],
+     [
+      "Cause",
+      "Joint du meuble réfrigéré usé, signalements non tracés"
+     ],
+     [
+      "Action",
+      "Remplacer le joint ; créer un registre avec responsable"
+     ],
+     [
+      "Responsable",
+      "Chef de maintenance"
+     ],
+     [
+      "Échéance",
+      "31/01/2027"
+     ],
+     [
+      "Preuve d'efficacité",
+      "Aucune fuite à 30 jours ; 100 % des signalements suivis sous 48 h"
+     ]
+    ],
+    "legende": "Une action sans preuve d'efficacité reste une intention."
+   },
+   {
+    "t": "h",
+    "x": "Le métier"
+   },
+   {
+    "t": "p",
+    "x": "Un animateur QHSE observe le terrain, met à jour le document unique, prépare des formations, suit des indicateurs et des actions, participe aux audits. Il écrit beaucoup et doit convaincre sans avoir toujours l'autorité hiérarchique. Vérifie dans la fiche RNCP40331 de France compétences les activités visées par le diplôme avant de rédiger ton dossier de VAPP."
+   },
+   {
+    "t": "h",
+    "x": "Fixer un objectif mesurable"
+   },
+   {
+    "t": "p",
+    "x": "Un objectif utile dit quoi, combien, pour quand et comment on le mesure. « Améliorer la sécurité » ne se vérifie pas. « Traiter 90 % des signalements sous 48 heures d'ici le 30 juin, mesuré dans le registre » se vérifie. Choisis peu d'indicateurs et prévois qui les relève, à quelle fréquence et quelle décision ils déclenchent."
+   },
+   {
+    "t": "h",
+    "x": "L'audit : un regard organisé"
+   },
+   {
+    "t": "p",
+    "x": "L'audit compare des faits à des critères définis. ISO 19011:2026 donne des lignes directrices pour le conduire. Il repose sur l'indépendance, des preuves et une restitution honnête. Un audit interne n'est pas une chasse aux coupables : il montre ce qui fonctionne et les écarts."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Question ouverte",
+     "Preuve à demander",
+     "Écart possible"
+    ],
+    "lignes": [
+     [
+      "Comment un agent de nuit signale-t-il ?",
+      "Démonstration",
+      "Outil inaccessible la nuit"
+     ],
+     [
+      "Qui affecte un responsable ?",
+      "Trois signalements récents",
+      "Signalements sans responsable"
+     ],
+     [
+      "Comment sait-on que l'action marche ?",
+      "Vérification à 30 jours",
+      "Clôture à la réalisation"
+     ]
+    ],
+    "legende": "Questions d'audit sur le registre des signalements."
+   },
+   {
+    "t": "h",
+    "x": "Mener l'analyse d'un accident"
+   },
+   {
+    "t": "p",
+    "x": "Réunis vite un petit groupe, va sur place, recueille les faits auprès de la victime et des témoins sans chercher de faute. Distingue ce qui est inhabituel ce jour-là. Construis l'arbre, puis choisis des actions sur plusieurs branches et pas seulement sur la dernière. Communique les enseignements sans désigner de personne."
+   },
+   {
+    "t": "cas",
+    "titre": "Faits ou jugements ?",
+    "x": "",
+    "qr": [
+     [
+      "« Elle n'a pas fait attention. » « Le couloir était mouillé sur environ un mètre. » « La maintenance est négligente. » « Le meuble avait été signalé deux fois à l'oral. »",
+      "Jugement ; fait ; jugement ; fait (à confirmer par les témoins)."
+     ],
+     [
+      "Propose trois actions sur trois branches différentes de l'arbre.",
+      "Remplacer le joint et contrôler les meubles (cause technique) ; registre avec responsable et délai (organisation) ; baliser et essuyer dès la détection (protection provisoire)."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Étude de cas 5 : boucler la boucle"
+   },
+   {
+    "t": "cas",
+    "titre": "Les Trois Quais, bilan de l'année",
+    "x": "Le site compte 180 salariés et 288 000 heures travaillées. Sur l'année : 4 accidents avec arrêt, 62 journées perdues. 35 signalements, contre 9 l'année précédente. 40 actions décidées, 26 soldées, dont 18 à l'échéance.",
+    "qr": [
+     [
+      "Calcule le taux de fréquence et le taux de gravité.",
+      "TF = 4 × 1 000 000 ÷ 288 000 = 13,9 environ. TG = 62 × 1 000 ÷ 288 000 = 0,22 environ."
+     ],
+     [
+      "Calcule la part d'actions soldées et la part soldée à l'échéance.",
+      "Soldées : 26 ÷ 40 = 65 %. À l'échéance : 18 ÷ 40 = 45 % des actions décidées, à condition que les 40 soient arrivées à échéance. Sinon, ne compte que les actions échues."
+     ],
+     [
+      "La direction dit : « les signalements ont quadruplé, la sécurité se dégrade ». Que réponds-tu ?",
+      "Ce n'est pas prouvé. Les signalements mesurent aussi la remontée d'information, surtout après la création d'un registre. Il faut regarder leur gravité, leur délai de traitement et les accidents sur plusieurs années."
+     ],
+     [
+      "Propose une décision pour chaque étape PDCA.",
+      "Planifier : prioriser les 14 actions ouvertes par gravité. Faire : traiter avec un responsable et une date. Vérifier : observer sur place 30 jours après. Agir : inscrire les solutions efficaces dans les consignes."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Exercice : quelle étape ?"
+   },
+   {
+    "t": "cas",
+    "titre": "Planifier, faire, vérifier ou agir ?",
+    "x": "",
+    "qr": [
+     [
+      "Analyser les causes ; poser le garde-corps ; observer son usage ; mettre à jour la consigne.",
+      "Planifier ; faire ; vérifier ; agir."
+     ],
+     [
+      "Fixer un objectif ; former l'équipe ; mesurer le délai de traitement ; étendre la solution au bâtiment B.",
+      "Planifier ; faire ; vérifier ; agir."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel : le tableau de bord mensuel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Tableau de bord d'une page",
+    "champs": [
+     "Site : Les Trois Quais (fictif), janvier 2027",
+     "Lecture : une alerte appelle une décision, pas seulement une couleur"
+    ],
+    "tete": [
+     "Indicateur",
+     "Cible",
+     "Résultat",
+     "Tendance",
+     "Décision"
+    ],
+    "lignes": [
+     [
+      "Actions échues soldées à l'heure",
+      "80 %",
+      "62 %",
+      "En hausse",
+      "Revoir les 5 retards graves"
+     ],
+     [
+      "Signalements traités sous 48 h",
+      "90 %",
+      "94 %",
+      "Stable",
+      "Maintenir"
+     ],
+     [
+      "Visites terrain",
+      "4",
+      "3",
+      "En baisse",
+      "Planifier février"
+     ]
+    ],
+    "fichier": "modeles/livrable-1-5.docx"
+   },
+   {
+    "t": "h",
+    "x": "Atelier numérique : automatiser un calcul avec Python"
+   },
+   {
+    "t": "p",
+    "x": "Ce script lit une liste fictive et calcule les deux taux. Python est gratuit. Tape-le, change les valeurs, et vérifie un résultat à la calculatrice avant de lui faire confiance."
+   },
+   {
+    "t": "code",
+    "titre": "taux.py",
+    "x": "heures = 288000\njours_par_accident = [30, 21, 8, 3]   # données fictives\n\ntf = len(jours_par_accident) * 1_000_000 / heures\ntg = sum(jours_par_accident) * 1_000 / heures\n\nprint(f\"Taux de fréquence : {tf:.1f}\")\nprint(f\"Taux de gravité : {tg:.2f}\")"
+   },
+   {
+    "t": "p",
+    "x": "L'automatisation évite les erreurs de recopie ; elle ne corrige pas une donnée fausse. L'IA peut résumer des signalements fictifs ou proposer des catégories, mais une personne valide chaque classement, et aucune donnée de santé ni nom ne lui est confié."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Construis une fiche action complète à partir d'un fait de ton poste, anonymisé.",
+     "Dessine un petit arbre des causes avec au moins quatre faits.",
+     "Décris en 8 lignes comment tu prouveras l'efficacité à 30 jours."
+    ]
+   }
+  ],
+  "retenir": [
+   "Corriger traite l'effet ; une action corrective traite la cause.",
+   "Sans vérification, pas d'amélioration prouvée.",
+   "Le métier mêle terrain, analyse et communication."
+  ],
+  "references": [
+   {
+    "titre": "INRS, analyse des accidents du travail",
+    "url": "https://www.inrs.fr/demarche/analyse-accidents-travail/ce-qu-il-faut-retenir.html",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "INRS ED 6163, la méthode de l’arbre des causes (septembre 2025)",
+    "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6163.pdf",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "ISO 9001:2026, fiche officielle ISO",
+    "url": "https://www.iso.org/standard/9001",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "ISO 45001:2018, fiche officielle ISO",
+    "url": "https://www.iso.org/standard/63787.html",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "ISO 45001:2018/Amd 1:2024, fiche officielle ISO",
+    "url": "https://www.iso.org/standard/88428.html",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "France compétences, fiche RNCP40331",
+    "date": "consulté le 25/12/2026",
+    "url": "https://www.francecompetences.fr/recherche/rncp/40331/"
+   }
+  ],
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "30 min"
+   ],
+   [
+    "Exercices et étude de cas, réponses écrites avant le corrigé",
+    "30 min"
+   ],
+   [
+    "Livrable à refaire et atelier numérique",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ]
+ }
+]

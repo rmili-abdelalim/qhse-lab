@@ -1,0 +1,84 @@
+[
+ {
+  "id": "tp1",
+  "titre": "TP 1 : cartographier les acteurs de la prévention",
+  "duree": "1 h",
+  "livrable": "Une note d'organisation d'une page",
+  "contexte": "Société fictive Atrium Conseil : 85 salariés, deux bâtiments de bureaux, un prestataire de nettoyage, un poste de sécurité. La direction veut savoir qui fait quoi.",
+  "consignes": [
+   "Liste les acteurs internes et externes utiles.",
+   "Donne une mission à chacun.",
+   "Indique qui décide, qui conseille, qui contrôle.",
+   "Propose un circuit pour signaler une situation dangereuse."
+  ],
+  "corrige": [
+   "Internes : direction (employeur), encadrement, salarié compétent en prévention, CSE, salariés, agents de sécurité, secouristes.",
+   "Externes : service de prévention et de santé au travail, inspection du travail, Cramif (Île-de-France), prestataire de nettoyage, service d'incendie et de secours.",
+   "Décide : l'employeur et les personnes qui ont une délégation. Conseillent : salarié compétent, service de santé au travail, Cramif. Contrôle : inspection du travail.",
+   "Circuit : signaler, mettre en sécurité, inscrire au registre, désigner un responsable, informer le déclarant, vérifier."
+  ],
+  "grille": [
+   "J'ai au moins 5 acteurs internes et externes au total",
+   "J'ai séparé décider, conseiller et contrôler",
+   "Le prestataire extérieur apparaît",
+   "Mon circuit prévoit un retour au déclarant",
+   "La note tient sur une page"
+  ]
+ },
+ {
+  "id": "tp2",
+  "titre": "TP 2 : identifier et coter les risques d'un étage",
+  "duree": "1 h 30",
+  "livrable": "Un registre de 5 risques cotés, exporté depuis le simulateur",
+  "simulateur": true,
+  "contexte": "2e étage d'Atrium Conseil : un carton devant une issue de secours, une rallonge en travers du passage, un produit détartrant sans étiquette près de l'évier, un écran face à une fenêtre, un agent qui monte sur une chaise à roulettes pour atteindre une étagère.",
+  "consignes": [
+   "Repère d'abord ce qui demande une mise en sécurité immédiate, et agis avant de coter.",
+   "Pour chaque risque : unité de travail, source, exposition, conséquence, personnes exposées.",
+   "Cote dans le simulateur, justifie, note les mesures existantes et la maîtrise.",
+   "Propose une mesure par risque, avec un responsable et une échéance. La priorité se calcule seule."
+  ],
+  "corrige": [
+   "Issue encombrée : mise en sécurité immédiate, on dégage le carton tout de suite. Gravité 4, fréquence 2 = 8. Ensuite : zone de stockage (responsable de site).",
+   "Chaise à roulettes : mise en sécurité immédiate, on cesse de monter dessus. Gravité 3, fréquence 2 = 6. Ensuite : rangement à portée de main ou équipement d'accès adapté.",
+   "Rallonge : retirer la traversée tout de suite. Gravité 2, fréquence 4 = 8, priorité « 3. Élevé ». Ensuite : prise au bon endroit.",
+   "Produit sans étiquette : mise en sécurité immédiate, on l'isole jusqu'à identification. Gravité 3, fréquence 2 = 6. Ensuite : étiquetage, ou remplacement par un produit moins dangereux.",
+   "Écran face à la fenêtre : gravité 1, fréquence 4 = 4, priorité « 4. Modéré ». Réorienter le poste, poser un store.",
+   "Les notes sont indicatives : une autre cotation est acceptable si elle est justifiée."
+  ],
+  "grille": [
+   "J'ai mis en sécurité avant de coter",
+   "Mes 5 risques disent unité, source, exposition, conséquence et personnes",
+   "Chaque note est justifiée",
+   "J'ai proposé de supprimer quand c'était possible",
+   "Chaque action a un responsable et une échéance"
+  ]
+ },
+ {
+  "id": "tp3",
+  "titre": "TP 3 : construire un plan d'action PDCA",
+  "duree": "1 h 30",
+  "livrable": "Un plan d'action de 3 lignes avec indicateur de suivi",
+  "contexte": "Atrium Conseil a relevé 6 portes coupe-feu calées ouvertes en 4 semaines (données fictives).",
+  "consignes": [
+   "Formule le constat et un objectif mesurable.",
+   "Cherche des causes avec « pourquoi ? » répété.",
+   "Rédige 3 actions : responsable, échéance, preuve d'efficacité.",
+   "Place chaque action dans le cycle PDCA."
+  ],
+  "corrige": [
+   "Objectif : aucune porte calée constatée pendant 4 semaines consécutives, avant le 30 juin.",
+   "Causes possibles : la porte gêne les passages fréquents ; on ignore son rôle. La cause doit être vérifiée sur place avant d'agir.",
+   "Action 1 : étudier un dispositif de maintien asservi à la détection (responsable technique). Action 2 : informer les occupants avec un exemple concret (chef de service sécurité). Action 3 : suivre chaque semaine par les rondes et revoir le résultat (préventeur).",
+   "Indicateur : nombre de portes calées par semaine.",
+   "Ne jamais maintenir ouverte une porte coupe-feu par une cale en attendant."
+  ],
+  "grille": [
+   "Mon objectif a un chiffre et une date",
+   "J'ai cherché la cause avant l'action",
+   "Chaque action a un responsable et une échéance",
+   "La preuve d'efficacité est définie",
+   "Au moins une action agit sur la technique ou l'organisation"
+  ]
+ }
+]

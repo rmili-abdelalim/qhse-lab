@@ -1,0 +1,103 @@
+QHSE désigne quatre préoccupations qu'une organisation gère ensemble : la qualité, la santé (avec l'hygiène), la sécurité et l'environnement. On rencontre aussi HSE (sans la qualité), QSE, et QHSSE, qui écrit séparément santé et sécurité.
+
+Ce cours t'apprend à lire une même situation sous quatre angles. C'est le réflexe de base du métier : un fait observé sur le terrain concerne rarement un seul domaine.
+
+@img domaines | Un même événement, une fuite dans un local, relié aux quatre domaines qualité, santé, sécurité et environnement, chacun avec sa question | Un fait, quatre lectures.
+
+## Les quatre domaines, un par un
+
+### La qualité
+La qualité est l'aptitude d'un produit ou d'un service à répondre aux besoins et aux attentes. Elle ne veut pas dire « luxe » : un nettoyage simple fait à l'heure, partout, comme prévu au contrat, est de bonne qualité.
+
+Ses mots clés : client, exigence, processus, non-conformité, satisfaction. Une non-conformité est le non-respect d'une exigence. On la constate, on la corrige, puis on cherche sa cause.
+
+### La santé
+Elle vise l'atteinte progressive autant que l'atteinte immédiate : troubles musculo-squelettiques, surdité liée au bruit, effets des produits chimiques, fatigue du travail de nuit, risques psychosociaux. Le délai entre l'exposition et la maladie peut se compter en années, ce qui rend le lien difficile à voir.
+
+### La sécurité
+Elle vise l'événement soudain : chute, choc, coupure, incendie, contact électrique. Sa trace est visible et datée. C'est pourquoi elle occupe souvent toute la place, au détriment de la santé.
+
+### L'environnement
+Il regarde les effets de l'activité sur l'extérieur. Deux notions à distinguer : l'aspect environnemental est l'élément de l'activité qui interagit avec l'environnement (rejeter de l'eau de lavage) ; l'impact est la modification qui en résulte (pollution d'un cours d'eau).
+
+## Système de management : de quoi parle-t-on ?
+Un système de management est l'organisation qui permet de fixer des objectifs et de les atteindre : des responsabilités, des règles, des moyens, des preuves et une revue régulière. Une PME peut en avoir un sans certificat. La certification est une démarche volontaire : un organisme indépendant vérifie que le système répond à la norme.
+
+@tab La loi s'impose. La norme se choisit, sauf si un contrat l'exige.
+Domaine | Norme | Ce qu'elle organise
+Qualité | ISO 9001:2026 | Satisfaction des clients et maîtrise des processus
+Santé-sécurité | ISO 45001:2018 et amendement 1:2024 | Prévention des traumatismes et pathologies
+Environnement | ISO 14001:2026 | Maîtrise des aspects et impacts
+Audit | ISO 19011:2026 | Lignes directrices pour auditer un système
+
+### Ce que disent les éditions
+ISO 9001:2026 a été publiée le 16 septembre 2026. Les certificats ISO 9001:2015 ont une période de transition qui court jusqu'au 30 septembre 2029. ISO 14001:2026 date d'avril 2026 et remplace l'édition 2015, retirée. ISO 45001:2018 reste en vigueur avec son amendement de 2024 sur le changement climatique ; sa révision est encore un projet (ISO/DIS 45001), attendu au premier semestre 2027. N'enseigne pas et n'audite pas un projet comme une norme publiée.
+
+## La santé-sécurité : d'abord une obligation
+L'article L4121-1 du Code du travail impose à l'employeur de prendre les mesures nécessaires pour assurer la sécurité et protéger la santé physique et mentale des travailleurs. Ces mesures comprennent des actions de prévention, des actions d'information et de formation, et une organisation avec des moyens adaptés. Aucun certificat ne remplace cette obligation.
+
+## Atelier d'analyse : relier exigence, preuve et écart
+Dans les quatre domaines, le raisonnement d'audit est le même : quelle était l'exigence, quel est le fait observé, quel est l'écart, quelle preuve le montre ? Sans exigence identifiée, on a une remarque, pas une non-conformité. Sans fait observé, on a une opinion.
+
+@tab La même grille pour les quatre domaines.
+Exigence (source) | Fait observé | Preuve | Conclusion
+Contrat de nettoyage : sanitaires à 7 h et 14 h | Aucun passage noté à 14 h trois jours de suite | Feuille de passage | Non-conformité qualité
+Consigne interne : circulations libres | 6 cartons devant une porte | Photo autorisée, heure, lieu | Écart de sécurité
+Fiche de données de sécurité : produit étiqueté | Bouteille sans étiquette | Observation directe | Écart santé-sécurité
+Aucune exigence trouvée | Odeur jugée désagréable au local déchets | Aucune mesure | Observation à investiguer
+
+La dernière ligne n'est pas inutile : elle déclenche une recherche (ventilation prévue ? fréquence d'enlèvement ?) avant tout jugement.
+
+## Penser en parties intéressées
+Un même site doit répondre à plusieurs attentes : salariés (travailler sans être blessés ni usés), clients ou occupants (un service conforme), voisins (pas de nuisance), autorités (respect des textes), assureur (maîtrise des sinistres), direction (coûts et continuité). Ces attentes peuvent se contredire : fermer une porte pour la sûreté peut gêner une évacuation si le dispositif est mal conçu. Le rôle du préventeur est de rendre la contradiction visible et de proposer une solution qui respecte d'abord la sécurité des personnes et la loi.
+
+## Système intégré : une seule démarche
+Beaucoup d'organisations réunissent les trois normes dans un système intégré : une seule politique, un seul registre d'actions, un seul calendrier d'audits, des revues communes. L'avantage est d'éviter trois paperasses parallèles. Le risque est de noyer la santé-sécurité sous des indicateurs de qualité. Garde des priorités visibles pour les risques graves.
+
+@exo Exigence, observation ou opinion ?
+? « Le local n'est pas propre. » « La poubelle du local déborde, le 12/01 à 8 h. » « Les déchets sont enlevés chaque jour selon le contrat. »
+= Opinion (critère non dit) ; observation (fait daté) ; exigence (avec sa source).
+? Rédige l'écart à partir des deux dernières phrases.
+= « Le 12/01 à 8 h, la poubelle du local déborde alors que le contrat prévoit un enlèvement quotidien. » Vérifie ensuite l'heure prévue de l'enlèvement : s'il a lieu à 10 h, l'écart n'est pas établi.
+
+## Étude de cas 1 : découvrir Les Trois Quais
+@cas Un site fictif que tu suivras jusqu'à la fin du module
+Les Trois Quais est un site tertiaire inventé pour l'exercice : 180 salariés, trois bâtiments. A : accueil et bureaux. B : bureaux et archives. C : locaux techniques, atelier de maintenance et restaurant. Un prestataire assure le ménage le soir, un autre la sûreté la nuit.
+Lundi matin, tu relèves quatre faits : des cartons d'archives dans une circulation du bâtiment B ; un agent de maintenance qui transvase un dégraissant dans une bouteille sans étiquette ; des réclamations sur des sanitaires non nettoyés ; des huiles de cuisson stockées près d'une grille d'évacuation au bâtiment C.
+? Classe chaque fait dans un domaine principal, puis cite un domaine secondaire.
+= Cartons : sécurité (évacuation, chute) ; secondaire qualité (règle d'archivage non suivie). Dégraissant : santé (exposition chimique, confusion) ; secondaire environnement et sécurité. Sanitaires : qualité (prestation non conforme) ; secondaire santé (hygiène). Huiles : environnement (rejet possible) ; secondaire sécurité (glissade).
+? Lequel traites-tu en premier, et pourquoi ?
+= La bouteille sans étiquette : une ingestion ou un mélange par erreur peut avoir des conséquences graves et immédiates, et la correction est rapide (retirer, identifier, rappeler la règle). Les cartons dans la circulation suivent de près. L'ordre se justifie par la gravité possible, pas par ce qui se voit le plus.
+? Quelle information te manque avant de conclure ?
+= La fiche de données de sécurité du dégraissant, la largeur restante du passage, le contrat de nettoyage (fréquence prévue) et la destination de la grille (réseau d'eaux usées ou pluviales).
+
+## Exercice : huit situations
+@exo Classe chaque situation dans son domaine principal
+? 1. Un écran mal placé fatigue les yeux. 2. Un colis est livré au mauvais service. 3. Un escalier a une marche descellée. 4. Des piles usagées vont à la poubelle ordinaire.
+= 1 santé ; 2 qualité ; 3 sécurité ; 4 environnement.
+? 5. Un veilleur enchaîne les nuits sans pauses prévues. 6. Un robinet fuit depuis un mois. 7. Une rallonge traverse un passage. 8. Un rapport de ronde est rendu incomplet.
+= 5 santé ; 6 environnement (ressource) ; 7 sécurité ; 8 qualité.
+
+## Livrable professionnel : le relevé de visite
+@liv Relevé de visite, exemple rempli
+Site : Les Trois Quais (fictif), bâtiment B, 2e étage
+Date et auteur : 12/01/2027, animateur QHSE
+Périmètre : circulations et archives
+N° | Constat (fait observé) | Domaine | Action immédiate | Suite
+1 | 6 cartons dans la circulation, passage réduit à environ 0,80 m | Sécurité | Cartons déplacés | Règle d'archivage à rappeler
+2 | Éclairage éteint au palier nord | Sécurité | Signalé à la maintenance | Vérifier sous 48 h
+3 | Poubelle papier contenant des piles | Environnement | Piles retirées | Point de collecte à créer
+@fin
+Un bon constat décrit un fait daté et localisé. « Archives mal gérées » est un jugement ; « 6 cartons dans la circulation » est un constat.
+
+## Atelier numérique : ton premier registre
+Dans un tableur gratuit, crée les colonnes : date, lieu, constat, domaine, action immédiate, responsable, échéance, état. Pour la colonne domaine, ajoute une liste déroulante (Données, puis Validation) avec Qualité, Santé, Sécurité, Environnement. Une saisie guidée permet ensuite de compter et de filtrer.
+@code Compter les constats de sécurité (colonne D)
+=NB.SI(D:D;"Sécurité")
+@fin
+Avec une IA : tu peux lui demander de reformuler un jugement en constat factuel. Ne lui donne jamais de nom, de site réel ni de donnée confidentielle, et relis sa proposition : elle peut ajouter un détail que tu n'as pas observé.
+
+## Production personnelle (25 min)
+- Note trois événements de ton poste, sans nom de personne ni de site.
+- Pour chacun, écris le constat en une phrase factuelle, les domaines touchés et la première action.
+- Relis : quelqu'un qui n'était pas là peut-il comprendre et agir ?

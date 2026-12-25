@@ -1,0 +1,114 @@
+{
+ "titre": "Épreuve pratique de fin de module 1",
+ "duree": "1 h 45",
+ "seuil": 14,
+ "contexte": "Imprimerie des Saules (entreprise fictive) : 42 salariés, un atelier et des bureaux, travail de nuit. Tu fais une visite à 22 h avec le chef d'équipe. Budget disponible ce trimestre : 3 000 euros.",
+ "observations": [
+  "L'issue de secours de l'atelier est fermée par une chaîne pendant la nuit.",
+  "Une armoire électrique est ouverte, des conducteurs sont accessibles.",
+  "Un opérateur monte sur un escabeau et y travaille 20 minutes chaque semaine pour régler le convoyeur.",
+  "Un solvant de nettoyage est utilisé chaque jour sans lunettes.",
+  "Des bobines de 25 kg sont portées à la main plusieurs fois par poste.",
+  "L'agent de nettoyage d'un prestataire travaille seul la nuit et ne connaît pas les consignes d'urgence."
+ ],
+ "consignes": [
+  "Mets en sécurité : dis ce que tu fais tout de suite, et qui tu alertes.",
+  "Remplis un registre des 6 risques avec le modèle tableur ou le simulateur.",
+  "Rédige une note d'une page à la direction, avec coûts estimés (fictifs) et décision demandée.",
+  "Construis un plan d'action de 3 lignes : responsable, échéance, indicateur, preuve d'efficacité."
+ ],
+ "corrige": [
+  "Immédiat : retirer la chaîne et garantir une issue ouvrable de l'intérieur ; fermer et interdire l'accès à l'armoire, faire intervenir une personne habilitée ; arrêter le travail depuis l'escabeau. Alerter le responsable présent.",
+  "Registre : par unité de travail (atelier, maintenance, nettoyage de nuit). Issue enchaînée et conducteurs accessibles : gravité 4. Ajouter le prestataire dans les personnes exposées.",
+  "Prévention : supprimer ou substituer d'abord (solvant moins dangereux), protection collective (équipement d'accès avec garde-corps), aide à la manutention des bobines ; équipements individuels en complément.",
+  "Réglementation : article R4323-63 pour l'escabeau ; CSE présent à partir de 11 salariés selon les conditions de l'article L2311-2 ; document unique à mettre à jour (article R4121-2). Coordination avec le prestataire.",
+  "Suivi : par exemple, rondes de nuit avec contrôle de l'issue (0 chaîne constatée sur 4 semaines), responsable et date par action.",
+  "D'autres réponses sont acceptables si elles sont justifiées par les faits."
+ ],
+ "criteres": [
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "L'issue est rendue ouvrable tout de suite et la personne responsable est alertée",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "L'armoire électrique est condamnée d'accès et confiée à une personne habilitée",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "Les 6 risques disent source, exposition et conséquence",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC07",
+   "points": 1,
+   "texte": "Unités de travail et personnes exposées sont précisées, nuit et prestataire compris",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "Chaque cotation est justifiée",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC07",
+   "points": 1,
+   "texte": "La maîtrise est notée à part, sans baisser la gravité",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 2,
+   "texte": "Élimination, substitution et protection collective passent avant les équipements individuels",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 1,
+   "texte": "Le travail depuis l'escabeau est traité comme interdit, sauf exception prévue par le texte",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 1,
+   "texte": "Le document unique et le CSE apparaissent dans la démarche",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC08",
+   "points": 1,
+   "texte": "3 actions avec responsable et échéance",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC08",
+   "points": 2,
+   "texte": "Un indicateur et une preuve d'efficacité sont définis",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC09",
+   "points": 2,
+   "texte": "La note tient sur une page et demande une décision claire",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC09",
+   "points": 1,
+   "texte": "Les constats décrivent des faits, sans juger les personnes",
+   "eliminatoire": false
+  }
+ ],
+ "competences": {
+  "BC06": "Mettre en place une démarche QHSSE",
+  "BC07": "Analyser les risques et proposer des actions",
+  "BC08": "Évaluer et améliorer",
+  "BC09": "Animer et communiquer"
+ }
+}

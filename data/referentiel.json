@@ -1,0 +1,196 @@
+{
+ "blocs": {
+  "BC01": "Utiliser les outils numériques de référence",
+  "BC02": "Exploiter des données à des fins d'analyse",
+  "BC03": "Communiquer à l’oral, à l’écrit et dans une langue étrangère",
+  "BC04": "Se positionner vis-à-vis d’un champ professionnel",
+  "BC05": "Agir en responsabilité dans une organisation",
+  "BC06": "Mettre en place une démarche QHSSE",
+  "BC07": "Analyser les risques et dysfonctionnements",
+  "BC08": "Évaluer et améliorer un système QHSSE",
+  "BC09": "Animer et communiquer sur la démarche"
+ },
+ "ue": [
+  [
+   "HSE101",
+   "Approches institutionnelles, législatives et réglementaires"
+  ],
+  [
+   "HSE102",
+   "Méthodes et outils d’analyse en santé-sécurité"
+  ],
+  [
+   "HSE103",
+   "Aspects techniques de l’évaluation des risques"
+  ],
+  [
+   "HSE130",
+   "Pratique de l’étude des risques et des systèmes de management"
+  ],
+  [
+   "HSE114",
+   "Épidémiologie et évaluation quantitative des risques sanitaires"
+  ],
+  [
+   "HSE118",
+   "Mathématiques et statistiques (au choix, ou UTC704 et UTC705)"
+  ],
+  [
+   "HSE110",
+   "Risques biologiques et épidémiques (au choix)"
+  ],
+  [
+   "HSE111",
+   "Estimation des expositions (au choix)"
+  ],
+  [
+   "ANG320",
+   "Anglais professionnel (au choix, ou ANG100)"
+  ],
+  [
+   "UAR20B",
+   "Projet tuteuré"
+  ],
+  [
+   "UAR207",
+   "Mémoire de licence"
+  ]
+ ],
+ "modules": [
+  {
+   "n": 1,
+   "blocs": [
+    "BC04",
+    "BC05",
+    "BC06",
+    "BC07"
+   ],
+   "ue": [
+    "HSE101",
+    "HSE102"
+   ],
+   "atelier": "Tableur, formulaires, premier script Python"
+  },
+  {
+   "n": 2,
+   "blocs": [
+    "BC05",
+    "BC06"
+   ],
+   "ue": [
+    "HSE101"
+   ],
+   "atelier": "Tableur : registre de veille réglementaire"
+  },
+  {
+   "n": 3,
+   "blocs": [
+    "BC07"
+   ],
+   "ue": [
+    "HSE102",
+    "HSE130"
+   ],
+   "atelier": "Tableur : document unique filtrable, formulaires de terrain"
+  },
+  {
+   "n": 4,
+   "blocs": [
+    "BC07"
+   ],
+   "ue": [
+    "HSE103"
+   ],
+   "atelier": "Formulaires anonymes et synthèse"
+  },
+  {
+   "n": 5,
+   "blocs": [
+    "BC02",
+    "BC07"
+   ],
+   "ue": [
+    "HSE103",
+    "HSE110",
+    "HSE111",
+    "HSE114"
+   ],
+   "atelier": "Tableur statistique, Python sur des mesures fictives"
+  },
+  {
+   "n": 6,
+   "blocs": [
+    "BC07",
+    "BC09"
+   ],
+   "ue": [
+    "HSE103",
+    "HSE130"
+   ],
+   "atelier": "Suivi des vérifications et alertes d’échéance"
+  },
+  {
+   "n": 7,
+   "blocs": [
+    "BC06",
+    "BC08"
+   ],
+   "ue": [],
+   "atelier": "Suivi des non-conformités, tableau de bord"
+  },
+  {
+   "n": 8,
+   "blocs": [
+    "BC06",
+    "BC07",
+    "BC08"
+   ],
+   "ue": [
+    "HSE130"
+   ],
+   "atelier": "Tableau de bord santé-sécurité"
+  },
+  {
+   "n": 9,
+   "blocs": [
+    "BC06",
+    "BC07"
+   ],
+   "ue": [],
+   "atelier": "Python : suivi des consommations et des déchets"
+  },
+  {
+   "n": 10,
+   "blocs": [
+    "BC08"
+   ],
+   "ue": [
+    "HSE130"
+   ],
+   "atelier": "Automatiser le suivi des constats d’audit"
+  },
+  {
+   "n": 11,
+   "blocs": [
+    "BC02",
+    "BC03",
+    "BC04",
+    "BC09"
+   ],
+   "ue": [
+    "HSE118",
+    "UAR20B"
+   ],
+   "atelier": "Python : indicateurs et graphiques ; IA pour préparer un support"
+  },
+  {
+   "n": 12,
+   "blocs": [
+    "BC01",
+    "BC02"
+   ],
+   "ue": [],
+   "atelier": "Données, tableau de bord, Python, automatisation et IA vérifiée"
+  }
+ ]
+}

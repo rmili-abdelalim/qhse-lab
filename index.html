@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>QHSE Lab</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Overpass:wght@700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="evit" href="#contenu">Aller au contenu</a>
+<header>
+  <a class="marque" href="#/">QHSE Lab</a>
+  <nav aria-label="Principale">
+    <a href="#/">Accueil</a><a href="#/module/1">Cours</a><a href="#/matrice">Matrice</a><a href="#/glossaire">Glossaire</a><a href="#/fiches">Fiches</a><a href="#/historique">Historique</a>
+  </nav>
+  <form role="search" id="recherche"><label class="cache" for="q">Rechercher dans les cours</label><input id="q" type="search" placeholder="Rechercher"></form>
+  <button type="button" id="theme" aria-pressed="false">Ronde de nuit</button>
+</header>
+<main id="contenu" tabindex="-1"><p>Chargement…</p></main>
+<p id="annonce" role="status" aria-live="polite"></p>
+<footer>Formation personnelle non diplômante, sans affiliation avec un établissement. Elle ne garantit aucune conformité réglementaire. Un produit 3RM Lab. Créé par Abdelalim Rmili — tous droits réservés</footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+[
+ {
+  "cours": "1-1",
+  "titre": "Qualité, santé, sécurité, environnement : les quatre domaines",
+  "points": [
+   "Quatre domaines, une même démarche : prévoir, maîtriser, améliorer.",
+   "La sécurité regarde le soudain, la santé aussi le lent.",
+   "Norme : volontaire. Loi : obligatoire.",
+   "Exigence, fait, écart, preuve : les quatre éléments d’un constat."
+  ],
+  "questions": [
+   [
+    "Quelle différence entre santé et sécurité ?",
+    "La sécurité vise surtout l'accident soudain ; la santé aussi les effets lents."
+   ],
+   [
+    "Une norme ISO est-elle obligatoire ?",
+    "Non par elle-même ; un contrat ou un texte peut l'imposer."
+   ]
+  ]
+ },
+ {
+  "cours": "1-2",
+  "titre": "Les acteurs internes et externes, et le rôle du préventeur",
+  "points": [
+   "L'employeur porte l'obligation de sécurité.",
+   "Chaque salarié a aussi des devoirs.",
+   "Le préventeur éclaire la décision et suit son application.",
+   "Une seule personne décide par ligne de la matrice des rôles.",
+   "Danger grave et imminent : alerte immédiate, retrait possible.",
+   "Le droit de retrait ne doit pas créer un nouveau danger grave et imminent pour autrui (L4132-1)."
+  ],
+  "questions": [
+   [
+    "Qui porte l'obligation de sécurité ?",
+    "L'employeur."
+   ],
+   [
+    "Qui contrôle le droit du travail ?",
+    "L'inspection du travail."
+   ]
+  ]
+ },
+ {
+  "cours": "1-3",
+  "titre": "Danger, risque, dommage et exposition",
+  "points": [
+   "Danger : potentiel de nuire. Risque : probabilité et gravité du dommage pour des personnes exposées.",
+   "Un risque bien écrit dit la source, l'exposition et la conséquence.",
+   "Une note sert à classer les priorités, pas à prouver une conformité.",
+   "G × F : toute gravité 4 d’abord ; noter la maîtrise et justifier.",
+   "Danger immédiat : mettre en sécurité avant toute note ou décision de budget."
+  ],
+  "questions": [
+   [
+    "Peut-il y avoir danger sans risque pour quelqu'un ?",
+    "Oui, tant que personne n'est exposé."
+   ],
+   [
+    "Les trois éléments d'un risque bien écrit ?",
+    "Source, exposition, conséquence."
+   ]
+  ]
+ },
+ {
+  "cours": "1-4",
+  "titre": "Les neuf principes généraux de prévention",
+  "points": [
+   "Éviter d'abord, protéger la personne en dernier.",
+   "Le collectif passe avant l'individuel.",
+   "Une consigne seule est rarement suffisante.",
+   "Vérifier qu’une mesure ne crée pas un autre risque.",
+   "50 salariés et plus : programme annuel de prévention."
+  ],
+  "questions": [
+   [
+    "Quel est le premier principe ?",
+    "Éviter les risques."
+   ],
+   [
+    "Garde-corps ou harnais d'abord ?",
+    "Garde-corps : protection collective."
+   ]
+  ]
+ },
+ {
+  "cours": "1-5",
+  "titre": "L'amélioration continue (PDCA) et le métier QHSE",
+  "points": [
+   "Corriger traite l'effet ; une action corrective traite la cause.",
+   "Sans vérification, pas d'amélioration prouvée.",
+   "Le métier mêle terrain, analyse et communication.",
+   "Taux de fréquence : accidents avec arrêt × 1 000 000 ÷ heures.",
+   "Arbre des causes : des faits, jamais des jugements."
+  ],
+  "questions": [
+   [
+    "Les quatre étapes ?",
+    "Planifier, réaliser, vérifier, agir."
+   ],
+   [
+    "Quand clôre une action ?",
+    "Quand son efficacité est prouvée."
+   ]
+  ]
+ }
+]

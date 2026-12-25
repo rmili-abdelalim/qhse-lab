@@ -1,0 +1,116 @@
+La prévention n'est jamais terminée. Le cycle PDCA, associé à William Deming, donne un rythme : planifier, faire, vérifier, agir. La structure des normes de management repose sur cette logique d'amélioration continue.
+
+@img pdca | Roue en quatre quarts planifier, faire, vérifier, agir, posée sur une pente et retenue par une cale représentant le standard | La cale, c'est le standard : sans lui, on redescend.
+
+## Les quatre étapes
+@tab Ce qu'on doit pouvoir montrer à chaque étape.
+Étape | Question | Preuve attendue
+Planifier | Quel problème, quelle cause, quel objectif ? | Analyse et plan d'action
+Faire | L'action est-elle réalisée comme prévu ? | Bon de travaux, feuille de formation
+Vérifier | L'effet attendu est-il obtenu ? | Observation, mesure, indicateur
+Agir | Que généralise-t-on ou corrige-t-on ? | Consigne mise à jour, nouvelle action
+
+L'erreur la plus courante consiste à clore une action quand elle est faite. Faite ne veut pas dire efficace.
+
+## Correction, action corrective, prévention
+- Correction : on supprime l'écart constaté (on essuie la flaque).
+- Action corrective : on supprime sa cause pour éviter qu'il revienne (on répare et on contrôle le meuble qui fuit).
+- Action préventive : on agit avant que l'écart se produise ailleurs (on contrôle les autres meubles).
+
+## Analyser un événement avant d'agir
+L'INRS cite les « 5 pourquoi » et le QQOQCCP parmi les techniques possibles, et recommande la méthode de l'arbre des causes pour les accidents du travail. Son principe : partir du dommage et remonter aux faits qui ont été nécessaires, en demandant « qu'a-t-il fallu pour que cela arrive ? ». On écrit des faits, pas des jugements : « l'agent portait deux cartons », jamais « l'agent a été imprudent ». Un accident résulte d'une combinaison de facteurs, pas d'une cause unique.
+
+@img arbre | Arbre des causes de la chute : la chute résulte d'un sol mouillé et d'un passage emprunté ; le sol mouillé résulte d'une fuite et d'un signalement resté sans suite | Se lit de droite à gauche, ou ici de haut en bas.
+
+## Des indicateurs qui disent quelque chose
+@tab Deux familles complémentaires.
+Famille | Exemples | Ce qu'ils disent
+De résultat | Accidents avec arrêt, taux de fréquence, taux de gravité | Ce qui s'est déjà passé
+D'action | Actions soldées à l'heure, signalements traités, visites faites | Ce qui est fait pour éviter la suite
+
+Taux de fréquence = nombre d'accidents avec arrêt × 1 000 000 ÷ heures travaillées.
+Taux de gravité = nombre de journées perdues indemnisées × 1 000 ÷ heures travaillées.
+
+Sur un petit effectif, un seul accident fait bondir un taux : compare des tendances sur plusieurs années. Un nombre de signalements en hausse peut être une bonne nouvelle : les gens parlent. Un objectif « zéro accident » mal utilisé peut pousser à taire les faits.
+
+## Une action vérifiable
+@tab Une action sans preuve d'efficacité reste une intention.
+Champ | Exemple
+Constat | Sol mouillé devant le restaurant, une chute le 14/01
+Cause | Joint du meuble réfrigéré usé, signalements non tracés
+Action | Remplacer le joint ; créer un registre avec responsable
+Responsable | Chef de maintenance
+Échéance | 31/01/2027
+Preuve d'efficacité | Aucune fuite à 30 jours ; 100 % des signalements suivis sous 48 h
+
+## Le métier
+Un animateur QHSE observe le terrain, met à jour le document unique, prépare des formations, suit des indicateurs et des actions, participe aux audits. Il écrit beaucoup et doit convaincre sans avoir toujours l'autorité hiérarchique. Vérifie dans la fiche RNCP40331 de France compétences les activités visées par le diplôme avant de rédiger ton dossier de VAPP.
+
+## Fixer un objectif mesurable
+Un objectif utile dit quoi, combien, pour quand et comment on le mesure. « Améliorer la sécurité » ne se vérifie pas. « Traiter 90 % des signalements sous 48 heures d'ici le 30 juin, mesuré dans le registre » se vérifie. Choisis peu d'indicateurs et prévois qui les relève, à quelle fréquence et quelle décision ils déclenchent.
+
+## L'audit : un regard organisé
+L'audit compare des faits à des critères définis. ISO 19011:2026 donne des lignes directrices pour le conduire. Il repose sur l'indépendance, des preuves et une restitution honnête. Un audit interne n'est pas une chasse aux coupables : il montre ce qui fonctionne et les écarts.
+
+@tab Questions d'audit sur le registre des signalements.
+Question ouverte | Preuve à demander | Écart possible
+Comment un agent de nuit signale-t-il ? | Démonstration | Outil inaccessible la nuit
+Qui affecte un responsable ? | Trois signalements récents | Signalements sans responsable
+Comment sait-on que l'action marche ? | Vérification à 30 jours | Clôture à la réalisation
+
+## Mener l'analyse d'un accident
+Réunis vite un petit groupe, va sur place, recueille les faits auprès de la victime et des témoins sans chercher de faute. Distingue ce qui est inhabituel ce jour-là. Construis l'arbre, puis choisis des actions sur plusieurs branches et pas seulement sur la dernière. Communique les enseignements sans désigner de personne.
+
+@exo Faits ou jugements ?
+? « Elle n'a pas fait attention. » « Le couloir était mouillé sur environ un mètre. » « La maintenance est négligente. » « Le meuble avait été signalé deux fois à l'oral. »
+= Jugement ; fait ; jugement ; fait (à confirmer par les témoins).
+? Propose trois actions sur trois branches différentes de l'arbre.
+= Remplacer le joint et contrôler les meubles (cause technique) ; registre avec responsable et délai (organisation) ; baliser et essuyer dès la détection (protection provisoire).
+
+## Étude de cas 5 : boucler la boucle
+@cas Les Trois Quais, bilan de l'année
+Le site compte 180 salariés et 288 000 heures travaillées. Sur l'année : 4 accidents avec arrêt, 62 journées perdues. 35 signalements, contre 9 l'année précédente. 40 actions décidées, 26 soldées, dont 18 à l'échéance.
+? Calcule le taux de fréquence et le taux de gravité.
+= TF = 4 × 1 000 000 ÷ 288 000 = 13,9 environ. TG = 62 × 1 000 ÷ 288 000 = 0,22 environ.
+? Calcule la part d'actions soldées et la part soldée à l'échéance.
+= Soldées : 26 ÷ 40 = 65 %. À l'échéance : 18 ÷ 40 = 45 % des actions décidées, à condition que les 40 soient arrivées à échéance. Sinon, ne compte que les actions échues.
+? La direction dit : « les signalements ont quadruplé, la sécurité se dégrade ». Que réponds-tu ?
+= Ce n'est pas prouvé. Les signalements mesurent aussi la remontée d'information, surtout après la création d'un registre. Il faut regarder leur gravité, leur délai de traitement et les accidents sur plusieurs années.
+? Propose une décision pour chaque étape PDCA.
+= Planifier : prioriser les 14 actions ouvertes par gravité. Faire : traiter avec un responsable et une date. Vérifier : observer sur place 30 jours après. Agir : inscrire les solutions efficaces dans les consignes.
+
+## Exercice : quelle étape ?
+@exo Planifier, faire, vérifier ou agir ?
+? Analyser les causes ; poser le garde-corps ; observer son usage ; mettre à jour la consigne.
+= Planifier ; faire ; vérifier ; agir.
+? Fixer un objectif ; former l'équipe ; mesurer le délai de traitement ; étendre la solution au bâtiment B.
+= Planifier ; faire ; vérifier ; agir.
+
+## Livrable professionnel : le tableau de bord mensuel
+@liv Tableau de bord d'une page
+Site : Les Trois Quais (fictif), janvier 2027
+Lecture : une alerte appelle une décision, pas seulement une couleur
+Indicateur | Cible | Résultat | Tendance | Décision
+Actions échues soldées à l'heure | 80 % | 62 % | En hausse | Revoir les 5 retards graves
+Signalements traités sous 48 h | 90 % | 94 % | Stable | Maintenir
+Visites terrain | 4 | 3 | En baisse | Planifier février
+@fin
+
+## Atelier numérique : automatiser un calcul avec Python
+Ce script lit une liste fictive et calcule les deux taux. Python est gratuit. Tape-le, change les valeurs, et vérifie un résultat à la calculatrice avant de lui faire confiance.
+@code taux.py
+heures = 288000
+jours_par_accident = [30, 21, 8, 3]   # données fictives
+
+tf = len(jours_par_accident) * 1_000_000 / heures
+tg = sum(jours_par_accident) * 1_000 / heures
+
+print(f"Taux de fréquence : {tf:.1f}")
+print(f"Taux de gravité : {tg:.2f}")
+@fin
+L'automatisation évite les erreurs de recopie ; elle ne corrige pas une donnée fausse. L'IA peut résumer des signalements fictifs ou proposer des catégories, mais une personne valide chaque classement, et aucune donnée de santé ni nom ne lui est confié.
+
+## Production personnelle (25 min)
+- Construis une fiche action complète à partir d'un fait de ton poste, anonymisé.
+- Dessine un petit arbre des causes avec au moins quatre faits.
+- Décris en 8 lignes comment tu prouveras l'efficacité à 30 jours.

@@ -1,0 +1,104 @@
+La prévention n'appartient pas à un seul service. L'employeur en porte l'obligation. D'autres conseillent, représentent, contrôlent ou assurent. Savoir qui fait quoi évite deux erreurs : attendre qu'un autre agisse, ou décider à la place de celui qui répond.
+
+@img acteurs | Schéma des acteurs de la prévention répartis en quatre groupes : ceux qui décident, ceux qui conseillent, ceux qui représentent et ceux qui contrôlent | Quatre fonctions différentes.
+
+## Les acteurs internes
+
+### L'employeur
+Il décide, donne les moyens et répond de la santé et de la sécurité (article L4121-1). Il évalue les risques et transcrit les résultats dans le document unique.
+
+### L'encadrement
+Il organise le travail réel : consignes, plannings, matériel disponible. C'est souvent lui qui voit l'écart entre la règle écrite et la pratique. Avec une délégation de pouvoirs en bonne et due forme (compétence, autorité et moyens), une partie de la responsabilité peut lui être transférée.
+
+### Les salariés
+Chacun prend soin de sa santé et de sa sécurité, et de celles des personnes concernées par ses actes, selon sa formation et ses possibilités (article L4122-1). Ce devoir ne retire rien à la responsabilité de l'employeur.
+
+### Le CSE
+Le comité social et économique est mis en place dans les entreprises d'au moins 11 salariés ; sa mise en place n'est obligatoire que si cet effectif est atteint pendant 12 mois consécutifs (article L2311-2). Il représente le personnel et participe aux questions de santé, sécurité et conditions de travail ; ses moyens varient avec l'effectif et l'organisation.
+
+## Les acteurs externes
+@tab Chacun a sa mission : ne les confonds pas.
+Acteur | Ce qu'il fait | Ce qu'il ne fait pas
+Service de prévention et de santé au travail | Suivi de l'état de santé, conseil, actions en milieu de travail | Décider des investissements
+Inspection du travail | Contrôle l'application du droit du travail | Rédiger ton document unique
+Carsat, ou Cramif en Île-de-France | Assure le risque professionnel, conseille, contrôle | Certifier un système ISO
+INRS | Études, brochures, formations | Sanctionner une entreprise
+Organisme certificateur | Audite un système volontaire | Attester le respect de toute la loi
+SDIS (sapeurs-pompiers) | Secours, avis de prévention incendie pour certains établissements | Gérer la prévention quotidienne
+
+## Le préventeur
+L'article L4644-1 prévoit que l'employeur désigne un ou plusieurs salariés compétents pour les activités de protection et de prévention. Ils bénéficient d'une formation en santé au travail. À défaut de compétences internes, l'employeur peut faire appel à des intervenants extérieurs. La désignation intervient après avis du CSE s'il existe, et la personne désignée dispose du temps et des moyens nécessaires (article R4644-1).
+
+Au quotidien, un animateur QHSE observe le travail, recueille des faits, analyse, propose, suit les actions, forme et rend compte. Sa force tient à trois choses : la précision de ses constats, la proximité avec le terrain et la trace écrite.
+
+### Conseiller, alerter, décider
+Conseiller : proposer des solutions avec leurs effets et leurs coûts. Alerter : signaler par écrit un risque à la personne qui peut agir, avec un délai souhaité. Décider : arbitrer et engager des moyens. Le préventeur fait les deux premiers. Face à un danger grave et immédiat, il applique les consignes d'urgence sans attendre : la mise en sécurité ne dépend ni d'une cotation ni d'une décision budgétaire.
+
+## Les entreprises extérieures
+Quand un prestataire intervient dans une entreprise, les risques se croisent : ses salariés ne connaissent pas les lieux, et son activité peut exposer les tiens. Le Code du travail organise une coordination, avec une inspection commune préalable et, dans certains cas, un plan de prévention écrit. Ce sujet est approfondi plus loin dans le programme.
+
+## Le droit de retrait et l'alerte
+Un travailleur qui a un motif raisonnable de penser qu'une situation présente un danger grave et imminent pour sa vie ou sa santé alerte immédiatement l'employeur et peut se retirer (articles L4131-1 et suivants). Ce retrait doit s'exercer sans créer pour autrui une nouvelle situation de danger grave et imminent (article L4132-1) : on ne quitte pas une opération en laissant, par exemple, une charge suspendue au-dessus d'un collègue si l'on peut la poser sans se mettre en danger. Le préventeur ne juge pas la personne : il aide à mettre la situation en sécurité, à vérifier les faits et à tracer. Le CSE dispose aussi d'un droit d'alerte.
+
+## Préparer une réunion utile
+Une réunion de prévention produit des décisions, pas seulement un compte rendu. Avant : envoie trois sujets classés par gravité, avec les faits et une proposition. Pendant : pour chaque sujet, obtiens une décision, un responsable, une date. Après : diffuse un relevé d'une page sous 48 heures et ouvre la réunion suivante par les actions en cours.
+
+@tab Adapter le message à l'interlocuteur.
+Interlocuteur | Ce qu'il doit savoir | Ce qu'il doit décider
+Directeur | Gravité, obligation, coût, délai | Budget et priorité
+Chef d'équipe | Geste attendu, matériel, raison | Organisation du travail
+Salarié | Risque concret et conduite à tenir | Signaler et appliquer
+CSE | Faits, analyse, options | Avis et propositions
+Prestataire | Zones, risques, règles d'accès, urgence | Mesures communes
+
+## Obtenir l'adhésion sans pouvoir hiérarchique
+Commence par écouter : la règle contournée répond souvent à un problème réel (porte calée parce que le chariot ne passe pas). Montre un fait, pas un reproche. Propose un essai court avec ceux qui font le travail. Rends ensuite compte du résultat, même négatif.
+
+@exo Rédiger le bon message
+? Une porte coupe-feu du bâtiment C est calée chaque matin pendant les livraisons. Écris la première phrase de ton message au directeur, puis au livreur.
+= Au directeur : « La porte coupe-feu du bâtiment C est calée ouverte chaque matin pendant les livraisons, ce qui supprime le compartimentage ; je propose de la traiter avant le 31/01. » Au livreur : « Cette porte doit rester fermée car elle retient les fumées ; voici comment passer avec le chariot. »
+? Que fais-tu si la pratique continue ?
+= Tu vérifies d'abord que la solution proposée est praticable, puis tu alertes par écrit le responsable du site et, via lui, l'employeur du livreur. La répétition est un fait à tracer.
+
+## Étude de cas 2 : qui fait quoi après l'incident ?
+@cas Les Trois Quais, mercredi soir
+Une salariée du prestataire de ménage glisse dans le couloir du bâtiment C, près du restaurant. Elle se relève avec une douleur au poignet. Le sol était mouillé par une fuite d'un meuble réfrigéré, signalée oralement deux fois la semaine précédente. L'agent de sûreté prévient la personne d'astreinte.
+? Quelles actions dans la première heure, et par qui ?
+= Secourir et faire évaluer la douleur (secouriste, puis soins), sécuriser la zone et couper la cause si c'est possible sans danger (astreinte, maintenance), informer l'employeur de la salariée, qui est le prestataire, et le responsable du site, noter l'heure, le lieu, les témoins et l'état du sol.
+? Qui est concerné par l'analyse ?
+= Le prestataire (employeur de la victime) et l'entreprise utilisatrice (le site), avec leurs représentants du personnel selon leur rôle, le préventeur, la maintenance, le responsable du restaurant et le service de santé au travail en appui.
+? Que révèlent les deux signalements oraux ?
+= Il n'existe pas de circuit fiable de remontée : rien n'est tracé, personne n'est responsable de la suite. L'action à proposer porte sur le système (un registre avec responsable et délai), pas seulement sur le meuble.
+
+## Exercice : conseiller ou décider ?
+@exo Trois situations
+? Tu veux faire remplacer un sol glissant à 18 000 euros.
+= Tu conseilles : constats, risques, options (traitement, tapis, remplacement), coût et délai. La direction décide.
+? Une porte coupe-feu est calée ouverte avec un extincteur.
+= Tu fais retirer la cale tout de suite (consigne existante), puis tu traites la cause : pourquoi est-elle calée ? Si l'usage l'exige, propose une porte asservie à la détection.
+? Un salarié refuse de porter une protection prévue.
+= Tu rappelles la règle et cherches la raison (gêne, taille, information), tu alertes l'encadrement. La suite disciplinaire ne relève pas du préventeur.
+
+## Livrable professionnel : la matrice des rôles
+@liv Qui fait quoi pour le traitement d'un signalement
+Site : Les Trois Quais (fictif)
+Légende : R réalise, A décide et répond, C est consulté, I est informé
+Étape | Déclarant | Maintenance | Responsable de site | Préventeur
+Signaler | R | I | I | I
+Mettre en sécurité | C | R | A | C
+Analyser la cause | C | C | A | R
+Financer la solution | I | C | A, R | C
+Vérifier l'efficacité | C | C | A | R
+@fin
+Une règle utile : une seule lettre A par ligne. Deux décideurs, c'est souvent aucun.
+
+## Atelier numérique : un signalement qui ne se perd pas
+Crée un formulaire avec un outil gratuit : lieu (liste), nature, description, urgence (oui ou non), date automatique. Les réponses arrivent dans un tableur. Ajoute les colonnes responsable, échéance et état. Ne demande pas de donnée de santé et dis aux utilisateurs qui lira leurs réponses : les données personnelles sont protégées.
+@code Repérer les signalements en retard (échéance en F, état en G)
+=SI(ET(F2<>"";F2<AUJOURDHUI();G2<>"Soldé");"En retard";"")
+@fin
+
+## Production personnelle (25 min)
+- Dessine l'organisation de prévention d'une entreprise fictive de 80 personnes avec un prestataire.
+- Marque ceux qui décident, ceux qui conseillent, ceux qui contrôlent.
+- Rédige en 5 lignes une alerte écrite sur une issue encombrée : fait, lieu, risque, demande, délai.

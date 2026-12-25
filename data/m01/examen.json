@@ -1,0 +1,482 @@
+[
+ {
+  "q": "Que désigne le « E » de QHSE ?",
+  "options": [
+   "Ergonomie",
+   "Environnement",
+   "Évaluation",
+   "Entreprise"
+  ],
+  "bonne": 1,
+  "explication": "QHSE : qualité, hygiène (santé), sécurité, environnement.",
+  "cours": "1-1"
+ },
+ {
+  "q": "Quelle norme porte sur la santé et la sécurité au travail ?",
+  "options": [
+   "ISO 9001",
+   "ISO 14001",
+   "ISO 45001",
+   "ISO 19011"
+  ],
+  "bonne": 2,
+  "explication": "ISO 45001. La 19011 traite de l'audit.",
+  "cours": "1-1"
+ },
+ {
+  "q": "Une douleur d'épaule apparue après des mois de gestes répétés relève d'abord :",
+  "options": [
+   "de la santé au travail",
+   "de la qualité",
+   "de l'environnement",
+   "d'un accident soudain"
+  ],
+  "bonne": 0,
+  "explication": "C'est un effet progressif sur la santé.",
+  "cours": "1-1"
+ },
+ {
+  "q": "Qui porte l'obligation d'assurer la sécurité et de protéger la santé des travailleurs ?",
+  "options": [
+   "Le CSE",
+   "L'inspection du travail",
+   "Le préventeur seul",
+   "L'employeur"
+  ],
+  "bonne": 3,
+  "explication": "Article L4121-1.",
+  "cours": "1-2"
+ },
+ {
+  "q": "Selon l'article L4122-1, le salarié :",
+  "options": [
+   "n'a aucun devoir en la matière",
+   "prend soin de sa santé, de sa sécurité et de celles des autres concernés par ses actes",
+   "rédige le document unique",
+   "remplace l'employeur absent"
+  ],
+  "bonne": 1,
+  "explication": "Selon ses instructions, sa formation et ses possibilités.",
+  "cours": "1-2"
+ },
+ {
+  "q": "Quel acteur contrôle l'application du droit du travail ?",
+  "options": [
+   "L'INRS",
+   "L'organisme certificateur",
+   "L'inspection du travail",
+   "Le prestataire"
+  ],
+  "bonne": 2,
+  "explication": "L'INRS informe et forme ; le certificateur audite une démarche volontaire.",
+  "cours": "1-2"
+ },
+ {
+  "q": "Un bidon de solvant fermé, dans un local où personne n'entre, représente :",
+  "options": [
+   "un danger, sans exposition actuelle",
+   "un dommage",
+   "aucun danger",
+   "un accident"
+  ],
+  "bonne": 0,
+  "explication": "Le potentiel de nuire existe même sans personne exposée.",
+  "cours": "1-3"
+ },
+ {
+  "q": "Le risque combine :",
+  "options": [
+   "le coût et le délai",
+   "le danger et la norme",
+   "la probabilité du dommage et sa gravité",
+   "l'effectif et la surface"
+  ],
+  "bonne": 2,
+  "explication": "C'est ce qui permet de hiérarchiser.",
+  "cours": "1-3"
+ },
+ {
+  "q": "Quelle formulation de risque est la plus utile ?",
+  "options": [
+   "Électricité",
+   "Attention danger",
+   "Risque divers",
+   "Contact avec un fil nu lors d'un dépannage, pouvant électriser l'agent"
+  ],
+  "bonne": 3,
+  "explication": "Elle dit la source, l'exposition et la conséquence.",
+  "cours": "1-3"
+ },
+ {
+  "q": "Avec gravité 4 et fréquence 1, la note gravité × fréquence vaut :",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "8"
+  ],
+  "bonne": 1,
+  "explication": "4 × 1 = 4. Une gravité maximale mérite une attention particulière même si la note est modeste : c'est une limite de cette méthode.",
+  "cours": "1-3"
+ },
+ {
+  "q": "La grille gravité × fréquence est :",
+  "options": [
+   "imposée telle quelle par la loi",
+   "une méthode parmi d'autres, à expliquer",
+   "réservée à l'industrie",
+   "une preuve de conformité"
+  ],
+  "bonne": 1,
+  "explication": "La loi impose l'évaluation, pas cette grille.",
+  "cours": "1-3"
+ },
+ {
+  "q": "Quel est le premier principe général de prévention ?",
+  "options": [
+   "Fournir des EPI",
+   "Former",
+   "Éviter les risques",
+   "Planifier"
+  ],
+  "bonne": 2,
+  "explication": "On cherche d'abord à supprimer.",
+  "cours": "1-4"
+ },
+ {
+  "q": "Contre une chute de hauteur, que privilégier ?",
+  "options": [
+   "Un garde-corps",
+   "Un harnais",
+   "Une affiche",
+   "Un rappel oral"
+  ],
+  "bonne": 0,
+  "explication": "La protection collective passe avant l'individuelle.",
+  "cours": "1-4"
+ },
+ {
+  "q": "Remplacer un détergent agressif par un produit moins dangereux, c'est :",
+  "options": [
+   "corriger un document",
+   "appliquer le principe de substitution",
+   "transférer le risque au salarié",
+   "auditer"
+  ],
+  "bonne": 1,
+  "explication": "Principe 6.",
+  "cours": "1-4"
+ },
+ {
+  "q": "Les instructions appropriées aux salariés sont :",
+  "options": [
+   "le seul principe",
+   "facultatives",
+   "l'un des neuf principes",
+   "réservées aux cadres"
+  ],
+  "bonne": 2,
+  "explication": "Principe 9.",
+  "cours": "1-4"
+ },
+ {
+  "q": "Dans PDCA, mesurer l'effet d'une action correspond à :",
+  "options": [
+   "Planifier",
+   "Réaliser",
+   "Agir",
+   "Vérifier"
+  ],
+  "bonne": 3,
+  "explication": "Le C signifie « check ».",
+  "cours": "1-5"
+ },
+ {
+  "q": "Remettre en place un extincteur déplacé, sans chercher pourquoi, est :",
+  "options": [
+   "une action corrective complète",
+   "une correction",
+   "un audit",
+   "une revue de direction"
+  ],
+  "bonne": 1,
+  "explication": "L'effet est traité, pas la cause.",
+  "cours": "1-5"
+ },
+ {
+  "q": "Quand peut-on clore une action avec confiance ?",
+  "options": [
+   "Dès qu'elle est commandée",
+   "À l'échéance, quoi qu'il arrive",
+   "Quand son efficacité est vérifiée",
+   "Quand elle est affichée"
+  ],
+  "bonne": 2,
+  "explication": "La preuve d'efficacité est nécessaire.",
+  "cours": "1-5"
+ },
+ {
+  "q": "Que prévoit l'article L4644-1 ?",
+  "options": [
+   "La désignation de salariés compétents en protection et prévention, ou le recours à des intervenants",
+   "La certification ISO obligatoire",
+   "La suppression du CSE",
+   "La notation des risques de 1 à 4"
+  ],
+  "bonne": 0,
+  "explication": "L'employeur s'organise pour disposer de cette compétence.",
+  "cours": "1-2"
+ },
+ {
+  "q": "Que dire de la prochaine édition d'ISO 45001 ?",
+  "options": [
+   "Elle s'applique déjà",
+   "Elle est en préparation : on enseigne la version 2018 et son amendement 2024",
+   "Elle remplace le Code du travail",
+   "Elle a supprimé la participation des travailleurs"
+  ],
+  "bonne": 1,
+  "explication": "Un projet de norme ne s'applique pas tant qu'il n'est pas publié.",
+  "cours": "1-1"
+ },
+ {
+  "q": "Un nettoyage prévu à 14 h est fait à 16 h, sans conséquence visible. C'est d'abord :",
+  "options": [
+   "un écart qualité par rapport à une exigence",
+   "un accident du travail",
+   "un impact environnemental",
+   "une situation conforme puisque rien ne s'est passé"
+  ],
+  "bonne": 0,
+  "explication": "L'exigence d'horaire n'est pas respectée, même sans dommage.",
+  "cours": "1-1"
+ },
+ {
+  "q": "Une eau de lavage chargée de produit part vers une grille d'eaux pluviales. Le rejet est l'aspect ; la pollution du cours d'eau est :",
+  "options": [
+   "l'impact environnemental",
+   "le danger pour l'auditeur",
+   "l'exigence du client",
+   "l'action corrective"
+  ],
+  "bonne": 0,
+  "explication": "L'impact est la modification qui résulte de l'aspect.",
+  "cours": "1-1"
+ },
+ {
+  "q": "Un directeur dit : « Nous sommes certifiés ISO 45001, nous sommes donc en règle. » La meilleure réponse :",
+  "options": [
+   "Le certificat ne remplace pas les obligations légales, à vérifier séparément",
+   "C'est exact pour toute la durée du certificat",
+   "C'est exact si l'audit date de moins d'un an",
+   "La loi ne s'applique plus aux organismes certifiés"
+  ],
+  "bonne": 0,
+  "explication": "La norme est volontaire ; la loi reste obligatoire.",
+  "cours": "1-1"
+ },
+ {
+  "q": "Une porte coupe-feu est calée chaque matin. Après avoir retiré la cale, que fait d'abord le préventeur ?",
+  "options": [
+   "Chercher pourquoi elle est calée, avec ceux qui l'utilisent",
+   "Demander une sanction immédiate",
+   "Retirer la porte",
+   "Clore le sujet, l'écart est corrigé"
+  ],
+  "bonne": 0,
+  "explication": "Retirer la cale est une correction ; la cause reste.",
+  "cours": "1-2"
+ },
+ {
+  "q": "Sur une ligne d'une matrice des rôles, deux personnes portent la lettre A. Quel est le problème ?",
+  "options": [
+   "La responsabilité de décider devient floue",
+   "Il faut toujours trois décideurs",
+   "A signifie « assiste », donc aucun problème",
+   "La matrice est réservée à la qualité"
+  ],
+  "bonne": 0,
+  "explication": "Une seule personne doit décider et répondre.",
+  "cours": "1-2"
+ },
+ {
+  "q": "Un prestataire intervient sur le site. Quelle affirmation est juste ?",
+  "options": [
+   "Les deux employeurs doivent coordonner la prévention des risques qui se croisent",
+   "Seul le prestataire est concerné",
+   "Seul le site est concerné, y compris comme employeur des intervenants",
+   "Aucune démarche n'est utile pour une courte intervention"
+  ],
+  "bonne": 0,
+  "explication": "La coactivité demande une coordination.",
+  "cours": "1-2"
+ },
+ {
+  "q": "Un salarié pense, avec un motif raisonnable, qu'une situation présente un danger grave et imminent. Il :",
+  "options": [
+   "alerte immédiatement l'employeur et peut se retirer",
+   "attend la prochaine réunion du CSE",
+   "doit obtenir l'accord du préventeur avant de se retirer",
+   "peut seulement noter le fait en fin de poste"
+  ],
+  "bonne": 0,
+  "explication": "C'est le droit d'alerte et de retrait, article L4131-1.",
+  "cours": "1-2"
+ },
+ {
+  "q": "Deux risques valent 8 : gravité 4 × fréquence 2, et gravité 2 × fréquence 4. Lequel examiner d'abord ?",
+  "options": [
+   "Celui de gravité 4",
+   "Celui de fréquence 4, toujours",
+   "Aucun, ils sont identiques",
+   "Celui qui coûte le moins cher, sans autre critère"
+  ],
+  "bonne": 0,
+  "explication": "Règle de priorité de la gravité 4.",
+  "cours": "1-3"
+ },
+ {
+  "q": "Après mise à disposition de gants, que peut-on revoir dans la cotation d'une coupure ?",
+  "options": [
+   "Le niveau de maîtrise et le risque résiduel",
+   "La gravité possible, ramenée à zéro",
+   "La suppression de la ligne du document unique",
+   "La fréquence d'exposition, ramenée à zéro"
+  ],
+  "bonne": 0,
+  "explication": "Le gant ne change ni l'exposition ni la gravité possible s'il cède.",
+  "cours": "1-3"
+ },
+ {
+  "q": "Pour évaluer le bruit d'un local, la démarche la plus solide est :",
+  "options": [
+   "estimer ou mesurer le niveau et la durée d'exposition",
+   "multiplier deux notes sans observation",
+   "demander à une IA la note",
+   "attendre une plainte"
+  ],
+  "bonne": 0,
+  "explication": "Certains risques demandent une méthode spécifique.",
+  "cours": "1-3"
+ },
+ {
+  "q": "Pourquoi la note 12 ne signifie-t-elle pas « deux fois plus grave » que la note 6 ?",
+  "options": [
+   "Les niveaux sont des rangs, pas des mesures",
+   "La multiplication est interdite par le Code du travail",
+   "La gravité ne compte pas",
+   "Les notes paires sont sans valeur"
+  ],
+  "bonne": 0,
+  "explication": "On ordonne des priorités, on ne mesure pas un rapport.",
+  "cours": "1-3"
+ },
+ {
+  "q": "Dans une entreprise de 40 salariés, le document unique doit être mis à jour :",
+  "options": [
+   "au moins chaque année, et lors d'un aménagement important ou d'une information nouvelle",
+   "seulement après un accident",
+   "tous les cinq ans",
+   "uniquement à la demande d'un certificateur"
+  ],
+  "bonne": 0,
+  "explication": "Article R4121-2, à partir de 11 salariés.",
+  "cours": "1-3"
+ },
+ {
+  "q": "Un agent de sûreté fait sa ronde près d'un compresseur bruyant. Quelle mesure mobilise le plus haut niveau de prévention ?",
+  "options": [
+   "Déplacer le point de contrôle hors de la zone, si le contrôle reste possible",
+   "Fournir des bouchons d'oreilles",
+   "Afficher un pictogramme",
+   "Raccourcir la pause"
+  ],
+  "bonne": 0,
+  "explication": "On évite l'exposition.",
+  "cours": "1-4"
+ },
+ {
+  "q": "Une protection auditive empêche un veilleur d'entendre l'alarme. Cela montre qu'une mesure peut :",
+  "options": [
+   "créer un nouveau risque, à évaluer avant de la retenir",
+   "être retenue sans essai",
+   "supprimer l'obligation d'informer",
+   "remplacer l'évaluation"
+  ],
+  "bonne": 0,
+  "explication": "Vérifier le transfert de risque.",
+  "cours": "1-4"
+ },
+ {
+  "q": "L'extraction d'un atelier tombe en panne pendant une opération au solvant. La réponse adaptée :",
+  "options": [
+   "arrêter l'opération, puis réparer et planifier la maintenance",
+   "continuer avec une affiche",
+   "continuer plus vite",
+   "attendre la mise à jour annuelle"
+  ],
+  "bonne": 0,
+  "explication": "Mesure immédiate, puis mesure durable.",
+  "cours": "1-4"
+ },
+ {
+  "q": "Dans une entreprise de 180 salariés, l'évaluation des risques débouche notamment sur :",
+  "options": [
+   "un programme annuel de prévention des risques professionnels",
+   "une simple affiche",
+   "une certification ISO obligatoire",
+   "un audit du client"
+  ],
+  "bonne": 0,
+  "explication": "Article L4121-3-1, à partir de 50 salariés.",
+  "cours": "1-4"
+ },
+ {
+  "q": "4 accidents avec arrêt pour 200 000 heures travaillées donnent un taux de fréquence de :",
+  "options": [
+   "20",
+   "8",
+   "2",
+   "50"
+  ],
+  "bonne": 0,
+  "explication": "4 × 1 000 000 ÷ 200 000 = 20.",
+  "cours": "1-5"
+ },
+ {
+  "q": "Les signalements triplent après la création d'un registre. Quelle conclusion est justifiée ?",
+  "options": [
+   "La remontée d'information a changé ; il faut analyser gravité et traitement",
+   "La sécurité s'est forcément dégradée",
+   "La sécurité s'est forcément améliorée",
+   "Le registre doit être supprimé"
+  ],
+  "bonne": 0,
+  "explication": "Un nombre seul ne permet pas de conclure.",
+  "cours": "1-5"
+ },
+ {
+  "q": "Dans un arbre des causes, quelle formulation convient ?",
+  "options": [
+   "Le sol était mouillé sur environ un mètre",
+   "La victime a été imprudente",
+   "La maintenance est négligente",
+   "C'était une fatalité"
+  ],
+  "bonne": 0,
+  "explication": "On écrit des faits, pas des jugements.",
+  "cours": "1-5"
+ },
+ {
+  "q": "Un joint usé est remplacé, puis tous les meubles similaires sont contrôlés. Le contrôle des autres meubles est :",
+  "options": [
+   "une action préventive",
+   "une correction",
+   "un accident",
+   "un indicateur de résultat"
+  ],
+  "bonne": 0,
+  "explication": "On agit avant que l'écart se produise ailleurs.",
+  "cours": "1-5"
+ }
+]
