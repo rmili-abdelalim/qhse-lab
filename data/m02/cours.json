@@ -1,0 +1,1573 @@
+[
+ {
+  "id": "2-1",
+  "titre": "Les sources du droit et le Code du travail",
+  "objectifs": [
+   "Classer les sources du droit par niveau",
+   "Décoder un numéro d’article du Code du travail",
+   "Distinguer obligatoire, conventionnel et volontaire",
+   "Vérifier qu’un texte est en vigueur"
+  ],
+  "retenir": [
+   "Loi et décret s’imposent ; norme et guide sont en principe volontaires.",
+   "L, R, D disent la nature ; la partie 4 traite santé et sécurité.",
+   "Toujours noter la référence et la date de consultation."
+  ],
+  "refs": "numerique l1311-2 l1321-1 l4121-3",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "45 min"
+   ],
+   [
+    "Exercices et étude de cas, réponses écrites avant le corrigé",
+    "35 min"
+   ],
+   [
+    "Livrable à refaire et atelier numérique",
+    "25 min"
+   ],
+   [
+    "Production personnelle",
+    "45 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code du travail numérique (site officiel)",
+    "url": "https://code.travail.gouv.fr/",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L1311-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l1311-2",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L1321-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l1321-1",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4121-3",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4121-3",
+    "date": "consulté le 25/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Un préventeur ne récite pas le Code : il sait où chercher, quel texte s'impose et ce qui n'est qu'un conseil. Ce cours te donne la carte."
+   },
+   {
+    "t": "img",
+    "src": "img/sources.svg",
+    "alt": "Pyramide des sources : Constitution et textes internationaux au sommet, puis droit de l'Union européenne, loi, décrets et arrêtés, conventions collectives, règlement intérieur et consignes",
+    "legende": "Plus un texte est haut, plus les textes du dessous doivent le respecter."
+   },
+   {
+    "t": "h",
+    "x": "Les sources, de haut en bas"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "La Constitution : le préambule de 1946 garantit à tous la protection de la santé.",
+     "Le droit international et européen : la directive-cadre 89/391/CEE du 12 juin 1989 fixe les grands principes de prévention repris en France.",
+     "La loi, votée par le Parlement, ou l'ordonnance prise par le Gouvernement.",
+     "Le règlement : décrets (qui précisent comment appliquer) et arrêtés (détails techniques).",
+     "La jurisprudence : les décisions des juges, surtout la Cour de cassation, qui disent comment lire les textes.",
+     "La convention collective et les accords d'entreprise.",
+     "Le règlement intérieur, les notes de service et les consignes."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Lire le Code du travail"
+   },
+   {
+    "t": "p",
+    "x": "La lettre dit la nature du texte et le premier chiffre la partie. La quatrième partie traite de la santé et de la sécurité."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Lettre",
+     "Nature",
+     "Exemple"
+    ],
+    "lignes": [
+     [
+      "L",
+      "Loi ou ordonnance",
+      "L4121-1 : obligation de sécurité de l'employeur"
+     ],
+     [
+      "R",
+      "Décret en Conseil d'État",
+      "R4121-2 : mise à jour du document unique"
+     ],
+     [
+      "D",
+      "Décret simple",
+      "Des modalités complémentaires"
+     ]
+    ],
+    "legende": "Décoder un numéro d'article."
+   },
+   {
+    "t": "p",
+    "x": "Dans L4121-1, le 4 désigne la quatrième partie, le 1 le livre, le 2 le titre, le 1 le chapitre, et le dernier nombre l'article. Un article R précise souvent un article L de même sujet : lis les deux ensemble."
+   },
+   {
+    "t": "h",
+    "x": "Obligatoire, conventionnel, volontaire"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Catégorie",
+     "Exemples",
+     "Peut-on l'écarter ?"
+    ],
+    "lignes": [
+     [
+      "Obligatoire",
+      "Loi, décret, arrêté",
+      "Non"
+     ],
+     [
+      "Conventionnel",
+      "Convention collective, accord, contrat client",
+      "Non une fois applicable"
+     ],
+     [
+      "Volontaire",
+      "Norme ISO, recommandation, guide INRS",
+      "Oui, sauf si un texte ou un contrat l'impose"
+     ]
+    ],
+    "legende": "Trois forces différentes."
+   },
+   {
+    "t": "p",
+    "x": "Attention : un guide INRS ou une recommandation n'est pas une loi. Il sert pourtant de repère : un juge peut s'en servir pour apprécier ce que l'employeur savait ou aurait dû savoir."
+   },
+   {
+    "t": "h",
+    "x": "Vérifier qu'un texte est à jour"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Lis la version « en vigueur » sur Légifrance ou sur le Code du travail numérique (code.travail.gouv.fr).",
+     "Note la date d'entrée en vigueur, pas seulement la date de signature.",
+     "Regarde les versions à venir : un texte peut être publié avant de s'appliquer.",
+     "Écris dans ton livrable la référence et la date de consultation."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Le règlement intérieur"
+   },
+   {
+    "t": "p",
+    "x": "Il est obligatoire à partir de 50 salariés (article L1311-2). Il fixe notamment les mesures d'application des règles de santé et de sécurité (article L1321-1). Une consigne utile dit qui fait quoi, quand, et ce qu'il faut faire en cas de problème."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas : « la norme nous oblige »",
+    "x": "Chez Logistique Bellevue (entreprise fictive), un chef d'équipe affirme : « ISO 45001 nous oblige à avoir un document unique. »",
+    "qr": [
+     [
+      "Que lui réponds-tu ?",
+      "Le document unique est exigé par le Code du travail (articles L4121-3 et L4121-3-1), que l'entreprise soit certifiée ou non. ISO 45001 est une norme volontaire : elle ne crée pas cette obligation."
+     ],
+     [
+      "Un client exige la certification dans son contrat. La norme devient-elle une loi ?",
+      "Non. Elle devient une obligation contractuelle entre les deux parties : la sanction vient du contrat."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Classer les sources",
+    "x": "",
+    "qr": [
+     [
+      "Classe du plus haut au plus bas : arrêté, loi, consigne de poste, directive européenne.",
+      "Directive européenne, loi, arrêté, consigne de poste."
+     ],
+     [
+      "« R4323-63 » : loi ou décret ? Quelle partie du Code ?",
+      "R : décret en Conseil d'État. Quatrième partie, santé et sécurité."
+     ],
+     [
+      "Une recommandation de la Cnam est-elle obligatoire ?",
+      "Non en tant que telle. Elle constitue un repère de bonne pratique reconnu."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Atelier numérique : le registre de veille"
+   },
+   {
+    "t": "livrable",
+    "titre": "Registre de veille réglementaire, extrait",
+    "champs": [
+     "Site : Logistique Bellevue (fictif)",
+     "Revue : chaque mois, par le préventeur"
+    ],
+    "tete": [
+     "Référence",
+     "Sujet",
+     "Applicable ?",
+     "Ce que ça demande",
+     "Écart constaté",
+     "Action, responsable, échéance",
+     "Preuve"
+    ],
+    "lignes": [
+     [
+      "L1311-2",
+      "Règlement intérieur",
+      "Oui, 62 salariés",
+      "Établir un règlement intérieur",
+      "Consignes de sécurité anciennes",
+      "Réviser, RH, 31/03/2027",
+      "Version datée"
+     ],
+     [
+      "R4323-63",
+      "Escabeaux",
+      "Oui",
+      "Ne pas en faire un poste de travail",
+      "Escabeau utilisé au stock",
+      "Plateforme, chef de stock, immédiat",
+      "Photo, bon de commande"
+     ],
+     [
+      "Norme ISO 45001",
+      "Système de management",
+      "Non, pas de certification visée",
+      "Rien d'obligatoire",
+      "Sans objet",
+      "Revoir si un client l'exige",
+      "Courriel direction"
+     ]
+    ],
+    "fichier": "modeles/livrable-2-1.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Law, statute",
+      "Loi"
+     ],
+     [
+      "Regulation",
+      "Règlement"
+     ],
+     [
+      "Compliance",
+      "Conformité"
+     ],
+     [
+      "Requirement",
+      "Exigence"
+     ],
+     [
+      "Case law",
+      "Jurisprudence"
+     ]
+    ],
+    "legende": "Cinq mots pour parler du droit."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (45 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Cherche sur Légifrance trois articles liés à ton métier et note leur date d'entrée en vigueur.",
+     "Résume chacun en deux phrases simples, sans recopier.",
+     "Classe-les dans le registre de veille et écris une action si tu vois un écart."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2-2",
+  "titre": "Obligations de l’employeur et du salarié",
+  "objectifs": [
+   "Énoncer l’obligation de sécurité de l’employeur",
+   "Lister les situations qui imposent une formation au poste",
+   "Expliquer les devoirs du salarié",
+   "Appliquer le droit d’alerte et de retrait"
+  ],
+  "retenir": [
+   "L’employeur prévient, informe, forme et organise.",
+   "Les devoirs du salarié ne retirent rien à ceux de l’employeur.",
+   "Retrait : motif raisonnable de danger grave et imminent, sans créer de danger pour autrui."
+  ],
+  "refs": "l4121-1 l4121-4 l4122-1 l4122-2 l4141-2 l4154-2 l1251-21 l4131-1 l4132-1 l4741-1 passeport",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "45 min"
+   ],
+   [
+    "Exercices et étude de cas, réponses écrites avant le corrigé",
+    "35 min"
+   ],
+   [
+    "Livrable à refaire et atelier numérique",
+    "25 min"
+   ],
+   [
+    "Production personnelle",
+    "45 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, article L4121-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4121-1",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4121-4",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4121-4",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4122-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4122-1",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4122-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4122-2",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4141-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4141-2",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4154-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4154-2",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L1251-21",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l1251-21",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4131-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4131-1",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4132-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4132-1",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4741-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4741-1",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Service-public, passeport de prévention : obligations de l’employeur",
+    "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F39616",
+    "date": "consulté le 25/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "L'employeur porte l'obligation de sécurité, mais chacun a des devoirs et des droits. Tu dois savoir les dire sans mélanger."
+   },
+   {
+    "t": "h",
+    "x": "L'obligation de l'employeur"
+   },
+   {
+    "t": "p",
+    "x": "L'article L4121-1 lui impose de prendre les mesures nécessaires pour assurer la sécurité et protéger la santé physique et mentale des travailleurs. Ces mesures comprennent des actions de prévention, d'information et de formation, et une organisation avec des moyens adaptés. Il les adapte quand les circonstances changent."
+   },
+   {
+    "t": "img",
+    "src": "img/obligations.svg",
+    "alt": "Trois piliers de l'obligation de l'employeur : prévenir, informer et former, organiser et donner des moyens, le tout reposant sur le document unique",
+    "legende": "Une affiche ou une consigne seule ne suffit pas."
+   },
+   {
+    "t": "h",
+    "x": "Ce que cela veut dire au quotidien"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Évaluer les risques et tenir le document unique (L4121-3, L4121-3-1).",
+     "Appliquer les neuf principes généraux de prévention (L4121-2).",
+     "Tenir compte des capacités de la personne avant de lui confier une tâche (L4121-4).",
+     "Coopérer quand plusieurs entreprises travaillent au même endroit (L4121-5).",
+     "Ne jamais faire payer les mesures de sécurité aux salariés (L4122-2)."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "La formation à la sécurité"
+   },
+   {
+    "t": "p",
+    "x": "L'article L4141-2 prévoit une formation pratique et appropriée pour les nouveaux embauchés, les salariés qui changent de poste ou de technique, les salariés temporaires, et, à la demande du médecin du travail, ceux qui reprennent après un arrêt d'au moins 21 jours. Les CDD, intérimaires et stagiaires sur des postes à risques particuliers reçoivent une formation renforcée (L4154-2)."
+   },
+   {
+    "t": "p",
+    "x": "Passeport de prévention : l'employeur déclare depuis le 16 mars 2026 certaines formations santé et sécurité ; à partir du 1er janvier 2027, toutes les catégories sont à déclarer, avec un délai de 6 mois. Vérifie le calendrier avant d'agir : il a déjà évolué."
+   },
+   {
+    "t": "h",
+    "x": "Les devoirs du salarié"
+   },
+   {
+    "t": "p",
+    "x": "Selon l'article L4122-1, chaque travailleur prend soin de sa santé et de sa sécurité, et de celles des personnes concernées par ses actes ou ses oublis, selon ses instructions, sa formation et ses possibilités. Cela ne retire rien à la responsabilité de l'employeur."
+   },
+   {
+    "t": "p",
+    "x": "Un manquement peut être sanctionné par la discipline prévue au règlement intérieur. Mais on cherche d'abord la cause : consigne inconnue, matériel absent, cadence impossible ?"
+   },
+   {
+    "t": "h",
+    "x": "Alerte et droit de retrait"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Le salarié alerte immédiatement l'employeur d'un danger grave et imminent et peut se retirer (L4131-1).",
+     "Aucune sanction ni retenue de salaire si le motif est raisonnable (L4131-3).",
+     "Le retrait ne doit pas créer un nouveau danger grave et imminent pour autrui (L4132-1).",
+     "Un représentant du personnel au CSE peut aussi donner l'alerte, consignée par écrit (L4131-2)."
+    ]
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Situation",
+     "Droit de retrait ?",
+     "Réaction du préventeur"
+    ],
+    "lignes": [
+     [
+      "Câble sous tension dénudé à côté du poste",
+      "Motif raisonnable probable",
+      "Couper, isoler, alerter, tracer"
+     ],
+     [
+      "Chaise inconfortable",
+      "Non, pas de danger grave et imminent",
+      "Inscrire, évaluer le poste"
+     ],
+     [
+      "Agent seul face à une odeur de gaz",
+      "Oui",
+      "Évacuer, alerter, ne pas intervenir seul"
+     ]
+    ],
+    "legende": "Trois situations, trois réactions."
+   },
+   {
+    "t": "h",
+    "x": "Des calculs simples"
+   },
+   {
+    "t": "p",
+    "x": "Exemple : un atelier emploie 8 personnes sans formation au poste. Une amende pénale de 10 000 euros peut être appliquée autant de fois qu'il y a de travailleurs concernés (article L4741-1), pour les dispositions visées par ce texte : au maximum 8 × 10 000 = 80 000 euros. Il s'agit d'un plafond théorique, pas d'une prévision."
+   },
+   {
+    "t": "cas",
+    "titre": "Étude de cas : la nuit d'intérim",
+    "x": "Un intérimaire arrive à 21 h chez Logistique Bellevue. On lui donne un gilet et on lui dit de suivre un collègue. Il doit conduire un transpalette électrique.",
+    "qr": [
+     [
+      "Cite deux manquements possibles.",
+      "Pas de formation pratique à la sécurité à l'arrivée (L4141-2) et pas de vérification de ses compétences et autorisations pour l'engin (L4121-4). Si le poste présente des risques particuliers, la formation renforcée manque aussi (L4154-2)."
+     ],
+     [
+      "Que fais-tu tout de suite ?",
+      "Il ne conduit pas l'engin tant que la compétence, l'autorisation et la formation ne sont pas vérifiées. On lui donne une autre tâche et on prévient le responsable de nuit."
+     ],
+     [
+      "Qui est son employeur ?",
+      "L'entreprise de travail temporaire. L'entreprise utilisatrice reste responsable des conditions d'exécution du travail pendant la mission, dont la santé et la sécurité (article L1251-21)."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Vrai ou faux",
+    "x": "",
+    "qr": [
+     [
+      "Un salarié formé ne peut plus invoquer la responsabilité de l'employeur.",
+      "Faux. Les devoirs du salarié n'effacent pas l'obligation de l'employeur."
+     ],
+     [
+      "L'employeur peut retenir le prix des gants sur le salaire.",
+      "Faux. Les mesures de sécurité ne sont pas à la charge du travailleur (L4122-2)."
+     ],
+     [
+      "Le droit de retrait exige l'accord du chef.",
+      "Faux. Le salarié alerte, mais n'a pas besoin d'une autorisation pour se retirer."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Fiche d'accueil sécurité au poste, exemple rempli",
+    "champs": [
+     "Entreprise : Logistique Bellevue (fictive)",
+     "Poste : préparation de commandes de nuit"
+    ],
+    "tete": [
+     "Thème",
+     "Ce qui est expliqué et montré",
+     "Fait le",
+     "Preuve"
+    ],
+    "lignes": [
+     [
+      "Circulation",
+      "Allées piétonnes, priorités, zone de chargement",
+      "05/01/2027",
+      "Visite signée"
+     ],
+     [
+      "Manutention",
+      "Aides disponibles, charge, posture",
+      "05/01/2027",
+      "Démonstration"
+     ],
+     [
+      "Urgence",
+      "Alarme, issue, point de rassemblement, secouristes de nuit",
+      "05/01/2027",
+      "Parcours réel"
+     ],
+     [
+      "Droits et devoirs",
+      "Signaler, se retirer en cas de danger grave et imminent",
+      "05/01/2027",
+      "Signature"
+     ]
+    ],
+    "fichier": "modeles/livrable-2-2.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Employer's duty of care",
+      "Obligation de sécurité de l'employeur"
+     ],
+     [
+      "Safety induction",
+      "Accueil sécurité"
+     ],
+     [
+      "Temporary worker",
+      "Intérimaire"
+     ],
+     [
+      "Right to stop work",
+      "Droit de retrait"
+     ],
+     [
+      "To report a hazard",
+      "Signaler un danger"
+     ]
+    ],
+    "legende": "Cinq expressions utiles."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (45 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Rédige la fiche d'accueil d'un poste que tu connais, sans données réelles.",
+     "Écris en 5 lignes la marche à suivre pour un danger grave et imminent la nuit.",
+     "Note une consigne de ton expérience qui était impossible à respecter, et ce qu'il aurait fallu changer."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2-3",
+  "titre": "Les instances de prévention",
+  "objectifs": [
+   "Citer les seuils du CSE et de la CSSCT",
+   "Dire qui représente, conseille ou contrôle",
+   "Dérouler le droit d’alerte d’un élu",
+   "Préparer un relevé de décisions"
+  ],
+  "retenir": [
+   "CSE à partir de 11 salariés sur 12 mois ; rôle élargi à 50.",
+   "CSSCT obligatoire à partir de 300 et dans certains sites à risques.",
+   "L’employeur décide ; les autres représentent, conseillent ou contrôlent."
+  ],
+  "refs": "l2311-2 l2312-5 l2315-27 l2315-36 l2315-38 l4132-2 l4132-3 l4644-1 cse cssct elus",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "45 min"
+   ],
+   [
+    "Exercices et étude de cas, réponses écrites avant le corrigé",
+    "35 min"
+   ],
+   [
+    "Livrable à refaire et atelier numérique",
+    "25 min"
+   ],
+   [
+    "Production personnelle",
+    "45 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, article L2311-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l2311-2",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L2312-5",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l2312-5",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L2315-27",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l2315-27",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L2315-36",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l2315-36",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L2315-38",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l2315-38",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4132-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4132-2",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4132-3",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4132-3",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4644-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4644-1",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Service-public, comité social et économique",
+    "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F34474",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail numérique, commissions santé, sécurité et conditions de travail",
+    "url": "https://code.travail.gouv.fr/fiche-ministere-travail/cse-commissions-sante-securite-et-conditions-de-travail-cssct",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "DREETS PACA, formations des membres du CSE",
+    "url": "https://paca.dreets.gouv.fr/les-formations-des-membres-du-cse",
+    "date": "consulté le 25/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "La prévention se fait à plusieurs. Savoir à qui parler, et ce que chacun peut réellement faire, évite bien des blocages."
+   },
+   {
+    "t": "img",
+    "src": "img/instances.svg",
+    "alt": "Au centre l'employeur, entouré du comité social et économique, du salarié compétent, du service de santé au travail, de l'inspection du travail et de la Carsat ou Cramif",
+    "legende": "L'employeur décide ; les autres représentent, conseillent ou contrôlent."
+   },
+   {
+    "t": "h",
+    "x": "Le comité social et économique"
+   },
+   {
+    "t": "p",
+    "x": "Il est mis en place à partir de 11 salariés atteints pendant douze mois consécutifs (article L2311-2). Ses attributions changent avec l'effectif."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Effectif",
+     "Rôle principal en santé et sécurité"
+    ],
+    "lignes": [
+     [
+      "11 à 49",
+      "Présente les réclamations, promeut la santé et la sécurité, enquête sur les accidents et maladies professionnels (L2312-5)"
+     ],
+     [
+      "50 et plus",
+      "En plus : consultations sur l'organisation et les conditions de travail, sur le document unique et le programme annuel de prévention"
+     ]
+    ],
+    "legende": "Deux seuils à connaître."
+   },
+   {
+    "t": "p",
+    "x": "Au moins quatre réunions par an portent en tout ou partie sur la santé, la sécurité et les conditions de travail (article L2315-27). Une réunion a aussi lieu après un accident ayant entraîné ou pu entraîner des conséquences graves."
+   },
+   {
+    "t": "h",
+    "x": "La CSSCT"
+   },
+   {
+    "t": "p",
+    "x": "La commission santé, sécurité et conditions de travail est obligatoire dans les entreprises et établissements distincts d'au moins 300 salariés et dans certains établissements à risques (article L2315-36). L'inspecteur du travail peut l'imposer ailleurs. Elle reçoit des missions du CSE, mais ne rend pas les avis consultatifs et ne décide pas du recours à un expert (article L2315-38)."
+   },
+   {
+    "t": "h",
+    "x": "La formation des élus"
+   },
+   {
+    "t": "p",
+    "x": "Les élus ont droit à une formation santé, sécurité et conditions de travail : au moins cinq jours au premier mandat ; au renouvellement, trois jours, ou cinq pour les membres de la CSSCT dans les entreprises d'au moins 300 salariés."
+   },
+   {
+    "t": "h",
+    "x": "Le droit d'alerte du CSE"
+   },
+   {
+    "t": "p",
+    "x": "Un élu qui constate un danger grave et imminent alerte l'employeur et l'écrit sur un registre spécial. L'employeur enquête immédiatement avec lui et prend les mesures nécessaires (article L4132-2). En cas de désaccord sur la réalité du danger ou la façon de le faire cesser, le CSE est réuni d'urgence, au plus tard dans les 24 heures ; l'inspection du travail est informée (article L4132-3)."
+   },
+   {
+    "t": "h",
+    "x": "Les autres acteurs"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Salarié compétent : l'employeur désigne au moins un salarié pour s'occuper de prévention ; à défaut de compétences internes, il fait appel à un intervenant extérieur (article L4644-1).",
+     "Service de prévention et de santé au travail : suivi individuel, conseil, actions en milieu de travail.",
+     "Inspection du travail : contrôle, observations, mise en demeure, procès-verbal, et arrêt de travaux dans des cas prévus par la loi.",
+     "Carsat, Cramif en Île-de-France : conseil, mesures, injonctions, effets sur la cotisation accidents et maladies.",
+     "INRS, Anact, OPPBTP (BTP) : information, outils, formation."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Préparer une réunion utile"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Un ordre du jour avec les faits, envoyé à temps.",
+     "Pour chaque point : ce que l'on attend (information, avis, décision).",
+     "Un relevé : action, responsable, échéance, preuve attendue.",
+     "Le suivi des actions précédentes en premier."
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Cas : le registre oublié",
+    "x": "À 2 h, un élu du CSE de Logistique Bellevue (62 salariés) voit que les freins d'un chariot sont très faibles. Le chef d'équipe répond : « On verra lundi. »",
+    "qr": [
+     [
+      "Que doit faire l'élu ?",
+      "Alerter immédiatement l'employeur ou son représentant et consigner par écrit l'alerte sur le registre spécial des dangers graves et imminents."
+     ],
+     [
+      "Que doit faire l'employeur ?",
+      "Enquêter immédiatement avec l'élu et prendre les mesures : ici, mettre le chariot hors service et l'identifier."
+     ],
+     [
+      "Ils ne sont pas d'accord sur la gravité. Et ensuite ?",
+      "Le CSE est réuni d'urgence, dans les 24 heures au plus, et l'inspection du travail est informée. Le chariot reste à l'écart par précaution."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Qui fait quoi ?",
+    "x": "",
+    "qr": [
+     [
+      "Qui peut dresser un procès-verbal ?",
+      "L'inspection du travail."
+     ],
+     [
+      "Qui donne l'aptitude à un poste à suivi renforcé ?",
+      "Le médecin du travail."
+     ],
+     [
+      "Le CSE de 30 salariés est-il consulté sur le programme annuel de prévention comme à 80 salariés ?",
+      "Non. Les consultations élargies commencent à 50 salariés."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Relevé de décisions, partie santé et sécurité, exemple rempli",
+    "champs": [
+     "Réunion du 12/01/2027, Logistique Bellevue (fictive)"
+    ],
+    "tete": [
+     "Point",
+     "Attendu",
+     "Décision ou avis",
+     "Action",
+     "Responsable",
+     "Échéance",
+     "Preuve"
+    ],
+    "lignes": [
+     [
+      "Chariot défaillant",
+      "Information et décision",
+      "Retiré du service",
+      "Réparer puis vérifier",
+      "Chef de parc",
+      "13/01/2027",
+      "Rapport de vérification"
+     ],
+     [
+      "Document unique",
+      "Avis",
+      "Avis favorable avec 2 réserves",
+      "Ajouter le travail isolé de nuit",
+      "Préventeur",
+      "31/01/2027",
+      "Version datée"
+     ],
+     [
+      "Accueil intérimaires",
+      "Décision",
+      "Fiche obligatoire avant le poste",
+      "Diffuser la fiche",
+      "RH",
+      "20/01/2027",
+      "Feuilles signées"
+     ]
+    ],
+    "fichier": "modeles/livrable-2-3.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Works council (health and safety)",
+      "CSE"
+     ],
+     [
+      "Agenda",
+      "Ordre du jour"
+     ],
+     [
+      "Minutes",
+      "Compte rendu"
+     ],
+     [
+      "Labour inspector",
+      "Inspecteur du travail"
+     ],
+     [
+      "Action owner",
+      "Responsable de l'action"
+     ]
+    ],
+    "legende": "Cinq mots pour une réunion."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (45 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Dessine la carte des acteurs d'une entreprise fictive de 320 salariés.",
+     "Écris l'ordre du jour d'une réunion santé et sécurité avec trois points et ce que tu en attends.",
+     "Explique à voix haute, en deux minutes, la différence entre conseil et contrôle."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2-4",
+  "titre": "Responsabilités civile et pénale, délégation",
+  "objectifs": [
+   "Distinguer les voies pénale, de réparation et disciplinaire",
+   "Citer les trois conditions d’une délégation",
+   "Expliquer la faute inexcusable",
+   "Tracer un signalement"
+  ],
+  "retenir": [
+   "Pénal : punir. Sécurité sociale et civil : réparer.",
+   "Délégation : compétence, autorité, moyens.",
+   "Un risque signalé puis réalisé rend la faute inexcusable de droit."
+  ],
+  "refs": "penal p2216 l4741-1 l4131-4 fie",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "45 min"
+   ],
+   [
+    "Exercices et étude de cas, réponses écrites avant le corrigé",
+    "35 min"
+   ],
+   [
+    "Livrable à refaire et atelier numérique",
+    "25 min"
+   ],
+   [
+    "Production personnelle",
+    "45 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code pénal (articles 121-2, 121-3, 131-38, 222-19)",
+    "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070719/",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code pénal, atteintes involontaires à la vie (221-6)",
+    "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070719/LEGISCTA000006165277/",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4741-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4741-1",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4131-4",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4131-4",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "INRS, la faute inexcusable de l’employeur (mai 2026)",
+    "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/TS/TI-TS881page46.pdf",
+    "date": "consulté le 25/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Après un accident grave, on entend « qui est responsable ? ». Il y a plusieurs réponses, avec des juges, des buts et des sanctions différents."
+   },
+   {
+    "t": "img",
+    "src": "img/responsabilites.svg",
+    "alt": "Un accident ouvre trois voies distinctes : pénale pour punir, sécurité sociale et civile pour réparer, disciplinaire dans l'entreprise",
+    "legende": "Les voies peuvent s'ouvrir en même temps."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Voie",
+     "But",
+     "Qui peut être visé"
+    ],
+    "lignes": [
+     [
+      "Pénale",
+      "Sanctionner une infraction",
+      "Personne physique et personne morale"
+     ],
+     [
+      "Réparation",
+      "Indemniser la victime",
+      "Assurance accidents du travail, employeur en cas de faute inexcusable"
+     ],
+     [
+      "Disciplinaire",
+      "Sanctionner un manquement au travail",
+      "Salarié"
+     ]
+    ],
+    "legende": "Punir, réparer, discipliner."
+   },
+   {
+    "t": "h",
+    "x": "La responsabilité pénale"
+   },
+   {
+    "t": "p",
+    "x": "Pour les délits non intentionnels (article 121-3 du Code pénal), la loi distingue le lien entre la faute et le dommage. Celui qui cause directement le dommage peut répondre d'une faute simple. Celui qui n'a fait que créer la situation ou n'a pas pris les mesures répond d'une faute plus grave : violation manifestement délibérée d'une obligation particulière, ou faute caractérisée exposant à un risque d'une particulière gravité qu'il ne pouvait ignorer."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Infraction",
+     "Peine",
+     "Si violation manifestement délibérée"
+    ],
+    "lignes": [
+     [
+      "Homicide involontaire (221-6)",
+      "3 ans et 45 000 euros",
+      "5 ans et 75 000 euros"
+     ],
+     [
+      "Blessures avec incapacité de plus de 3 mois (222-19)",
+      "2 ans et 30 000 euros",
+      "3 ans et 45 000 euros"
+     ]
+    ],
+    "legende": "Atteintes involontaires : peines maximales pour une personne physique."
+   },
+   {
+    "t": "p",
+    "x": "La personne morale (l'entreprise) peut aussi être condamnée (article 121-2) ; pour une amende, son maximum est le quintuple de celui d'une personne physique (article 131-38)."
+   },
+   {
+    "t": "p",
+    "x": "Sans accident, des infractions aux règles de santé et de sécurité sont déjà punissables : l'article L4741-1 prévoit 10 000 euros d'amende, appliquée autant de fois qu'il y a de travailleurs concernés ; en récidive, un an d'emprisonnement et 30 000 euros."
+   },
+   {
+    "t": "h",
+    "x": "La délégation de pouvoirs"
+   },
+   {
+    "t": "p",
+    "x": "Le chef d'entreprise peut confier à un salarié une partie de ses obligations. La jurisprudence exige trois conditions : la compétence, l'autorité et les moyens nécessaires. La délégation doit être réelle, précise et acceptée ; un écrit est la meilleure preuve."
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Une fonction de préventeur ne vaut pas délégation : conseiller n'est pas décider.",
+     "Sans budget ni pouvoir d'arrêter un travail, la délégation est fragile.",
+     "Le délégataire peut voir sa responsabilité pénale engagée à la place du dirigeant, dans le périmètre confié."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "La réparation et la faute inexcusable"
+   },
+   {
+    "t": "p",
+    "x": "L'assurance accidents du travail et maladies professionnelles indemnise la victime sans qu'elle ait à prouver une faute, mais de façon forfaitaire. Si l'employeur a commis une faute inexcusable (article L452-1 du Code de la sécurité sociale), la victime obtient une majoration de sa rente et la réparation d'autres préjudices."
+   },
+   {
+    "t": "p",
+    "x": "La jurisprudence la retient quand l'employeur avait ou aurait dû avoir conscience du danger et n'a pas pris les mesures nécessaires. Si le salarié ou un élu du CSE avait signalé le risque qui s'est réalisé, le bénéfice de la faute inexcusable est de droit (article L4131-4 du Code du travail)."
+   },
+   {
+    "t": "h",
+    "x": "La leçon pour le terrain"
+   },
+   {
+    "t": "p",
+    "x": "Un signalement n'est jamais un papier de plus. Il faut le dater, répondre, agir et prouver ce qui a été fait. Ne modifie et n'antidate jamais un document après un accident : c'est une faute grave."
+   },
+   {
+    "t": "cas",
+    "titre": "Étude de cas : la mezzanine",
+    "x": "Chez Logistique Bellevue, un garde-corps de mezzanine manque depuis deux mois. Un élu l'a signalé par courriel. Un préparateur chute et subit une incapacité de quatre mois.",
+    "qr": [
+     [
+      "Quelles voies peuvent s'ouvrir ?",
+      "Une voie pénale (blessures involontaires, infractions aux règles de sécurité), une réparation par l'assurance avec une demande de faute inexcusable, et un examen interne des décisions prises."
+     ],
+     [
+      "Quel effet a le courriel ?",
+      "Le risque qui s'est réalisé avait été signalé : la faute inexcusable est de droit selon l'article L4131-4."
+     ],
+     [
+      "Le préventeur a alerté deux fois par écrit et n'avait aucun budget. Est-il forcément responsable ?",
+      "Non. Sans délégation avec autorité et moyens, il n'est pas le décideur. Sa responsabilité s'apprécie sur sa faute personnelle : ses écrits montrent ce qu'il a fait. Un juge tranche, pas un cours."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Vrai ou faux",
+    "x": "",
+    "qr": [
+     [
+      "La responsabilité pénale de l'employeur peut être assurée.",
+      "Faux. Une peine est personnelle et une amende pénale ne s'assure pas."
+     ],
+     [
+      "Une délégation signée par un salarié sans moyens suffit.",
+      "Faux. Compétence, autorité et moyens sont nécessaires."
+     ],
+     [
+      "Sans accident, il n'y a jamais de sanction.",
+      "Faux. L'article L4741-1 punit des manquements même sans accident."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Traçabilité d'un signalement, exemple rempli",
+    "champs": [
+     "Signalement n° 2027-004, Logistique Bellevue (fictive)"
+    ],
+    "tete": [
+     "Étape",
+     "Date",
+     "Qui",
+     "Ce qui est fait",
+     "Preuve"
+    ],
+    "lignes": [
+     [
+      "Signalement",
+      "03/02/2027",
+      "Élue du CSE",
+      "Garde-corps manquant sur la mezzanine",
+      "Courriel"
+     ],
+     [
+      "Mise en sécurité",
+      "03/02/2027",
+      "Chef d'équipe",
+      "Accès fermé, affiche",
+      "Photo datée"
+     ],
+     [
+      "Décision",
+      "04/02/2027",
+      "Directeur du site",
+      "Commande du garde-corps",
+      "Bon de commande"
+     ],
+     [
+      "Vérification",
+      "11/02/2027",
+      "Préventeur",
+      "Pose contrôlée, accès rouvert",
+      "Fiche signée"
+     ],
+     [
+      "Retour",
+      "11/02/2027",
+      "Préventeur",
+      "Réponse à l'élue",
+      "Courriel"
+     ]
+    ],
+    "fichier": "modeles/livrable-2-4.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Liability",
+      "Responsabilité"
+     ],
+     [
+      "Criminal offence",
+      "Infraction pénale"
+     ],
+     [
+      "Negligence",
+      "Négligence"
+     ],
+     [
+      "Delegation of authority",
+      "Délégation de pouvoirs"
+     ],
+     [
+      "Compensation",
+      "Indemnisation"
+     ]
+    ],
+    "legende": "Cinq mots pour les responsabilités."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (45 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Écris une délégation fictive en 6 lignes : périmètre, autorité, moyens, durée, compte rendu.",
+     "Reprends le cas de la mezzanine et liste les preuves qui manqueraient sans traçabilité.",
+     "Réponds en 5 lignes : pourquoi conseiller n'est-il pas décider ?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2-5",
+  "titre": "Accident, maladie professionnelle et veille",
+  "objectifs": [
+   "Distinguer accident du travail, de trajet et maladie professionnelle",
+   "Donner les délais de 24 h, 48 h et 10 jours",
+   "Calculer TF et TG",
+   "Tenir un registre de veille"
+  ],
+  "retenir": [
+   "Secourir, sécuriser, informer, déclarer, analyser.",
+   "48 heures pour l’employeur, sans dimanches ni jours fériés.",
+   "La veille finit par une action ou une décision tracée."
+  ],
+  "refs": "at mp decrets numerique",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "45 min"
+   ],
+   [
+    "Exercices et étude de cas, réponses écrites avant le corrigé",
+    "35 min"
+   ],
+   [
+    "Livrable à refaire et atelier numérique",
+    "25 min"
+   ],
+   [
+    "Production personnelle",
+    "45 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Service-public, réagir en cas d’accident du travail",
+    "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F39640",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Justice.fr, maladie professionnelle : démarches",
+    "url": "https://www.justice.fr/fiche/maladie-professionnelle-demarches-effectuer",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "INRS, décrets du 24 septembre 2026 sur les maladies professionnelles",
+    "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/DMT/TI-AC-213.pdf",
+    "date": "consulté le 25/12/2026"
+   },
+   {
+    "titre": "Code du travail numérique (site officiel)",
+    "url": "https://code.travail.gouv.fr/",
+    "date": "consulté le 25/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "La nuit, l'accident arrive sans service RH. Ce cours te donne les réflexes, les délais, puis la méthode pour ne pas rater un changement de texte."
+   },
+   {
+    "t": "h",
+    "x": "Accident, trajet, maladie"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Accident du travail : accident survenu par le fait ou à l'occasion du travail, quelle qu'en soit la cause (article L411-1 du Code de la sécurité sociale). La lésion peut être physique ou psychique.",
+     "Accident de trajet : sur le parcours entre le domicile et le travail, ou le lieu habituel des repas (article L411-2).",
+     "Maladie professionnelle : elle s'installe avec une exposition liée au travail."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Les délais après un accident"
+   },
+   {
+    "t": "img",
+    "src": "img/delais.svg",
+    "alt": "Frise : le salarié informe dans les 24 heures, l'employeur déclare dans les 48 heures hors dimanches et jours fériés, puis peut émettre des réserves motivées dans les 10 jours francs",
+    "legende": "Trois délais à ne pas confondre."
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Secourir d'abord, puis sécuriser la zone et préserver les faits.",
+     "Le salarié informe l'employeur dans la journée ou au plus tard sous 24 heures, sauf impossibilité.",
+     "L'employeur déclare à la caisse dans les 48 heures, dimanches et jours fériés non compris, et remet la feuille d'accident.",
+     "Il peut émettre des réserves motivées dans les 10 jours francs après la déclaration.",
+     "L'employeur déclare même s'il doute : la caisse décide du caractère professionnel."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Reconnaître une maladie professionnelle"
+   },
+   {
+    "t": "p",
+    "x": "C'est la personne malade qui déclare sa maladie à sa caisse, en principe dans les 15 jours qui suivent l'arrêt de travail, avec un certificat médical ; une déclaration plus tardive reste possible dans certains délais, jusqu'à deux ans."
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Tableau : si toutes les conditions d'un tableau sont remplies, l'origine professionnelle est présumée.",
+     "Condition manquante : un comité régional (CRRMP) examine le lien direct avec le travail habituel.",
+     "Hors tableau : la maladie doit être essentiellement et directement causée par le travail, avec un décès ou une incapacité permanente d'au moins 25 %, puis avis du CRRMP."
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Veille : trois décrets du 24 septembre 2026 ont modifié la procédure et plusieurs tableaux pour les certificats établis à partir du 30 septembre 2026. Des arrêts du 15 octobre 2026 ont aussi fait évoluer le contentieux des maladies hors tableau. Vérifie toujours la version en cours."
+   },
+   {
+    "t": "h",
+    "x": "Analyser pour ne pas recommencer"
+   },
+   {
+    "t": "p",
+    "x": "Recueillir vite les faits, parler avec les personnes sans chercher un coupable, distinguer ce qui est vu de ce qui est supposé. L'arbre des causes est travaillé au module 8."
+   },
+   {
+    "t": "h",
+    "x": "Deux indicateurs simples"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Indicateur",
+     "Calcul"
+    ],
+    "lignes": [
+     [
+      "Taux de fréquence (TF)",
+      "Accidents avec arrêt × 1 000 000 ÷ heures travaillées"
+     ],
+     [
+      "Taux de gravité (TG)",
+      "Journées perdues × 1 000 ÷ heures travaillées"
+     ]
+    ],
+    "legende": "Taux de fréquence et taux de gravité."
+   },
+   {
+    "t": "p",
+    "x": "Exemple : 3 accidents avec arrêt, 90 journées perdues, 100 000 heures travaillées. TF = 3 × 1 000 000 ÷ 100 000 = 30. TG = 90 × 1 000 ÷ 100 000 = 0,9. Ces chiffres ne disent rien de la gravité des risques qui n'ont pas encore produit d'accident, et ils varient beaucoup dans une petite équipe."
+   },
+   {
+    "t": "h",
+    "x": "Organiser sa veille"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Choisir des sources officielles : Légifrance, Code du travail numérique, service-public, INRS, ameli.",
+     "Fixer un rythme et un responsable.",
+     "Trier : applicable, à vérifier, non applicable, avec la raison.",
+     "Traduire en action : écart, responsable, échéance, preuve.",
+     "Garder la trace de la revue, même quand rien ne change."
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Étude de cas : 3 h 10, quai de chargement",
+    "x": "Un préparateur se tord la cheville sur un nivelleur de quai. Il veut « finir sa vacation » et ne rien déclarer.",
+    "qr": [
+     [
+      "Que fais-tu dans l'ordre ?",
+      "Secours et avis médical selon la consigne, zone mise en sécurité, faits notés (heure, lieu, témoins, photo du nivelleur), information du responsable. L'accident est déclaré par l'employeur même si le salarié hésite."
+     ],
+     [
+      "Jusqu'à quand l'employeur peut-il déclarer si l'accident a lieu un vendredi à 3 h 10 et qu'il en est informé aussitôt ?",
+      "Il dispose de 48 heures sans compter le dimanche ni les jours fériés. Informé le vendredi à 3 h 10, il doit déclarer avant le dimanche 3 h 10 : en pratique, il déclare sans attendre."
+     ],
+     [
+      "Il doute, car la cheville était « déjà fragile ». Que peut-il faire ?",
+      "Déclarer dans le délai et formuler des réserves motivées, fondées sur des faits, dans les 10 jours francs."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Calculer",
+    "x": "",
+    "qr": [
+     [
+      "2 accidents avec arrêt et 80 000 heures : TF ?",
+      "2 × 1 000 000 ÷ 80 000 = 25."
+     ],
+     [
+      "40 journées perdues et 80 000 heures : TG ?",
+      "40 × 1 000 ÷ 80 000 = 0,5."
+     ],
+     [
+      "Une année sans accident prouve-t-elle que l'atelier est sûr ?",
+      "Non. Elle ne dit rien des expositions lentes ni des situations qui n'ont pas encore mal tourné."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Fiche réflexe accident de nuit, exemple rempli",
+    "champs": [
+     "Site : Logistique Bellevue (fictif)",
+     "Affichage : poste de sécurité et bureau du chef d'équipe"
+    ],
+    "tete": [
+     "Ordre",
+     "Action",
+     "Qui",
+     "Délai",
+     "Trace"
+    ],
+    "lignes": [
+     [
+      "1",
+      "Protéger, alerter le 15, le 18 ou le 112, secourir",
+      "Témoin, secouriste",
+      "Immédiat",
+      "Heure d'appel"
+     ],
+     [
+      "2",
+      "Mettre la zone en sécurité et préserver les faits",
+      "Chef d'équipe",
+      "Immédiat",
+      "Photos"
+     ],
+     [
+      "3",
+      "Informer l'employeur",
+      "Victime ou chef d'équipe",
+      "Dans les 24 h",
+      "Message daté"
+     ],
+     [
+      "4",
+      "Déclarer à la caisse, remettre la feuille d'accident",
+      "Service RH ou astreinte",
+      "48 h hors dimanches et fériés",
+      "Accusé de réception"
+     ],
+     [
+      "5",
+      "Analyser et décider des actions",
+      "Préventeur et encadrement",
+      "Dans la semaine",
+      "Compte rendu"
+     ]
+    ],
+    "fichier": "modeles/livrable-2-5.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Occupational accident",
+      "Accident du travail"
+     ],
+     [
+      "Near miss",
+      "Presque accident"
+     ],
+     [
+      "Occupational disease",
+      "Maladie professionnelle"
+     ],
+     [
+      "Lost-time injury",
+      "Accident avec arrêt"
+     ],
+     [
+      "Regulatory watch",
+      "Veille réglementaire"
+     ]
+    ],
+    "legende": "Cinq mots pour un accident."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (45 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Adapte la fiche réflexe à un site fictif que tu connais.",
+     "Calcule TF et TG sur des chiffres inventés, puis écris ce qu'ils ne montrent pas.",
+     "Fais une vraie séance de veille de 15 minutes et note une ligne dans ton registre."
+    ]
+   }
+  ]
+ }
+]

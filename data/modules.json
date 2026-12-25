@@ -10,7 +10,8 @@
    "Les neuf principes généraux de prévention",
    "L'amélioration continue et le métier QHSE"
   ],
-  "disponible": true
+  "disponible": true,
+  "resume": "16 heures estimées : 5 cours (8 h 45), 3 TP (4 h), fiches (45 min), examen (45 min) et épreuve pratique (1 h 45)."
  },
  {
   "n": 2,
@@ -23,7 +24,8 @@
    "Responsabilités civile et pénale, délégation",
    "Accident, maladie professionnelle et veille"
   ],
-  "disponible": false
+  "disponible": true,
+  "resume": "22 heures estimées : 5 cours (12 h 30), 3 TP (5 h 30), fiches (1 h), examen (45 min) et épreuve pratique (2 h 15)."
  },
  {
   "n": 3,

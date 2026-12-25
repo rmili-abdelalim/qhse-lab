@@ -20,10 +20,11 @@ function route() {
   let parts;
   try { parts = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent); } catch { parts = ['?']; }
   const [page, arg] = parts;
+  const n = Number(arg || 1), m = donnees.mods[n];
   const vues = {
-    '': () => v.accueil(donnees, route), module: () => (arg === '1' ? v.module1(donnees) : null), cours: () => v.cours(donnees, arg),
-    tp: () => v.tp(donnees, arg), examen: () => v.examen(donnees), glossaire: () => v.glossaire(donnees), fiches: () => v.fiches(donnees),
-    matrice: () => vueMatrice(), epreuve: () => v.epreuve(donnees), referentiel: () => v.referentiel(donnees), historique: () => v.historique(), recherche: () => v.recherche(donnees, arg || '')
+    '': () => v.accueil(donnees, route), module: () => m && v.module(m), cours: () => v.cours(donnees, arg),
+    tp: () => v.tp(donnees, arg), examen: () => m && v.examen(m), glossaire: () => v.glossaire(donnees), fiches: () => v.fiches(donnees),
+    matrice: () => vueMatrice(), epreuve: () => m && v.epreuve(m), referentiel: () => v.referentiel(donnees), historique: () => v.historique(), recherche: () => v.recherche(donnees, arg || '')
   };
   const contenu = (Object.hasOwn(vues, page) && vues[page]()) || [el('h1', {}, 'Page introuvable'), el('p', {}, el('a', { href: '#/' }, 'Revenir à l\'accueil'))];
   main.replaceChildren(...contenu.flat(Infinity).filter(Boolean));
@@ -45,8 +46,16 @@ document.getElementById('recherche').addEventListener('submit', (e) => {
 
 theme();
 try {
-  const [modules, referentiel, cours, glossaire, fiches, tp, examen, epreuve] = await Promise.all(['data/modules.json', 'data/referentiel.json', ...['cours', 'glossaire', 'fiches', 'tp', 'examen', 'epreuve'].map((n) => `data/m01/${n}.json`)].map(json));
-  donnees = { modules, referentiel, cours, glossaire, fiches, tp, examen, epreuve };
+  const [modules, referentiel] = await Promise.all(['data/modules.json', 'data/referentiel.json'].map(json));
+  const noms = ['cours', 'glossaire', 'fiches', 'tp', 'examen', 'epreuve'];
+  const mods = {};
+  await Promise.all(modules.filter((x) => x.disponible).map(async (info) => {
+    const lus = await Promise.all(noms.map((f) => json(`data/m${String(info.n).padStart(2, '0')}/${f}.json`)));
+    mods[info.n] = { info, ...Object.fromEntries(noms.map((f, i) => [f, lus[i]])) };
+  }));
+  const ordre = Object.values(mods).sort((a, b) => a.info.n - b.info.n);
+  donnees = { modules, referentiel, mods, cours: ordre.flatMap((x) => x.cours), tp: ordre.flatMap((x) => x.tp), fiches: ordre.flatMap((x) => x.fiches),
+    glossaire: ordre.flatMap((x) => x.glossaire).sort((a, b) => a.terme.localeCompare(b.terme, 'fr')) };
   addEventListener('hashchange', route);
   route();
 } catch {

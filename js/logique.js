@@ -14,7 +14,7 @@ export function priorite(r) {
 export const trier = (l) => [...l].sort((a, b) => priorite(a)[0] - priorite(b)[0] || (brute(b) || 0) - (brute(a) || 0));
 export const COLONNES = ['Unité de travail', 'Risque (source, exposition, conséquence)', 'Personnes exposées', 'Mise en sécurité immédiate', 'Gravité', 'Fréquence', 'Note brute', 'Justification', 'Mesures existantes', 'Maîtrise (convention)', 'Risque résiduel (convention)', 'Action', 'Responsable', 'Échéance', 'Priorité'];
 export const ligneExport = (r) => [r.unite, r.risque, r.personnes, r.immediat ? 'oui' : 'non', r.g ?? '', r.f ?? '', brute(r) ?? '', r.justif, r.existant, MAITRISE[r.maitrise || ''][0], residuel(r) ?? '', r.mesure, r.resp, r.echeance, priorite(r)[1]].map((v) => v ?? '');
-export const vide = () => ({ version: 1, lus: [], dernier: null, tp: {}, examens: [], epreuve: { reponse: '', coche: [], corrige: false }, matrice: [], journal: [], theme: null });
+export const vide = () => ({ version: 1, lus: [], dernier: null, tp: {}, examens: [], epreuve: { reponse: '', coche: [], corrige: false }, epreuves: {}, matrice: [], journal: [], theme: null });
 const texte = (v, max) => (typeof v === 'string' ? v.slice(0, max) : '');
 const entier = (v, min, max) => Number.isInteger(v) && v >= min && v <= max;
 const liste = (v, max) => (Array.isArray(v) ? v.slice(-max) : []);
@@ -26,13 +26,16 @@ export function nettoyer(d) {
   e.lus = [...new Set(liste(d.lus, 100).filter((x) => /^\d{1,2}-[1-5]$/.test(x)))];
   e.dernier = /^\d{1,2}-[1-5]$/.test(d.dernier) ? d.dernier : null;
   e.theme = ['jour', 'nuit'].includes(d.theme) ? d.theme : null;
-  for (const k of ['tp1', 'tp2', 'tp3']) {
+  const ids = ['tp1', 'tp2', 'tp3'];
+  for (let m = 2; m <= 12; m++) for (let n = 1; n <= 3; n++) ids.push(`m${m}tp${n}`);
+  for (const k of ids) {
     const t = d.tp && d.tp[k];
     if (t) e.tp[k] = { reponse: texte(t.reponse, 10000), coche: liste(t.coche, 10).filter((i) => entier(i, 0, 9)), corrige: t.corrige === true };
   }
-  e.examens = liste(d.examens, 50).filter((x) => x && entier(x.note, 0, 20) && dateOk(x.date)).map((x) => ({ note: x.note, date: x.date }));
-  const ep = d.epreuve;
-  if (ep) e.epreuve = { reponse: texte(ep.reponse, 20000), coche: [...new Set(liste(ep.coche, 30).filter((i) => entier(i, 0, 29)))], corrige: ep.corrige === true };
+  e.examens = liste(d.examens, 50).filter((x) => x && entier(x.note, 0, 20) && dateOk(x.date)).map((x) => ({ note: x.note, date: x.date, ...(entier(x.module, 2, 12) ? { module: x.module } : {}) }));
+  const propre = (x) => ({ reponse: texte(x.reponse, 20000), coche: [...new Set(liste(x.coche, 30).filter((i) => entier(i, 0, 29)))], corrige: x.corrige === true });
+  if (d.epreuve) e.epreuve = propre(d.epreuve);
+  for (let m = 2; m <= 12; m++) if (d.epreuves && d.epreuves[m]) e.epreuves[m] = propre(d.epreuves[m]);
   const note = (x) => entier(x.g, 1, 4) && entier(x.f, 1, 4);
   e.matrice = liste(d.matrice, 100).filter((x) => x && (note(x) || x.immediat === true)).map((x) => ({
     unite: texte(x.unite, 100), risque: texte(x.risque, 300), personnes: texte(x.personnes, 200), g: note(x) ? x.g : null, f: note(x) ? x.f : null,

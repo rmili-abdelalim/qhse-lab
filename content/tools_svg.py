@@ -76,3 +76,32 @@ s += line(270, 262, 270, 306) + line(90, 262, 90, 306)
 s += n(10, 306, 160, 'Joint usé, non contrôlé') + n(190, 306, 160, 'Signalements oraux sans trace')
 s += txt(180, 386, 'Du dommage vers les faits antérieurs.', 12, D, 'middle')
 save('arbre', 398, s)
+
+# Module 2
+def pile(nom, lignes, h=46):
+    s = ''
+    for i, (t, c) in enumerate(lignes):
+        w = 180 + i*(160/max(1, len(lignes)-1)); x = (360-w)/2
+        s += box(x, 8+i*h, w, h-6, N, c, 2) + txt(180, 8+i*h+25, t, 12, E, 'middle', True)
+    save(nom, len(lignes)*h+10, s)
+pile('sources', [('Constitution', E), ('Europe et international', E), ('Loi', B), ('Décrets et arrêtés', B), ('Conventions et accords', '#146B44'), ('Règlement intérieur et consignes', '#146B44')])
+def colonnes(nom, titre, items, pied):
+    s = box(10, 8, 340, 34, E, E) + txt(180, 30, titre, 14, N, 'middle', True)
+    for i, (t, q) in enumerate(items):
+        x = 10+i*116
+        s += box(x, 52, 108, 120, N, B, 2) + txt(x+54, 76, t, 13, B, 'middle', True) + txt(x+8, 100, q, 11, w=14)
+    s += box(10, 182, 340, 34, J, E) + txt(180, 204, pied, 12, E, 'middle', True)
+    save(nom, 226, s)
+colonnes('obligations', 'Obligation de l’employeur', [('Prévenir', 'Supprimer et réduire les risques'), ('Former', 'Informer et former au poste'), ('Organiser', 'Des moyens adaptés et suivis')], 'Socle : le document unique')
+colonnes('responsabilites', 'Un accident, trois voies', [('Pénale', 'Punir une infraction'), ('Réparation', 'Indemniser la victime'), ('Discipline', 'Dans l’entreprise')], 'Juges et buts différents')
+s = ''
+for i, (t, c, q) in enumerate([('Employeur', E, 'Décide et répond'), ('CSE', '#146B44', 'Représente, alerte'), ('Salarié compétent', B, 'Conseille en interne'), ('Santé au travail', B, 'Suit et conseille'), ('Inspection du travail', R, 'Contrôle'), ('Carsat ou Cramif', R, 'Conseille et contrôle')]):
+    y = 8+i*50
+    s += box(10, y, 340, 44, N, c, 2) + box(10, y, 10, 44, c, c) + txt(30, y+27, t, 13, E, bold=True) + txt(340, y+27, q, 12, D, 'end')
+save('instances', 312, s)
+s = ''
+for i, (t, q) in enumerate([('24 h', 'Le salarié informe l’employeur'), ('48 h', 'L’employeur déclare (hors dimanches et fériés)'), ('10 j francs', 'Réserves motivées possibles après la déclaration')]):
+    y = 10+i*82
+    s += box(10, y, 100, 62, E, E) + txt(60, y+37, t, 16, N, 'middle', True) + box(110, y, 240, 62, N, E, 2) + txt(122, y+26, q, 12, w=30)
+    if i < 2: s += down(60, y+62, y+82)
+save('delais', 246, s)

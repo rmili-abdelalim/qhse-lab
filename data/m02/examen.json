@@ -1,0 +1,362 @@
+[
+ {
+  "q": "Dans L4121-1, la lettre L désigne :",
+  "options": [
+   "une loi ou une ordonnance",
+   "un arrêté",
+   "une circulaire",
+   "une norme"
+  ],
+  "bonne": 0,
+  "explication": "L : partie législative.",
+  "cours": "2-1"
+ },
+ {
+  "q": "La santé et la sécurité au travail figurent dans la partie du Code du travail numéro :",
+  "options": [
+   "1",
+   "4",
+   "2",
+   "6"
+  ],
+  "bonne": 1,
+  "explication": "Quatrième partie.",
+  "cours": "2-1"
+ },
+ {
+  "q": "Une norme ISO est en principe :",
+  "options": [
+   "obligatoire comme une loi",
+   "supérieure au décret",
+   "d’application volontaire",
+   "réservée à l’État"
+  ],
+  "bonne": 2,
+  "explication": "Un contrat ou un texte peut toutefois l’imposer.",
+  "cours": "2-1"
+ },
+ {
+  "q": "Le règlement intérieur est obligatoire à partir de :",
+  "options": [
+   "11 salariés",
+   "20 salariés",
+   "300 salariés",
+   "50 salariés"
+  ],
+  "bonne": 3,
+  "explication": "Article L1311-2.",
+  "cours": "2-1"
+ },
+ {
+  "q": "Quelle source fixe les grands principes européens de prévention ?",
+  "options": [
+   "La directive-cadre 89/391/CEE",
+   "ISO 9001",
+   "Le règlement intérieur",
+   "Une fiche INRS"
+  ],
+  "bonne": 0,
+  "explication": "Directive du 12 juin 1989.",
+  "cours": "2-1"
+ },
+ {
+  "q": "Pour savoir si un article s’applique aujourd’hui, on vérifie :",
+  "options": [
+   "sa longueur",
+   "sa version en vigueur et sa date",
+   "le nom de son auteur",
+   "sa première publication seulement"
+  ],
+  "bonne": 1,
+  "explication": "Des versions futures peuvent exister.",
+  "cours": "2-1"
+ },
+ {
+  "q": "Qui porte l’obligation générale de sécurité ?",
+  "options": [
+   "L’employeur",
+   "Le CSE",
+   "Le médecin du travail",
+   "Le salarié le plus ancien"
+  ],
+  "bonne": 0,
+  "explication": "Article L4121-1.",
+  "cours": "2-2"
+ },
+ {
+  "q": "Après un arrêt d’au moins 21 jours, la formation à la sécurité est due :",
+  "options": [
+   "à la demande du client",
+   "à la demande du médecin du travail",
+   "seulement après un an",
+   "jamais"
+  ],
+  "bonne": 1,
+  "explication": "Article L4141-2.",
+  "cours": "2-2"
+ },
+ {
+  "q": "Les mesures de santé et sécurité sont financées par :",
+  "options": [
+   "le salarié",
+   "le CSE",
+   "l’employeur, sans charge pour le travailleur",
+   "à parts égales"
+  ],
+  "bonne": 2,
+  "explication": "Article L4122-2.",
+  "cours": "2-2"
+ },
+ {
+  "q": "Le droit de retrait suppose :",
+  "options": [
+   "l’accord écrit du chef",
+   "un accident déjà survenu",
+   "une décision de l’inspecteur",
+   "un motif raisonnable de penser à un danger grave et imminent"
+  ],
+  "bonne": 3,
+  "explication": "Article L4131-1.",
+  "cours": "2-2"
+ },
+ {
+  "q": "En exerçant son retrait, le salarié ne doit pas :",
+  "options": [
+   "créer un nouveau danger grave et imminent pour autrui",
+   "prévenir son employeur",
+   "quitter la zone",
+   "noter l’heure"
+  ],
+  "bonne": 0,
+  "explication": "Article L4132-1.",
+  "cours": "2-2"
+ },
+ {
+  "q": "Un intérimaire sur un poste à risques particuliers reçoit :",
+  "options": [
+   "aucune formation",
+   "une formation renforcée à la sécurité",
+   "une simple affiche",
+   "la formation à la fin de mission"
+  ],
+  "bonne": 1,
+  "explication": "Article L4154-2.",
+  "cours": "2-2"
+ },
+ {
+  "q": "Le CSE est mis en place à partir de :",
+  "options": [
+   "11 salariés pendant 12 mois consécutifs",
+   "5 salariés",
+   "50 salariés",
+   "300 salariés"
+  ],
+  "bonne": 0,
+  "explication": "Article L2311-2.",
+  "cours": "2-3"
+ },
+ {
+  "q": "La CSSCT est obligatoire notamment à partir de :",
+  "options": [
+   "11 salariés",
+   "300 salariés",
+   "50 salariés",
+   "1 000 salariés"
+  ],
+  "bonne": 1,
+  "explication": "Article L2315-36.",
+  "cours": "2-3"
+ },
+ {
+  "q": "Au moins combien de réunions du CSE par an portent sur la santé et la sécurité ?",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "12"
+  ],
+  "bonne": 2,
+  "explication": "Article L2315-27.",
+  "cours": "2-3"
+ },
+ {
+  "q": "Qui dresse un procès-verbal d’infraction ?",
+  "options": [
+   "L’INRS",
+   "Le CSE",
+   "Le salarié compétent",
+   "L’inspection du travail"
+  ],
+  "bonne": 3,
+  "explication": "Contrôle public.",
+  "cours": "2-3"
+ },
+ {
+  "q": "En cas de désaccord sur un danger grave et imminent alerté par un élu, le CSE est réuni :",
+  "options": [
+   "au plus tard dans les 24 heures",
+   "sous un mois",
+   "à la réunion trimestrielle",
+   "sous 10 jours"
+  ],
+  "bonne": 0,
+  "explication": "Article L4132-3.",
+  "cours": "2-3"
+ },
+ {
+  "q": "La CSSCT peut-elle rendre les avis consultatifs à la place du CSE ?",
+  "options": [
+   "Oui, toujours",
+   "Non, ils restent au CSE",
+   "Oui, la nuit",
+   "Oui, avec le médecin"
+  ],
+  "bonne": 1,
+  "explication": "Article L2315-38.",
+  "cours": "2-3"
+ },
+ {
+  "q": "La voie pénale a d’abord pour but de :",
+  "options": [
+   "sanctionner une infraction",
+   "indemniser forfaitairement",
+   "former les salariés",
+   "certifier l’entreprise"
+  ],
+  "bonne": 0,
+  "explication": "La réparation suit une autre logique.",
+  "cours": "2-4"
+ },
+ {
+  "q": "Les trois conditions d’une délégation de pouvoirs sont :",
+  "options": [
+   "âge, ancienneté et diplôme",
+   "compétence, autorité et moyens",
+   "écrit, tampon et témoin",
+   "budget, titre et bureau"
+  ],
+  "bonne": 1,
+  "explication": "Jurisprudence constante.",
+  "cours": "2-4"
+ },
+ {
+  "q": "L’amende de l’article L4741-1 s’applique :",
+  "options": [
+   "une seule fois par an",
+   "seulement après un décès",
+   "autant de fois qu’il y a de travailleurs concernés",
+   "au salarié uniquement"
+  ],
+  "bonne": 2,
+  "explication": "10 000 euros.",
+  "cours": "2-4"
+ },
+ {
+  "q": "La faute inexcusable est retenue quand l’employeur :",
+  "options": [
+   "a oublié une réunion",
+   "n’est pas certifié",
+   "a recruté un intérimaire",
+   "avait ou aurait dû avoir conscience du danger et n’a pas agi comme nécessaire"
+  ],
+  "bonne": 3,
+  "explication": "Conscience du danger et mesures insuffisantes.",
+  "cours": "2-4"
+ },
+ {
+  "q": "Un élu a signalé le risque qui s’est réalisé :",
+  "options": [
+   "la faute inexcusable est de droit",
+   "l’élu devient responsable",
+   "l’accident n’est plus professionnel",
+   "le signalement est sans effet"
+  ],
+  "bonne": 0,
+  "explication": "Article L4131-4.",
+  "cours": "2-4"
+ },
+ {
+  "q": "Homicide involontaire sans circonstance aggravante, peine maximale d’une personne physique :",
+  "options": [
+   "1 an et 15 000 euros",
+   "3 ans et 45 000 euros",
+   "10 ans et 150 000 euros",
+   "aucune peine"
+  ],
+  "bonne": 1,
+  "explication": "Article 221-6 du Code pénal.",
+  "cours": "2-4"
+ },
+ {
+  "q": "L’employeur déclare un accident du travail dans les :",
+  "options": [
+   "48 heures, sans dimanches ni jours fériés",
+   "24 heures calendaires",
+   "10 jours ouvrés",
+   "30 jours"
+  ],
+  "bonne": 0,
+  "explication": "Puis réserves possibles.",
+  "cours": "2-5"
+ },
+ {
+  "q": "Le salarié victime informe l’employeur en principe sous :",
+  "options": [
+   "8 jours",
+   "24 heures",
+   "1 mois",
+   "1 an"
+  ],
+  "bonne": 1,
+  "explication": "Sauf impossibilité.",
+  "cours": "2-5"
+ },
+ {
+  "q": "Les réserves motivées peuvent être émises dans les :",
+  "options": [
+   "48 heures avant",
+   "3 mois",
+   "10 jours francs après la déclaration",
+   "aucun délai"
+  ],
+  "bonne": 2,
+  "explication": "Elles s’appuient sur des faits.",
+  "cours": "2-5"
+ },
+ {
+  "q": "Qui déclare une maladie professionnelle à la caisse ?",
+  "options": [
+   "L’inspecteur du travail",
+   "Le CSE",
+   "Le chef d’équipe",
+   "La personne malade"
+  ],
+  "bonne": 3,
+  "explication": "Avec un certificat médical.",
+  "cours": "2-5"
+ },
+ {
+  "q": "3 accidents avec arrêt et 100 000 heures donnent un TF de :",
+  "options": [
+   "30",
+   "3",
+   "300",
+   "0,3"
+  ],
+  "bonne": 0,
+  "explication": "3 × 1 000 000 ÷ 100 000.",
+  "cours": "2-5"
+ },
+ {
+  "q": "Une maladie qui remplit toutes les conditions d’un tableau est :",
+  "options": [
+   "refusée d’office",
+   "présumée d’origine professionnelle",
+   "traitée comme un accident de trajet",
+   "soumise à un vote du CSE"
+  ],
+  "bonne": 1,
+  "explication": "Présomption d’origine.",
+  "cours": "2-5"
+ }
+]

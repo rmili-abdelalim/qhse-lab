@@ -1,0 +1,85 @@
+La nuit, l'accident arrive sans service RH. Ce cours te donne les réflexes, les délais, puis la méthode pour ne pas rater un changement de texte.
+
+## Accident, trajet, maladie
+- Accident du travail : accident survenu par le fait ou à l'occasion du travail, quelle qu'en soit la cause (article L411-1 du Code de la sécurité sociale). La lésion peut être physique ou psychique.
+- Accident de trajet : sur le parcours entre le domicile et le travail, ou le lieu habituel des repas (article L411-2).
+- Maladie professionnelle : elle s'installe avec une exposition liée au travail.
+
+## Les délais après un accident
+@img delais | Frise : le salarié informe dans les 24 heures, l'employeur déclare dans les 48 heures hors dimanches et jours fériés, puis peut émettre des réserves motivées dans les 10 jours francs | Trois délais à ne pas confondre.
+
+- Secourir d'abord, puis sécuriser la zone et préserver les faits.
+- Le salarié informe l'employeur dans la journée ou au plus tard sous 24 heures, sauf impossibilité.
+- L'employeur déclare à la caisse dans les 48 heures, dimanches et jours fériés non compris, et remet la feuille d'accident.
+- Il peut émettre des réserves motivées dans les 10 jours francs après la déclaration.
+- L'employeur déclare même s'il doute : la caisse décide du caractère professionnel.
+
+## Reconnaître une maladie professionnelle
+C'est la personne malade qui déclare sa maladie à sa caisse, en principe dans les 15 jours qui suivent l'arrêt de travail, avec un certificat médical ; une déclaration plus tardive reste possible dans certains délais, jusqu'à deux ans.
+
+- Tableau : si toutes les conditions d'un tableau sont remplies, l'origine professionnelle est présumée.
+- Condition manquante : un comité régional (CRRMP) examine le lien direct avec le travail habituel.
+- Hors tableau : la maladie doit être essentiellement et directement causée par le travail, avec un décès ou une incapacité permanente d'au moins 25 %, puis avis du CRRMP.
+
+Veille : trois décrets du 24 septembre 2026 ont modifié la procédure et plusieurs tableaux pour les certificats établis à partir du 30 septembre 2026. Des arrêts du 15 octobre 2026 ont aussi fait évoluer le contentieux des maladies hors tableau. Vérifie toujours la version en cours.
+
+## Analyser pour ne pas recommencer
+Recueillir vite les faits, parler avec les personnes sans chercher un coupable, distinguer ce qui est vu de ce qui est supposé. L'arbre des causes est travaillé au module 8.
+
+## Deux indicateurs simples
+@tab Taux de fréquence et taux de gravité.
+Indicateur | Calcul
+Taux de fréquence (TF) | Accidents avec arrêt × 1 000 000 ÷ heures travaillées
+Taux de gravité (TG) | Journées perdues × 1 000 ÷ heures travaillées
+
+Exemple : 3 accidents avec arrêt, 90 journées perdues, 100 000 heures travaillées. TF = 3 × 1 000 000 ÷ 100 000 = 30. TG = 90 × 1 000 ÷ 100 000 = 0,9. Ces chiffres ne disent rien de la gravité des risques qui n'ont pas encore produit d'accident, et ils varient beaucoup dans une petite équipe.
+
+## Organiser sa veille
+- Choisir des sources officielles : Légifrance, Code du travail numérique, service-public, INRS, ameli.
+- Fixer un rythme et un responsable.
+- Trier : applicable, à vérifier, non applicable, avec la raison.
+- Traduire en action : écart, responsable, échéance, preuve.
+- Garder la trace de la revue, même quand rien ne change.
+
+@cas Étude de cas : 3 h 10, quai de chargement
+Un préparateur se tord la cheville sur un nivelleur de quai. Il veut « finir sa vacation » et ne rien déclarer.
+? Que fais-tu dans l'ordre ?
+= Secours et avis médical selon la consigne, zone mise en sécurité, faits notés (heure, lieu, témoins, photo du nivelleur), information du responsable. L'accident est déclaré par l'employeur même si le salarié hésite.
+? Jusqu'à quand l'employeur peut-il déclarer si l'accident a lieu un vendredi à 3 h 10 et qu'il en est informé aussitôt ?
+= Il dispose de 48 heures sans compter le dimanche ni les jours fériés. Informé le vendredi à 3 h 10, il doit déclarer avant le dimanche 3 h 10 : en pratique, il déclare sans attendre.
+? Il doute, car la cheville était « déjà fragile ». Que peut-il faire ?
+= Déclarer dans le délai et formuler des réserves motivées, fondées sur des faits, dans les 10 jours francs.
+
+@exo Calculer
+? 2 accidents avec arrêt et 80 000 heures : TF ?
+= 2 × 1 000 000 ÷ 80 000 = 25.
+? 40 journées perdues et 80 000 heures : TG ?
+= 40 × 1 000 ÷ 80 000 = 0,5.
+? Une année sans accident prouve-t-elle que l'atelier est sûr ?
+= Non. Elle ne dit rien des expositions lentes ni des situations qui n'ont pas encore mal tourné.
+
+## Livrable professionnel
+@liv Fiche réflexe accident de nuit, exemple rempli
+Site : Logistique Bellevue (fictif)
+Affichage : poste de sécurité et bureau du chef d'équipe
+Ordre | Action | Qui | Délai | Trace
+1 | Protéger, alerter le 15, le 18 ou le 112, secourir | Témoin, secouriste | Immédiat | Heure d'appel
+2 | Mettre la zone en sécurité et préserver les faits | Chef d'équipe | Immédiat | Photos
+3 | Informer l'employeur | Victime ou chef d'équipe | Dans les 24 h | Message daté
+4 | Déclarer à la caisse, remettre la feuille d'accident | Service RH ou astreinte | 48 h hors dimanches et fériés | Accusé de réception
+5 | Analyser et décider des actions | Préventeur et encadrement | Dans la semaine | Compte rendu
+@fin
+
+## Professional English
+@tab Cinq mots pour un accident.
+English | Français
+Occupational accident | Accident du travail
+Near miss | Presque accident
+Occupational disease | Maladie professionnelle
+Lost-time injury | Accident avec arrêt
+Regulatory watch | Veille réglementaire
+
+## Production personnelle (45 min)
+- Adapte la fiche réflexe à un site fictif que tu connais.
+- Calcule TF et TG sur des chiffres inventés, puis écris ce qu'ils ne montrent pas.
+- Fais une vraie séance de veille de 15 minutes et note une ligne dans ton registre.

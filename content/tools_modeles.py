@@ -26,7 +26,8 @@ def tableau(d, tete, lignes):
             t.cell(i, j).text = v
             for r in t.cell(i, j).paragraphs[0].runs: r.font.size = Pt(9); r.bold = i == 0
 
-for c in data('cours'):
+tous = [c for f in sorted(ROOT.glob('data/m*/cours.json')) for c in json.loads(f.read_text())]
+for c in tous:
     for b in c['blocs']:
         if b['t'] != 'livrable': continue
         d = document(b['titre'].replace(', exemple rempli', ''), len(b['tete']) > 4)
@@ -80,3 +81,27 @@ for t in ['Remplis les colonnes A à F, H à J, L à N. Les colonnes G, K et O s
     aide.append([t]); aide.cell(aide.max_row, 1).alignment = Alignment(wrap_text=True); aide.cell(aide.max_row, 1).font = Font(name='Arial')
 wb.save(OUT / 'registre-risques.xlsx')
 print(sorted(p.name for p in OUT.iterdir()))
+
+# Module 2 : copie de l'épreuve et registre de veille.
+e2 = json.loads((ROOT / 'data/m02/epreuve.json').read_text())
+d = document(e2['titre'], True)
+d.add_paragraph(f"Nom ou pseudonyme :        Date :        Durée : {e2['duree']}"); d.add_paragraph(e2['contexte'])
+for o in e2['observations']: d.add_paragraph(o, style='List Number 2')
+d.add_heading('1. Tout de suite', 1); tableau(d, ['Action', 'Personne alertée'], [['', '']] * 3)
+d.add_heading('2. Analyse', 1); tableau(d, ['Observation', 'Règle et référence', 'Risque juridique'], [[str(i), '', ''] for i in range(1, 7)])
+d.add_heading('3. Plan d’action', 1); tableau(d, ['Action', 'Responsable', 'Échéance', 'Preuve'], [[''] * 4] * 6)
+d.add_heading('4. Note à la direction (une page)', 1)
+for x in ('Objet :', 'Faits :', 'Décisions attendues et date :'): d.add_paragraph(x); d.add_paragraph()
+d.save(OUT / 'epreuve-2.docx')
+wv = Workbook(); w = wv.active; w.title = 'Veille'
+tete = ['Référence', 'Sujet', 'Applicable ?', 'Raison', 'Exigence en mes mots', 'Écart', 'Action', 'Responsable', 'Échéance', 'Preuve', 'Consulté le']
+w.append(tete)
+for i, l in enumerate([18, 26, 14, 28, 40, 28, 32, 18, 13, 22, 13], 1): w.column_dimensions[w.cell(1, i).column_letter].width = l
+for row in w.iter_rows(min_row=1, max_row=31, max_col=len(tete)):
+    for c in row:
+        c.border = bord; c.alignment = Alignment(wrap_text=True, vertical='top'); c.font = Font(name='Arial', size=10, bold=c.row == 1, color='FFFFFF' if c.row == 1 else '000000')
+        if c.row == 1: c.fill = PatternFill('solid', fgColor='14213D')
+        elif c.column in (9, 11): c.number_format = 'dd/mm/yyyy'
+v = DataValidation(type='list', formula1='"Oui,Non,À vérifier"', allow_blank=True); w.add_data_validation(v); v.add('C2:C31')
+w.freeze_panes = 'B2'; w.auto_filter.ref = 'A1:K31'; w.page_setup.orientation = 'landscape'; w.sheet_properties.pageSetUpPr.fitToPage = True; w.page_setup.fitToHeight = 0; w.oddFooter.center.text = MENTION
+wv.save(OUT / 'veille.xlsx')

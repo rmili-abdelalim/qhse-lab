@@ -1,0 +1,75 @@
+La prévention se fait à plusieurs. Savoir à qui parler, et ce que chacun peut réellement faire, évite bien des blocages.
+
+@img instances | Au centre l'employeur, entouré du comité social et économique, du salarié compétent, du service de santé au travail, de l'inspection du travail et de la Carsat ou Cramif | L'employeur décide ; les autres représentent, conseillent ou contrôlent.
+
+## Le comité social et économique
+Il est mis en place à partir de 11 salariés atteints pendant douze mois consécutifs (article L2311-2). Ses attributions changent avec l'effectif.
+
+@tab Deux seuils à connaître.
+Effectif | Rôle principal en santé et sécurité
+11 à 49 | Présente les réclamations, promeut la santé et la sécurité, enquête sur les accidents et maladies professionnels (L2312-5)
+50 et plus | En plus : consultations sur l'organisation et les conditions de travail, sur le document unique et le programme annuel de prévention
+
+Au moins quatre réunions par an portent en tout ou partie sur la santé, la sécurité et les conditions de travail (article L2315-27). Une réunion a aussi lieu après un accident ayant entraîné ou pu entraîner des conséquences graves.
+
+## La CSSCT
+La commission santé, sécurité et conditions de travail est obligatoire dans les entreprises et établissements distincts d'au moins 300 salariés et dans certains établissements à risques (article L2315-36). L'inspecteur du travail peut l'imposer ailleurs. Elle reçoit des missions du CSE, mais ne rend pas les avis consultatifs et ne décide pas du recours à un expert (article L2315-38).
+
+## La formation des élus
+Les élus ont droit à une formation santé, sécurité et conditions de travail : au moins cinq jours au premier mandat ; au renouvellement, trois jours, ou cinq pour les membres de la CSSCT dans les entreprises d'au moins 300 salariés.
+
+## Le droit d'alerte du CSE
+Un élu qui constate un danger grave et imminent alerte l'employeur et l'écrit sur un registre spécial. L'employeur enquête immédiatement avec lui et prend les mesures nécessaires (article L4132-2). En cas de désaccord sur la réalité du danger ou la façon de le faire cesser, le CSE est réuni d'urgence, au plus tard dans les 24 heures ; l'inspection du travail est informée (article L4132-3).
+
+## Les autres acteurs
+- Salarié compétent : l'employeur désigne au moins un salarié pour s'occuper de prévention ; à défaut de compétences internes, il fait appel à un intervenant extérieur (article L4644-1).
+- Service de prévention et de santé au travail : suivi individuel, conseil, actions en milieu de travail.
+- Inspection du travail : contrôle, observations, mise en demeure, procès-verbal, et arrêt de travaux dans des cas prévus par la loi.
+- Carsat, Cramif en Île-de-France : conseil, mesures, injonctions, effets sur la cotisation accidents et maladies.
+- INRS, Anact, OPPBTP (BTP) : information, outils, formation.
+
+## Préparer une réunion utile
+- Un ordre du jour avec les faits, envoyé à temps.
+- Pour chaque point : ce que l'on attend (information, avis, décision).
+- Un relevé : action, responsable, échéance, preuve attendue.
+- Le suivi des actions précédentes en premier.
+
+@cas Cas : le registre oublié
+À 2 h, un élu du CSE de Logistique Bellevue (62 salariés) voit que les freins d'un chariot sont très faibles. Le chef d'équipe répond : « On verra lundi. »
+? Que doit faire l'élu ?
+= Alerter immédiatement l'employeur ou son représentant et consigner par écrit l'alerte sur le registre spécial des dangers graves et imminents.
+? Que doit faire l'employeur ?
+= Enquêter immédiatement avec l'élu et prendre les mesures : ici, mettre le chariot hors service et l'identifier.
+? Ils ne sont pas d'accord sur la gravité. Et ensuite ?
+= Le CSE est réuni d'urgence, dans les 24 heures au plus, et l'inspection du travail est informée. Le chariot reste à l'écart par précaution.
+
+@exo Qui fait quoi ?
+? Qui peut dresser un procès-verbal ?
+= L'inspection du travail.
+? Qui donne l'aptitude à un poste à suivi renforcé ?
+= Le médecin du travail.
+? Le CSE de 30 salariés est-il consulté sur le programme annuel de prévention comme à 80 salariés ?
+= Non. Les consultations élargies commencent à 50 salariés.
+
+## Livrable professionnel
+@liv Relevé de décisions, partie santé et sécurité, exemple rempli
+Réunion du 12/01/2027, Logistique Bellevue (fictive)
+Point | Attendu | Décision ou avis | Action | Responsable | Échéance | Preuve
+Chariot défaillant | Information et décision | Retiré du service | Réparer puis vérifier | Chef de parc | 13/01/2027 | Rapport de vérification
+Document unique | Avis | Avis favorable avec 2 réserves | Ajouter le travail isolé de nuit | Préventeur | 31/01/2027 | Version datée
+Accueil intérimaires | Décision | Fiche obligatoire avant le poste | Diffuser la fiche | RH | 20/01/2027 | Feuilles signées
+@fin
+
+## Professional English
+@tab Cinq mots pour une réunion.
+English | Français
+Works council (health and safety) | CSE
+Agenda | Ordre du jour
+Minutes | Compte rendu
+Labour inspector | Inspecteur du travail
+Action owner | Responsable de l'action
+
+## Production personnelle (45 min)
+- Dessine la carte des acteurs d'une entreprise fictive de 320 salariés.
+- Écris l'ordre du jour d'une réunion santé et sécurité avec trois points et ce que tu en attends.
+- Explique à voix haute, en deux minutes, la différence entre conseil et contrôle.

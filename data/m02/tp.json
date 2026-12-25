@@ -1,0 +1,78 @@
+[
+ {
+  "id": "m2tp1",
+  "titre": "TP 1 : construire un registre de veille",
+  "duree": "1 h 30",
+  "livrable": "Un registre de 5 lignes",
+  "contexte": "Résidence Les Peupliers (entreprise fictive de gardiennage) : 58 salariés, travail de nuit, pas de certification.",
+  "consignes": [
+   "Choisis 5 sujets utiles à cette entreprise.",
+   "Pour chacun : référence, applicable ou non avec la raison, exigence en tes mots.",
+   "Ajoute écart, action, responsable, échéance et preuve."
+  ],
+  "corrige": [
+   "Sujets possibles : règlement intérieur (58 salariés, L1311-2), CSE (L2311-2), formation au poste (L4141-2), document unique (L4121-3), accident du travail (déclaration sous 48 h), passeport de prévention.",
+   "CSSCT : non obligatoire à 58 salariés, sauf cas particulier ; l’écrire avec la raison.",
+   "ISO 45001 : volontaire, à classer comme non applicable tant qu’aucun contrat ne l’impose."
+  ],
+  "grille": [
+   "5 sujets avec une référence exacte",
+   "La raison de l’applicabilité est écrite",
+   "Aucune exigence recopiée mot à mot",
+   "Chaque écart a un responsable et une échéance",
+   "La date de consultation figure"
+  ]
+ },
+ {
+  "id": "m2tp2",
+  "titre": "TP 2 : un accident à 3 heures",
+  "duree": "2 h",
+  "livrable": "Une fiche réflexe et une chronologie",
+  "contexte": "Résidence Les Peupliers : samedi à 3 h 00, un agent glisse dans un local technique inondé et se blesse au poignet. Le chef d’équipe est seul joignable ; le tableau électrique du local est au niveau du sol.",
+  "consignes": [
+   "Écris les actions dans l’ordre, avec qui les fait.",
+   "Indique les délais de déclaration.",
+   "Liste les faits et preuves à recueillir.",
+   "Propose 3 actions pour éviter que cela recommence."
+  ],
+  "corrige": [
+   "D’abord ne pas devenir la deuxième victime : eau et électricité, faire couper l’alimentation par une personne habilitée, interdire l’accès.",
+   "Secours, soins, information de l’employeur ; déclaration sous 48 heures sans compter le dimanche ni les jours fériés.",
+   "Faits : heure, lieu, origine de l’eau, éclairage, chaussures, ronde prévue, témoins, photos, alertes antérieures.",
+   "Actions : réparer la fuite, détection ou contrôle de l’eau, consigne d’accès, relèvement des équipements, travail isolé avec moyen d’alarme."
+  ],
+  "grille": [
+   "Le risque électrique est traité avant d’approcher",
+   "Le dimanche est exclu du délai",
+   "Les faits sont séparés des suppositions",
+   "3 actions avec responsable",
+   "Aucun coupable désigné"
+  ]
+ },
+ {
+  "id": "m2tp3",
+  "titre": "TP 3 : qui répond de quoi ?",
+  "duree": "2 h",
+  "livrable": "Une note d’une page à la direction",
+  "contexte": "Société Verrerie du Canal (fictive) : le responsable de production a une « délégation » d’une ligne, sans budget. Une protection de machine est retirée depuis six semaines ; un élu l’a signalée. Un opérateur est blessé à la main, avec une incapacité de quatre mois.",
+  "consignes": [
+   "Décris les voies qui peuvent s’ouvrir.",
+   "Évalue la solidité de la délégation.",
+   "Explique l’effet du signalement.",
+   "Propose 4 décisions à prendre maintenant."
+  ],
+  "corrige": [
+   "Voies : pénale (blessures de plus de 3 mois, règles de sécurité), faute inexcusable, discipline le cas échéant.",
+   "Délégation très fragile : sans moyens ni budget, précision et autorité douteuses.",
+   "Signalement du risque réalisé : faute inexcusable de droit (L4131-4).",
+   "Décisions : mettre la machine à l’arrêt, remettre la protection, déclarer l’accident, réécrire la délégation avec moyens, tracer et analyser sans antidater."
+  ],
+  "grille": [
+   "Punir et réparer sont distingués",
+   "Les trois conditions de la délégation sont examinées",
+   "L’article L4131-4 ou son effet est expliqué",
+   "La machine est mise en sécurité d’abord",
+   "La note reste prudente : un juge tranche"
+  ]
+ }
+]

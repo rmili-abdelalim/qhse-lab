@@ -43,6 +43,10 @@ Créer `data/m02/` sur le modèle de `data/m01/`, puis adapter le chargement dan
 
 Créé par Abdelalim Rmili — tous droits réservés
 
+## Version 1.3
+
+Module 2 (droit du travail) ajouté, bouton mode nuit en icône. Reconstruire : python3 content/build_m02.py puis python3 content/tools_modeles.py.
+
 ## Version 1.2
 
 - `modeles/` : modèles DOCX et XLSX, régénérés par `python3 content/tools_modeles.py` (nécessite python-docx et openpyxl).

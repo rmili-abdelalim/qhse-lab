@@ -1,0 +1,80 @@
+Un préventeur ne récite pas le Code : il sait où chercher, quel texte s'impose et ce qui n'est qu'un conseil. Ce cours te donne la carte.
+
+@img sources | Pyramide des sources : Constitution et textes internationaux au sommet, puis droit de l'Union européenne, loi, décrets et arrêtés, conventions collectives, règlement intérieur et consignes | Plus un texte est haut, plus les textes du dessous doivent le respecter.
+
+## Les sources, de haut en bas
+- La Constitution : le préambule de 1946 garantit à tous la protection de la santé.
+- Le droit international et européen : la directive-cadre 89/391/CEE du 12 juin 1989 fixe les grands principes de prévention repris en France.
+- La loi, votée par le Parlement, ou l'ordonnance prise par le Gouvernement.
+- Le règlement : décrets (qui précisent comment appliquer) et arrêtés (détails techniques).
+- La jurisprudence : les décisions des juges, surtout la Cour de cassation, qui disent comment lire les textes.
+- La convention collective et les accords d'entreprise.
+- Le règlement intérieur, les notes de service et les consignes.
+
+## Lire le Code du travail
+La lettre dit la nature du texte et le premier chiffre la partie. La quatrième partie traite de la santé et de la sécurité.
+
+@tab Décoder un numéro d'article.
+Lettre | Nature | Exemple
+L | Loi ou ordonnance | L4121-1 : obligation de sécurité de l'employeur
+R | Décret en Conseil d'État | R4121-2 : mise à jour du document unique
+D | Décret simple | Des modalités complémentaires
+
+Dans L4121-1, le 4 désigne la quatrième partie, le 1 le livre, le 2 le titre, le 1 le chapitre, et le dernier nombre l'article. Un article R précise souvent un article L de même sujet : lis les deux ensemble.
+
+## Obligatoire, conventionnel, volontaire
+@tab Trois forces différentes.
+Catégorie | Exemples | Peut-on l'écarter ?
+Obligatoire | Loi, décret, arrêté | Non
+Conventionnel | Convention collective, accord, contrat client | Non une fois applicable
+Volontaire | Norme ISO, recommandation, guide INRS | Oui, sauf si un texte ou un contrat l'impose
+
+Attention : un guide INRS ou une recommandation n'est pas une loi. Il sert pourtant de repère : un juge peut s'en servir pour apprécier ce que l'employeur savait ou aurait dû savoir.
+
+## Vérifier qu'un texte est à jour
+- Lis la version « en vigueur » sur Légifrance ou sur le Code du travail numérique (code.travail.gouv.fr).
+- Note la date d'entrée en vigueur, pas seulement la date de signature.
+- Regarde les versions à venir : un texte peut être publié avant de s'appliquer.
+- Écris dans ton livrable la référence et la date de consultation.
+
+## Le règlement intérieur
+Il est obligatoire à partir de 50 salariés (article L1311-2). Il fixe notamment les mesures d'application des règles de santé et de sécurité (article L1321-1). Une consigne utile dit qui fait quoi, quand, et ce qu'il faut faire en cas de problème.
+
+@cas Cas : « la norme nous oblige »
+Chez Logistique Bellevue (entreprise fictive), un chef d'équipe affirme : « ISO 45001 nous oblige à avoir un document unique. »
+? Que lui réponds-tu ?
+= Le document unique est exigé par le Code du travail (articles L4121-3 et L4121-3-1), que l'entreprise soit certifiée ou non. ISO 45001 est une norme volontaire : elle ne crée pas cette obligation.
+? Un client exige la certification dans son contrat. La norme devient-elle une loi ?
+= Non. Elle devient une obligation contractuelle entre les deux parties : la sanction vient du contrat.
+
+@exo Classer les sources
+? Classe du plus haut au plus bas : arrêté, loi, consigne de poste, directive européenne.
+= Directive européenne, loi, arrêté, consigne de poste.
+? « R4323-63 » : loi ou décret ? Quelle partie du Code ?
+= R : décret en Conseil d'État. Quatrième partie, santé et sécurité.
+? Une recommandation de la Cnam est-elle obligatoire ?
+= Non en tant que telle. Elle constitue un repère de bonne pratique reconnu.
+
+## Atelier numérique : le registre de veille
+@liv Registre de veille réglementaire, extrait
+Site : Logistique Bellevue (fictif)
+Revue : chaque mois, par le préventeur
+Référence | Sujet | Applicable ? | Ce que ça demande | Écart constaté | Action, responsable, échéance | Preuve
+L1311-2 | Règlement intérieur | Oui, 62 salariés | Établir un règlement intérieur | Consignes de sécurité anciennes | Réviser, RH, 31/03/2027 | Version datée
+R4323-63 | Escabeaux | Oui | Ne pas en faire un poste de travail | Escabeau utilisé au stock | Plateforme, chef de stock, immédiat | Photo, bon de commande
+Norme ISO 45001 | Système de management | Non, pas de certification visée | Rien d'obligatoire | Sans objet | Revoir si un client l'exige | Courriel direction
+@fin
+
+## Professional English
+@tab Cinq mots pour parler du droit.
+English | Français
+Law, statute | Loi
+Regulation | Règlement
+Compliance | Conformité
+Requirement | Exigence
+Case law | Jurisprudence
+
+## Production personnelle (45 min)
+- Cherche sur Légifrance trois articles liés à ton métier et note leur date d'entrée en vigueur.
+- Résume chacun en deux phrases simples, sans recopier.
+- Classe-les dans le registre de veille et écris une action si tu vois un écart.

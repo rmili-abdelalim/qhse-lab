@@ -110,5 +110,16 @@
   "BC07": "Analyser les risques et proposer des actions",
   "BC08": "Évaluer et améliorer",
   "BC09": "Animer et communiquer"
- }
+ },
+ "modeles": [
+  [
+   "modeles/epreuve-pratique.docx",
+   "Copie à remplir (DOCX)"
+  ],
+  [
+   "modeles/registre-risques.xlsx",
+   "Registre (XLSX)"
+  ]
+ ],
+ "simulateur": true
 }

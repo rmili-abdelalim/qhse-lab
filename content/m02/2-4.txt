@@ -1,0 +1,78 @@
+Après un accident grave, on entend « qui est responsable ? ». Il y a plusieurs réponses, avec des juges, des buts et des sanctions différents.
+
+@img responsabilites | Un accident ouvre trois voies distinctes : pénale pour punir, sécurité sociale et civile pour réparer, disciplinaire dans l'entreprise | Les voies peuvent s'ouvrir en même temps.
+
+@tab Punir, réparer, discipliner.
+Voie | But | Qui peut être visé
+Pénale | Sanctionner une infraction | Personne physique et personne morale
+Réparation | Indemniser la victime | Assurance accidents du travail, employeur en cas de faute inexcusable
+Disciplinaire | Sanctionner un manquement au travail | Salarié
+
+## La responsabilité pénale
+Pour les délits non intentionnels (article 121-3 du Code pénal), la loi distingue le lien entre la faute et le dommage. Celui qui cause directement le dommage peut répondre d'une faute simple. Celui qui n'a fait que créer la situation ou n'a pas pris les mesures répond d'une faute plus grave : violation manifestement délibérée d'une obligation particulière, ou faute caractérisée exposant à un risque d'une particulière gravité qu'il ne pouvait ignorer.
+
+@tab Atteintes involontaires : peines maximales pour une personne physique.
+Infraction | Peine | Si violation manifestement délibérée
+Homicide involontaire (221-6) | 3 ans et 45 000 euros | 5 ans et 75 000 euros
+Blessures avec incapacité de plus de 3 mois (222-19) | 2 ans et 30 000 euros | 3 ans et 45 000 euros
+
+La personne morale (l'entreprise) peut aussi être condamnée (article 121-2) ; pour une amende, son maximum est le quintuple de celui d'une personne physique (article 131-38).
+
+Sans accident, des infractions aux règles de santé et de sécurité sont déjà punissables : l'article L4741-1 prévoit 10 000 euros d'amende, appliquée autant de fois qu'il y a de travailleurs concernés ; en récidive, un an d'emprisonnement et 30 000 euros.
+
+## La délégation de pouvoirs
+Le chef d'entreprise peut confier à un salarié une partie de ses obligations. La jurisprudence exige trois conditions : la compétence, l'autorité et les moyens nécessaires. La délégation doit être réelle, précise et acceptée ; un écrit est la meilleure preuve.
+
+- Une fonction de préventeur ne vaut pas délégation : conseiller n'est pas décider.
+- Sans budget ni pouvoir d'arrêter un travail, la délégation est fragile.
+- Le délégataire peut voir sa responsabilité pénale engagée à la place du dirigeant, dans le périmètre confié.
+
+## La réparation et la faute inexcusable
+L'assurance accidents du travail et maladies professionnelles indemnise la victime sans qu'elle ait à prouver une faute, mais de façon forfaitaire. Si l'employeur a commis une faute inexcusable (article L452-1 du Code de la sécurité sociale), la victime obtient une majoration de sa rente et la réparation d'autres préjudices.
+
+La jurisprudence la retient quand l'employeur avait ou aurait dû avoir conscience du danger et n'a pas pris les mesures nécessaires. Si le salarié ou un élu du CSE avait signalé le risque qui s'est réalisé, le bénéfice de la faute inexcusable est de droit (article L4131-4 du Code du travail).
+
+## La leçon pour le terrain
+Un signalement n'est jamais un papier de plus. Il faut le dater, répondre, agir et prouver ce qui a été fait. Ne modifie et n'antidate jamais un document après un accident : c'est une faute grave.
+
+@cas Étude de cas : la mezzanine
+Chez Logistique Bellevue, un garde-corps de mezzanine manque depuis deux mois. Un élu l'a signalé par courriel. Un préparateur chute et subit une incapacité de quatre mois.
+? Quelles voies peuvent s'ouvrir ?
+= Une voie pénale (blessures involontaires, infractions aux règles de sécurité), une réparation par l'assurance avec une demande de faute inexcusable, et un examen interne des décisions prises.
+? Quel effet a le courriel ?
+= Le risque qui s'est réalisé avait été signalé : la faute inexcusable est de droit selon l'article L4131-4.
+? Le préventeur a alerté deux fois par écrit et n'avait aucun budget. Est-il forcément responsable ?
+= Non. Sans délégation avec autorité et moyens, il n'est pas le décideur. Sa responsabilité s'apprécie sur sa faute personnelle : ses écrits montrent ce qu'il a fait. Un juge tranche, pas un cours.
+
+@exo Vrai ou faux
+? La responsabilité pénale de l'employeur peut être assurée.
+= Faux. Une peine est personnelle et une amende pénale ne s'assure pas.
+? Une délégation signée par un salarié sans moyens suffit.
+= Faux. Compétence, autorité et moyens sont nécessaires.
+? Sans accident, il n'y a jamais de sanction.
+= Faux. L'article L4741-1 punit des manquements même sans accident.
+
+## Livrable professionnel
+@liv Traçabilité d'un signalement, exemple rempli
+Signalement n° 2027-004, Logistique Bellevue (fictive)
+Étape | Date | Qui | Ce qui est fait | Preuve
+Signalement | 03/02/2027 | Élue du CSE | Garde-corps manquant sur la mezzanine | Courriel
+Mise en sécurité | 03/02/2027 | Chef d'équipe | Accès fermé, affiche | Photo datée
+Décision | 04/02/2027 | Directeur du site | Commande du garde-corps | Bon de commande
+Vérification | 11/02/2027 | Préventeur | Pose contrôlée, accès rouvert | Fiche signée
+Retour | 11/02/2027 | Préventeur | Réponse à l'élue | Courriel
+@fin
+
+## Professional English
+@tab Cinq mots pour les responsabilités.
+English | Français
+Liability | Responsabilité
+Criminal offence | Infraction pénale
+Negligence | Négligence
+Delegation of authority | Délégation de pouvoirs
+Compensation | Indemnisation
+
+## Production personnelle (45 min)
+- Écris une délégation fictive en 6 lignes : périmètre, autorité, moyens, durée, compte rendu.
+- Reprends le cas de la mezzanine et liste les preuves qui manqueraient sans traçabilité.
+- Réponds en 5 lignes : pourquoi conseiller n'est-il pas décider ?

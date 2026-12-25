@@ -3,7 +3,7 @@ import json, tempfile, os
 from playwright.sync_api import sync_playwright
 U = 'http://localhost:8765/'
 ex = json.load(open(os.path.join(os.path.dirname(__file__), '../data/m01/examen.json')))
-routes = ['', 'module/1', *[f'cours/1-{i}' for i in range(1, 6)], 'tp/tp1', 'tp/tp2', 'tp/tp3', 'examen', 'matrice', 'epreuve', 'referentiel', 'glossaire', 'fiches', 'historique', 'recherche/risque', 'inconnue', 'module/7', '__proto__']
+routes = ['', 'module/1', *[f'cours/1-{i}' for i in range(1, 6)], 'tp/tp1', 'tp/tp2', 'tp/tp3', 'examen', 'matrice', 'epreuve', 'referentiel', 'glossaire', 'fiches', 'historique', 'module/2', *[f'cours/2-{i}' for i in range(1, 6)], 'tp/m2tp1', 'tp/m2tp2', 'tp/m2tp3', 'examen/2', 'epreuve/2', 'recherche/risque', 'inconnue', 'module/7', '__proto__']
 with sync_playwright() as p:
     b = p.chromium.launch()
     for largeur in (1280, 768, 360):
@@ -60,6 +60,24 @@ with sync_playwright() as p:
             pg.goto(U + f'#/cours/1-{i}'); pg.wait_for_selector('h1')
             for img in pg.locator('main img').all():
                 img.scroll_into_view_if_needed(); assert img.evaluate('e => e.complete && e.naturalWidth > 0')
+        ex2 = json.load(open(os.path.join(os.path.dirname(__file__), '../data/m02/examen.json')))
+        pg.goto(U + '#/examen/2'); b2 = {q['q']: q['options'][q['bonne']] for q in ex2}
+        for i in range(20):
+            f = pg.locator('fieldset').nth(i); f.get_by_label(b2[f.locator('legend').inner_text().split('. ', 1)[1]], exact=True).check()
+        pg.click('text=Corriger mon examen'); pg.wait_for_selector('text=Note : 20 sur 20')
+        pg.goto(U + '#/epreuve/2'); pg.fill('#reponse', 'Je fais arrêter le convoyeur et je préviens la direction tout de suite.'); pg.click('text=Voir le corrigé et le barème')
+        boites = pg.locator('main input[type=checkbox]')
+        for i in range(boites.count()): boites.nth(i).check()
+        pg.wait_for_selector('text=Épreuve validée')
+        pg.reload(); pg.wait_for_selector('text=Épreuve validée')
+        for f in ['veille.xlsx', 'epreuve-2.docx', *[f'livrable-2-{i}.docx' for i in range(1, 6)]]:
+            assert pg.request.get(U + 'modeles/' + f).ok, f
+        for i in range(1, 6):
+            pg.goto(U + f'#/cours/2-{i}'); pg.wait_for_selector('h1')
+            for img in pg.locator('main img').all():
+                img.scroll_into_view_if_needed(); assert img.evaluate('e => e.complete && e.naturalWidth > 0')
+        if largeur == 360:
+            pg.goto(U + '#/cours/2-4'); pg.screenshot(path='/tmp/m2.png', full_page=True)
         assert not erreurs, erreurs
         print('OK', largeur)
         if largeur == 360:

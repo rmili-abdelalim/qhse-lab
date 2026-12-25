@@ -1,0 +1,80 @@
+L'employeur porte l'obligation de sécurité, mais chacun a des devoirs et des droits. Tu dois savoir les dire sans mélanger.
+
+## L'obligation de l'employeur
+L'article L4121-1 lui impose de prendre les mesures nécessaires pour assurer la sécurité et protéger la santé physique et mentale des travailleurs. Ces mesures comprennent des actions de prévention, d'information et de formation, et une organisation avec des moyens adaptés. Il les adapte quand les circonstances changent.
+
+@img obligations | Trois piliers de l'obligation de l'employeur : prévenir, informer et former, organiser et donner des moyens, le tout reposant sur le document unique | Une affiche ou une consigne seule ne suffit pas.
+
+## Ce que cela veut dire au quotidien
+- Évaluer les risques et tenir le document unique (L4121-3, L4121-3-1).
+- Appliquer les neuf principes généraux de prévention (L4121-2).
+- Tenir compte des capacités de la personne avant de lui confier une tâche (L4121-4).
+- Coopérer quand plusieurs entreprises travaillent au même endroit (L4121-5).
+- Ne jamais faire payer les mesures de sécurité aux salariés (L4122-2).
+
+## La formation à la sécurité
+L'article L4141-2 prévoit une formation pratique et appropriée pour les nouveaux embauchés, les salariés qui changent de poste ou de technique, les salariés temporaires, et, à la demande du médecin du travail, ceux qui reprennent après un arrêt d'au moins 21 jours. Les CDD, intérimaires et stagiaires sur des postes à risques particuliers reçoivent une formation renforcée (L4154-2).
+
+Passeport de prévention : l'employeur déclare depuis le 16 mars 2026 certaines formations santé et sécurité ; à partir du 1er janvier 2027, toutes les catégories sont à déclarer, avec un délai de 6 mois. Vérifie le calendrier avant d'agir : il a déjà évolué.
+
+## Les devoirs du salarié
+Selon l'article L4122-1, chaque travailleur prend soin de sa santé et de sa sécurité, et de celles des personnes concernées par ses actes ou ses oublis, selon ses instructions, sa formation et ses possibilités. Cela ne retire rien à la responsabilité de l'employeur.
+
+Un manquement peut être sanctionné par la discipline prévue au règlement intérieur. Mais on cherche d'abord la cause : consigne inconnue, matériel absent, cadence impossible ?
+
+## Alerte et droit de retrait
+- Le salarié alerte immédiatement l'employeur d'un danger grave et imminent et peut se retirer (L4131-1).
+- Aucune sanction ni retenue de salaire si le motif est raisonnable (L4131-3).
+- Le retrait ne doit pas créer un nouveau danger grave et imminent pour autrui (L4132-1).
+- Un représentant du personnel au CSE peut aussi donner l'alerte, consignée par écrit (L4131-2).
+
+@tab Trois situations, trois réactions.
+Situation | Droit de retrait ? | Réaction du préventeur
+Câble sous tension dénudé à côté du poste | Motif raisonnable probable | Couper, isoler, alerter, tracer
+Chaise inconfortable | Non, pas de danger grave et imminent | Inscrire, évaluer le poste
+Agent seul face à une odeur de gaz | Oui | Évacuer, alerter, ne pas intervenir seul
+
+## Des calculs simples
+Exemple : un atelier emploie 8 personnes sans formation au poste. Une amende pénale de 10 000 euros peut être appliquée autant de fois qu'il y a de travailleurs concernés (article L4741-1), pour les dispositions visées par ce texte : au maximum 8 × 10 000 = 80 000 euros. Il s'agit d'un plafond théorique, pas d'une prévision.
+
+@cas Étude de cas : la nuit d'intérim
+Un intérimaire arrive à 21 h chez Logistique Bellevue. On lui donne un gilet et on lui dit de suivre un collègue. Il doit conduire un transpalette électrique.
+? Cite deux manquements possibles.
+= Pas de formation pratique à la sécurité à l'arrivée (L4141-2) et pas de vérification de ses compétences et autorisations pour l'engin (L4121-4). Si le poste présente des risques particuliers, la formation renforcée manque aussi (L4154-2).
+? Que fais-tu tout de suite ?
+= Il ne conduit pas l'engin tant que la compétence, l'autorisation et la formation ne sont pas vérifiées. On lui donne une autre tâche et on prévient le responsable de nuit.
+? Qui est son employeur ?
+= L'entreprise de travail temporaire. L'entreprise utilisatrice reste responsable des conditions d'exécution du travail pendant la mission, dont la santé et la sécurité (article L1251-21).
+
+@exo Vrai ou faux
+? Un salarié formé ne peut plus invoquer la responsabilité de l'employeur.
+= Faux. Les devoirs du salarié n'effacent pas l'obligation de l'employeur.
+? L'employeur peut retenir le prix des gants sur le salaire.
+= Faux. Les mesures de sécurité ne sont pas à la charge du travailleur (L4122-2).
+? Le droit de retrait exige l'accord du chef.
+= Faux. Le salarié alerte, mais n'a pas besoin d'une autorisation pour se retirer.
+
+## Livrable professionnel
+@liv Fiche d'accueil sécurité au poste, exemple rempli
+Entreprise : Logistique Bellevue (fictive)
+Poste : préparation de commandes de nuit
+Thème | Ce qui est expliqué et montré | Fait le | Preuve
+Circulation | Allées piétonnes, priorités, zone de chargement | 05/01/2027 | Visite signée
+Manutention | Aides disponibles, charge, posture | 05/01/2027 | Démonstration
+Urgence | Alarme, issue, point de rassemblement, secouristes de nuit | 05/01/2027 | Parcours réel
+Droits et devoirs | Signaler, se retirer en cas de danger grave et imminent | 05/01/2027 | Signature
+@fin
+
+## Professional English
+@tab Cinq expressions utiles.
+English | Français
+Employer's duty of care | Obligation de sécurité de l'employeur
+Safety induction | Accueil sécurité
+Temporary worker | Intérimaire
+Right to stop work | Droit de retrait
+To report a hazard | Signaler un danger
+
+## Production personnelle (45 min)
+- Rédige la fiche d'accueil d'un poste que tu connais, sans données réelles.
+- Écris en 5 lignes la marche à suivre pour un danger grave et imminent la nuit.
+- Note une consigne de ton expérience qui était impossible à respecter, et ce qu'il aurait fallu changer.

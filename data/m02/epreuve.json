@@ -1,0 +1,106 @@
+{
+ "titre": "Épreuve pratique de fin de module 2",
+ "duree": "2 h 15",
+ "seuil": 14,
+ "contexte": "Messageries du Parc (entreprise fictive) : 74 salariés, tri de colis de nuit, intérimaires chaque semaine. Tu arrives à 23 h pour faire un point réglementaire avec le chef de nuit.",
+ "observations": [
+  "Un convoyeur tourne sans son carter de protection ; un élu l’a écrit au registre il y a 10 jours.",
+  "Deux intérimaires commencent ce soir sans accueil au poste.",
+  "Un accident avec blessure au dos, survenu mardi, n’a pas été déclaré : on est vendredi.",
+  "Le règlement intérieur date d’avant le déménagement.",
+  "Aucune réunion du CSE n’a porté sur la santé et la sécurité depuis huit mois.",
+  "Le chef de nuit dit avoir « la délégation sécurité », sans écrit ni budget."
+ ],
+ "consignes": [
+  "Dis ce que tu fais arrêter ou corriger tout de suite, et qui tu alertes.",
+  "Pour chaque observation : règle en cause, avec sa référence, et risque juridique.",
+  "Construis un plan d’action : responsable, échéance, preuve.",
+  "Rédige une note d’une page à la direction, sans conclure à la place d’un juge."
+ ],
+ "criteres": [
+  {
+   "bloc": "BC05",
+   "points": 2,
+   "texte": "Le convoyeur sans carter est arrêté tout de suite et la direction alertée",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC05",
+   "points": 2,
+   "texte": "Les intérimaires ne prennent pas le poste sans formation à la sécurité",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC05",
+   "points": 2,
+   "texte": "L’accident non déclaré est signalé comme en retard : déclarer sans attendre",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 2,
+   "texte": "Le signalement de l’élu et son effet sur la faute inexcusable sont expliqués",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 2,
+   "texte": "La délégation est analysée avec ses trois conditions",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 2,
+   "texte": "La périodicité des réunions santé-sécurité du CSE est traitée",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 2,
+   "texte": "Règlement intérieur : obligation à 74 salariés et mise à jour",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "Chaque point cite une référence juste",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC09",
+   "points": 2,
+   "texte": "Le plan a responsable, échéance et preuve pour chaque action",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC09",
+   "points": 2,
+   "texte": "La note tient sur une page, factuelle et prudente",
+   "eliminatoire": false
+  }
+ ],
+ "competences": {
+  "BC05": "Agir en responsabilité",
+  "BC06": "Mettre en place une démarche QHSSE",
+  "BC07": "Analyser les risques et dysfonctionnements",
+  "BC09": "Communiquer sur la démarche"
+ },
+ "corrige": [
+  "Tout de suite : arrêt du convoyeur jusqu’à remise en place du carter ; pas de prise de poste sans formation ; déclaration de l’accident engagée le soir même par l’astreinte.",
+  "Le signalement écrit du risque rend la faute inexcusable de droit s’il se réalise (L4131-4).",
+  "Accident de mardi : le délai de 48 heures est dépassé ; déclarer immédiatement et expliquer la date de connaissance.",
+  "CSE : au moins quatre réunions par an sur la santé et la sécurité (L2315-27). Règlement intérieur obligatoire à partir de 50 salariés (L1311-2).",
+  "Délégation : sans moyens ni précision, elle est très fragile ; proposer un écrit avec compétence, autorité, budget.",
+  "Note : faits, références, décisions attendues avec une date, sans désigner de coupable."
+ ],
+ "modeles": [
+  [
+   "modeles/epreuve-2.docx",
+   "Copie à remplir (DOCX)"
+  ],
+  [
+   "modeles/veille.xlsx",
+   "Registre de veille (XLSX)"
+  ]
+ ]
+}

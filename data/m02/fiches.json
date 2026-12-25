@@ -1,0 +1,86 @@
+[
+ {
+  "cours": "2-1",
+  "titre": "Les sources du droit et le Code du travail",
+  "points": [
+   "Loi et décret s’imposent ; norme et guide sont en principe volontaires.",
+   "L, R, D disent la nature ; la partie 4 traite santé et sécurité.",
+   "Toujours noter la référence et la date de consultation.",
+   "Ordre : Constitution, Europe, loi, règlement, accords, règlement intérieur."
+  ],
+  "questions": [
+   [
+    "Un guide INRS est-il une loi ?",
+    "Non, c’est un repère."
+   ]
+  ]
+ },
+ {
+  "cours": "2-2",
+  "titre": "Obligations de l’employeur et du salarié",
+  "points": [
+   "L’employeur prévient, informe, forme et organise.",
+   "Les devoirs du salarié ne retirent rien à ceux de l’employeur.",
+   "Retrait : motif raisonnable de danger grave et imminent, sans créer de danger pour autrui.",
+   "Formation : embauche, changement, temporaire, reprise sur demande médicale.",
+   "Intérim à risque : formation renforcée."
+  ],
+  "questions": [
+   [
+    "Qui paie les EPI ?",
+    "L’employeur."
+   ]
+  ]
+ },
+ {
+  "cours": "2-3",
+  "titre": "Les instances de prévention",
+  "points": [
+   "CSE à partir de 11 salariés sur 12 mois ; rôle élargi à 50.",
+   "CSSCT obligatoire à partir de 300 et dans certains sites à risques.",
+   "L’employeur décide ; les autres représentent, conseillent ou contrôlent.",
+   "4 réunions santé-sécurité par an au minimum.",
+   "Désaccord sur un danger grave : réunion sous 24 h."
+  ],
+  "questions": [
+   [
+    "Seuil du CSE ?",
+    "11 salariés pendant 12 mois."
+   ]
+  ]
+ },
+ {
+  "cours": "2-4",
+  "titre": "Responsabilités civile et pénale, délégation",
+  "points": [
+   "Pénal : punir. Sécurité sociale et civil : réparer.",
+   "Délégation : compétence, autorité, moyens.",
+   "Un risque signalé puis réalisé rend la faute inexcusable de droit.",
+   "L4741-1 : 10 000 euros par travailleur concerné.",
+   "Ne jamais antidater."
+  ],
+  "questions": [
+   [
+    "Délégation : 3 conditions ?",
+    "Compétence, autorité, moyens."
+   ]
+  ]
+ },
+ {
+  "cours": "2-5",
+  "titre": "Accident, maladie professionnelle et veille",
+  "points": [
+   "Secourir, sécuriser, informer, déclarer, analyser.",
+   "48 heures pour l’employeur, sans dimanches ni jours fériés.",
+   "La veille finit par une action ou une décision tracée.",
+   "TF = AT avec arrêt × 1 000 000 ÷ heures. TG = journées perdues × 1 000 ÷ heures.",
+   "Réserves : 10 jours francs."
+  ],
+  "questions": [
+   [
+    "Délai de la déclaration d’accident ?",
+    "48 h hors dimanches et jours fériés."
+   ]
+  ]
+ }
+]

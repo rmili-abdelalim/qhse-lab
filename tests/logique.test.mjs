@@ -30,3 +30,9 @@ test('import : garde les anciens risques et un danger immédiat non coté', () =
   const e = nettoyer({ version: 1, matrice: [{ risque: 'a', g: 2, f: 3 }, { risque: 'b', immediat: true, maitrise: '__proto__' }, { risque: 'c' }] });
   assert.deepEqual(e.matrice.map((r) => [r.risque, r.g, r.maitrise]), [['a', 2, ''], ['b', null, '']]);
 });
+test('module 2 : volumes et tirage', () => {
+  const ex = lire('m02/examen.json');
+  assert.equal(lire('m02/cours.json').length, 5); assert.equal(lire('m02/tp.json').length, 3); assert.equal(ex.length, 30);
+  assert.ok(ex.every((q) => q.options.length === 4 && new Set(q.options).size === 4 && q.explication));
+  assert.equal(tirer(ex).length, 20); assert.equal(lire('m02/epreuve.json').criteres.reduce((n, c) => n + c.points, 0), 20);
+});
