@@ -43,7 +43,8 @@ Situation | Sanction | Texte
 Résultats non transcrits ou non mis à jour | Contravention de 5e classe : 1 500 euros au plus, 3 000 en récidive ; personne morale : 7 500, puis 15 000 en récidive | R4741-1 ; Code pénal 131-41, 132-11, 132-15
 Document unique absent, sans poursuites pénales | Avertissement ou amende administrative de 4 000 euros au plus par travailleur concerné | L8115-1, 6° et L8115-3
 Récidive administrative | 8 000 euros au plus dans les 2 ans suivant une amende ; 6 000 euros dans l'année suivant un avertissement | L8115-3
-Entrave au CSE (accès au document, consultation) | Délit : jusqu'à un an d'emprisonnement et 7 500 euros | L2317-1
+Entrave à la constitution du CSE ou à la libre désignation de ses membres | Un an d'emprisonnement et 7 500 euros d'amende | L2317-1
+Entrave au fonctionnement régulier du CSE, par exemple ne pas le consulter | 7 500 euros d'amende | L2317-1
 
 L'amende administrative vient de la loi n° 2026-534 du 25 juin 2026 (article 48), publiée au Journal officiel le 26 juin 2026. Elle vise l'absence de document unique ; un document non mis à jour relève de la contravention ci-dessus. En cas d'accident, un document absent ou périmé pèse aussi dans l'appréciation de la faute inexcusable.
 
