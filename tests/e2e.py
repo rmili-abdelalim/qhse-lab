@@ -3,7 +3,7 @@ import json, tempfile, os
 from playwright.sync_api import sync_playwright
 U = 'http://localhost:8765/'
 ex = json.load(open(os.path.join(os.path.dirname(__file__), '../data/m01/examen.json')))
-routes = ['', 'module/1', *[f'cours/1-{i}' for i in range(1, 6)], 'tp/tp1', 'tp/tp2', 'tp/tp3', 'examen', 'matrice', 'epreuve', 'referentiel', 'glossaire', 'fiches', 'historique', 'module/2', 'module/3', 'module/4', *[f'cours/4-{i}' for i in range(1, 6)], 'tp/m4tp1', 'tp/m4tp2', 'tp/m4tp3', 'examen/4', 'epreuve/4', *[f'cours/3-{i}' for i in range(1, 6)], 'tp/m3tp1', 'tp/m3tp2', 'tp/m3tp3', 'examen/3', 'epreuve/3', 'duerp', *[f'cours/2-{i}' for i in range(1, 6)], 'tp/m2tp1', 'tp/m2tp2', 'tp/m2tp3', 'examen/2', 'epreuve/2', 'recherche/risque', 'inconnue', 'module/7', '__proto__']
+routes = ['', 'module/1', *[f'cours/1-{i}' for i in range(1, 6)], 'tp/tp1', 'tp/tp2', 'tp/tp3', 'examen', 'matrice', 'epreuve', 'referentiel', 'glossaire', 'fiches', 'historique', 'module/2', 'module/3', 'module/4', 'module/5', *[f'cours/5-{i}' for i in range(1, 6)], 'tp/m5tp1', 'tp/m5tp2', 'tp/m5tp3', 'examen/5', 'epreuve/5', *[f'cours/4-{i}' for i in range(1, 6)], 'tp/m4tp1', 'tp/m4tp2', 'tp/m4tp3', 'examen/4', 'epreuve/4', *[f'cours/3-{i}' for i in range(1, 6)], 'tp/m3tp1', 'tp/m3tp2', 'tp/m3tp3', 'examen/3', 'epreuve/3', 'duerp', *[f'cours/2-{i}' for i in range(1, 6)], 'tp/m2tp1', 'tp/m2tp2', 'tp/m2tp3', 'examen/2', 'epreuve/2', 'recherche/risque', 'inconnue', 'module/7', '__proto__']
 with sync_playwright() as p:
     b = p.chromium.launch()
     for largeur in (1280, 768, 360):
@@ -114,6 +114,14 @@ with sync_playwright() as p:
         for i in range(1, 6):
             pg.goto(U + f'#/cours/4-{i}'); pg.wait_for_selector('h1')
             assert pg.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'débordement 4-{i}'
+            for img in pg.locator('main img').all():
+                img.scroll_into_view_if_needed(); assert img.evaluate('e => e.complete && e.naturalWidth > 0')
+        for f in ['expositions.xlsx', 'epreuve-5.docx', *[f'livrable-5-{i}.docx' for i in range(1, 6)]]:
+            assert pg.request.get(U + 'modeles/' + f).ok, f
+        for i in range(1, 6):
+            pg.goto(U + f'#/cours/5-{i}'); pg.wait_for_selector('h1')
+            assert pg.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'débordement 5-{i}'
+            if i == 2: pg.screenshot(path=f'/tmp/m5-{largeur}.png', full_page=True)
             for img in pg.locator('main img').all():
                 img.scroll_into_view_if_needed(); assert img.evaluate('e => e.complete && e.naturalWidth > 0')
         pg.goto(U + '#/tp/m4tp2'); pg.wait_for_selector('h1'); pg.fill('textarea', 'Ma synthèse rédigée pour les trois groupes de l’enquête fictive.'); pg.click('button:has-text("corrigé")'); pg.wait_for_selector('text=Plan d’action rempli')

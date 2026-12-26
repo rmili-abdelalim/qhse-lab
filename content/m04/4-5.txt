@@ -10,6 +10,7 @@ Travailleur de nuit | Au moins 3 heures de nuit deux fois par semaine selon l'ho
 Durée quotidienne | 8 heures au plus, avec des dérogations encadrées, notamment pour la garde et la surveillance | L3122-6, L3122-17, R3122-7
 Durée hebdomadaire | 40 heures en moyenne sur 12 semaines consécutives ; jusqu'à 44 heures si un accord ou la convention le prévoit et que l'activité le justifie | L3122-7 et L3122-18
 Pause | Au moins 20 minutes consécutives dès que le travail quotidien atteint 6 heures | L3121-16
+Au-delà de la durée quotidienne maximale | Repos au moins égal aux heures accomplies au-delà, pris dès que possible | R3122-3
 Contreparties | Repos compensateur obligatoire | L3122-8
 Repos quotidien | 11 heures consécutives en principe | L3131-1
 Suivi en santé | Visite avant l'affectation puis tous les 3 ans au plus | R4624-17 et R4624-18
@@ -24,7 +25,17 @@ Durée hebdomadaire des travailleurs de nuit | Jusqu'à 44 heures en moyenne sur
 Repos compensateur | 1 % par heure travaillée entre 21 h et 6 h
 Majoration | 10 % du taux horaire minimum conventionnel entre 21 h et 6 h
 
-Vérifie sur Légifrance la version en vigueur et les accords d'entreprise plus favorables. La pause reste au moins celle du Code du travail.
+Vérifie sur Légifrance la version en vigueur et les accords d'entreprise plus favorables.
+
+La pause de 30 minutes rémunérée prévue par l'accord du 15 juillet 2014 concerne la sûreté aéroportuaire. Pour la surveillance ou la sécurité incendie hors de ce champ, le repère du cours reste la pause légale de 20 minutes, sauf accord plus favorable.
+
+## Deux repos à ne pas confondre
+@tab Deux droits distincts, qui se comptent séparément.
+Repos | Déclencheur | Calcul
+Dépassement des 8 heures (article R3122-3) | Travail effectif de nuit au-delà de la durée quotidienne maximale | Durée au moins égale au dépassement, à prendre dès que possible
+Repos conventionnel (avenant du 25 septembre 2001) | Heures travaillées entre 21 h et 6 h | 1 % de ces heures
+
+Exemple : une vacation de 11 h 10 de travail effectif dépasse 8 heures de 3 h 10 : le repos lié au dépassement est d'au moins 3 h 10. Sur les 8 h 10 effectuées entre 21 h et 6 h, le repos conventionnel de 1 % représente environ 5 minutes.
 
 ## Amplitude et travail effectif
 L'amplitude va de la prise de poste à la fin de service, pauses comprises. Le travail effectif est le temps où le salarié est à la disposition de l'employeur et suit ses directives sans pouvoir vaquer librement (article L3121-1). Une vraie pause n'en fait pas partie. Une pause pendant laquelle l'agent doit rester prêt à intervenir reste du travail effectif (article L3121-2). Exemple : de 19 h à 7 h avec 30 et 20 minutes de vraies pauses, l'amplitude est de 12 heures et le travail effectif de 11 h 10.

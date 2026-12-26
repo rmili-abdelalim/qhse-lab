@@ -197,3 +197,39 @@ for n in range(2, 12):
 sy['A13'] = 'Écris un groupe par case jaune, comme dans « Réponses ». Échelle 0 (jamais) à 3 (souvent). Moins de 5 réponses : masqué. Aucun nom.'
 sy.protection.sheet = True
 wr.save(OUT / 'synthese-rps.xlsx')
+
+# Module 5 : copie de l'épreuve et calculateur d'expositions.
+e5 = json.loads((ROOT / 'data/m05/epreuve.json').read_text())
+d = document(e5['titre'], True)
+d.add_paragraph(f"Nom ou pseudonyme :        Date :        Durée : {e5['duree']}"); d.add_paragraph(e5['contexte'])
+for o in e5['observations']: d.add_paragraph(o, style='List Number 3')
+d.add_heading('1. Tout de suite', 1); tableau(d, ['Arrêter ou isoler', 'Personne alertée'], [['', '']] * 5)
+d.add_heading('2. Analyse et actions', 1); tableau(d, ['Situation', 'Danger et personnes exposées', 'Action', 'Rôle et échéance'], [['', '', '', '']] * 5)
+d.add_heading('3. Note à la direction', 1)
+for x in ('Objet :', 'Faits constatés :', 'Hypothèses à vérifier :', 'Décisions attendues et date :'): d.add_paragraph(x); d.add_paragraph()
+d.save(OUT / 'epreuve-5.docx')
+
+def libre(ws, plage):
+    for row in ws[plage]:
+        for c in row: c.protection = Protection(locked=False)
+def proteger(ws): ws.protection.sheet = True; ws.protection.autoFilter = False
+def positif(ws, plage, mini=0, maxi=10000000):
+    v = DataValidation(type='decimal', operator='between', formula1=str(mini), formula2=str(maxi), allow_blank=True)
+    v.showErrorMessage = True; v.errorStyle = 'stop'; v.error = f'Saisis un nombre entre {mini} et {maxi}.'; ws.add_data_validation(v); v.add(plage)
+wx = Workbook(); b = wx.active; b.title = 'Bruit'
+feuille(b, ['Phase', 'Niveau en dB(A)', 'Durée en heures', 'Énergie'], [34, 18, 18, 18], 10)
+for n in range(2, 12): b[f'D{n}'] = f'=IF(OR(B{n}="",C{n}=""),0,C{n}*10^(B{n}/10))'
+libre(b, 'A2:C11'); positif(b, 'B2:B11', 0, 160); positif(b, 'C2:C11', 0, 24)
+b['A13'] = 'Exposition sur 8 heures, dB(A)'; b['B13'] = '=IF(SUM(D2:D11)=0,"",ROUND(10*LOG10(SUM(D2:D11)/8),1))'
+b['A14'] = 'Comparaison (R4431-2)'; b['B14'] = '=IF(B13="","",IF(B13>87,"Au-dessus de 87 : vérifier avec protecteurs",IF(B13>=85,"Action supérieure : 85",IF(B13>=80,"Action inférieure : 80","Sous 80"))))'
+b['A15'] = 'Durée totale saisie (h)'; b['B15'] = '=SUM(C2:C11)'
+b['A17'] = 'Remplis les colonnes A à C. Résultat indicatif : une mesure par une personne compétente reste nécessaire.'
+proteger(b)
+p = wx.create_sheet('Produits'); feuille(p, ['Produit', 'Usage', 'CMR ?', 'Date de la FDS', 'Substitution étudiée ?', 'Alerte'], [30, 30, 10, 16, 22, 34], 40)
+for n in range(2, 42): p[f'F{n}'] = f'=IF(A{n}="","",IF(AND(C{n}="oui",E{n}<>"oui"),"CMR : substitution à étudier",IF(D{n}="","FDS à obtenir",IF(TODAY()-D{n}>1095,"FDS à revoir","À suivre"))))'
+libre(p, 'A2:E41'); liste_choix(p, 'C2:C41', '"oui,non"'); liste_choix(p, 'E2:E41', '"oui,non"'); dates(p, 'D2:D41'); proteger(p)
+k = wx.create_sheet('Indicateurs'); feuille(k, ['Période', 'Heures travaillées', 'Accidents avec arrêt', 'Journées d’arrêt', 'Taux de fréquence', 'Taux de gravité'], [20, 20, 22, 20, 20, 18], 12)
+for n in range(2, 14):
+    k[f'E{n}'] = f'=IF(OR(N(B{n})=0,C{n}=""),"",ROUND(C{n}*1000000/B{n},1))'; k[f'F{n}'] = f'=IF(OR(N(B{n})=0,D{n}=""),"",ROUND(D{n}*1000/B{n},2))'
+libre(k, 'A2:D13'); positif(k, 'B2:D13'); proteger(k)
+wx.save(OUT / 'expositions.xlsx')

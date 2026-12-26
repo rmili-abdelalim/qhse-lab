@@ -1,0 +1,1622 @@
+[
+ {
+  "id": "5-1",
+  "titre": "Risque chimique",
+  "objectifs": [
+   "Distinguer danger, exposition et risque",
+   "Exploiter une étiquette et une FDS",
+   "Appliquer l’ordre des actions",
+   "Connaître les règles CMR et amiante"
+  ],
+  "retenir": [
+   "Substituer et capter avant de protéger la personne.",
+   "La FDS a 16 rubriques ; elle ne remplace pas l’évaluation.",
+   "CMR : liste des travailleurs exposés, conservée au moins 40 ans par le service de santé.",
+   "Amiante : repérage avant travaux, 10 fibres par litre sur 8 heures."
+  ],
+  "refs": "l4121-2 r4412-93-1 r4412-93-3 r4412-149 l4412-2 r4412-100 chimie amiante",
+  "duree": "3 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h 30"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "30 min"
+   ],
+   [
+    "Production personnelle",
+    "45 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, article L4121-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4121-2",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4412-93-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4412-93-1",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4412-93-3",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4412-93-3",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4412-149",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4412-149",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4412-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4412-2",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4412-100",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4412-100",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, risques chimiques",
+    "url": "https://www.inrs.fr/risques/chimiques",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, prévention du risque amiante",
+    "url": "https://www.inrs.fr/risques/amiante/prevention-risque-amiante",
+    "date": "consulté le 26/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Un produit chimique peut blesser en une seconde ou rendre malade vingt ans plus tard. La démarche consiste à savoir ce qui est présent, ce que les personnes font avec, puis à supprimer ou réduire l'exposition à la source."
+   },
+   {
+    "t": "img",
+    "src": "img/chimique.svg",
+    "alt": "Agir dans l'ordre : substituer, capter à la source, organiser, puis protéger individuellement",
+    "legende": "La protection individuelle complète les autres mesures, elle ne les remplace pas."
+   },
+   {
+    "t": "h",
+    "x": "Danger, exposition, risque"
+   },
+   {
+    "t": "p",
+    "x": "Le danger est la propriété du produit. L'exposition décrit la façon dont une personne le rencontre : inhalation, contact avec la peau ou les yeux, ingestion. Le risque combine les deux. Un produit très dangereux enfermé dans un circuit étanche expose peu en marche normale, mais beaucoup lors d'une fuite ou d'une maintenance. Il faut donc évaluer les situations normales, les opérations particulières et les incidents."
+   },
+   {
+    "t": "h",
+    "x": "Lire l'étiquette et la fiche de données de sécurité"
+   },
+   {
+    "t": "p",
+    "x": "L'étiquette suit le règlement européen CLP : pictogrammes, mention d'avertissement « Danger » ou « Attention », mentions de danger H et conseils de prudence P. La fiche de données de sécurité (FDS) comporte 16 rubriques. Le fournisseur la transmet ; l'employeur la tient à disposition et la traduit en consignes courtes au poste."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Rubrique",
+     "Ce que tu y cherches"
+    ],
+    "lignes": [
+     [
+      "2",
+      "Identification des dangers"
+     ],
+     [
+      "4",
+      "Premiers secours"
+     ],
+     [
+      "5",
+      "Lutte contre l'incendie"
+     ],
+     [
+      "6",
+      "Dispersion accidentelle"
+     ],
+     [
+      "7 et 10",
+      "Stockage et incompatibilités"
+     ],
+     [
+      "8",
+      "Valeurs d'exposition et protections"
+     ]
+    ],
+    "legende": "Rubriques de la FDS à ouvrir en premier."
+   },
+   {
+    "t": "p",
+    "x": "Une FDS ne dit pas comment on travaille chez toi. Elle informe l'évaluation, elle ne la remplace pas."
+   },
+   {
+    "t": "h",
+    "x": "Les agents CMR"
+   },
+   {
+    "t": "p",
+    "x": "CMR signifie cancérogène, mutagène ou toxique pour la reproduction. Les règles sont renforcées : la substitution est prioritaire lorsqu'elle est techniquement possible, et l'exposition doit sinon être réduite au niveau le plus bas possible. L'employeur établit et tient à jour la liste des travailleurs susceptibles d'être exposés, avec les substances et, si elles sont connues, la nature, la durée et le degré d'exposition (article R4412-93-1). Il la communique au service de santé au travail, qui la conserve au moins quarante ans. Cette liste contient des données sensibles : accès limité, jamais d'affichage."
+   },
+   {
+    "t": "h",
+    "x": "L'ordre des actions"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Supprimer le produit ou l'opération.",
+     "Substituer par un produit ou un procédé moins dangereux.",
+     "Travailler en système clos.",
+     "Capter les polluants à la source et ventiler.",
+     "Réduire le nombre de personnes, la durée et les quantités.",
+     "Équiper : gants adaptés au produit, lunettes, appareil respiratoire choisi selon le polluant.",
+     "Former et vérifier que la consigne est applicable."
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Deux calculs simples aident à discuter, sans remplacer la mesure. Un local de 60 m3 avec une extraction de 300 m3 par heure connaît 300 ÷ 60 = 5 renouvellements par heure. Une concentration mesurée de 30 pour une valeur limite de 50, dans la même unité, représente 60 % de la limite."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Type",
+     "Portée"
+    ],
+    "lignes": [
+     [
+      "VLEP réglementaire contraignante",
+      "Fixée par le Code du travail ; son dépassement impose une réaction immédiate"
+     ],
+     [
+      "VLEP réglementaire indicative",
+      "Objectif de prévention à intégrer dans l'évaluation"
+     ]
+    ],
+    "legende": "Valeurs limites : deux régimes à distinguer."
+   },
+   {
+    "t": "p",
+    "x": "Une exposition sous la limite n'est pas une absence de risque, surtout pour les CMR."
+   },
+   {
+    "t": "h",
+    "x": "Amiante et bâtiments anciens"
+   },
+   {
+    "t": "p",
+    "x": "Dans un immeuble dont le permis de construire est ancien, l'amiante reste possible. Avant des travaux, le donneur d'ordre fait réaliser un repérage adapté au périmètre (article L4412-2). La valeur limite d'exposition est de 10 fibres par litre sur 8 heures (article R4412-100) ; ce n'est pas un droit à exposer. Aucun perçage « pour voir » : on arrête, on isole, on consulte le repérage."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas : le local ménage d'un immeuble de bureaux",
+    "x": "Un prestataire transvase un détartrant acide et un produit chloré dans des bouteilles sans étiquette, dans un local sans ventilation. Un agent de sécurité signale une odeur piquante.",
+    "qr": [
+     [
+      "Quel est le danger immédiat ?",
+      "Le mélange d'un acide avec un produit chloré peut libérer un gaz toxique, le chlore."
+     ],
+     [
+      "Que fais-tu d'abord ?",
+      "Faire sortir les personnes, ne pas entrer sans protection adaptée, donner l'alerte selon la consigne, appeler les secours si quelqu'un est atteint."
+     ],
+     [
+      "Quelles actions à la source ?",
+      "Supprimer les contenants non étiquetés, séparer les produits incompatibles, réduire le nombre de références, ventiler, inscrire le sujet au plan de prévention avec le prestataire."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Calculer et interpréter",
+    "x": "",
+    "qr": [
+     [
+      "Local de 45 m3, extraction de 270 m3 par heure : renouvellements par heure ?",
+      "270 ÷ 45 = 6."
+     ],
+     [
+      "Deux solvants aux effets semblables atteignent 60 % et 50 % de leur limite. Faut-il conclure que tout va bien ?",
+      "Non : l'indice additionné vaut 0,6 + 0,5 = 1,1, supérieur à 1. Il faut agir et faire confirmer par une personne compétente."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "En ERP : les produits et l'incendie"
+   },
+   {
+    "t": "p",
+    "x": "Le poste de sécurité doit savoir où sont les stockages, quels produits sont inflammables ou incompatibles, et quelle FDS remettre aux secours. Une ronde vérifie les portes des locaux, l'absence de stockage près des sources de chaleur, la ventilation en marche et les bacs de rétention. Le SSIAP constate et alerte ; il ne manipule pas un produit inconnu et ne neutralise pas une fuite sans procédure ni formation."
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Inventaire des produits, exemple rempli",
+    "champs": [
+     "Entreprise : Tertiaire du Canal (fictive), local ménage et maintenance",
+     "Une ligne par produit ; la FDS doit être datée et accessible"
+    ],
+    "tete": [
+     "Produit et usage",
+     "Dangers principaux",
+     "Exposition",
+     "Action",
+     "Responsable et échéance"
+    ],
+    "lignes": [
+     [
+      "Détartrant acide, sanitaires",
+      "Corrosif",
+      "Peau, yeux, quelques minutes par jour",
+      "Produit moins agressif à essayer, dosage fermé",
+      "Services généraux, 1 mois"
+     ],
+     [
+      "Désinfectant chloré",
+      "Irritant, dégage un gaz avec un acide",
+      "Inhalation au mélange",
+      "Stockage séparé, consigne « jamais de mélange »",
+      "Prestataire, immédiat"
+     ],
+     [
+      "Dégraissant aérosol",
+      "Inflammable",
+      "Atelier sans captage",
+      "Remplacer par une solution à l'eau",
+      "Maintenance, 2 mois"
+     ]
+    ],
+    "fichier": "modeles/livrable-5-1.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Hazard statement",
+      "Mention de danger"
+     ],
+     [
+      "Safety data sheet",
+      "Fiche de données de sécurité"
+     ],
+     [
+      "Local exhaust ventilation",
+      "Captage à la source"
+     ],
+     [
+      "Spill",
+      "Déversement accidentel"
+     ],
+     [
+      "Exposure limit",
+      "Valeur limite d'exposition"
+     ]
+    ],
+    "legende": "Cinq mots du risque chimique."
+   },
+   {
+    "t": "p",
+    "x": "Phrase utile : « Do not mix these products. » (Ne mélangez pas ces produits.)"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Dans le classeur des expositions, l'onglet « Produits » filtre les CMR et les FDS de plus de trois ans à revoir. Ce délai est un repère d'organisation interne, pas une règle légale."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (45 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Liste cinq produits d’un local fictif avec leur usage et leur mode d’exposition.",
+     "Choisis celui à traiter en premier et justifie.",
+     "Écris la consigne de cinq lignes qui serait affichée au poste."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5-2",
+  "titre": "Risques physiques",
+  "objectifs": [
+   "Lire les seuils de bruit et de vibrations",
+   "Calculer une exposition au bruit",
+   "Vérifier un éclairage",
+   "Situer chaleur et rayonnements"
+  ],
+  "retenir": [
+   "Bruit : 80, 85 et 87 dB(A) sur 8 heures.",
+   "+3 dB divise par deux la durée à énergie égale.",
+   "Éclairage : 40, 60, 120 et 200 lux selon le lieu.",
+   "Radon : 300 Bq/m3 en moyenne annuelle."
+  ],
+  "refs": "r4431-2 r4443-1 r4443-2 r4223-4 r4463-3 r4451-6 r4451-10 bruit radon",
+  "duree": "3 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h 30"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "30 min"
+   ],
+   [
+    "Production personnelle",
+    "45 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, article R4431-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4431-2",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4443-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4443-1",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4443-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4443-2",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4223-4",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4223-4",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4463-3",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4463-3",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4451-6",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4451-6",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4451-10",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4451-10",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, bruit",
+    "url": "https://www.inrs.fr/risques/bruit",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, radon en milieu de travail : réglementation",
+    "url": "https://www.inrs.fr/risques/radon/reglementation",
+    "date": "consulté le 26/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Bruit, vibrations, chaleur, éclairage, rayonnements : ces agents se mesurent, et la mesure sert à décider. On commence par la source, puis le trajet, puis la personne."
+   },
+   {
+    "t": "img",
+    "src": "img/physiques.svg",
+    "alt": "Source, propagation, personne : trois endroits où agir",
+    "legende": "Plus on agit près de la source, plus la protection est collective."
+   },
+   {
+    "t": "h",
+    "x": "Le bruit"
+   },
+   {
+    "t": "p",
+    "x": "L'exposition dépend du niveau et de la durée. L'échelle des décibels est logarithmique : deux sources identiques ajoutent 3 dB, et non le double du chiffre. À énergie égale, 3 dB de plus permettent deux fois moins de temps."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Seuil",
+     "Quotidien",
+     "Crête"
+    ],
+    "lignes": [
+     [
+      "Valeur d'action inférieure",
+      "80 dB(A)",
+      "135 dB(C)"
+     ],
+     [
+      "Valeur d'action supérieure",
+      "85 dB(A)",
+      "137 dB(C)"
+     ],
+     [
+      "Valeur limite",
+      "87 dB(A)",
+      "140 dB(C)"
+     ]
+    ],
+    "legende": "Seuils de l'article R4431-2, exposition quotidienne sur 8 heures et crête."
+   },
+   {
+    "t": "p",
+    "x": "La valeur limite tient compte de l'atténuation des protecteurs auditifs ; les valeurs d'action n'en tiennent pas compte. Actions : machine moins bruyante, entretien, capotage, traitement acoustique, éloignement, réduction de la durée, puis protecteurs adaptés."
+   },
+   {
+    "t": "h",
+    "x": "Calcul : l'exposition sur la journée"
+   },
+   {
+    "t": "p",
+    "x": "Pour une seule phase : Lex,8h = L + 10 × log10(T ÷ 8), avec T en heures. Une heure à 94 dB(A) donne 94 + 10 × log10(1 ÷ 8), soit environ 85 dB(A). Pour plusieurs phases, on additionne les énergies, pas les décibels. Exemple : 2 heures à 88 dB(A) et 6 heures à 75 dB(A) donnent environ 82,6 dB(A), au-dessus de 80. Le classeur fourni fait ce calcul."
+   },
+   {
+    "t": "h",
+    "x": "Les vibrations"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Type",
+     "Valeur d'action",
+     "Valeur limite"
+    ],
+    "lignes": [
+     [
+      "Mains et bras",
+      "2,5 m/s²",
+      "5 m/s²"
+     ],
+     [
+      "Ensemble du corps",
+      "0,5 m/s²",
+      "1,15 m/s²"
+     ]
+    ],
+    "legende": "Exposition quotidienne rapportée à 8 heures."
+   },
+   {
+    "t": "p",
+    "x": "Les valeurs figurent aux articles R4443-1 et R4443-2. Agir sur l'outil, l'entretien, le siège, l'état des sols et la durée."
+   },
+   {
+    "t": "h",
+    "x": "Éclairage et ambiance"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Lieu",
+     "Minimum"
+    ],
+    "lignes": [
+     [
+      "Voies de circulation",
+      "40 lux"
+     ],
+     [
+      "Escaliers et entrepôts",
+      "60 lux"
+     ],
+     [
+      "Locaux de travail, vestiaires, sanitaires",
+      "120 lux"
+     ],
+     [
+      "Locaux aveugles à travail permanent",
+      "200 lux"
+     ]
+    ],
+    "legende": "Minima d'éclairement de l'article R4223-4, à l'intérieur."
+   },
+   {
+    "t": "p",
+    "x": "Ce sont des planchers. Un poste précis demande souvent davantage, sans éblouissement. L'éclairage de sécurité d'un ERP répond à d'autres règles."
+   },
+   {
+    "t": "h",
+    "x": "La chaleur"
+   },
+   {
+    "t": "p",
+    "x": "Depuis le 1er juillet 2025, le Code du travail traite les épisodes de chaleur intense, définis à partir de la vigilance canicule de Météo-France (jaune, orange, rouge). L'employeur évalue le risque, en intérieur comme en extérieur, et agit (articles R4463-1 et suivants). L'article R4463-3 cite notamment : procédés moins exposants, aménagement des locaux et des horaires, protection contre le soleil et l'accumulation de chaleur, eau potable fraîche en quantité, équipements adaptés, formation et information. Un malaise avec confusion ou peau brûlante est une urgence : 15 ou 112."
+   },
+   {
+    "t": "h",
+    "x": "Les rayonnements"
+   },
+   {
+    "t": "p",
+    "x": "Les rayonnements ionisants (rayons X, sources radioactives, radon) suivent un cadre propre : la limite générale pour un travailleur est de 20 mSv de dose efficace sur 12 mois consécutifs (article R4451-6). Pour le radon, le niveau de référence est de 300 Bq/m3 en moyenne annuelle (article R4451-10) : il concerne aussi des bureaux, des sous-sols ou des locaux techniques. Les rayonnements non ionisants (lasers, ultraviolets, champs électromagnétiques) s'évaluent selon leurs propres règles. Le préventeur fait appel à la personne compétente, il n'improvise pas la mesure."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas : le local technique du sous-sol",
+    "x": "Des agents font trois rondes par nuit dans un local de groupes électrogènes et de pompes. L'essai hebdomadaire du groupe dure 30 minutes, bruyant, porte ouverte. Un escalier est mal éclairé.",
+    "qr": [
+     [
+      "Que manque-t-il pour évaluer le bruit ?",
+      "Des mesures par une personne compétente et les durées réelles de présence pendant les essais."
+     ],
+     [
+      "Que peux-tu faire sans attendre ?",
+      "Planifier la ronde hors essai, fermer la porte, fournir des protecteurs pendant la présence indispensable, signaler l'escalier."
+     ],
+     [
+      "L'éclairage de l'escalier relève-t-il d'un seuil ?",
+      "Oui : au moins 60 lux pour un escalier, à vérifier au luxmètre."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Appliquer",
+    "x": "",
+    "qr": [
+     [
+      "4 heures à 88 dB(A), le reste calme : exposition sur 8 heures ?",
+      "88 + 10 × log10(4 ÷ 8) = 85 dB(A) : valeur d'action supérieure atteinte."
+     ],
+     [
+      "Une cage d'escalier mesure 45 lux. Conclusion ?",
+      "Sous le minimum de 60 lux : à corriger."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "En ERP : surveiller sans s'exposer"
+   },
+   {
+    "t": "p",
+    "x": "La ronde passe par des zones bruyantes, chaudes ou mal éclairées. Note dans le registre la date, le lieu, le constat et l'alerte donnée. Pendant une canicule, anticipe : point d'eau au poste de sécurité, ronde en toiture aux heures fraîches, relève plus fréquente, surveillance du public fragile. Une protection auditive ne doit pas empêcher d'entendre l'alarme ou la radio : le choix se vérifie par un essai."
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Fiche d'exposition physique par situation, exemple rempli",
+    "champs": [
+     "Entreprise : Tertiaire du Canal (fictive), ronde de nuit",
+     "Aucune donnée médicale"
+    ],
+    "tete": [
+     "Situation",
+     "Agent physique",
+     "Constat",
+     "Action",
+     "Responsable et échéance"
+    ],
+    "lignes": [
+     [
+      "Essai du groupe électrogène",
+      "Bruit",
+      "À mesurer",
+      "Ronde décalée, porte fermée",
+      "Chef de poste, immédiat"
+     ],
+     [
+      "Escalier de service",
+      "Éclairage",
+      "45 lux mesurés (fictif)",
+      "Remplacer les luminaires",
+      "Maintenance, 15 jours"
+     ],
+     [
+      "Toiture en canicule",
+      "Chaleur",
+      "Accès en plein après-midi",
+      "Horaire du matin, eau, binôme",
+      "Responsable du site, avant l'été"
+     ]
+    ],
+    "fichier": "modeles/livrable-5-2.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Noise exposure",
+      "Exposition au bruit"
+     ],
+     [
+      "Hearing protectors",
+      "Protecteurs auditifs"
+     ],
+     [
+      "Whole-body vibration",
+      "Vibrations au corps entier"
+     ],
+     [
+      "Heatwave",
+      "Canicule"
+     ],
+     [
+      "Lighting level",
+      "Niveau d'éclairement"
+     ]
+    ],
+    "legende": "Cinq mots des ambiances physiques."
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Dans l'onglet « Bruit », la formule additionne les énergies avec SOMMEPROD puis applique LOG10. Vérifie toujours que la somme des durées correspond à la journée réelle."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (45 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Décris une ronde fictive avec trois ambiances physiques.",
+     "Calcule l’exposition au bruit pour deux phases de ton choix.",
+     "Classe les actions : source, propagation, personne."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5-3",
+  "titre": "Risques biologiques et épidémiques",
+  "objectifs": [
+   "Classer les agents en quatre groupes",
+   "Décrire une chaîne de transmission",
+   "Surveiller les légionelles",
+   "Préparer la continuité en cas d’épidémie"
+  ],
+  "retenir": [
+   "Rompre un maillon de la chaîne de transmission.",
+   "Eau chaude sanitaire : objectif sous 1 000 UFC/L de Legionella pneumophila.",
+   "Exposition au sang : laver, alerter, consulter en urgence.",
+   "Aucun statut vaccinal collecté par le préventeur."
+  ],
+  "refs": "r4421-3 r4121-2 bio legio",
+  "duree": "3 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h 30"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "30 min"
+   ],
+   [
+    "Production personnelle",
+    "45 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, article R4421-3",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4421-3",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4121-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4121-2",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, risques biologiques",
+    "url": "https://www.inrs.fr/risques/biologiques",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "ARS, arrêté du 1er février 2010 sur la surveillance des légionelles",
+    "url": "https://www.nouvelle-aquitaine.ars.sante.fr/media/40509/download",
+    "date": "consulté le 26/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Virus, bactéries, champignons : le risque biologique existe au-delà des hôpitaux. Réseaux d'eau, tours de refroidissement, déchets, sanitaires, secours à personne et épidémies concernent aussi le tertiaire."
+   },
+   {
+    "t": "img",
+    "src": "img/biologique.svg",
+    "alt": "Réservoir, sortie, transmission, entrée, personne : rompre un seul maillon interrompt la chaîne",
+    "legende": "On cherche le maillon le plus facile à rompre."
+   },
+   {
+    "t": "h",
+    "x": "Les quatre groupes"
+   },
+   {
+    "t": "p",
+    "x": "L'article R4421-3 classe les agents biologiques selon le risque d'infection."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Groupe",
+     "Description résumée"
+    ],
+    "lignes": [
+     [
+      "1",
+      "Non susceptible de provoquer une maladie chez l'homme"
+     ],
+     [
+      "2",
+      "Maladie possible, propagation peu probable, traitement ou prophylaxie généralement efficaces"
+     ],
+     [
+      "3",
+      "Maladie grave, propagation possible, traitement ou prophylaxie généralement efficaces"
+     ],
+     [
+      "4",
+      "Maladie grave, propagation élevée, généralement ni traitement ni prophylaxie"
+     ]
+    ],
+    "legende": "Les groupes du Code du travail."
+   },
+   {
+    "t": "p",
+    "x": "Le groupe renseigne sur la gravité de l'agent. Il ne dit pas, à lui seul, si ton poste expose."
+   },
+   {
+    "t": "h",
+    "x": "La chaîne de transmission"
+   },
+   {
+    "t": "p",
+    "x": "On décrit le réservoir (eau, déchet, personne, animal), la porte de sortie, le mode de transmission (air, gouttelettes, contact, piqûre), la porte d'entrée et la personne exposée. Deux situations se distinguent : l'activité qui utilise volontairement un agent, comme un laboratoire, et l'exposition possible mais non voulue, comme le nettoyage ou les secours."
+   },
+   {
+    "t": "h",
+    "x": "Agir"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Supprimer le réservoir : entretien, nettoyage, gestion de l'eau et des déchets.",
+     "Éviter la dispersion : pas d'aérosols inutiles, locaux ventilés.",
+     "Protéger les portes d'entrée : hygiène des mains, gants, protection des yeux, masque adapté.",
+     "Informer et former, avec une conduite à tenir écrite en cas d'exposition accidentelle.",
+     "Orienter vers le service de santé au travail pour la vaccination et le suivi ; le préventeur ne demande aucun statut vaccinal."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Les légionelles"
+   },
+   {
+    "t": "p",
+    "x": "La légionellose se contracte en inhalant des gouttelettes d'eau contaminée. Douches, réseaux d'eau chaude et tours aéroréfrigérantes sont des installations à surveiller. Dans les ERP concernés, l'arrêté du 1er février 2010 modifié impose de surveiller les températures et les légionelles de l'eau chaude sanitaire ; l'objectif est de rester sous 1 000 UFC par litre de Legionella pneumophila. Sur un réseau bouclé, la température reste supérieure à 50 °C dans la distribution, tandis qu'aux points de toilette elle est limitée pour éviter les brûlures. Les tours aéroréfrigérantes relèvent d'un autre cadre, celui des installations classées. Les résultats sont tracés dans le carnet sanitaire."
+   },
+   {
+    "t": "h",
+    "x": "Épidémie : continuer sans exposer"
+   },
+   {
+    "t": "p",
+    "x": "Une épidémie touche à la fois la santé et l'organisation. Le document unique est mis à jour lorsque les conditions changent (article R4121-2). Un plan de continuité désigne les activités indispensables, les personnes et leurs remplaçants, le télétravail possible, les stocks, et la façon de communiquer. Les mesures suivent les recommandations des autorités au moment de l'événement : ne fige pas dans un plan des règles sanitaires qui changeront."
+   },
+   {
+    "t": "h",
+    "x": "Calcul : lire une progression"
+   },
+   {
+    "t": "p",
+    "x": "Un service compte 80 personnes. Lundi, 2 nouvelles absences pour symptômes semblables ; trois jours plus tard, 8 au total. La proportion est de 8 ÷ 80 = 10 %. Ce chiffre alerte, mais ne prouve ni la maladie ni son origine : le médecin du travail et les autorités sanitaires qualifient."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas : odeur et eau tiède aux douches",
+    "x": "Au gymnase d'entreprise, l'eau chaude des douches est tiède depuis deux semaines. Le carnet sanitaire ne comporte aucun relevé depuis quatre mois.",
+    "qr": [
+     [
+      "Quel risque soupçonnes-tu ?",
+      "Des conditions favorables aux légionelles, sans pouvoir conclure à leur présence."
+     ],
+     [
+      "Que proposes-tu immédiatement ?",
+      "Alerter le responsable des installations, suspendre l'usage des douches à titre de précaution, faire contrôler températures et légionelles."
+     ],
+     [
+      "Qui informe et trace ?",
+      "Le responsable désigné tient le carnet sanitaire et informe les usagers ; l'agent de sécurité consigne son constat."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Appliquer",
+    "x": "",
+    "qr": [
+     [
+      "Gants et masque sont distribués mais la procédure ne dit pas quand les changer. Suffisant ?",
+      "Non : préciser l'usage, le changement, l'élimination et l'hygiène des mains."
+     ],
+     [
+      "Le chef de poste demande qui est vacciné. Que réponds-tu ?",
+      "La question relève du médecin du travail ; l'employeur ne collecte pas ce renseignement dans la démarche de prévention."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "En ERP : secours à personne et liquides biologiques"
+   },
+   {
+    "t": "p",
+    "x": "L'agent SSIAP porte les premiers secours. La trousse contient des gants à usage unique, une protection des yeux, de quoi ventiler une victime avec une barrière, un désinfectant et un sac pour les déchets souillés. Après un contact avec du sang (piqûre, coupure, projection), on lave, on rince, on alerte et on consulte en urgence : un traitement préventif dépend du délai. L'événement est déclaré ou inscrit au registre selon le cas."
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Conduite à tenir en cas d'exposition au sang, exemple rempli",
+    "champs": [
+     "Entreprise : Tertiaire du Canal (fictive), poste de sécurité",
+     "À afficher au poste, avec les numéros à jour"
+    ],
+    "tete": [
+     "Étape",
+     "Geste",
+     "Qui",
+     "Délai"
+    ],
+    "lignes": [
+     [
+      "Soins immédiats",
+      "Laver à l'eau et au savon, antiseptique ; yeux : rincer abondamment",
+      "La personne exposée",
+      "Tout de suite"
+     ],
+     [
+      "Alerte",
+      "Prévenir le chef de poste, appeler le 15",
+      "Personne exposée ou binôme",
+      "Tout de suite"
+     ],
+     [
+      "Avis médical",
+      "Service d'urgence indiqué par le 15",
+      "Personne exposée",
+      "Idéalement dans les 4 heures"
+     ],
+     [
+      "Trace",
+      "Déclaration d'accident et information du service de santé",
+      "Employeur",
+      "48 heures pour la déclaration"
+     ]
+    ],
+    "fichier": "modeles/livrable-5-3.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Biological agent",
+      "Agent biologique"
+     ],
+     [
+      "Outbreak",
+      "Foyer épidémique"
+     ],
+     [
+      "Needlestick injury",
+      "Piqûre accidentelle"
+     ],
+     [
+      "Hand hygiene",
+      "Hygiène des mains"
+     ],
+     [
+      "Business continuity plan",
+      "Plan de continuité d'activité"
+     ]
+    ],
+    "legende": "Cinq mots du risque biologique."
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Tiens le suivi des relevés de température dans un tableau avec date, point, valeur et action ; une mise en forme conditionnelle signale un retour de boucle sous 50 °C."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (45 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Dessine la chaîne de transmission d’une situation fictive.",
+     "Indique le maillon le plus facile à rompre.",
+     "Rédige les quatre premières lignes d’une conduite à tenir."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5-4",
+  "titre": "Électricité, machines, chutes et circulation",
+  "objectifs": [
+   "Reconnaître les risques électriques",
+   "Distinguer habilitation et titre SSIAP",
+   "Prévenir les chutes",
+   "Organiser la circulation"
+  ],
+  "retenir": [
+   "Habilitation électrique délivrée par l’employeur après formation.",
+   "Protection collective avant harnais ; l’échelle n’est pas un poste de travail.",
+   "CACES et autorisation de conduite sont deux choses.",
+   "Consigner avant d’intervenir."
+  ],
+  "refs": "r4544-10 r4323-58 r4323-63 r4323-55 r4323-56 elec",
+  "duree": "3 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h 30"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "30 min"
+   ],
+   [
+    "Production personnelle",
+    "45 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, article R4544-10",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4544-10",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4323-58",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4323-58",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4323-63",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4323-63",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4323-55",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4323-55",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4323-56",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4323-56",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, risques électriques",
+    "url": "https://www.inrs.fr/risques/electriques",
+    "date": "consulté le 26/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Électrisation, écrasement, chute, collision : ces accidents sont soudains et souvent graves. La prévention se joue avant l'intervention : matériel conforme et vérifié, personnes autorisées, mode opératoire clair."
+   },
+   {
+    "t": "img",
+    "src": "img/accidents.svg",
+    "alt": "Quatre familles : électricité, machines, hauteur, circulation",
+    "legende": "Pour chacune : supprimer, protéger collectivement, autoriser, vérifier."
+   },
+   {
+    "t": "h",
+    "x": "Le risque électrique"
+   },
+   {
+    "t": "p",
+    "x": "Le contact direct touche une pièce sous tension ; le contact indirect touche une masse mise accidentellement sous tension. S'ajoutent l'arc et l'incendie. Les installations sont vérifiées à la mise en service puis périodiquement. Seul un travailleur habilité réalise des opérations sur ou près d'installations électriques : l'habilitation suit une formation théorique et pratique, précise les opérations autorisées, et l'employeur la délivre (article R4544-10). Lorsqu'elle permet d'agir au voisinage de pièces nues sous tension, une attestation médicale d'absence de contre-indication est en plus exigée."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Symbole",
+     "Sens résumé"
+    ],
+    "lignes": [
+     [
+      "B0, H0",
+      "Travaux d'ordre non électrique dans un environnement à risque"
+     ],
+     [
+      "H0V",
+      "Travaux non électriques au voisinage en haute tension"
+     ],
+     [
+      "BS",
+      "Interventions élémentaires en basse tension"
+     ],
+     [
+      "BE Manœuvre",
+      "Manœuvres de matériels"
+     ]
+    ],
+    "legende": "Repères d'habilitation courants de la norme NF C 18-510."
+   },
+   {
+    "t": "p",
+    "x": "Un titre SSIAP n'est pas une habilitation électrique."
+   },
+   {
+    "t": "h",
+    "x": "La consignation"
+   },
+   {
+    "t": "p",
+    "x": "Avant une intervention hors tension : séparer, condamner, identifier, vérifier l'absence de tension, puis mettre à la terre et en court-circuit lorsque c'est requis. La même logique vaut pour les autres énergies (hydraulique, air comprimé, gravité, mécanique) : on parle de condamnation et de dissipation de l'énergie."
+   },
+   {
+    "t": "h",
+    "x": "Les machines"
+   },
+   {
+    "t": "p",
+    "x": "Une machine doit être conforme et maintenue en état. Protecteurs fixes, carters, dispositifs d'arrêt d'urgence et cellules ne se neutralisent pas. L'arrêt d'urgence ne remplace ni la consignation ni le protecteur. Les opérateurs sont formés ; certains équipements sont soumis à des vérifications périodiques."
+   },
+   {
+    "t": "h",
+    "x": "Les chutes"
+   },
+   {
+    "t": "p",
+    "x": "Plain-pied : sols, câbles, éclairage, rangement. Hauteur : on évite d'abord de monter, puis on travaille depuis un plan de travail avec protection collective (article R4323-58). Les échelles et escabeaux ne sont pas des postes de travail, sauf impossibilité technique d'une protection collective ou risque faible pour des travaux courts et non répétitifs (article R4323-63). Le harnais vient en dernier, avec ancrage, formation et plan de secours."
+   },
+   {
+    "t": "h",
+    "x": "La circulation"
+   },
+   {
+    "t": "p",
+    "x": "Piétons et véhicules doivent circuler en sécurité : sens, passages, vitesse, quais, visibilité. La conduite d'un chariot ou d'une nacelle exige une formation adéquate (article R4323-55) ; pour les équipements listés, l'employeur délivre en plus une autorisation de conduite (article R4323-56). Le CACES est un moyen reconnu d'évaluer les connaissances : il n'est pas à lui seul l'autorisation. Le chargement par une entreprise extérieure fait l'objet d'un protocole de sécurité. Le trajet et la mission routière entrent aussi dans l'évaluation."
+   },
+   {
+    "t": "h",
+    "x": "Calcul : hiérarchiser des constats"
+   },
+   {
+    "t": "p",
+    "x": "Sur trois mois, un site relève 18 situations de sol encombré et 2 accès en toiture sans protection. La fréquence place le sol en tête ; la gravité place la toiture en tête. On traite d'abord ce qui peut tuer, sans abandonner le reste."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas : l'ampoule au plafond du hall",
+    "x": "Le hall fait 4,5 mètres de haut. Un agent de sécurité se propose de remplacer un luminaire avec un escabeau, pendant les heures d'ouverture.",
+    "qr": [
+     [
+      "Quels dangers ?",
+      "Chute de hauteur, contact électrique, chute d'objet sur le public."
+     ],
+     [
+      "Que réponds-tu ?",
+      "Ce n'est pas sa mission sans formation, habilitation et matériel adapté. On balise, on signale, on confie à la maintenance ou à un prestataire."
+     ],
+     [
+      "Comment organiser ?",
+      "Hors présence du public, plateforme adaptée, alimentation consignée, plan de prévention si entreprise extérieure."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Appliquer",
+    "x": "",
+    "qr": [
+     [
+      "Un tableau électrique est ouvert pendant une ronde. Que fais-tu ?",
+      "Je ne touche pas, je tiens les personnes à distance, je préviens la personne habilitée et je consigne le constat."
+     ],
+     [
+      "Un cariste a un CACES mais aucune autorisation de l'employeur. Peut-il conduire ?",
+      "Non : l'autorisation de conduite reste nécessaire pour cet équipement."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "En ERP : travaux et public"
+   },
+   {
+    "t": "p",
+    "x": "Les travaux dans un établissement ouvert ajoutent du public, des dégagements à préserver et parfois un SSI en partie hors service. Avant le démarrage : plan de prévention, balisage, maintien des issues, permis de feu si nécessaire, mesures compensatoires, information du poste de sécurité. Le module 6 approfondit l'incendie."
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Fiche de constat de ronde, exemple rempli",
+    "champs": [
+     "Entreprise : Tertiaire du Canal (fictive), ronde du soir",
+     "Un constat, une action, un destinataire"
+    ],
+    "tete": [
+     "Constat",
+     "Risque",
+     "Mesure immédiate",
+     "Destinataire",
+     "Suivi"
+    ],
+    "lignes": [
+     [
+      "Rallonge en travers du couloir",
+      "Chute de plain-pied",
+      "Retirée",
+      "Responsable du service",
+      "Ajouter une prise"
+     ],
+     [
+      "Trappe de toiture non verrouillée",
+      "Chute de hauteur",
+      "Verrouillée",
+      "Maintenance",
+      "Contrôle à la ronde suivante"
+     ],
+     [
+      "Capot d'une porte automatique ouvert",
+      "Contact électrique, coincement",
+      "Zone balisée",
+      "Mainteneur",
+      "Bon d'intervention"
+     ]
+    ],
+    "fichier": "modeles/livrable-5-4.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Lockout",
+      "Condamnation, consignation"
+     ],
+     [
+      "Guard",
+      "Protecteur de machine"
+     ],
+     [
+      "Fall from height",
+      "Chute de hauteur"
+     ],
+     [
+      "Forklift truck",
+      "Chariot élévateur"
+     ],
+     [
+      "Trip hazard",
+      "Risque de trébuchement"
+     ]
+    ],
+    "legende": "Cinq mots des risques d'accident."
+   },
+   {
+    "t": "p",
+    "x": "Phrase utile : « Keep the escape route clear. » (Gardez l'issue dégagée.)"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Une liste déroulante pour la famille de risque et un tableau croisé permettent de compter les constats par famille et par zone, sans nom de personne."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (45 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Décris trois constats fictifs d’une ronde.",
+     "Classe-les par gravité puis par fréquence.",
+     "Pour le plus grave, écris la mesure immédiate et le destinataire."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5-5",
+  "titre": "Mesure des expositions et épidémiologie",
+  "objectifs": [
+   "Formuler une question de mesurage",
+   "Calculer les taux de fréquence et de gravité",
+   "Distinguer prévalence et incidence",
+   "Interpréter un risque relatif avec prudence"
+  ],
+  "retenir": [
+   "TF = accidents avec arrêt × 1 000 000 ÷ heures.",
+   "TG = journées d’arrêt × 1 000 ÷ heures.",
+   "Prévalence : tous les cas ; incidence : les nouveaux.",
+   "Une association ne prouve pas une cause."
+  ],
+  "refs": "r4412-149 l4121-2 chimie bruit",
+  "duree": "3 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h 30"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "30 min"
+   ],
+   [
+    "Production personnelle",
+    "45 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, article R4412-149",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4412-149",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4121-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4121-2",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, risques chimiques",
+    "url": "https://www.inrs.fr/risques/chimiques",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, bruit",
+    "url": "https://www.inrs.fr/risques/bruit",
+    "date": "consulté le 26/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Mesurer, c'est répondre à une question précise : qui est exposé, à quoi, combien de temps, et faut-il agir ? L'épidémiologie, elle, observe la santé des groupes pour chercher des liens. Ni l'une ni l'autre ne permet de juger une personne à partir d'un tableau."
+   },
+   {
+    "t": "img",
+    "src": "img/mesure.svg",
+    "alt": "De la question à la décision : préparer, mesurer, comparer, agir, vérifier",
+    "legende": "Un résultat sans décision ne protège personne."
+   },
+   {
+    "t": "h",
+    "x": "Construire une mesure utile"
+   },
+   {
+    "t": "p",
+    "x": "On définit des groupes de personnes ayant des expositions semblables, les tâches, les durées et les conditions représentatives. On choisit le prélèvement ou l'appareil, sa vérification, et la personne compétente. Pour certaines valeurs limites réglementaires et pour l'amiante, le mesurage est confié à un organisme accrédité. La norme NF EN 689 décrit une stratégie pour les agents chimiques inhalés. Le rapport indique les conditions : une mesure faite fenêtres ouvertes un jour calme ne décrit pas l'hiver."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Mesure",
+     "Ce qu'elle dit"
+    ],
+    "lignes": [
+     [
+      "D'ambiance",
+      "Niveau dans un lieu"
+     ],
+     [
+      "Individuelle",
+      "Exposition d'une personne pendant sa tâche"
+     ],
+     [
+      "Biologique",
+      "Dose dans l'organisme ; relève du médecin du travail"
+     ]
+    ],
+    "legende": "Trois mesures qu'on confond."
+   },
+   {
+    "t": "p",
+    "x": "Le préventeur ne reçoit pas les résultats biologiques nominatifs."
+   },
+   {
+    "t": "h",
+    "x": "Lire un résultat"
+   },
+   {
+    "t": "p",
+    "x": "Compare dans la même unité et sur la même durée de référence. Une seule valeur ne montre pas la variabilité. Proche de la limite, il faut agir et répéter la mesure. Au-dessus d'une limite contraignante, on protège immédiatement, on corrige, puis on vérifie. En dessous, l'évaluation continue : procédé, peau, pics, cumul d'agents."
+   },
+   {
+    "t": "h",
+    "x": "Les indicateurs d'accidents"
+   },
+   {
+    "t": "p",
+    "x": "Taux de fréquence = accidents avec arrêt × 1 000 000 ÷ heures travaillées. Taux de gravité = journées d'arrêt × 1 000 ÷ heures travaillées. Exemple : 6 accidents et 180 journées pour 420 000 heures donnent environ 14,3 et 0,43."
+   },
+   {
+    "t": "h",
+    "x": "Les mots de l'épidémiologie"
+   },
+   {
+    "t": "p",
+    "x": "La prévalence compte tous les cas présents à un moment. L'incidence compte les nouveaux cas pendant une période, parmi les personnes qui pouvaient le devenir. Exemple : 12 personnes sur 200 ont déjà des symptômes, soit une prévalence de 6 %. Sur les 188 autres, 5 nouveaux cas apparaissent en un an : incidence de 5 ÷ 188, environ 2,7 %."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Groupe",
+     "Cas",
+     "Effectif",
+     "Risque"
+    ],
+    "lignes": [
+     [
+      "Exposés",
+      "10",
+      "100",
+      "10 %"
+     ],
+     [
+      "Non exposés",
+      "4",
+      "200",
+      "2 %"
+     ]
+    ],
+    "legende": "Comparer deux groupes, données fictives."
+   },
+   {
+    "t": "p",
+    "x": "Le risque relatif vaut 10 ÷ 2 = 5. Il signale une association à examiner. Il ne prouve pas la cause : âge, ancienneté, autre exposition, façon de recueillir les cas ou hasard peuvent l'expliquer. Avec de petits effectifs, un seul cas change beaucoup le résultat."
+   },
+   {
+    "t": "h",
+    "x": "Atelier Python : résumer des mesures fictives"
+   },
+   {
+    "t": "p",
+    "x": "Quelques lignes suffisent pour décrire une série sans la réduire à sa moyenne."
+   },
+   {
+    "t": "code",
+    "titre": "Résumer cinq mesures fictives",
+    "x": "from statistics import mean, median\n\nmesures = [22, 31, 28, 47, 30]  # même unité que la limite\nlimite = 50\n\nprint(\"Moyenne :\", mean(mesures))\nprint(\"Médiane :\", median(mesures))\nprint(\"Maximum :\", max(mesures))\nprint(\"Au-dessus de la moitié de la limite :\", sum(m > limite / 2 for m in mesures))"
+   },
+   {
+    "t": "p",
+    "x": "Résultat : moyenne 31,6, médiane 30, maximum 47, quatre valeurs sur cinq au-dessus de la moitié de la limite. Le maximum proche de la limite justifie d'agir et de remesurer. Ce calcul ne remplace pas la stratégie d'une norme de mesurage."
+   },
+   {
+    "t": "h",
+    "x": "Protéger les personnes"
+   },
+   {
+    "t": "p",
+    "x": "On publie des résultats regroupés, on évite les petits effectifs qui identifient quelqu'un, on limite les accès et on explique aux salariés à quoi servent les données. Une donnée de santé ne sert jamais à sélectionner ou sanctionner."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas : maux de tête dans un plateau de bureaux",
+    "x": "Sur 30 personnes, 9 signalent des maux de tête en fin de journée depuis des travaux de cloisonnement. Une seule mesure de dioxyde de carbone, faite à 8 h, est jugée « correcte ».",
+    "qr": [
+     [
+      "Que vaut cette mesure ?",
+      "Peu : à 8 h le plateau est presque vide ; elle ne décrit pas l'occupation de l'après-midi."
+     ],
+     [
+      "Que proposes-tu ?",
+      "Vérifier la ventilation après cloisonnement, mesurer en occupation sur plusieurs moments, relever température, bruit et odeurs."
+     ],
+     [
+      "Peut-on conclure à une cause ?",
+      "Non : la chronologie oriente la recherche, sans la prouver."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Calculer",
+    "x": "",
+    "qr": [
+     [
+      "4 accidents avec arrêt, 250 000 heures : taux de fréquence ?",
+      "4 × 1 000 000 ÷ 250 000 = 16."
+     ],
+     [
+      "75 journées d'arrêt, mêmes heures : taux de gravité ?",
+      "75 × 1 000 ÷ 250 000 = 0,3."
+     ],
+     [
+      "15 cas sur 300 à une date donnée : de quel indicateur s'agit-il ?",
+      "La prévalence : 5 %."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "En ERP : les données du poste de sécurité"
+   },
+   {
+    "t": "p",
+    "x": "La main courante contient des heures, des lieux et des faits. Elle aide à repérer des répétitions : déclenchements intempestifs, malaises en zone chaude, chutes au même escalier. Exporte des données sans nom ni détail médical, précise la période et la source, et présente les limites avec les chiffres."
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Demande de mesurage, exemple rempli",
+    "champs": [
+     "Entreprise : Tertiaire du Canal (fictive), plateau de bureaux",
+     "Document transmis à la personne chargée des mesures"
+    ],
+    "tete": [
+     "Rubrique",
+     "Contenu"
+    ],
+    "lignes": [
+     [
+      "Question",
+      "La ventilation suffit-elle après le cloisonnement ?"
+     ],
+     [
+      "Personnes concernées",
+      "30 salariés du plateau, sans liste nominative"
+     ],
+     [
+      "Conditions",
+      "Occupation normale, matin et après-midi, fenêtres fermées"
+     ],
+     [
+      "Paramètres",
+      "Dioxyde de carbone, température, débit de ventilation"
+     ],
+     [
+      "Décision attendue",
+      "Réglage ou travaux, puis nouvelle mesure"
+     ]
+    ],
+    "fichier": "modeles/livrable-5-5.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Air sampling",
+      "Prélèvement d'air"
+     ],
+     [
+      "Incidence rate",
+      "Taux d'incidence"
+     ],
+     [
+      "Prevalence",
+      "Prévalence"
+     ],
+     [
+      "Confounding factor",
+      "Facteur de confusion"
+     ],
+     [
+      "Frequency rate",
+      "Taux de fréquence"
+     ]
+    ],
+    "legende": "Cinq mots de la mesure et de l'épidémiologie."
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "L'onglet « Indicateurs » calcule les taux de fréquence et de gravité et laisse la case vide si les heures manquent : on évite ainsi une division par zéro."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (45 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Écris la question à laquelle une mesure doit répondre.",
+     "Calcule un taux de fréquence et un taux de gravité fictifs.",
+     "Explique en trois phrases pourquoi une association ne prouve pas une cause."
+    ]
+   }
+  ]
+ }
+]

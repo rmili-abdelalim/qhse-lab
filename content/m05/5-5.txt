@@ -1,0 +1,99 @@
+Mesurer, c'est répondre à une question précise : qui est exposé, à quoi, combien de temps, et faut-il agir ? L'épidémiologie, elle, observe la santé des groupes pour chercher des liens. Ni l'une ni l'autre ne permet de juger une personne à partir d'un tableau.
+
+@img mesure | De la question à la décision : préparer, mesurer, comparer, agir, vérifier | Un résultat sans décision ne protège personne.
+
+## Construire une mesure utile
+On définit des groupes de personnes ayant des expositions semblables, les tâches, les durées et les conditions représentatives. On choisit le prélèvement ou l'appareil, sa vérification, et la personne compétente. Pour certaines valeurs limites réglementaires et pour l'amiante, le mesurage est confié à un organisme accrédité. La norme NF EN 689 décrit une stratégie pour les agents chimiques inhalés. Le rapport indique les conditions : une mesure faite fenêtres ouvertes un jour calme ne décrit pas l'hiver.
+
+@tab Trois mesures qu'on confond.
+Mesure | Ce qu'elle dit
+D'ambiance | Niveau dans un lieu
+Individuelle | Exposition d'une personne pendant sa tâche
+Biologique | Dose dans l'organisme ; relève du médecin du travail
+
+Le préventeur ne reçoit pas les résultats biologiques nominatifs.
+
+## Lire un résultat
+Compare dans la même unité et sur la même durée de référence. Une seule valeur ne montre pas la variabilité. Proche de la limite, il faut agir et répéter la mesure. Au-dessus d'une limite contraignante, on protège immédiatement, on corrige, puis on vérifie. En dessous, l'évaluation continue : procédé, peau, pics, cumul d'agents.
+
+## Les indicateurs d'accidents
+Taux de fréquence = accidents avec arrêt × 1 000 000 ÷ heures travaillées. Taux de gravité = journées d'arrêt × 1 000 ÷ heures travaillées. Exemple : 6 accidents et 180 journées pour 420 000 heures donnent environ 14,3 et 0,43.
+
+## Les mots de l'épidémiologie
+La prévalence compte tous les cas présents à un moment. L'incidence compte les nouveaux cas pendant une période, parmi les personnes qui pouvaient le devenir. Exemple : 12 personnes sur 200 ont déjà des symptômes, soit une prévalence de 6 %. Sur les 188 autres, 5 nouveaux cas apparaissent en un an : incidence de 5 ÷ 188, environ 2,7 %.
+
+@tab Comparer deux groupes, données fictives.
+Groupe | Cas | Effectif | Risque
+Exposés | 10 | 100 | 10 %
+Non exposés | 4 | 200 | 2 %
+
+Le risque relatif vaut 10 ÷ 2 = 5. Il signale une association à examiner. Il ne prouve pas la cause : âge, ancienneté, autre exposition, façon de recueillir les cas ou hasard peuvent l'expliquer. Avec de petits effectifs, un seul cas change beaucoup le résultat.
+
+## Atelier Python : résumer des mesures fictives
+Quelques lignes suffisent pour décrire une série sans la réduire à sa moyenne.
+
+@code Résumer cinq mesures fictives
+from statistics import mean, median
+
+mesures = [22, 31, 28, 47, 30]  # même unité que la limite
+limite = 50
+
+print("Moyenne :", mean(mesures))
+print("Médiane :", median(mesures))
+print("Maximum :", max(mesures))
+print("Au-dessus de la moitié de la limite :", sum(m > limite / 2 for m in mesures))
+@fin
+
+Résultat : moyenne 31,6, médiane 30, maximum 47, quatre valeurs sur cinq au-dessus de la moitié de la limite. Le maximum proche de la limite justifie d'agir et de remesurer. Ce calcul ne remplace pas la stratégie d'une norme de mesurage.
+
+## Protéger les personnes
+On publie des résultats regroupés, on évite les petits effectifs qui identifient quelqu'un, on limite les accès et on explique aux salariés à quoi servent les données. Une donnée de santé ne sert jamais à sélectionner ou sanctionner.
+
+@cas Cas : maux de tête dans un plateau de bureaux
+Sur 30 personnes, 9 signalent des maux de tête en fin de journée depuis des travaux de cloisonnement. Une seule mesure de dioxyde de carbone, faite à 8 h, est jugée « correcte ».
+? Que vaut cette mesure ?
+= Peu : à 8 h le plateau est presque vide ; elle ne décrit pas l'occupation de l'après-midi.
+? Que proposes-tu ?
+= Vérifier la ventilation après cloisonnement, mesurer en occupation sur plusieurs moments, relever température, bruit et odeurs.
+? Peut-on conclure à une cause ?
+= Non : la chronologie oriente la recherche, sans la prouver.
+
+@exo Calculer
+? 4 accidents avec arrêt, 250 000 heures : taux de fréquence ?
+= 4 × 1 000 000 ÷ 250 000 = 16.
+? 75 journées d'arrêt, mêmes heures : taux de gravité ?
+= 75 × 1 000 ÷ 250 000 = 0,3.
+? 15 cas sur 300 à une date donnée : de quel indicateur s'agit-il ?
+= La prévalence : 5 %.
+
+## En ERP : les données du poste de sécurité
+La main courante contient des heures, des lieux et des faits. Elle aide à repérer des répétitions : déclenchements intempestifs, malaises en zone chaude, chutes au même escalier. Exporte des données sans nom ni détail médical, précise la période et la source, et présente les limites avec les chiffres.
+
+## Livrable professionnel
+@liv Demande de mesurage, exemple rempli
+Entreprise : Tertiaire du Canal (fictive), plateau de bureaux
+Document transmis à la personne chargée des mesures
+Rubrique | Contenu
+Question | La ventilation suffit-elle après le cloisonnement ?
+Personnes concernées | 30 salariés du plateau, sans liste nominative
+Conditions | Occupation normale, matin et après-midi, fenêtres fermées
+Paramètres | Dioxyde de carbone, température, débit de ventilation
+Décision attendue | Réglage ou travaux, puis nouvelle mesure
+@fin
+
+## Professional English
+@tab Cinq mots de la mesure et de l'épidémiologie.
+English | Français
+Air sampling | Prélèvement d'air
+Incidence rate | Taux d'incidence
+Prevalence | Prévalence
+Confounding factor | Facteur de confusion
+Frequency rate | Taux de fréquence
+
+## Bureautique
+L'onglet « Indicateurs » calcule les taux de fréquence et de gravité et laisse la case vide si les heures manquent : on évite ainsi une division par zéro.
+
+## Production personnelle (45 min)
+- Écris la question à laquelle une mesure doit répondre.
+- Calcule un taux de fréquence et un taux de gravité fictifs.
+- Explique en trois phrases pourquoi une association ne prouve pas une cause.

@@ -43,6 +43,10 @@ Créer `data/m02/` sur le modèle de `data/m01/`, puis adapter le chargement dan
 
 Créé par Abdelalim Rmili — tous droits réservés
 
+## Version 1.9
+Module 4 : repos pour dépassement des 8 heures (R3122-3), distinct du 1 % conventionnel ; pause de l’accord du 15 juillet 2014 limitée à la sûreté aéroportuaire.
+Module 5 « Risques techniques, expositions et santé » : 5 cours, 3 TP, 40 questions, fiches, glossaire, épreuve, 5 livrables DOCX et calculateur expositions.xlsx.
+
 ## Version 1.8
 Module 4 corrigé après audit : dispense de visite de reprise (R4624-31, décret n° 2026-503), durée hebdomadaire de nuit (40 h, 44 h) et convention IDCC 1351, pauses et amplitude du TP 3, QCM, corrigés et fiches. Pause propre à la branche : non vérifiée sur un texte officiel, le cours s'en tient au Code du travail.
 

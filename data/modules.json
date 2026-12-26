@@ -66,7 +66,8 @@
    "Électricité, machines, chutes et circulation",
    "Mesure des expositions et épidémiologie"
   ],
-  "disponible": false
+  "disponible": true,
+  "resume": "26 heures estimées : 5 cours (17 h 30), 3 TP (5 h 15), fiches (1 h 15), examen (45 min) et épreuve pratique (1 h 15)."
  },
  {
   "n": 6,

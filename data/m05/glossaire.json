@@ -1,0 +1,46 @@
+[
+ {
+  "terme": "FDS",
+  "definition": "Fiche de données de sécurité."
+ },
+ {
+  "terme": "CLP",
+  "definition": "Règlement européen de classification et d’étiquetage des produits chimiques."
+ },
+ {
+  "terme": "CMR",
+  "definition": "Cancérogène, mutagène ou toxique pour la reproduction."
+ },
+ {
+  "terme": "VLEP",
+  "definition": "Valeur limite d’exposition professionnelle."
+ },
+ {
+  "terme": "Lex,8h",
+  "definition": "Niveau d’exposition quotidienne au bruit rapporté à 8 heures."
+ },
+ {
+  "terme": "Légionelle",
+  "definition": "Bactérie qui se développe dans certaines installations d’eau."
+ },
+ {
+  "terme": "Consignation",
+  "definition": "Procédure qui met et maintient une installation hors énergie."
+ },
+ {
+  "terme": "Habilitation électrique",
+  "definition": "Reconnaissance par l’employeur de la capacité à réaliser des opérations précises."
+ },
+ {
+  "terme": "Prévalence",
+  "definition": "Part des personnes atteintes à un moment donné."
+ },
+ {
+  "terme": "Incidence",
+  "definition": "Nouveaux cas sur une période."
+ },
+ {
+  "terme": "Risque relatif",
+  "definition": "Rapport des risques entre un groupe exposé et un groupe non exposé."
+ }
+]

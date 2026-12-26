@@ -1,0 +1,96 @@
+{
+ "titre": "Épreuve pratique de fin de module 5",
+ "duree": "1 h 15",
+ "seuil": 14,
+ "contexte": "Galerie commerciale des Tilleuls (fictive), établissement recevant du public : travaux de rénovation de nuit dans une partie ancienne, pendant que l’exploitation continue le jour.",
+ "observations": [
+  "Une entreprise va percer des cloisons ; aucun repérage amiante n’est présenté.",
+  "Le prestataire ménage stocke acide et produit chloré côte à côte dans le local technique.",
+  "Un ouvrier remplace des luminaires depuis une échelle au-dessus d’un passage ouvert au public.",
+  "L’eau chaude des douches du personnel est tiède et le carnet sanitaire n’est plus rempli.",
+  "Une armoire électrique reste ouverte la nuit."
+ ],
+ "consignes": [
+  "Dis ce que tu arrêtes ou isoles tout de suite.",
+  "Analyse chaque situation avec ses dangers et ses personnes exposées.",
+  "Propose des actions dans l’ordre de prévention, avec rôle et échéance.",
+  "Rédige une note d’une page à la direction."
+ ],
+ "criteres": [
+  {
+   "bloc": "BC07",
+   "points": 3,
+   "texte": "Le perçage est arrêté tant que le repérage n’est pas fourni",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC07",
+   "points": 3,
+   "texte": "La zone sous l’échelle est fermée au public et le travail interrompu",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "L’armoire électrique est signalée à une personne habilitée sans la toucher",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "Les produits incompatibles sont séparés",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "Les douches sont suspendues et un contrôle demandé",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 2,
+   "texte": "Le plan de prévention et la coordination sont repris",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 2,
+   "texte": "Chaque action a un rôle et une échéance",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC05",
+   "points": 2,
+   "texte": "Aucune manœuvre hors compétence n’est proposée",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC09",
+   "points": 2,
+   "texte": "La note est claire et distingue faits et hypothèses",
+   "eliminatoire": false
+  }
+ ],
+ "competences": {
+  "BC05": "Agir en responsabilité",
+  "BC06": "Mettre en place une démarche QHSSE",
+  "BC07": "Analyser les risques",
+  "BC09": "Communiquer sur la démarche"
+ },
+ "corrige": [
+  "Tout de suite : arrêter le perçage, fermer la zone sous l’échelle, faire refermer l’armoire par une personne habilitée et tenir à distance, séparer les produits selon la consigne, suspendre les douches.",
+  "Amiante : obtenir le repérage adapté avant toute reprise. Hauteur : plateforme adaptée hors présence du public. Électricité : intervention habilitée et armoire verrouillée. Chimique : bacs distincts, étiquettes, FDS. Eau : contrôle des températures et des légionelles, carnet repris.",
+  "Organisation : mettre à jour le plan de prévention, informer le poste de sécurité chaque soir, vérifier les issues et les mesures compensatoires."
+ ],
+ "modeles": [
+  [
+   "modeles/epreuve-5.docx",
+   "Copie à remplir (DOCX)"
+  ],
+  [
+   "modeles/expositions.xlsx",
+   "Calculateur d’expositions (XLSX)"
+  ]
+ ]
+}

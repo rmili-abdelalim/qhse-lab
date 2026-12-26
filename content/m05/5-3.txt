@@ -1,0 +1,80 @@
+Virus, bactéries, champignons : le risque biologique existe au-delà des hôpitaux. Réseaux d'eau, tours de refroidissement, déchets, sanitaires, secours à personne et épidémies concernent aussi le tertiaire.
+
+@img biologique | Réservoir, sortie, transmission, entrée, personne : rompre un seul maillon interrompt la chaîne | On cherche le maillon le plus facile à rompre.
+
+## Les quatre groupes
+L'article R4421-3 classe les agents biologiques selon le risque d'infection.
+
+@tab Les groupes du Code du travail.
+Groupe | Description résumée
+1 | Non susceptible de provoquer une maladie chez l'homme
+2 | Maladie possible, propagation peu probable, traitement ou prophylaxie généralement efficaces
+3 | Maladie grave, propagation possible, traitement ou prophylaxie généralement efficaces
+4 | Maladie grave, propagation élevée, généralement ni traitement ni prophylaxie
+
+Le groupe renseigne sur la gravité de l'agent. Il ne dit pas, à lui seul, si ton poste expose.
+
+## La chaîne de transmission
+On décrit le réservoir (eau, déchet, personne, animal), la porte de sortie, le mode de transmission (air, gouttelettes, contact, piqûre), la porte d'entrée et la personne exposée. Deux situations se distinguent : l'activité qui utilise volontairement un agent, comme un laboratoire, et l'exposition possible mais non voulue, comme le nettoyage ou les secours.
+
+## Agir
+- Supprimer le réservoir : entretien, nettoyage, gestion de l'eau et des déchets.
+- Éviter la dispersion : pas d'aérosols inutiles, locaux ventilés.
+- Protéger les portes d'entrée : hygiène des mains, gants, protection des yeux, masque adapté.
+- Informer et former, avec une conduite à tenir écrite en cas d'exposition accidentelle.
+- Orienter vers le service de santé au travail pour la vaccination et le suivi ; le préventeur ne demande aucun statut vaccinal.
+
+## Les légionelles
+La légionellose se contracte en inhalant des gouttelettes d'eau contaminée. Douches, réseaux d'eau chaude et tours aéroréfrigérantes sont des installations à surveiller. Dans les ERP concernés, l'arrêté du 1er février 2010 modifié impose de surveiller les températures et les légionelles de l'eau chaude sanitaire ; l'objectif est de rester sous 1 000 UFC par litre de Legionella pneumophila. Sur un réseau bouclé, la température reste supérieure à 50 °C dans la distribution, tandis qu'aux points de toilette elle est limitée pour éviter les brûlures. Les tours aéroréfrigérantes relèvent d'un autre cadre, celui des installations classées. Les résultats sont tracés dans le carnet sanitaire.
+
+## Épidémie : continuer sans exposer
+Une épidémie touche à la fois la santé et l'organisation. Le document unique est mis à jour lorsque les conditions changent (article R4121-2). Un plan de continuité désigne les activités indispensables, les personnes et leurs remplaçants, le télétravail possible, les stocks, et la façon de communiquer. Les mesures suivent les recommandations des autorités au moment de l'événement : ne fige pas dans un plan des règles sanitaires qui changeront.
+
+## Calcul : lire une progression
+Un service compte 80 personnes. Lundi, 2 nouvelles absences pour symptômes semblables ; trois jours plus tard, 8 au total. La proportion est de 8 ÷ 80 = 10 %. Ce chiffre alerte, mais ne prouve ni la maladie ni son origine : le médecin du travail et les autorités sanitaires qualifient.
+
+@cas Cas : odeur et eau tiède aux douches
+Au gymnase d'entreprise, l'eau chaude des douches est tiède depuis deux semaines. Le carnet sanitaire ne comporte aucun relevé depuis quatre mois.
+? Quel risque soupçonnes-tu ?
+= Des conditions favorables aux légionelles, sans pouvoir conclure à leur présence.
+? Que proposes-tu immédiatement ?
+= Alerter le responsable des installations, suspendre l'usage des douches à titre de précaution, faire contrôler températures et légionelles.
+? Qui informe et trace ?
+= Le responsable désigné tient le carnet sanitaire et informe les usagers ; l'agent de sécurité consigne son constat.
+
+@exo Appliquer
+? Gants et masque sont distribués mais la procédure ne dit pas quand les changer. Suffisant ?
+= Non : préciser l'usage, le changement, l'élimination et l'hygiène des mains.
+? Le chef de poste demande qui est vacciné. Que réponds-tu ?
+= La question relève du médecin du travail ; l'employeur ne collecte pas ce renseignement dans la démarche de prévention.
+
+## En ERP : secours à personne et liquides biologiques
+L'agent SSIAP porte les premiers secours. La trousse contient des gants à usage unique, une protection des yeux, de quoi ventiler une victime avec une barrière, un désinfectant et un sac pour les déchets souillés. Après un contact avec du sang (piqûre, coupure, projection), on lave, on rince, on alerte et on consulte en urgence : un traitement préventif dépend du délai. L'événement est déclaré ou inscrit au registre selon le cas.
+
+## Livrable professionnel
+@liv Conduite à tenir en cas d'exposition au sang, exemple rempli
+Entreprise : Tertiaire du Canal (fictive), poste de sécurité
+À afficher au poste, avec les numéros à jour
+Étape | Geste | Qui | Délai
+Soins immédiats | Laver à l'eau et au savon, antiseptique ; yeux : rincer abondamment | La personne exposée | Tout de suite
+Alerte | Prévenir le chef de poste, appeler le 15 | Personne exposée ou binôme | Tout de suite
+Avis médical | Service d'urgence indiqué par le 15 | Personne exposée | Idéalement dans les 4 heures
+Trace | Déclaration d'accident et information du service de santé | Employeur | 48 heures pour la déclaration
+@fin
+
+## Professional English
+@tab Cinq mots du risque biologique.
+English | Français
+Biological agent | Agent biologique
+Outbreak | Foyer épidémique
+Needlestick injury | Piqûre accidentelle
+Hand hygiene | Hygiène des mains
+Business continuity plan | Plan de continuité d'activité
+
+## Bureautique
+Tiens le suivi des relevés de température dans un tableau avec date, point, valeur et action ; une mise en forme conditionnelle signale un retour de boucle sous 50 °C.
+
+## Production personnelle (45 min)
+- Dessine la chaîne de transmission d’une situation fictive.
+- Indique le maillon le plus facile à rompre.
+- Rédige les quatre premières lignes d’une conduite à tenir.

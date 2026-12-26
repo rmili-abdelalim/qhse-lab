@@ -136,3 +136,10 @@ colonnes('ergonomie', 'Analyser un poste', [('Personne', 'Capacités variées'),
 colonnes('tms', 'Causes des TMS', [('Physiques', 'Efforts, répétition, postures'), ('Organisation', 'Cadence, récupération'), ('Psychosocial', 'Pression, soutien')], 'Agir à la source')
 etapes('rps', ['Intensité et temps de travail', 'Exigences émotionnelles', 'Manque d’autonomie', 'Rapports sociaux dégradés', 'Conflits de valeurs', 'Insécurité de la situation'], 'Six familles de facteurs', False)
 etapes('nuit', ['Limiter la nuit au nécessaire', 'Construire le cycle', 'Pauses avec relève', 'Organiser les tâches', 'Protéger repos et trajet'], 'Prévention collective')
+
+# Module 5
+etapes('chimique', ['1. Supprimer ou substituer', '2. Travailler en système clos', '3. Capter à la source', '4. Organiser', '5. Protéger la personne'], 'Du collectif vers l’individuel')
+colonnes('physiques', 'Où agir', [('Source', 'Machine, entretien, réglage'), ('Trajet', 'Capotage, écran, distance'), ('Personne', 'Durée, protecteur')], 'D’abord près de la source')
+etapes('biologique', ['Réservoir', 'Porte de sortie', 'Transmission', 'Porte d’entrée', 'Personne exposée'], 'Rompre un maillon')
+colonnes('accidents', 'Accidents soudains', [('Électricité', 'Habiliter, consigner'), ('Hauteur', 'Protection collective'), ('Circulation', 'Séparer piétons et engins')], 'Machines : protecteurs en place')
+etapes('mesure', ['Poser la question', 'Préparer la mesure', 'Comparer', 'Agir', 'Vérifier'], 'Une mesure sert à décider')

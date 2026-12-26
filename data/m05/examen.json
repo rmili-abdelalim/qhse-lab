@@ -1,0 +1,482 @@
+[
+ {
+  "q": "Face à un produit dangereux, la première action à examiner est :",
+  "options": [
+   "le supprimer ou le substituer",
+   "donner des gants",
+   "afficher un pictogramme",
+   "réduire le prix"
+  ],
+  "bonne": 0,
+  "explication": "L4121-2.",
+  "cours": "5-1"
+ },
+ {
+  "q": "Une FDS comporte :",
+  "options": [
+   "4 rubriques",
+   "16 rubriques",
+   "9 rubriques",
+   "40 rubriques"
+  ],
+  "bonne": 1,
+  "explication": "Format européen.",
+  "cours": "5-1"
+ },
+ {
+  "q": "CMR désigne :",
+  "options": [
+   "chimique, mécanique, routier",
+   "contrôle, mesure, rapport",
+   "cancérogène, mutagène ou toxique pour la reproduction",
+   "corrosif, mortel, réactif"
+  ],
+  "bonne": 2,
+  "explication": "Règles renforcées.",
+  "cours": "5-1"
+ },
+ {
+  "q": "La liste des travailleurs exposés aux CMR est conservée par le service de santé au moins :",
+  "options": [
+   "1 an",
+   "5 ans",
+   "10 ans",
+   "40 ans"
+  ],
+  "bonne": 3,
+  "explication": "R4412-93-3.",
+  "cours": "5-1"
+ },
+ {
+  "q": "Mélanger un acide et un produit chloré peut :",
+  "options": [
+   "libérer un gaz toxique",
+   "neutraliser sans danger",
+   "améliorer le nettoyage",
+   "supprimer les odeurs"
+  ],
+  "bonne": 0,
+  "explication": "Incompatibilité.",
+  "cours": "5-1"
+ },
+ {
+  "q": "VLEP amiante sur 8 heures :",
+  "options": [
+   "100 fibres par litre",
+   "10 fibres par litre",
+   "1 000 fibres par litre",
+   "aucune"
+  ],
+  "bonne": 1,
+  "explication": "R4412-100.",
+  "cours": "5-1"
+ },
+ {
+  "q": "Avant des travaux dans un immeuble ancien :",
+  "options": [
+   "un perçage d’essai",
+   "un simple avis oral",
+   "repérage de l’amiante adapté au périmètre",
+   "rien si le mur est peint"
+  ],
+  "bonne": 2,
+  "explication": "L4412-2.",
+  "cours": "5-1"
+ },
+ {
+  "q": "Indice de deux agents aux effets semblables à 0,6 et 0,5 :",
+  "options": [
+   "0,55, acceptable",
+   "0,3, acceptable",
+   "0,1, négligeable",
+   "1,1, supérieur à 1"
+  ],
+  "bonne": 3,
+  "explication": "On additionne.",
+  "cours": "5-1"
+ },
+ {
+  "q": "Valeur d’action supérieure pour le bruit :",
+  "options": [
+   "85 dB(A)",
+   "70 dB(A)",
+   "95 dB(A)",
+   "105 dB(A)"
+  ],
+  "bonne": 0,
+  "explication": "R4431-2.",
+  "cours": "5-2"
+ },
+ {
+  "q": "Deux sources identiques donnent :",
+  "options": [
+   "le double en dB",
+   "3 dB de plus",
+   "10 dB de plus",
+   "aucun changement"
+  ],
+  "bonne": 1,
+  "explication": "Échelle logarithmique.",
+  "cours": "5-2"
+ },
+ {
+  "q": "1 heure à 94 dB(A), reste calme, sur 8 heures :",
+  "options": [
+   "94 dB(A)",
+   "12 dB(A)",
+   "environ 85 dB(A)",
+   "environ 70 dB(A)"
+  ],
+  "bonne": 2,
+  "explication": "94 − 9.",
+  "cours": "5-2"
+ },
+ {
+  "q": "Valeur limite de vibration mains et bras :",
+  "options": [
+   "0,5 m/s²",
+   "15 m/s²",
+   "50 m/s²",
+   "5 m/s²"
+  ],
+  "bonne": 3,
+  "explication": "R4443-1.",
+  "cours": "5-2"
+ },
+ {
+  "q": "Minimum d’éclairement dans un escalier :",
+  "options": [
+   "60 lux",
+   "10 lux",
+   "40 lux",
+   "500 lux"
+  ],
+  "bonne": 0,
+  "explication": "R4223-4.",
+  "cours": "5-2"
+ },
+ {
+  "q": "Niveau de référence du radon :",
+  "options": [
+   "30 Bq/m3 instantané",
+   "300 Bq/m3 en moyenne annuelle",
+   "3 000 Bq/m3 mensuel",
+   "aucun"
+  ],
+  "bonne": 1,
+  "explication": "R4451-10.",
+  "cours": "5-2"
+ },
+ {
+  "q": "Les épisodes de chaleur intense s’appuient sur :",
+  "options": [
+   "le ressenti du chef",
+   "la seule date du 21 juin",
+   "la vigilance canicule de Météo-France",
+   "le prix de l’énergie"
+  ],
+  "bonne": 2,
+  "explication": "Décret n° 2025-482.",
+  "cours": "5-2"
+ },
+ {
+  "q": "Meilleure première piste contre le bruit :",
+  "options": [
+   "porter des protecteurs seuls",
+   "parler plus fort",
+   "ignorer les essais",
+   "agir sur la source"
+  ],
+  "bonne": 3,
+  "explication": "Protection collective.",
+  "cours": "5-2"
+ },
+ {
+  "q": "Un agent biologique du groupe 1 :",
+  "options": [
+   "n’est pas susceptible de provoquer une maladie chez l’homme",
+   "est toujours mortel",
+   "se propage fortement",
+   "n’a aucun traitement"
+  ],
+  "bonne": 0,
+  "explication": "R4421-3.",
+  "cours": "5-3"
+ },
+ {
+  "q": "Groupe sans traitement généralement disponible et à forte propagation :",
+  "options": [
+   "groupe 1",
+   "groupe 4",
+   "groupe 2",
+   "groupe 3"
+  ],
+  "bonne": 1,
+  "explication": "R4421-3.",
+  "cours": "5-3"
+ },
+ {
+  "q": "La légionellose se contracte surtout par :",
+  "options": [
+   "le bruit",
+   "un contact avec un câble",
+   "inhalation de gouttelettes d’eau contaminée",
+   "la lumière"
+  ],
+  "bonne": 2,
+  "explication": "Aérosols.",
+  "cours": "5-3"
+ },
+ {
+  "q": "Objectif pour Legionella pneumophila dans l’eau chaude surveillée :",
+  "options": [
+   "sous 1 000 000 UFC/L",
+   "au moins 1 000 UFC/L",
+   "sans mesure",
+   "sous 1 000 UFC/L"
+  ],
+  "bonne": 3,
+  "explication": "Arrêté du 1er février 2010.",
+  "cours": "5-3"
+ },
+ {
+  "q": "Après une piqûre avec du sang :",
+  "options": [
+   "laver, alerter et consulter en urgence",
+   "attendre une semaine",
+   "couvrir et continuer",
+   "noter en fin de mois"
+  ],
+  "bonne": 0,
+  "explication": "Le délai compte.",
+  "cours": "5-3"
+ },
+ {
+  "q": "Le préventeur, à propos des vaccins :",
+  "options": [
+   "relève les carnets",
+   "oriente vers le médecin du travail",
+   "affiche la liste",
+   "exclut les non déclarants"
+  ],
+  "bonne": 1,
+  "explication": "Secret médical.",
+  "cours": "5-3"
+ },
+ {
+  "q": "Un plan de continuité désigne :",
+  "options": [
+   "les diagnostics",
+   "les loisirs",
+   "les activités indispensables et les remplaçants",
+   "les salaires"
+  ],
+  "bonne": 2,
+  "explication": "Organisation.",
+  "cours": "5-3"
+ },
+ {
+  "q": "8 absents sur 80 :",
+  "options": [
+   "8 %",
+   "1 %",
+   "80 %",
+   "10 %"
+  ],
+  "bonne": 3,
+  "explication": "8 ÷ 80.",
+  "cours": "5-3"
+ },
+ {
+  "q": "Un diplôme SSIAP vaut habilitation électrique :",
+  "options": [
+   "non",
+   "oui toujours",
+   "oui la nuit",
+   "oui après un an"
+  ],
+  "bonne": 0,
+  "explication": "R4544-10 : habilitation délivrée par l’employeur.",
+  "cours": "5-4"
+ },
+ {
+  "q": "Avant une intervention hors tension, on :",
+  "options": [
+   "coupe de mémoire",
+   "sépare, condamne et vérifie l’absence de tension",
+   "porte seulement des gants",
+   "prévient après"
+  ],
+  "bonne": 1,
+  "explication": "Consignation.",
+  "cours": "5-4"
+ },
+ {
+  "q": "En hauteur, on privilégie :",
+  "options": [
+   "le harnais sans ancrage",
+   "une chaise",
+   "un plan de travail avec protection collective",
+   "une échelle par habitude"
+  ],
+  "bonne": 2,
+  "explication": "R4323-58.",
+  "cours": "5-4"
+ },
+ {
+  "q": "Une échelle comme poste de travail est :",
+  "options": [
+   "toujours autorisée",
+   "obligatoire",
+   "libre sous 6 mètres",
+   "interdite sauf exceptions encadrées"
+  ],
+  "bonne": 3,
+  "explication": "R4323-63.",
+  "cours": "5-4"
+ },
+ {
+  "q": "Le CACES :",
+  "options": [
+   "aide à évaluer mais ne vaut pas autorisation de conduite",
+   "remplace l’employeur",
+   "vaut permis de feu",
+   "est une habilitation électrique"
+  ],
+  "bonne": 0,
+  "explication": "R4323-56.",
+  "cours": "5-4"
+ },
+ {
+  "q": "Un arrêt d’urgence remplace-t-il un protecteur ?",
+  "options": [
+   "oui",
+   "non",
+   "oui si rouge",
+   "oui la nuit"
+  ],
+  "bonne": 1,
+  "explication": "Fonctions différentes.",
+  "cours": "5-4"
+ },
+ {
+  "q": "18 sols encombrés et 2 accès en toiture sans protection : priorité ?",
+  "options": [
+   "le sol seul",
+   "aucune",
+   "la toiture, par la gravité",
+   "celle qui coûte le moins"
+  ],
+  "bonne": 2,
+  "explication": "Ce qui peut tuer d’abord.",
+  "cours": "5-4"
+ },
+ {
+  "q": "Travaux dans un ERP ouvert :",
+  "options": [
+   "les issues peuvent être bloquées",
+   "le public est ignoré",
+   "le SSI est coupé sans le dire",
+   "les issues restent praticables et le poste de sécurité est informé"
+  ],
+  "bonne": 3,
+  "explication": "Coordination.",
+  "cours": "5-4"
+ },
+ {
+  "q": "6 accidents avec arrêt, 420 000 heures : taux de fréquence ?",
+  "options": [
+   "environ 14,3",
+   "environ 1,43",
+   "6",
+   "143"
+  ],
+  "bonne": 0,
+  "explication": "6 × 1 000 000 ÷ 420 000.",
+  "cours": "5-5"
+ },
+ {
+  "q": "180 journées, 420 000 heures : taux de gravité ?",
+  "options": [
+   "4,3",
+   "environ 0,43",
+   "43",
+   "2,3"
+  ],
+  "bonne": 1,
+  "explication": "180 × 1 000 ÷ 420 000.",
+  "cours": "5-5"
+ },
+ {
+  "q": "La prévalence compte :",
+  "options": [
+   "les seuls nouveaux cas",
+   "les décès seulement",
+   "tous les cas présents",
+   "les heures"
+  ],
+  "bonne": 2,
+  "explication": "À un moment donné.",
+  "cours": "5-5"
+ },
+ {
+  "q": "L’incidence compte :",
+  "options": [
+   "tous les cas anciens",
+   "les produits",
+   "les postes",
+   "les nouveaux cas sur une période"
+  ],
+  "bonne": 3,
+  "explication": "Parmi les personnes à risque.",
+  "cours": "5-5"
+ },
+ {
+  "q": "Risques de 10 % et 2 % : risque relatif ?",
+  "options": [
+   "5",
+   "8",
+   "0,2",
+   "12"
+  ],
+  "bonne": 0,
+  "explication": "10 ÷ 2.",
+  "cours": "5-5"
+ },
+ {
+  "q": "Un risque relatif élevé :",
+  "options": [
+   "prouve la cause",
+   "signale une association à examiner",
+   "désigne un coupable",
+   "dispense de mesurer"
+  ],
+  "bonne": 1,
+  "explication": "Biais possibles.",
+  "cours": "5-5"
+ },
+ {
+  "q": "Une mesure à 8 h dans un plateau vide :",
+  "options": [
+   "suffit toujours",
+   "prouve la conformité annuelle",
+   "ne représente pas l’occupation réelle",
+   "remplace le médecin"
+  ],
+  "bonne": 2,
+  "explication": "Représentativité.",
+  "cours": "5-5"
+ },
+ {
+  "q": "Des résultats biologiques nominatifs vont :",
+  "options": [
+   "au tableau d’affichage",
+   "à tous les chefs",
+   "au prestataire",
+   "au médecin du travail, pas au préventeur"
+  ],
+  "bonne": 3,
+  "explication": "Données de santé.",
+  "cours": "5-5"
+ }
+]

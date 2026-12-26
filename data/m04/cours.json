@@ -1413,10 +1413,10 @@
    "Repos quotidien de 11 heures en principe.",
    "Nuit : 40 heures en moyenne sur 12 semaines, 44 par accord ou convention.",
    "Pause de 20 minutes au plus tard à la sixième heure ; amplitude et travail effectif diffèrent.",
-   "Au-delà de 8 heures de nuit : dérogation encadrée.",
+   "Au-delà de 8 heures : repos au moins égal au dépassement (R3122-3), distinct du 1 % conventionnel.",
    "Agir sur cycle, pauses, relève et trajet."
   ],
-  "refs": "l3122-2 l3122-5 l3122-23 l3122-6 l3122-17 r3122-7 l3122-8 l3122-7 l3122-18 l3121-16 l3121-1 l3121-2 ccn l3131-1 r4624-17 r4624-18 nuit",
+  "refs": "l3122-2 l3122-5 l3122-23 l3122-6 l3122-17 r3122-7 l3122-8 l3122-7 l3122-18 r3122-3 accord2014 l3121-16 l3121-1 l3121-2 ccn l3131-1 r4624-17 r4624-18 nuit",
   "duree": "2 h 30",
   "temps": [
    [
@@ -1480,6 +1480,16 @@
    {
     "titre": "Code du travail, article L3122-18",
     "url": "https://code.travail.gouv.fr/code-du-travail/l3122-18",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R3122-3",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r3122-3",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Légifrance, accord du 15 juillet 2014 (IDCC 1351), article 4 : pause, sûreté aérienne et aéroportuaire",
+    "url": "https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000029725760",
     "date": "consulté le 26/12/2026"
    },
    {
@@ -1572,6 +1582,11 @@
       "L3121-16"
      ],
      [
+      "Au-delà de la durée quotidienne maximale",
+      "Repos au moins égal aux heures accomplies au-delà, pris dès que possible",
+      "R3122-3"
+     ],
+     [
       "Contreparties",
       "Repos compensateur obligatoire",
       "L3122-8"
@@ -1625,7 +1640,40 @@
    },
    {
     "t": "p",
-    "x": "Vérifie sur Légifrance la version en vigueur et les accords d'entreprise plus favorables. La pause reste au moins celle du Code du travail."
+    "x": "Vérifie sur Légifrance la version en vigueur et les accords d'entreprise plus favorables."
+   },
+   {
+    "t": "p",
+    "x": "La pause de 30 minutes rémunérée prévue par l'accord du 15 juillet 2014 concerne la sûreté aéroportuaire. Pour la surveillance ou la sécurité incendie hors de ce champ, le repère du cours reste la pause légale de 20 minutes, sauf accord plus favorable."
+   },
+   {
+    "t": "h",
+    "x": "Deux repos à ne pas confondre"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Repos",
+     "Déclencheur",
+     "Calcul"
+    ],
+    "lignes": [
+     [
+      "Dépassement des 8 heures (article R3122-3)",
+      "Travail effectif de nuit au-delà de la durée quotidienne maximale",
+      "Durée au moins égale au dépassement, à prendre dès que possible"
+     ],
+     [
+      "Repos conventionnel (avenant du 25 septembre 2001)",
+      "Heures travaillées entre 21 h et 6 h",
+      "1 % de ces heures"
+     ]
+    ],
+    "legende": "Deux droits distincts, qui se comptent séparément."
+   },
+   {
+    "t": "p",
+    "x": "Exemple : une vacation de 11 h 10 de travail effectif dépasse 8 heures de 3 h 10 : le repos lié au dépassement est d'au moins 3 h 10. Sur les 8 h 10 effectuées entre 21 h et 6 h, le repos conventionnel de 1 % représente environ 5 minutes."
    },
    {
     "t": "h",

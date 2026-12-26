@@ -1,0 +1,212 @@
+[
+ {
+  "id": "m5tp1",
+  "titre": "TP 1 : hiérarchiser les produits d’un local",
+  "duree": "1 h 45",
+  "livrable": "Un inventaire classé et trois actions à la source",
+  "contexte": "Local de maintenance d’un immeuble de bureaux (fictif) : détartrant acide, désinfectant chloré, dégraissant aérosol inflammable, peinture à l’eau. Deux bouteilles sans étiquette. FDS du dégraissant datée de six ans. Pas de ventilation.",
+  "consignes": [
+   "Dis ce qui est immédiat.",
+   "Classe les produits.",
+   "Propose des actions dans l’ordre de prévention.",
+   "Indique ce que tu demandes au fournisseur."
+  ],
+  "corrige": [
+   "Immédiat : isoler les bouteilles non identifiées sans les ouvrir ni les mélanger, séparer l’acide du produit chloré, supprimer les sources d’inflammation près de l’aérosol.",
+   "Le fournisseur transmet une FDS à jour. Les bouteilles inconnues partent par la filière de déchets dangereux."
+  ],
+  "grille": [
+   "Les incompatibilités sont traitées en premier",
+   "La substitution est proposée avant les protections",
+   "Aucun produit inconnu n’est manipulé sans procédure",
+   "Chaque action a un responsable"
+  ],
+  "tableaux": [
+   {
+    "legende": "Inventaire classé",
+    "tete": [
+     "Rang",
+     "Produit",
+     "Raison",
+     "Action",
+     "Responsable et échéance"
+    ],
+    "lignes": [
+     [
+      "1",
+      "Bouteilles sans étiquette",
+      "Danger inconnu",
+      "Isoler puis éliminer",
+      "Services généraux, immédiat"
+     ],
+     [
+      "2",
+      "Acide et chloré voisins",
+      "Dégagement de chlore",
+      "Séparer, bacs distincts",
+      "Prestataire, immédiat"
+     ],
+     [
+      "3",
+      "Dégraissant aérosol",
+      "Inflammable, local sans ventilation",
+      "Solution à l’eau à essayer",
+      "Maintenance, 1 mois"
+     ],
+     [
+      "4",
+      "Peinture à l’eau",
+      "Exposition à vérifier sur la FDS",
+      "Ventiler pendant l’usage",
+      "Maintenance, à chaque usage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5tp2",
+  "titre": "TP 2 : calculer une exposition au bruit",
+  "duree": "1 h 45",
+  "livrable": "Un calcul commenté et un plan d’action",
+  "contexte": "Agent technique fictif : 1 heure à 92 dB(A) en local de pompes, 2 heures à 82 dB(A) en atelier, 5 heures à 65 dB(A) au bureau. Valeurs supposées mesurées.",
+  "consignes": [
+   "Calcule l’exposition quotidienne sur 8 heures.",
+   "Compare aux trois seuils.",
+   "Dis quelle phase traiter en premier.",
+   "Propose des actions."
+  ],
+  "corrige": [
+   "Énergies : 1 × 10^9,2 + 2 × 10^8,2 + 5 × 10^6,5, divisées par 8. Résultat : environ 84 dB(A).",
+   "La valeur d’action inférieure de 80 dB(A) est dépassée, la valeur supérieure de 85 n’est pas atteinte ; l’incertitude de mesure invite à la prudence.",
+   "Le local de pompes apporte l’essentiel de l’énergie : c’est la phase à traiter."
+  ],
+  "grille": [
+   "Les énergies sont additionnées, pas les décibels",
+   "La comparaison cite le bon seuil",
+   "La phase dominante est identifiée",
+   "La source est traitée avant le protecteur"
+  ],
+  "tableaux": [
+   {
+    "legende": "Calcul rempli",
+    "tete": [
+     "Phase",
+     "Niveau",
+     "Durée",
+     "Part de l’énergie"
+    ],
+    "lignes": [
+     [
+      "Pompes",
+      "92 dB(A)",
+      "1 h",
+      "environ 79 %"
+     ],
+     [
+      "Atelier",
+      "82 dB(A)",
+      "2 h",
+      "environ 16 %"
+     ],
+     [
+      "Bureau et reste",
+      "65 dB(A)",
+      "5 h",
+      "moins de 1 %"
+     ]
+    ]
+   },
+   {
+    "legende": "Plan rempli",
+    "tete": [
+     "Action",
+     "Responsable",
+     "Échéance",
+     "Preuve"
+    ],
+    "lignes": [
+     [
+      "Entretien et capotage des pompes",
+      "Maintenance",
+      "3 mois",
+      "Nouvelle mesure"
+     ],
+     [
+      "Réduire le temps de présence en marche",
+      "Chef de service",
+      "Immédiat",
+      "Planning"
+     ],
+     [
+      "Protecteurs disponibles et essayés",
+      "Responsable sécurité",
+      "1 mois",
+      "Choix validé avec l’agent"
+     ],
+     [
+      "Information sur le bruit et suivi",
+      "Employeur",
+      "1 mois",
+      "Feuille d’information"
+     ]
+    ]
+   }
+  ],
+  "fichier": [
+   "modeles/expositions.xlsx",
+   "Calculateur d’expositions (XLSX)"
+  ]
+ },
+ {
+  "id": "m5tp3",
+  "titre": "TP 3 : analyser des indicateurs et un signal de santé",
+  "duree": "1 h 45",
+  "livrable": "Une note courte avec chiffres, limites et actions",
+  "contexte": "Données fictives d’un site tertiaire : 420 000 heures, 6 accidents avec arrêt, 180 journées. Dans un service de 40 personnes, 8 signalent des irritations des yeux ; dans un autre de 80 personnes, 4.",
+  "consignes": [
+   "Calcule les taux de fréquence et de gravité.",
+   "Compare les deux services.",
+   "Dis ce que les chiffres ne prouvent pas.",
+   "Propose la suite."
+  ],
+  "corrige": [
+   "TF = 6 × 1 000 000 ÷ 420 000 ≈ 14,3. TG = 180 × 1 000 ÷ 420 000 ≈ 0,43.",
+   "Proportions : 8 ÷ 40 = 20 % et 4 ÷ 80 = 5 %, rapport de 4. C’est un signal, pas une preuve : effectifs faibles, recueil déclaratif, autres causes possibles.",
+   "Suite : vérifier ventilation, produits d’entretien et travaux, faire mesurer, orienter vers le médecin du travail, informer le CSE avec des données regroupées."
+  ],
+  "grille": [
+   "Les formules sont justes",
+   "Les limites sont écrites",
+   "Aucune personne n’est identifiable",
+   "La suite passe par la mesure et le médecin du travail"
+  ],
+  "tableaux": [
+   {
+    "legende": "Note remplie",
+    "tete": [
+     "Rubrique",
+     "Contenu"
+    ],
+    "lignes": [
+     [
+      "Indicateurs",
+      "TF 14,3 ; TG 0,43"
+     ],
+     [
+      "Signal",
+      "20 % contre 5 % d’irritations déclarées"
+     ],
+     [
+      "Limites",
+      "Petits effectifs, déclarations, pas de mesure"
+     ],
+     [
+      "Décision demandée",
+      "Contrôle de la ventilation et mesurage sous 15 jours"
+     ]
+    ]
+   }
+  ]
+ }
+]

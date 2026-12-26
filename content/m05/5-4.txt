@@ -1,0 +1,77 @@
+Électrisation, écrasement, chute, collision : ces accidents sont soudains et souvent graves. La prévention se joue avant l'intervention : matériel conforme et vérifié, personnes autorisées, mode opératoire clair.
+
+@img accidents | Quatre familles : électricité, machines, hauteur, circulation | Pour chacune : supprimer, protéger collectivement, autoriser, vérifier.
+
+## Le risque électrique
+Le contact direct touche une pièce sous tension ; le contact indirect touche une masse mise accidentellement sous tension. S'ajoutent l'arc et l'incendie. Les installations sont vérifiées à la mise en service puis périodiquement. Seul un travailleur habilité réalise des opérations sur ou près d'installations électriques : l'habilitation suit une formation théorique et pratique, précise les opérations autorisées, et l'employeur la délivre (article R4544-10). Lorsqu'elle permet d'agir au voisinage de pièces nues sous tension, une attestation médicale d'absence de contre-indication est en plus exigée.
+
+@tab Repères d'habilitation courants de la norme NF C 18-510.
+Symbole | Sens résumé
+B0, H0 | Travaux d'ordre non électrique dans un environnement à risque
+H0V | Travaux non électriques au voisinage en haute tension
+BS | Interventions élémentaires en basse tension
+BE Manœuvre | Manœuvres de matériels
+
+Un titre SSIAP n'est pas une habilitation électrique.
+
+## La consignation
+Avant une intervention hors tension : séparer, condamner, identifier, vérifier l'absence de tension, puis mettre à la terre et en court-circuit lorsque c'est requis. La même logique vaut pour les autres énergies (hydraulique, air comprimé, gravité, mécanique) : on parle de condamnation et de dissipation de l'énergie.
+
+## Les machines
+Une machine doit être conforme et maintenue en état. Protecteurs fixes, carters, dispositifs d'arrêt d'urgence et cellules ne se neutralisent pas. L'arrêt d'urgence ne remplace ni la consignation ni le protecteur. Les opérateurs sont formés ; certains équipements sont soumis à des vérifications périodiques.
+
+## Les chutes
+Plain-pied : sols, câbles, éclairage, rangement. Hauteur : on évite d'abord de monter, puis on travaille depuis un plan de travail avec protection collective (article R4323-58). Les échelles et escabeaux ne sont pas des postes de travail, sauf impossibilité technique d'une protection collective ou risque faible pour des travaux courts et non répétitifs (article R4323-63). Le harnais vient en dernier, avec ancrage, formation et plan de secours.
+
+## La circulation
+Piétons et véhicules doivent circuler en sécurité : sens, passages, vitesse, quais, visibilité. La conduite d'un chariot ou d'une nacelle exige une formation adéquate (article R4323-55) ; pour les équipements listés, l'employeur délivre en plus une autorisation de conduite (article R4323-56). Le CACES est un moyen reconnu d'évaluer les connaissances : il n'est pas à lui seul l'autorisation. Le chargement par une entreprise extérieure fait l'objet d'un protocole de sécurité. Le trajet et la mission routière entrent aussi dans l'évaluation.
+
+## Calcul : hiérarchiser des constats
+Sur trois mois, un site relève 18 situations de sol encombré et 2 accès en toiture sans protection. La fréquence place le sol en tête ; la gravité place la toiture en tête. On traite d'abord ce qui peut tuer, sans abandonner le reste.
+
+@cas Cas : l'ampoule au plafond du hall
+Le hall fait 4,5 mètres de haut. Un agent de sécurité se propose de remplacer un luminaire avec un escabeau, pendant les heures d'ouverture.
+? Quels dangers ?
+= Chute de hauteur, contact électrique, chute d'objet sur le public.
+? Que réponds-tu ?
+= Ce n'est pas sa mission sans formation, habilitation et matériel adapté. On balise, on signale, on confie à la maintenance ou à un prestataire.
+? Comment organiser ?
+= Hors présence du public, plateforme adaptée, alimentation consignée, plan de prévention si entreprise extérieure.
+
+@exo Appliquer
+? Un tableau électrique est ouvert pendant une ronde. Que fais-tu ?
+= Je ne touche pas, je tiens les personnes à distance, je préviens la personne habilitée et je consigne le constat.
+? Un cariste a un CACES mais aucune autorisation de l'employeur. Peut-il conduire ?
+= Non : l'autorisation de conduite reste nécessaire pour cet équipement.
+
+## En ERP : travaux et public
+Les travaux dans un établissement ouvert ajoutent du public, des dégagements à préserver et parfois un SSI en partie hors service. Avant le démarrage : plan de prévention, balisage, maintien des issues, permis de feu si nécessaire, mesures compensatoires, information du poste de sécurité. Le module 6 approfondit l'incendie.
+
+## Livrable professionnel
+@liv Fiche de constat de ronde, exemple rempli
+Entreprise : Tertiaire du Canal (fictive), ronde du soir
+Un constat, une action, un destinataire
+Constat | Risque | Mesure immédiate | Destinataire | Suivi
+Rallonge en travers du couloir | Chute de plain-pied | Retirée | Responsable du service | Ajouter une prise
+Trappe de toiture non verrouillée | Chute de hauteur | Verrouillée | Maintenance | Contrôle à la ronde suivante
+Capot d'une porte automatique ouvert | Contact électrique, coincement | Zone balisée | Mainteneur | Bon d'intervention
+@fin
+
+## Professional English
+@tab Cinq mots des risques d'accident.
+English | Français
+Lockout | Condamnation, consignation
+Guard | Protecteur de machine
+Fall from height | Chute de hauteur
+Forklift truck | Chariot élévateur
+Trip hazard | Risque de trébuchement
+
+Phrase utile : « Keep the escape route clear. » (Gardez l'issue dégagée.)
+
+## Bureautique
+Une liste déroulante pour la famille de risque et un tableau croisé permettent de compter les constats par famille et par zone, sans nom de personne.
+
+## Production personnelle (45 min)
+- Décris trois constats fictifs d’une ronde.
+- Classe-les par gravité puis par fréquence.
+- Pour le plus grave, écris la mesure immédiate et le destinataire.

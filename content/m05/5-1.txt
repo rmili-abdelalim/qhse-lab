@@ -1,0 +1,91 @@
+Un produit chimique peut blesser en une seconde ou rendre malade vingt ans plus tard. La démarche consiste à savoir ce qui est présent, ce que les personnes font avec, puis à supprimer ou réduire l'exposition à la source.
+
+@img chimique | Agir dans l'ordre : substituer, capter à la source, organiser, puis protéger individuellement | La protection individuelle complète les autres mesures, elle ne les remplace pas.
+
+## Danger, exposition, risque
+Le danger est la propriété du produit. L'exposition décrit la façon dont une personne le rencontre : inhalation, contact avec la peau ou les yeux, ingestion. Le risque combine les deux. Un produit très dangereux enfermé dans un circuit étanche expose peu en marche normale, mais beaucoup lors d'une fuite ou d'une maintenance. Il faut donc évaluer les situations normales, les opérations particulières et les incidents.
+
+## Lire l'étiquette et la fiche de données de sécurité
+L'étiquette suit le règlement européen CLP : pictogrammes, mention d'avertissement « Danger » ou « Attention », mentions de danger H et conseils de prudence P. La fiche de données de sécurité (FDS) comporte 16 rubriques. Le fournisseur la transmet ; l'employeur la tient à disposition et la traduit en consignes courtes au poste.
+
+@tab Rubriques de la FDS à ouvrir en premier.
+Rubrique | Ce que tu y cherches
+2 | Identification des dangers
+4 | Premiers secours
+5 | Lutte contre l'incendie
+6 | Dispersion accidentelle
+7 et 10 | Stockage et incompatibilités
+8 | Valeurs d'exposition et protections
+
+Une FDS ne dit pas comment on travaille chez toi. Elle informe l'évaluation, elle ne la remplace pas.
+
+## Les agents CMR
+CMR signifie cancérogène, mutagène ou toxique pour la reproduction. Les règles sont renforcées : la substitution est prioritaire lorsqu'elle est techniquement possible, et l'exposition doit sinon être réduite au niveau le plus bas possible. L'employeur établit et tient à jour la liste des travailleurs susceptibles d'être exposés, avec les substances et, si elles sont connues, la nature, la durée et le degré d'exposition (article R4412-93-1). Il la communique au service de santé au travail, qui la conserve au moins quarante ans. Cette liste contient des données sensibles : accès limité, jamais d'affichage.
+
+## L'ordre des actions
+- Supprimer le produit ou l'opération.
+- Substituer par un produit ou un procédé moins dangereux.
+- Travailler en système clos.
+- Capter les polluants à la source et ventiler.
+- Réduire le nombre de personnes, la durée et les quantités.
+- Équiper : gants adaptés au produit, lunettes, appareil respiratoire choisi selon le polluant.
+- Former et vérifier que la consigne est applicable.
+
+Deux calculs simples aident à discuter, sans remplacer la mesure. Un local de 60 m3 avec une extraction de 300 m3 par heure connaît 300 ÷ 60 = 5 renouvellements par heure. Une concentration mesurée de 30 pour une valeur limite de 50, dans la même unité, représente 60 % de la limite.
+
+@tab Valeurs limites : deux régimes à distinguer.
+Type | Portée
+VLEP réglementaire contraignante | Fixée par le Code du travail ; son dépassement impose une réaction immédiate
+VLEP réglementaire indicative | Objectif de prévention à intégrer dans l'évaluation
+
+Une exposition sous la limite n'est pas une absence de risque, surtout pour les CMR.
+
+## Amiante et bâtiments anciens
+Dans un immeuble dont le permis de construire est ancien, l'amiante reste possible. Avant des travaux, le donneur d'ordre fait réaliser un repérage adapté au périmètre (article L4412-2). La valeur limite d'exposition est de 10 fibres par litre sur 8 heures (article R4412-100) ; ce n'est pas un droit à exposer. Aucun perçage « pour voir » : on arrête, on isole, on consulte le repérage.
+
+@cas Cas : le local ménage d'un immeuble de bureaux
+Un prestataire transvase un détartrant acide et un produit chloré dans des bouteilles sans étiquette, dans un local sans ventilation. Un agent de sécurité signale une odeur piquante.
+? Quel est le danger immédiat ?
+= Le mélange d'un acide avec un produit chloré peut libérer un gaz toxique, le chlore.
+? Que fais-tu d'abord ?
+= Faire sortir les personnes, ne pas entrer sans protection adaptée, donner l'alerte selon la consigne, appeler les secours si quelqu'un est atteint.
+? Quelles actions à la source ?
+= Supprimer les contenants non étiquetés, séparer les produits incompatibles, réduire le nombre de références, ventiler, inscrire le sujet au plan de prévention avec le prestataire.
+
+@exo Calculer et interpréter
+? Local de 45 m3, extraction de 270 m3 par heure : renouvellements par heure ?
+= 270 ÷ 45 = 6.
+? Deux solvants aux effets semblables atteignent 60 % et 50 % de leur limite. Faut-il conclure que tout va bien ?
+= Non : l'indice additionné vaut 0,6 + 0,5 = 1,1, supérieur à 1. Il faut agir et faire confirmer par une personne compétente.
+
+## En ERP : les produits et l'incendie
+Le poste de sécurité doit savoir où sont les stockages, quels produits sont inflammables ou incompatibles, et quelle FDS remettre aux secours. Une ronde vérifie les portes des locaux, l'absence de stockage près des sources de chaleur, la ventilation en marche et les bacs de rétention. Le SSIAP constate et alerte ; il ne manipule pas un produit inconnu et ne neutralise pas une fuite sans procédure ni formation.
+
+## Livrable professionnel
+@liv Inventaire des produits, exemple rempli
+Entreprise : Tertiaire du Canal (fictive), local ménage et maintenance
+Une ligne par produit ; la FDS doit être datée et accessible
+Produit et usage | Dangers principaux | Exposition | Action | Responsable et échéance
+Détartrant acide, sanitaires | Corrosif | Peau, yeux, quelques minutes par jour | Produit moins agressif à essayer, dosage fermé | Services généraux, 1 mois
+Désinfectant chloré | Irritant, dégage un gaz avec un acide | Inhalation au mélange | Stockage séparé, consigne « jamais de mélange » | Prestataire, immédiat
+Dégraissant aérosol | Inflammable | Atelier sans captage | Remplacer par une solution à l'eau | Maintenance, 2 mois
+@fin
+
+## Professional English
+@tab Cinq mots du risque chimique.
+English | Français
+Hazard statement | Mention de danger
+Safety data sheet | Fiche de données de sécurité
+Local exhaust ventilation | Captage à la source
+Spill | Déversement accidentel
+Exposure limit | Valeur limite d'exposition
+
+Phrase utile : « Do not mix these products. » (Ne mélangez pas ces produits.)
+
+## Bureautique
+Dans le classeur des expositions, l'onglet « Produits » filtre les CMR et les FDS de plus de trois ans à revoir. Ce délai est un repère d'organisation interne, pas une règle légale.
+
+## Production personnelle (45 min)
+- Liste cinq produits d’un local fictif avec leur usage et leur mode d’exposition.
+- Choisis celui à traiter en premier et justifie.
+- Écris la consigne de cinq lignes qui serait affichée au poste.

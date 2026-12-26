@@ -1,0 +1,82 @@
+[
+ {
+  "cours": "5-1",
+  "titre": "Risque chimique",
+  "points": [
+   "Substituer et capter avant de protéger la personne.",
+   "La FDS a 16 rubriques ; elle ne remplace pas l’évaluation.",
+   "CMR : liste des travailleurs exposés, conservée au moins 40 ans par le service de santé.",
+   "Amiante : repérage avant travaux, 10 fibres par litre sur 8 heures."
+  ],
+  "questions": [
+   [
+    "Ordre face au chimique ?",
+    "Substituer, clore, capter, organiser, protéger."
+   ]
+  ]
+ },
+ {
+  "cours": "5-2",
+  "titre": "Risques physiques",
+  "points": [
+   "Bruit : 80, 85 et 87 dB(A) sur 8 heures.",
+   "+3 dB divise par deux la durée à énergie égale.",
+   "Éclairage : 40, 60, 120 et 200 lux selon le lieu.",
+   "Radon : 300 Bq/m3 en moyenne annuelle."
+  ],
+  "questions": [
+   [
+    "1 h à 94 dB(A) sur 8 h ?",
+    "Environ 85 dB(A)."
+   ]
+  ]
+ },
+ {
+  "cours": "5-3",
+  "titre": "Risques biologiques et épidémiques",
+  "points": [
+   "Rompre un maillon de la chaîne de transmission.",
+   "Eau chaude sanitaire : objectif sous 1 000 UFC/L de Legionella pneumophila.",
+   "Exposition au sang : laver, alerter, consulter en urgence.",
+   "Aucun statut vaccinal collecté par le préventeur."
+  ],
+  "questions": [
+   [
+    "Les maillons de la chaîne ?",
+    "Réservoir, sortie, transmission, entrée, personne."
+   ]
+  ]
+ },
+ {
+  "cours": "5-4",
+  "titre": "Électricité, machines, chutes et circulation",
+  "points": [
+   "Habilitation électrique délivrée par l’employeur après formation.",
+   "Protection collective avant harnais ; l’échelle n’est pas un poste de travail.",
+   "CACES et autorisation de conduite sont deux choses.",
+   "Consigner avant d’intervenir."
+  ],
+  "questions": [
+   [
+    "CACES égale autorisation ?",
+    "Non."
+   ]
+  ]
+ },
+ {
+  "cours": "5-5",
+  "titre": "Mesure des expositions et épidémiologie",
+  "points": [
+   "TF = accidents avec arrêt × 1 000 000 ÷ heures.",
+   "TG = journées d’arrêt × 1 000 ÷ heures.",
+   "Prévalence : tous les cas ; incidence : les nouveaux.",
+   "Une association ne prouve pas une cause."
+  ],
+  "questions": [
+   [
+    "6 accidents pour 420 000 h ?",
+    "TF d’environ 14,3."
+   ]
+  ]
+ }
+]

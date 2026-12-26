@@ -1,0 +1,86 @@
+Bruit, vibrations, chaleur, éclairage, rayonnements : ces agents se mesurent, et la mesure sert à décider. On commence par la source, puis le trajet, puis la personne.
+
+@img physiques | Source, propagation, personne : trois endroits où agir | Plus on agit près de la source, plus la protection est collective.
+
+## Le bruit
+L'exposition dépend du niveau et de la durée. L'échelle des décibels est logarithmique : deux sources identiques ajoutent 3 dB, et non le double du chiffre. À énergie égale, 3 dB de plus permettent deux fois moins de temps.
+
+@tab Seuils de l'article R4431-2, exposition quotidienne sur 8 heures et crête.
+Seuil | Quotidien | Crête
+Valeur d'action inférieure | 80 dB(A) | 135 dB(C)
+Valeur d'action supérieure | 85 dB(A) | 137 dB(C)
+Valeur limite | 87 dB(A) | 140 dB(C)
+
+La valeur limite tient compte de l'atténuation des protecteurs auditifs ; les valeurs d'action n'en tiennent pas compte. Actions : machine moins bruyante, entretien, capotage, traitement acoustique, éloignement, réduction de la durée, puis protecteurs adaptés.
+
+## Calcul : l'exposition sur la journée
+Pour une seule phase : Lex,8h = L + 10 × log10(T ÷ 8), avec T en heures. Une heure à 94 dB(A) donne 94 + 10 × log10(1 ÷ 8), soit environ 85 dB(A). Pour plusieurs phases, on additionne les énergies, pas les décibels. Exemple : 2 heures à 88 dB(A) et 6 heures à 75 dB(A) donnent environ 82,6 dB(A), au-dessus de 80. Le classeur fourni fait ce calcul.
+
+## Les vibrations
+@tab Exposition quotidienne rapportée à 8 heures.
+Type | Valeur d'action | Valeur limite
+Mains et bras | 2,5 m/s² | 5 m/s²
+Ensemble du corps | 0,5 m/s² | 1,15 m/s²
+
+Les valeurs figurent aux articles R4443-1 et R4443-2. Agir sur l'outil, l'entretien, le siège, l'état des sols et la durée.
+
+## Éclairage et ambiance
+@tab Minima d'éclairement de l'article R4223-4, à l'intérieur.
+Lieu | Minimum
+Voies de circulation | 40 lux
+Escaliers et entrepôts | 60 lux
+Locaux de travail, vestiaires, sanitaires | 120 lux
+Locaux aveugles à travail permanent | 200 lux
+
+Ce sont des planchers. Un poste précis demande souvent davantage, sans éblouissement. L'éclairage de sécurité d'un ERP répond à d'autres règles.
+
+## La chaleur
+Depuis le 1er juillet 2025, le Code du travail traite les épisodes de chaleur intense, définis à partir de la vigilance canicule de Météo-France (jaune, orange, rouge). L'employeur évalue le risque, en intérieur comme en extérieur, et agit (articles R4463-1 et suivants). L'article R4463-3 cite notamment : procédés moins exposants, aménagement des locaux et des horaires, protection contre le soleil et l'accumulation de chaleur, eau potable fraîche en quantité, équipements adaptés, formation et information. Un malaise avec confusion ou peau brûlante est une urgence : 15 ou 112.
+
+## Les rayonnements
+Les rayonnements ionisants (rayons X, sources radioactives, radon) suivent un cadre propre : la limite générale pour un travailleur est de 20 mSv de dose efficace sur 12 mois consécutifs (article R4451-6). Pour le radon, le niveau de référence est de 300 Bq/m3 en moyenne annuelle (article R4451-10) : il concerne aussi des bureaux, des sous-sols ou des locaux techniques. Les rayonnements non ionisants (lasers, ultraviolets, champs électromagnétiques) s'évaluent selon leurs propres règles. Le préventeur fait appel à la personne compétente, il n'improvise pas la mesure.
+
+@cas Cas : le local technique du sous-sol
+Des agents font trois rondes par nuit dans un local de groupes électrogènes et de pompes. L'essai hebdomadaire du groupe dure 30 minutes, bruyant, porte ouverte. Un escalier est mal éclairé.
+? Que manque-t-il pour évaluer le bruit ?
+= Des mesures par une personne compétente et les durées réelles de présence pendant les essais.
+? Que peux-tu faire sans attendre ?
+= Planifier la ronde hors essai, fermer la porte, fournir des protecteurs pendant la présence indispensable, signaler l'escalier.
+? L'éclairage de l'escalier relève-t-il d'un seuil ?
+= Oui : au moins 60 lux pour un escalier, à vérifier au luxmètre.
+
+@exo Appliquer
+? 4 heures à 88 dB(A), le reste calme : exposition sur 8 heures ?
+= 88 + 10 × log10(4 ÷ 8) = 85 dB(A) : valeur d'action supérieure atteinte.
+? Une cage d'escalier mesure 45 lux. Conclusion ?
+= Sous le minimum de 60 lux : à corriger.
+
+## En ERP : surveiller sans s'exposer
+La ronde passe par des zones bruyantes, chaudes ou mal éclairées. Note dans le registre la date, le lieu, le constat et l'alerte donnée. Pendant une canicule, anticipe : point d'eau au poste de sécurité, ronde en toiture aux heures fraîches, relève plus fréquente, surveillance du public fragile. Une protection auditive ne doit pas empêcher d'entendre l'alarme ou la radio : le choix se vérifie par un essai.
+
+## Livrable professionnel
+@liv Fiche d'exposition physique par situation, exemple rempli
+Entreprise : Tertiaire du Canal (fictive), ronde de nuit
+Aucune donnée médicale
+Situation | Agent physique | Constat | Action | Responsable et échéance
+Essai du groupe électrogène | Bruit | À mesurer | Ronde décalée, porte fermée | Chef de poste, immédiat
+Escalier de service | Éclairage | 45 lux mesurés (fictif) | Remplacer les luminaires | Maintenance, 15 jours
+Toiture en canicule | Chaleur | Accès en plein après-midi | Horaire du matin, eau, binôme | Responsable du site, avant l'été
+@fin
+
+## Professional English
+@tab Cinq mots des ambiances physiques.
+English | Français
+Noise exposure | Exposition au bruit
+Hearing protectors | Protecteurs auditifs
+Whole-body vibration | Vibrations au corps entier
+Heatwave | Canicule
+Lighting level | Niveau d'éclairement
+
+## Bureautique
+Dans l'onglet « Bruit », la formule additionne les énergies avec SOMMEPROD puis applique LOG10. Vérifie toujours que la somme des durées correspond à la journée réelle.
+
+## Production personnelle (45 min)
+- Décris une ronde fictive avec trois ambiances physiques.
+- Calcule l’exposition au bruit pour deux phases de ton choix.
+- Classe les actions : source, propagation, personne.
