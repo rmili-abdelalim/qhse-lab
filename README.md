@@ -43,6 +43,9 @@ Créer `data/m02/` sur le modèle de `data/m01/`, puis adapter le chargement dan
 
 Créé par Abdelalim Rmili — tous droits réservés
 
+## Version 1.8
+Module 4 corrigé après audit : dispense de visite de reprise (R4624-31, décret n° 2026-503), durée hebdomadaire de nuit (40 h, 44 h) et convention IDCC 1351, pauses et amplitude du TP 3, QCM, corrigés et fiches. Pause propre à la branche : non vérifiée sur un texte officiel, le cours s'en tient au Code du travail.
+
 ## Version 1.7
 
 Module 4 (santé au travail, ergonomie et RPS), avec un volet ERP et incendie par cours. Module 3 : deux peines distinctes pour l’entrave au CSE (L2317-1). Reconstruire : python3 content/build.py 4 ; python3 content/tools_modeles.py.

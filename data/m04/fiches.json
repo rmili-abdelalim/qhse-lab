@@ -5,6 +5,7 @@
   "points": [
    "Visite dans les 3 mois, puis 5 ans au plus ; nuit : avant l’affectation, puis 3 ans au plus.",
    "Reprise : 30 jours après accident du travail, 60 jours hors travail, maternité, maladie professionnelle.",
+   "Dispense : préreprise de 30 jours au plus, aucun aménagement nécessaire, aucune demande de visite.",
    "Aucun diagnostic dans les documents QHSE."
   ],
   "questions": [
@@ -64,6 +65,8 @@
   "titre": "Travail de nuit, horaires atypiques et fatigue",
   "points": [
    "Repos quotidien de 11 heures en principe.",
+   "Nuit : 40 heures en moyenne sur 12 semaines, 44 par accord ou convention.",
+   "Pause de 20 minutes au plus tard à la sixième heure ; amplitude et travail effectif diffèrent.",
    "Au-delà de 8 heures de nuit : dérogation encadrée.",
    "Agir sur cycle, pauses, relève et trajet."
   ],

@@ -11,9 +11,10 @@
   "retenir": [
    "Visite dans les 3 mois, puis 5 ans au plus ; nuit : avant l’affectation, puis 3 ans au plus.",
    "Reprise : 30 jours après accident du travail, 60 jours hors travail, maternité, maladie professionnelle.",
+   "Dispense : préreprise de 30 jours au plus, aucun aménagement nécessaire, aucune demande de visite.",
    "Aucun diagnostic dans les documents QHSE."
   ],
-  "refs": "r4624-10 r4624-16 r4624-17 r4624-18 r4624-23 r4624-28 r4624-31 l4624-2-2",
+  "refs": "r4624-10 r4624-16 r4624-17 r4624-18 r4624-23 r4624-28 r4624-30 r4624-31 d503 l4624-2-2",
   "duree": "2 h 30",
   "temps": [
    [
@@ -65,8 +66,18 @@
     "date": "consulté le 26/12/2026"
    },
    {
+    "titre": "Code du travail, article R4624-30",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4624-30",
+    "date": "consulté le 26/12/2026"
+   },
+   {
     "titre": "Code du travail, article R4624-31",
     "url": "https://code.travail.gouv.fr/code-du-travail/r4624-31",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, décret n° 2026-503 du 12 juin 2026 (préreprise et reprise)",
+    "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/DMT/TI-TO-37.pdf",
     "date": "consulté le 26/12/2026"
    },
    {
@@ -174,7 +185,45 @@
    },
    {
     "t": "p",
-    "x": "L'examen de reprise est dû après un congé de maternité, après une absence pour maladie professionnelle, après au moins 30 jours d'arrêt pour accident du travail, et après au moins 60 jours pour maladie ou accident non professionnel (article R4624-31). Il a lieu le jour de la reprise ou au plus tard dans les huit jours. Une exception existe quand une visite de préreprise récente a conclu qu'aucun aménagement n'était nécessaire."
+    "x": "L'examen de reprise est dû après un congé de maternité, après une absence pour maladie professionnelle, après au moins 30 jours d'arrêt pour accident du travail, et après au moins 60 jours pour maladie ou accident non professionnel (article R4624-31). Il a lieu le jour de la reprise ou au plus tard dans les huit jours. Depuis le décret n° 2026-503 du 12 juin 2026, une dispense est possible."
+   },
+   {
+    "t": "h",
+    "x": "Quand la visite de reprise n'est pas requise"
+   },
+   {
+    "t": "p",
+    "x": "La dispense de l'article R4624-31 suppose que toutes les conditions suivantes soient réunies."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Condition",
+     "Ce qu'il faut vérifier"
+    ],
+    "lignes": [
+     [
+      "Préreprise récente",
+      "Visite de préreprise (article L4624-2-4) dans les trente jours précédant la reprise effective"
+     ],
+     [
+      "Aucun aménagement",
+      "À cette visite, le médecin du travail a conclu qu'aucune mesure individuelle d'aménagement, d'adaptation ou de transformation du poste, ni d'aménagement du temps de travail, n'était nécessaire pour la reprise"
+     ],
+     [
+      "Aucune demande",
+      "Ni le médecin du travail, ni l'employeur, ni le salarié ne demande la visite de reprise"
+     ],
+     [
+      "Date de l'arrêt",
+      "La règle nouvelle vise les arrêts de travail délivrés à compter du 15 juin 2026"
+     ]
+    ],
+    "legende": "Vérifier la dispense, ligne par ligne."
+   },
+   {
+    "t": "p",
+    "x": "Une seule condition manquante : la visite de reprise reste due. La préreprise seule ne suffit pas. Garde la trace écrite des vérifications, sans aucune donnée médicale."
    },
    {
     "t": "h",
@@ -231,6 +280,14 @@
      [
       "Un travailleur de nuit nouvellement affecté peut-il attendre deux mois sa première visite ?",
       "Non : elle a lieu avant l'affectation."
+     ],
+     [
+      "Préreprise 40 jours avant la reprise, sans aménagement : dispense ?",
+      "Non : elle date de plus de trente jours."
+     ],
+     [
+      "Préreprise 10 jours avant, sans aménagement, mais le salarié demande une visite de reprise ?",
+      "La visite a lieu : sa demande écarte la dispense."
      ],
      [
       "Arrêt de 20 jours pour maladie non professionnelle : reprise obligatoire ?",
@@ -1354,10 +1411,12 @@
   ],
   "retenir": [
    "Repos quotidien de 11 heures en principe.",
+   "Nuit : 40 heures en moyenne sur 12 semaines, 44 par accord ou convention.",
+   "Pause de 20 minutes au plus tard à la sixième heure ; amplitude et travail effectif diffèrent.",
    "Au-delà de 8 heures de nuit : dérogation encadrée.",
    "Agir sur cycle, pauses, relève et trajet."
   ],
-  "refs": "l3122-2 l3122-5 l3122-23 l3122-6 l3122-17 r3122-7 l3122-8 l3131-1 r4624-17 r4624-18 nuit",
+  "refs": "l3122-2 l3122-5 l3122-23 l3122-6 l3122-17 r3122-7 l3122-8 l3122-7 l3122-18 l3121-16 l3121-1 l3121-2 ccn l3131-1 r4624-17 r4624-18 nuit",
   "duree": "2 h 30",
   "temps": [
    [
@@ -1411,6 +1470,36 @@
    {
     "titre": "Code du travail, article L3122-8",
     "url": "https://code.travail.gouv.fr/code-du-travail/l3122-8",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L3122-7",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l3122-7",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L3122-18",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l3122-18",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L3121-16",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l3121-16",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L3121-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l3121-1",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L3121-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l3121-2",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Légifrance, CCN prévention et sécurité (IDCC 1351), avenant du 25 septembre 2001 sur le travail de nuit",
+    "url": "https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000005680940?idConteneur=KALICONT000005635405",
     "date": "consulté le 26/12/2026"
    },
    {
@@ -1473,6 +1562,16 @@
       "L3122-6, L3122-17, R3122-7"
      ],
      [
+      "Durée hebdomadaire",
+      "40 heures en moyenne sur 12 semaines consécutives ; jusqu'à 44 heures si un accord ou la convention le prévoit et que l'activité le justifie",
+      "L3122-7 et L3122-18"
+     ],
+     [
+      "Pause",
+      "Au moins 20 minutes consécutives dès que le travail quotidien atteint 6 heures",
+      "L3121-16"
+     ],
+     [
       "Contreparties",
       "Repos compensateur obligatoire",
       "L3122-8"
@@ -1489,6 +1588,52 @@
      ]
     ],
     "legende": "Règles de base ; un accord ou une dérogation peut les préciser ou les modifier."
+   },
+   {
+    "t": "h",
+    "x": "La convention de la prévention et de la sécurité"
+   },
+   {
+    "t": "p",
+    "x": "La convention collective des entreprises de prévention et de sécurité (IDCC 1351) comporte un avenant du 25 septembre 2001 sur le travail de nuit. Elle concerne les salariés des entreprises qui l'appliquent ; un agent de sécurité interne à une autre entreprise relève de la convention de son employeur."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Sujet",
+     "Règle de branche"
+    ],
+    "lignes": [
+     [
+      "Vacation, y compris de nuit",
+      "Peut atteindre une amplitude de 12 heures"
+     ],
+     [
+      "Durée hebdomadaire des travailleurs de nuit",
+      "Jusqu'à 44 heures en moyenne sur 12 semaines consécutives"
+     ],
+     [
+      "Repos compensateur",
+      "1 % par heure travaillée entre 21 h et 6 h"
+     ],
+     [
+      "Majoration",
+      "10 % du taux horaire minimum conventionnel entre 21 h et 6 h"
+     ]
+    ],
+    "legende": "Points de l'avenant du 25 septembre 2001."
+   },
+   {
+    "t": "p",
+    "x": "Vérifie sur Légifrance la version en vigueur et les accords d'entreprise plus favorables. La pause reste au moins celle du Code du travail."
+   },
+   {
+    "t": "h",
+    "x": "Amplitude et travail effectif"
+   },
+   {
+    "t": "p",
+    "x": "L'amplitude va de la prise de poste à la fin de service, pauses comprises. Le travail effectif est le temps où le salarié est à la disposition de l'employeur et suit ses directives sans pouvoir vaquer librement (article L3121-1). Une vraie pause n'en fait pas partie. Une pause pendant laquelle l'agent doit rester prêt à intervenir reste du travail effectif (article L3121-2). Exemple : de 19 h à 7 h avec 30 et 20 minutes de vraies pauses, l'amplitude est de 12 heures et le travail effectif de 11 h 10."
    },
    {
     "t": "p",
@@ -1551,6 +1696,21 @@
    },
    {
     "t": "cas",
+    "titre": "Moyenne sur 12 semaines",
+    "x": "",
+    "qr": [
+     [
+      "Un agent de nuit totalise 504 heures de travail effectif sur 12 semaines. Moyenne ?",
+      "504 ÷ 12 = 42 heures. Au-dessus de 40 : possible seulement avec un accord ou la convention, dans la limite de 44."
+     ],
+     [
+      "Et avec 552 heures ?",
+      "46 heures : la limite de 44 est dépassée, il faut revoir le planning."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
     "titre": "Vérifier",
     "x": "",
     "qr": [
@@ -1606,7 +1766,7 @@
     "lignes": [
      [
       "Pause sans relève",
-      "Relève planifiée à 2 h et 4 h",
+      "Pause avec relève avant la sixième heure, puis pause de récupération vers 4 h",
       "Chef de service, 2 semaines",
       "Pauses prises et non interrompues"
      ],

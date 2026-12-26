@@ -156,20 +156,27 @@
   "titre": "TP 3 : organiser une équipe de nuit",
   "duree": "1 h 30",
   "livrable": "Un cycle vérifié et un plan de prévention de la fatigue",
-  "contexte": "Équipe fictive : vacations de 19 h à 7 h, deux agents, aucune relève de pause prévue, une ronde seule à 3 h, rapport saisi à 5 h. Accord d’entreprise autorisant 12 heures (fictif).",
+  "contexte": "Équipe fictive d’une entreprise de sécurité appliquant la convention IDCC 1351 : vacations de 19 h à 7 h, deux agents, aucune relève de pause prévue, une ronde seule à 3 h, rapport saisi à 5 h.",
   "consignes": [
-   "Calcule les heures de nuit de 13 vacations avec une plage de 21 h à 6 h.",
-   "Vérifie le repos entre deux vacations de nuit consécutives.",
-   "Propose l’organisation d’une vacation et quatre actions."
+   "Distingue l’amplitude et le travail effectif d’une vacation.",
+   "Place les pauses avec relève : chacun doit avoir au moins 20 minutes consécutives avant la fin de sa sixième heure.",
+   "Calcule les heures de nuit (21 h à 6 h) de 13 vacations.",
+   "Vérifie la moyenne hebdomadaire pour 42 vacations de 11 h 10 en 12 semaines.",
+   "Propose quatre actions."
   ],
   "corrige": [
-   "13 × 9 = 117 heures de nuit. De 7 h à 19 h : 12 heures de repos, au moins 11, mais le trajet et le sommeil de jour réduisent le repos réel. L’accord et ses contreparties se vérifient sur le texte."
+   "Amplitude : 12 heures. Avec deux vraies pauses (30 et 20 minutes), travail effectif : 11 h 10. Si l’agent doit rester prêt à intervenir pendant sa pause, elle compte comme travail effectif.",
+   "Première pause prise entre 23 h et 0 h, donc avant 1 h, limite de la sixième heure. Celle de 30 minutes dépasse le minimum légal de 20 minutes ; la seconde est une mesure de prévention.",
+   "Nuit : 13 vacations × 9 heures de plage de nuit = 117 heures, avant déduction des vraies pauses prises entre 21 h et 6 h (13 × 50 minutes, soit 106 h 10 effectives).",
+   "Moyenne : 42 × 11 h 10 = 469 heures ; 469 ÷ 12 = 39 h 05 environ, sous 40 heures. Avec 46 vacations : 513 h 40, soit 42 h 48, admis seulement grâce à la convention, limite 44 heures.",
+   "Repos : de 7 h à 19 h, 12 heures ; le trajet et le sommeil de jour réduisent le repos réel."
   ],
   "grille": [
-   "Le calcul est juste",
-   "Le repos est vérifié",
-   "La ronde isolée a une protection immédiate",
-   "Le trajet de retour est prévu"
+   "Amplitude et travail effectif sont distingués",
+   "Chaque pause commence avant la sixième heure",
+   "Le poste n’est jamais sans agent",
+   "La moyenne sur 12 semaines est calculée",
+   "La ronde isolée et le retour sont protégés"
   ],
   "tableaux": [
    {
@@ -182,33 +189,77 @@
     "lignes": [
      [
       "19 h à 19 h 30",
-      "Passation écrite et orale",
-      "Passation écrite et orale"
+      "Passation",
+      "Passation"
      ],
      [
-      "19 h 30 à 2 h",
-      "Rondes et rapport principal",
+      "19 h 30 à 23 h",
+      "Rondes",
       "Poste de sécurité"
      ],
      [
-      "2 h à 2 h 45",
-      "Pause relevée",
+      "23 h à 23 h 30",
+      "Pause 30 min",
       "Poste de sécurité"
      ],
      [
-      "3 h à 4 h",
+      "23 h 30 à 0 h",
+      "Poste de sécurité",
+      "Pause 30 min"
+     ],
+     [
+      "0 h à 3 h",
+      "Poste et rapport principal",
+      "Ronde et vérifications"
+     ],
+     [
+      "3 h à 3 h 45",
       "Poste, contact radio toutes les 10 minutes",
       "Ronde avec alarme"
      ],
      [
-      "4 h à 4 h 45",
-      "Poste de sécurité",
-      "Pause relevée"
+      "3 h 45 à 4 h 05",
+      "Pause 20 min",
+      "Poste de sécurité"
      ],
      [
-      "5 h à 7 h",
+      "4 h 05 à 4 h 25",
+      "Poste de sécurité",
+      "Pause 20 min"
+     ],
+     [
+      "4 h 25 à 7 h",
       "Ronde de réouverture",
       "Relecture du rapport et passation"
+     ]
+    ]
+   },
+   {
+    "legende": "Décompte",
+    "tete": [
+     "Élément",
+     "Par agent"
+    ],
+    "lignes": [
+     [
+      "Amplitude",
+      "12 h"
+     ],
+     [
+      "Vraies pauses",
+      "50 min"
+     ],
+     [
+      "Travail effectif",
+      "11 h 10"
+     ],
+     [
+      "Vacations de 11 h 10 en 12 semaines",
+      "42"
+     ],
+     [
+      "Moyenne hebdomadaire",
+      "39 h 05 environ"
      ]
     ]
    },
@@ -228,13 +279,13 @@
       "Essai tracé"
      ],
      [
-      "Pauses relevées au planning",
+      "Pauses relevées au planning avant la 6e heure",
       "Chef de service",
       "15/01/2027",
       "Planning signé"
      ],
      [
-      "Rapport principal avant 2 h",
+      "Rapport principal avant 3 h",
       "Chef d’équipe",
       "Immédiat",
       "Consigne mise à jour"

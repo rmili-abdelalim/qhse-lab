@@ -36,15 +36,15 @@
   "cours": "4-1"
  },
  {
-  "q": "Sa première visite a lieu :",
+  "q": "Une préreprise 10 jours avant le retour dispense de visite de reprise si :",
   "options": [
-   "après un an",
-   "à sa demande seulement",
-   "après 270 nuits",
-   "avant l’affectation"
+   "elle a simplement eu lieu",
+   "l’arrêt dépasse un an",
+   "le chef d’équipe est d’accord",
+   "aucun aménagement n’est nécessaire et personne ne demande la visite"
   ],
   "bonne": 3,
-  "explication": "R4624-18.",
+  "explication": "R4624-31, conditions cumulatives.",
   "cours": "4-1"
  },
  {
@@ -432,27 +432,27 @@
   "cours": "4-5"
  },
  {
-  "q": "13 vacations de 9 heures de nuit :",
+  "q": "Durée hebdomadaire moyenne d’un travailleur de nuit, principe sur 12 semaines :",
   "options": [
-   "117 heures",
-   "104 heures",
-   "156 heures",
-   "22 heures"
+   "40 heures",
+   "35 heures",
+   "46 heures",
+   "48 heures"
   ],
   "bonne": 0,
-  "explication": "13 × 9.",
+  "explication": "L3122-7 ; 44 heures par accord ou convention, L3122-18.",
   "cours": "4-5"
  },
  {
-  "q": "Le travail de nuit posté est classé par le CIRC :",
+  "q": "Vacation commencée à 19 h, travail continu : la pause de 20 minutes commence au plus tard à :",
   "options": [
-   "sans effet étudié",
-   "probablement cancérogène, groupe 2A",
-   "groupe 4",
-   "non classé"
+   "2 h",
+   "1 h",
+   "3 h",
+   "4 h"
   ],
   "bonne": 1,
-  "explication": "Justifie la prévention.",
+  "explication": "L3121-16 : dès 6 heures de travail.",
   "cours": "4-5"
  },
  {

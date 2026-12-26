@@ -8,9 +8,26 @@ Sujet | Repère | Article
 Travail de nuit | Au moins 9 heures consécutives comprenant minuit à 5 heures, entre 21 h et 7 h | L3122-2
 Travailleur de nuit | Au moins 3 heures de nuit deux fois par semaine selon l'horaire habituel, ou un volume sur une période de référence, 270 heures sur 12 mois à défaut d'accord | L3122-5 et L3122-23
 Durée quotidienne | 8 heures au plus, avec des dérogations encadrées, notamment pour la garde et la surveillance | L3122-6, L3122-17, R3122-7
+Durée hebdomadaire | 40 heures en moyenne sur 12 semaines consécutives ; jusqu'à 44 heures si un accord ou la convention le prévoit et que l'activité le justifie | L3122-7 et L3122-18
+Pause | Au moins 20 minutes consécutives dès que le travail quotidien atteint 6 heures | L3121-16
 Contreparties | Repos compensateur obligatoire | L3122-8
 Repos quotidien | 11 heures consécutives en principe | L3131-1
 Suivi en santé | Visite avant l'affectation puis tous les 3 ans au plus | R4624-17 et R4624-18
+
+## La convention de la prévention et de la sécurité
+La convention collective des entreprises de prévention et de sécurité (IDCC 1351) comporte un avenant du 25 septembre 2001 sur le travail de nuit. Elle concerne les salariés des entreprises qui l'appliquent ; un agent de sécurité interne à une autre entreprise relève de la convention de son employeur.
+
+@tab Points de l'avenant du 25 septembre 2001.
+Sujet | Règle de branche
+Vacation, y compris de nuit | Peut atteindre une amplitude de 12 heures
+Durée hebdomadaire des travailleurs de nuit | Jusqu'à 44 heures en moyenne sur 12 semaines consécutives
+Repos compensateur | 1 % par heure travaillée entre 21 h et 6 h
+Majoration | 10 % du taux horaire minimum conventionnel entre 21 h et 6 h
+
+Vérifie sur Légifrance la version en vigueur et les accords d'entreprise plus favorables. La pause reste au moins celle du Code du travail.
+
+## Amplitude et travail effectif
+L'amplitude va de la prise de poste à la fin de service, pauses comprises. Le travail effectif est le temps où le salarié est à la disposition de l'employeur et suit ses directives sans pouvoir vaquer librement (article L3121-1). Une vraie pause n'en fait pas partie. Une pause pendant laquelle l'agent doit rester prêt à intervenir reste du travail effectif (article L3121-2). Exemple : de 19 h à 7 h avec 30 et 20 minutes de vraies pauses, l'amplitude est de 12 heures et le travail effectif de 11 h 10.
 
 Une vacation de 12 heures n'est donc jamais « normale par nature » : vérifie l'accord applicable ou l'autorisation, et les contreparties.
 
@@ -40,6 +57,12 @@ Une équipe de deux agents travaille de 19 h à 7 h. Un agent doit désormais fa
 ? Que ne demandes-tu pas aux agents ?
 = Leurs antécédents de sommeil ou leurs traitements : ce sujet relève du médecin du travail.
 
+@exo Moyenne sur 12 semaines
+? Un agent de nuit totalise 504 heures de travail effectif sur 12 semaines. Moyenne ?
+= 504 ÷ 12 = 42 heures. Au-dessus de 40 : possible seulement avec un accord ou la convention, dans la limite de 44.
+? Et avec 552 heures ?
+= 46 heures : la limite de 44 est dépassée, il faut revoir le planning.
+
 @exo Vérifier
 ? Un salarié finit à 7 h et doit revenir à 15 h. Repos quotidien respecté ?
 = Non en principe : 8 heures seulement au lieu de 11.
@@ -59,7 +82,7 @@ L'effectif et la qualification des agents présents se vérifient pour chaque he
 @liv Plan de prévention de la fatigue, exemple rempli
 Équipe de sécurité de nuit, immeuble fictif
 Situation | Action | Responsable et échéance | Indicateur
-Pause sans relève | Relève planifiée à 2 h et 4 h | Chef de service, 2 semaines | Pauses prises et non interrompues
+Pause sans relève | Pause avec relève avant la sixième heure, puis pause de récupération vers 4 h | Chef de service, 2 semaines | Pauses prises et non interrompues
 Rapport au creux de la nuit | Saisie avant 2 h, complément le matin | Chef d'équipe, immédiat | Erreurs corrigées par mois
 Ronde seul | Alarme et appel programmé | Responsable sécurité, immédiat | Essais réussis sur tout le parcours
 Retour somnolent | Solution de repos avant départ | Direction, 1 mois | Solution connue de tous

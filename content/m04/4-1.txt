@@ -23,7 +23,19 @@ Poste à risques particuliers | Suivi individuel renforcé avec examen d'aptitud
 Mi-carrière | Visite de mi-carrière | Date fixée par la branche, sinon l'année des 45 ans | L4624-2-2
 
 ## La reprise après un arrêt
-L'examen de reprise est dû après un congé de maternité, après une absence pour maladie professionnelle, après au moins 30 jours d'arrêt pour accident du travail, et après au moins 60 jours pour maladie ou accident non professionnel (article R4624-31). Il a lieu le jour de la reprise ou au plus tard dans les huit jours. Une exception existe quand une visite de préreprise récente a conclu qu'aucun aménagement n'était nécessaire.
+L'examen de reprise est dû après un congé de maternité, après une absence pour maladie professionnelle, après au moins 30 jours d'arrêt pour accident du travail, et après au moins 60 jours pour maladie ou accident non professionnel (article R4624-31). Il a lieu le jour de la reprise ou au plus tard dans les huit jours. Depuis le décret n° 2026-503 du 12 juin 2026, une dispense est possible.
+
+## Quand la visite de reprise n'est pas requise
+La dispense de l'article R4624-31 suppose que toutes les conditions suivantes soient réunies.
+
+@tab Vérifier la dispense, ligne par ligne.
+Condition | Ce qu'il faut vérifier
+Préreprise récente | Visite de préreprise (article L4624-2-4) dans les trente jours précédant la reprise effective
+Aucun aménagement | À cette visite, le médecin du travail a conclu qu'aucune mesure individuelle d'aménagement, d'adaptation ou de transformation du poste, ni d'aménagement du temps de travail, n'était nécessaire pour la reprise
+Aucune demande | Ni le médecin du travail, ni l'employeur, ni le salarié ne demande la visite de reprise
+Date de l'arrêt | La règle nouvelle vise les arrêts de travail délivrés à compter du 15 juin 2026
+
+Une seule condition manquante : la visite de reprise reste due. La préreprise seule ne suffit pas. Garde la trace écrite des vérifications, sans aucune donnée médicale.
 
 ## Aménager
 Le médecin du travail peut proposer un aménagement du poste, des horaires ou des tâches. L'employeur le prend en considération ; s'il refuse, il en donne les motifs par écrit. L'aménagement protège une personne ; il ne remplace pas la prévention collective.
@@ -48,6 +60,10 @@ Un agent de sécurité revient après 45 jours d'arrêt à la suite d'un acciden
 @exo Qui, quand ?
 ? Un travailleur de nuit nouvellement affecté peut-il attendre deux mois sa première visite ?
 = Non : elle a lieu avant l'affectation.
+? Préreprise 40 jours avant la reprise, sans aménagement : dispense ?
+= Non : elle date de plus de trente jours.
+? Préreprise 10 jours avant, sans aménagement, mais le salarié demande une visite de reprise ?
+= La visite a lieu : sa demande écarte la dispense.
 ? Arrêt de 20 jours pour maladie non professionnelle : reprise obligatoire ?
 = Pas au titre de l'article R4624-31. Le salarié peut tout de même demander une visite.
 ? Un tableau affiche « M. Y : restriction pour lombalgie ». Conforme ?
