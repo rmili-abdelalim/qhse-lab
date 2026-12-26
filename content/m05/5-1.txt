@@ -20,7 +20,17 @@ Rubrique | Ce que tu y cherches
 Une FDS ne dit pas comment on travaille chez toi. Elle informe l'évaluation, elle ne la remplace pas.
 
 ## Les agents CMR
-CMR signifie cancérogène, mutagène ou toxique pour la reproduction. Les règles sont renforcées : la substitution est prioritaire lorsqu'elle est techniquement possible, et l'exposition doit sinon être réduite au niveau le plus bas possible. L'employeur établit et tient à jour la liste des travailleurs susceptibles d'être exposés, avec les substances et, si elles sont connues, la nature, la durée et le degré d'exposition (article R4412-93-1). Il la communique au service de santé au travail, qui la conserve au moins quarante ans. Cette liste contient des données sensibles : accès limité, jamais d'affichage.
+CMR signifie cancérogène, mutagène ou toxique pour la reproduction. Au sens de l'article R4412-60, il s'agit des substances et mélanges des catégories 1A ou 1B du règlement CLP, et des substances, mélanges ou procédés désignés par arrêté. La catégorie 2 ne relève pas de ce régime CMR, mais reste un danger à évaluer.
+
+@tab Exemples de travaux et procédés cancérogènes visés par l'arrêté du 26 octobre 2020.
+Travaux exposant à | Exemple de situation
+Poussières de bois inhalables | Atelier de menuiserie
+Silice cristalline alvéolaire issue de procédés de travail | Perçage ou découpe de béton
+Émissions d'échappement de moteurs Diesel | Essai d'un groupe électrogène mal évacué
+Formaldéhyde | Certaines opérations de désinfection ou de fabrication
+Huiles moteur usagées, par contact avec la peau | Entretien mécanique
+
+La liste officielle contient d'autres procédés industriels : consulte-la. Les règles sont renforcées : la substitution est prioritaire lorsqu'elle est techniquement possible, et l'exposition doit sinon être réduite au niveau le plus bas possible. L'employeur établit et tient à jour la liste des travailleurs susceptibles d'être exposés, avec les substances et, si elles sont connues, la nature, la durée et le degré d'exposition (article R4412-93-1). Il la communique au service de santé au travail, qui la conserve au moins quarante ans. Cette liste contient des données sensibles : accès limité, jamais d'affichage.
 
 ## L'ordre des actions
 - Supprimer le produit ou l'opération.
@@ -38,10 +48,12 @@ Type | Portée
 VLEP réglementaire contraignante | Fixée par le Code du travail ; son dépassement impose une réaction immédiate
 VLEP réglementaire indicative | Objectif de prévention à intégrer dans l'évaluation
 
+Pour un agent CMR, si une valeur limite réglementaire contraignante est dépassée, l'employeur arrête le travail aux postes concernés jusqu'à la mise en œuvre des mesures qui protègent les travailleurs (article R4412-77).
+
 Une exposition sous la limite n'est pas une absence de risque, surtout pour les CMR.
 
 ## Amiante et bâtiments anciens
-Dans un immeuble dont le permis de construire est ancien, l'amiante reste possible. Avant des travaux, le donneur d'ordre fait réaliser un repérage adapté au périmètre (article L4412-2). La valeur limite d'exposition est de 10 fibres par litre sur 8 heures (article R4412-100) ; ce n'est pas un droit à exposer. Aucun perçage « pour voir » : on arrête, on isole, on consulte le repérage.
+Premier repère : un permis de construire délivré avant le 1er juillet 1997. Ces immeubles sont soumis aux repérages du Code de la santé publique et peuvent contenir de l'amiante. Ce repère ne dispense pas de vérifier les équipements et matériels anciens avant une intervention. Avant des travaux, le donneur d'ordre fait réaliser un repérage adapté au périmètre (article L4412-2). La valeur limite d'exposition est de 10 fibres par litre sur 8 heures (article R4412-100) ; ce n'est pas un droit à exposer. Aucun perçage « pour voir » : on arrête, on isole, on consulte le repérage.
 
 @cas Cas : le local ménage d'un immeuble de bureaux
 Un prestataire transvase un détartrant acide et un produit chloré dans des bouteilles sans étiquette, dans un local sans ventilation. Un agent de sécurité signale une odeur piquante.

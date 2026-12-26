@@ -43,6 +43,10 @@ Créer `data/m02/` sur le modèle de `data/m01/`, puis adapter le chargement dan
 
 Créé par Abdelalim Rmili — tous droits réservés
 
+## Version 1.10
+
+Module 5, corrections après audit : attestation médicale de conduite (R4323-56), limites de H0V, TP bruit (parts d'énergie, protecteurs R4434-7), classeur bruit (seuils comparés avant arrondi, crêtes non évaluées), exposition au sang (4 h / 48 h), légionelles (champs des arrêtés de 2010 et de 1978), CMR 1A/1B et procédés, amiante (1er juillet 1997), dépassement de VLEP (R4412-77).
+
 ## Version 1.9
 Module 4 : repos pour dépassement des 8 heures (R3122-3), distinct du 1 % conventionnel ; pause de l’accord du 15 juillet 2014 limitée à la sûreté aéroportuaire.
 Module 5 « Risques techniques, expositions et santé » : 5 cours, 3 TP, 40 questions, fiches, glossaire, épreuve, 5 livrables DOCX et calculateur expositions.xlsx.

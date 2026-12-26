@@ -24,15 +24,15 @@
   "cours": "5-1"
  },
  {
-  "q": "CMR désigne :",
+  "q": "Au sens de R4412-60, un agent CMR relève notamment des catégories CLP :",
   "options": [
-   "chimique, mécanique, routier",
-   "contrôle, mesure, rapport",
-   "cancérogène, mutagène ou toxique pour la reproduction",
-   "corrosif, mortel, réactif"
+   "2 seulement",
+   "3 ou 4",
+   "1A ou 1B",
+   "toutes les catégories de danger"
   ],
   "bonne": 2,
-  "explication": "Règles renforcées.",
+  "explication": "R4412-60, et procédés désignés par arrêté.",
   "cours": "5-1"
  },
  {
@@ -48,15 +48,15 @@
   "cours": "5-1"
  },
  {
-  "q": "Mélanger un acide et un produit chloré peut :",
+  "q": "VLEP contraignante dépassée pour un agent CMR :",
   "options": [
-   "libérer un gaz toxique",
-   "neutraliser sans danger",
-   "améliorer le nettoyage",
-   "supprimer les odeurs"
+   "arrêt du travail aux postes concernés jusqu’aux mesures de protection",
+   "poursuite avec une simple affiche",
+   "nouvelle mesure dans un an",
+   "prime aux salariés exposés"
   ],
   "bonne": 0,
-  "explication": "Incompatibilité.",
+  "explication": "R4412-77.",
   "cours": "5-1"
  },
  {
@@ -72,7 +72,7 @@
   "cours": "5-1"
  },
  {
-  "q": "Avant des travaux dans un immeuble ancien :",
+  "q": "Permis de construire délivré avant le 1er juillet 1997, avant travaux :",
   "options": [
    "un perçage d’essai",
    "un simple avis oral",
@@ -180,15 +180,15 @@
   "cours": "5-2"
  },
  {
-  "q": "Meilleure première piste contre le bruit :",
+  "q": "Exposition de 83,8 dB(A), risque non évitable tout de suite :",
   "options": [
-   "porter des protecteurs seuls",
-   "parler plus fort",
-   "ignorer les essais",
-   "agir sur la source"
+   "attendre 85 dB(A) pour agir",
+   "fournir les protecteurs dans un an",
+   "ne rien faire sous 87 dB(A)",
+   "mettre des protecteurs adaptés à disposition et réduire à la source"
   ],
   "bonne": 3,
-  "explication": "Protection collective.",
+  "explication": "R4434-7.",
   "cours": "5-2"
  },
  {
@@ -216,15 +216,15 @@
   "cours": "5-3"
  },
  {
-  "q": "La légionellose se contracte surtout par :",
+  "q": "Température maximale au point de puisage d’une pièce de toilette :",
   "options": [
-   "le bruit",
-   "un contact avec un câble",
-   "inhalation de gouttelettes d’eau contaminée",
-   "la lumière"
+   "40 °C",
+   "60 °C",
+   "50 °C",
+   "90 °C"
   ],
   "bonne": 2,
-  "explication": "Aérosols.",
+  "explication": "Arrêté du 23 juin 1978, article 36.",
   "cours": "5-3"
  },
  {
@@ -240,15 +240,15 @@
   "cours": "5-3"
  },
  {
-  "q": "Après une piqûre avec du sang :",
+  "q": "Traitement post-exposition au VIH, lorsqu’il est indiqué :",
   "options": [
-   "laver, alerter et consulter en urgence",
-   "attendre une semaine",
-   "couvrir et continuer",
-   "noter en fin de mois"
+   "idéalement dans les 4 h, au plus tard 48 h",
+   "dans la semaine",
+   "après la prise de sang à un mois",
+   "au plus tôt après 72 h"
   ],
   "bonne": 0,
-  "explication": "Le délai compte.",
+  "explication": "HAS et INRS.",
   "cours": "5-3"
  },
  {
@@ -348,15 +348,15 @@
   "cours": "5-4"
  },
  {
-  "q": "Un arrêt d’urgence remplace-t-il un protecteur ?",
+  "q": "Attestation médicale liée à l’autorisation de conduite, validité :",
   "options": [
-   "oui",
-   "non",
-   "oui si rouge",
-   "oui la nuit"
+   "1 an",
+   "5 ans",
+   "10 ans",
+   "illimitée"
   ],
   "bonne": 1,
-  "explication": "Fonctions différentes.",
+  "explication": "R4323-56.",
   "cours": "5-4"
  },
  {

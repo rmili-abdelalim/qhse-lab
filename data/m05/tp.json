@@ -77,8 +77,9 @@
    "Propose des actions."
   ],
   "corrige": [
-   "Énergies : 1 × 10^9,2 + 2 × 10^8,2 + 5 × 10^6,5, divisées par 8. Résultat : environ 84 dB(A).",
+   "Énergies : 1 × 10^9,2 + 2 × 10^8,2 + 5 × 10^6,5, divisées par 8. Résultat : 83,8 dB(A). Parts : pompes 82,6 %, atelier 16,5 %, bureau 0,8 % (le total diffère de 100 % par les arrondis).",
    "La valeur d’action inférieure de 80 dB(A) est dépassée, la valeur supérieure de 85 n’est pas atteinte ; l’incertitude de mesure invite à la prudence.",
+   "Protecteurs : au-dessus de 80 dB(A), mettre immédiatement à disposition des protecteurs adaptés si le risque ne peut pas être évité autrement (R4434-7), sans attendre les travaux. Les niveaux de crête ne sont pas donnés : ils restent à évaluer.",
    "Le local de pompes apporte l’essentiel de l’énergie : c’est la phase à traiter."
   ],
   "grille": [
@@ -101,19 +102,19 @@
       "Pompes",
       "92 dB(A)",
       "1 h",
-      "environ 79 %"
+      "82,6 %"
      ],
      [
       "Atelier",
       "82 dB(A)",
       "2 h",
-      "environ 16 %"
+      "16,5 %"
      ],
      [
       "Bureau et reste",
       "65 dB(A)",
       "5 h",
-      "moins de 1 %"
+      "0,8 %"
      ]
     ]
    },
@@ -139,10 +140,10 @@
       "Planning"
      ],
      [
-      "Protecteurs disponibles et essayés",
-      "Responsable sécurité",
-      "1 mois",
-      "Choix validé avec l’agent"
+      "Mettre à disposition des protecteurs adaptés (R4434-7)",
+      "Employeur",
+      "Immédiat",
+      "Remise tracée, essai avec l’agent"
      ],
      [
       "Information sur le bruit et suivi",

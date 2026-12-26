@@ -221,9 +221,10 @@ feuille(b, ['Phase', 'Niveau en dB(A)', 'Durée en heures', 'Énergie'], [34, 18
 for n in range(2, 12): b[f'D{n}'] = f'=IF(OR(B{n}="",C{n}=""),0,C{n}*10^(B{n}/10))'
 libre(b, 'A2:C11'); positif(b, 'B2:B11', 0, 160); positif(b, 'C2:C11', 0, 24)
 b['A13'] = 'Exposition sur 8 heures, dB(A)'; b['B13'] = '=IF(SUM(D2:D11)=0,"",ROUND(10*LOG10(SUM(D2:D11)/8),1))'
-b['A14'] = 'Comparaison (R4431-2)'; b['B14'] = '=IF(B13="","",IF(B13>87,"Au-dessus de 87 : vérifier avec protecteurs",IF(B13>=85,"Action supérieure : 85",IF(B13>=80,"Action inférieure : 80","Sous 80"))))'
+b['A14'] = 'Comparaison (R4431-2), avant arrondi'; b['B14'] = '=IF(SUM(D2:D11)=0,"",IF(ROUND(10*LOG10(SUM(D2:D11)/8),6)>87,"Au-dessus de 87 : vérifier avec protecteurs",IF(ROUND(10*LOG10(SUM(D2:D11)/8),6)>=85,"Action supérieure atteinte (85)",IF(ROUND(10*LOG10(SUM(D2:D11)/8),6)>80,"Action inférieure dépassée (80)","Ne dépasse pas 80"))))'
+b['A16'] = 'Protecteurs (R4434-7)'; b['B16'] = '=IF(SUM(D2:D11)=0,"",IF(ROUND(10*LOG10(SUM(D2:D11)/8),6)>=85,"Veiller au port effectif",IF(ROUND(10*LOG10(SUM(D2:D11)/8),6)>80,"Mettre à disposition","Selon l’évaluation des risques")))'
 b['A15'] = 'Durée totale saisie (h)'; b['B15'] = '=SUM(C2:C11)'
-b['A17'] = 'Remplis les colonnes A à C. Résultat indicatif : une mesure par une personne compétente reste nécessaire.'
+b['A17'] = 'Remplis les colonnes A à C. Les niveaux de crête, en dB(C), ne sont PAS évalués. Une mesure par une personne compétente reste nécessaire.'
 proteger(b)
 p = wx.create_sheet('Produits'); feuille(p, ['Produit', 'Usage', 'CMR ?', 'Date de la FDS', 'Substitution étudiée ?', 'Alerte'], [30, 30, 10, 16, 22, 34], 40)
 for n in range(2, 42): p[f'F{n}'] = f'=IF(A{n}="","",IF(AND(C{n}="oui",E{n}<>"oui"),"CMR : substitution à étudier",IF(D{n}="","FDS à obtenir",IF(TODAY()-D{n}>1095,"FDS à revoir","À suivre"))))'

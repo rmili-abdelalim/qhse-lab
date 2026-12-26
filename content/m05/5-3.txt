@@ -25,7 +25,20 @@ On décrit le réservoir (eau, déchet, personne, animal), la porte de sortie, l
 - Orienter vers le service de santé au travail pour la vaccination et le suivi ; le préventeur ne demande aucun statut vaccinal.
 
 ## Les légionelles
-La légionellose se contracte en inhalant des gouttelettes d'eau contaminée. Douches, réseaux d'eau chaude et tours aéroréfrigérantes sont des installations à surveiller. Dans les ERP concernés, l'arrêté du 1er février 2010 modifié impose de surveiller les températures et les légionelles de l'eau chaude sanitaire ; l'objectif est de rester sous 1 000 UFC par litre de Legionella pneumophila. Sur un réseau bouclé, la température reste supérieure à 50 °C dans la distribution, tandis qu'aux points de toilette elle est limitée pour éviter les brûlures. Les tours aéroréfrigérantes relèvent d'un autre cadre, celui des installations classées. Les résultats sont tracés dans le carnet sanitaire.
+La légionellose se contracte en inhalant des gouttelettes d'eau contaminée. Douches, réseaux d'eau chaude et tours aéroréfrigérantes sont des installations à surveiller. Deux textes se complètent.
+
+@tab Champ et contenu des deux arrêtés.
+Texte | Qui est concerné | Ce qu'il demande
+Arrêté du 1er février 2010 modifié (surveillance) | Installations collectives d'eau chaude des établissements de santé, sociaux et médico-sociaux, pénitentiaires, hôtels et résidences de tourisme, campings, et autres ERP avec points d'usage à risque (douches, douchettes, bains à remous) | Surveiller températures et légionelles, sous 1 000 UFC/L de Legionella pneumophila, et tenir la traçabilité
+Arrêté du 23 juin 1978, article 36, modifié le 30 novembre 2005 (conception et exploitation) | Habitations, locaux de travail et locaux recevant du public | Limiter la brûlure et le développement des légionelles
+
+@tab Les températures de l'article 36.
+Condition | Règle
+Volume de plus de 3 litres entre la mise en distribution et le point de puisage le plus éloigné, réseau pouvant alimenter des points à risque | Au moins 50 °C en tout point de la distribution, pendant l'utilisation et dans les 24 heures qui précèdent ; les tubes finaux de 3 litres au plus sont exclus
+Stockage total de 400 litres ou plus, hors préchauffage | Au moins 55 °C en permanence à la sortie, ou élévation quotidienne suffisante selon l'arrêté
+Pièces destinées à la toilette | 50 °C au maximum au point de puisage, contre les brûlures
+
+Un local de travail qui n'est pas un ERP peut donc échapper à la surveillance de 2010 tout en restant soumis à l'article 36 et à l'évaluation des risques. Les tours aéroréfrigérantes relèvent d'un autre cadre, celui des installations classées. Les résultats sont tracés dans le carnet sanitaire.
 
 ## Épidémie : continuer sans exposer
 Une épidémie touche à la fois la santé et l'organisation. Le document unique est mis à jour lorsque les conditions changent (article R4121-2). Un plan de continuité désigne les activités indispensables, les personnes et leurs remplaçants, le télétravail possible, les stocks, et la façon de communiquer. Les mesures suivent les recommandations des autorités au moment de l'événement : ne fige pas dans un plan des règles sanitaires qui changeront.
@@ -49,16 +62,18 @@ Au gymnase d'entreprise, l'eau chaude des douches est tiède depuis deux semaine
 = La question relève du médecin du travail ; l'employeur ne collecte pas ce renseignement dans la démarche de prévention.
 
 ## En ERP : secours à personne et liquides biologiques
-L'agent SSIAP porte les premiers secours. La trousse contient des gants à usage unique, une protection des yeux, de quoi ventiler une victime avec une barrière, un désinfectant et un sac pour les déchets souillés. Après un contact avec du sang (piqûre, coupure, projection), on lave, on rince, on alerte et on consulte en urgence : un traitement préventif dépend du délai. L'événement est déclaré ou inscrit au registre selon le cas.
+L'agent SSIAP porte les premiers secours. La trousse contient des gants à usage unique, une protection des yeux, de quoi ventiler une victime avec une barrière, un désinfectant et un sac pour les déchets souillés.
+
+Après un contact avec du sang (piqûre, coupure, projection) : ne pas faire saigner, nettoyer à l'eau et au savon puis désinfecter la plaie ; rincer abondamment les yeux ou la bouche. Obtenir un avis médical en urgence. Le médecin évalue le risque (VIH, hépatites B et C) et décide d'un traitement post-exposition lorsqu'il est indiqué : idéalement dans les 4 heures, et au plus tard dans les 48 heures pour le VIH. Passé ce délai, on consulte quand même pour le suivi.
 
 ## Livrable professionnel
 @liv Conduite à tenir en cas d'exposition au sang, exemple rempli
 Entreprise : Tertiaire du Canal (fictive), poste de sécurité
 À afficher au poste, avec les numéros à jour
 Étape | Geste | Qui | Délai
-Soins immédiats | Laver à l'eau et au savon, antiseptique ; yeux : rincer abondamment | La personne exposée | Tout de suite
+Soins immédiats | Sans faire saigner : eau et savon, puis désinfection ; yeux ou bouche : rincer abondamment | La personne exposée | Tout de suite
 Alerte | Prévenir le chef de poste, appeler le 15 | Personne exposée ou binôme | Tout de suite
-Avis médical | Service d'urgence indiqué par le 15 | Personne exposée | Idéalement dans les 4 heures
+Avis médical urgent | Urgences ou service désigné ; évaluation du risque et traitement post-exposition si indiqué | Personne exposée, aidée du chef de poste | Idéalement dans les 4 h, au plus tard dans les 48 h
 Trace | Déclaration d'accident et information du service de santé | Employeur | 48 heures pour la déclaration
 @fin
 

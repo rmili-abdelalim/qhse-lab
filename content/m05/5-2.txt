@@ -13,6 +13,8 @@ Valeur limite | 87 dB(A) | 140 dB(C)
 
 La valeur limite tient compte de l'atténuation des protecteurs auditifs ; les valeurs d'action n'en tiennent pas compte. Actions : machine moins bruyante, entretien, capotage, traitement acoustique, éloignement, réduction de la durée, puis protecteurs adaptés.
 
+Sans attendre la fin des travaux de réduction, si le risque ne peut pas être évité autrement (article R4434-7) : au-dessus de 80 dB(A), l'employeur met des protecteurs adaptés à disposition ; à partir de 85 dB(A), il veille à ce qu'ils soient réellement portés. Les seuils de crête s'évaluent à part.
+
 ## Calcul : l'exposition sur la journée
 Pour une seule phase : Lex,8h = L + 10 × log10(T ÷ 8), avec T en heures. Une heure à 94 dB(A) donne 94 + 10 × log10(1 ÷ 8), soit environ 85 dB(A). Pour plusieurs phases, on additionne les énergies, pas les décibels. Exemple : 2 heures à 88 dB(A) et 6 heures à 75 dB(A) donnent environ 82,6 dB(A), au-dessus de 80. Le classeur fourni fait ce calcul.
 

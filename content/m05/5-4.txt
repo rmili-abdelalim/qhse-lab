@@ -8,7 +8,10 @@ Le contact direct touche une pièce sous tension ; le contact indirect touche un
 @tab Repères d'habilitation courants de la norme NF C 18-510.
 Symbole | Sens résumé
 B0, H0 | Travaux d'ordre non électrique dans un environnement à risque
-H0V | Travaux non électriques au voisinage en haute tension
+H0V | Travaux non électriques en zone de voisinage renforcé, en haute tension
+
+## Les limites de H0V
+Selon l'INRS (ED 6127), dans cette zone, seules les opérations qui concourent à l'exploitation et à la maintenance de l'installation sont permises ; les autres sont interdites. Le titre H0V ne permet aucune opération électrique : ni dépannage, ni manœuvre de maintenance électrique, ni consignation. Il précise le rôle (exécutant ou chargé de chantier) et ne suffit pas seul : l'employeur doit désigner la personne pour l'opération.
 BS | Interventions élémentaires en basse tension
 BE Manœuvre | Manœuvres de matériels
 
@@ -24,7 +27,7 @@ Une machine doit être conforme et maintenue en état. Protecteurs fixes, carter
 Plain-pied : sols, câbles, éclairage, rangement. Hauteur : on évite d'abord de monter, puis on travaille depuis un plan de travail avec protection collective (article R4323-58). Les échelles et escabeaux ne sont pas des postes de travail, sauf impossibilité technique d'une protection collective ou risque faible pour des travaux courts et non répétitifs (article R4323-63). Le harnais vient en dernier, avec ancrage, formation et plan de secours.
 
 ## La circulation
-Piétons et véhicules doivent circuler en sécurité : sens, passages, vitesse, quais, visibilité. La conduite d'un chariot ou d'une nacelle exige une formation adéquate (article R4323-55) ; pour les équipements listés, l'employeur délivre en plus une autorisation de conduite (article R4323-56). Le CACES est un moyen reconnu d'évaluer les connaissances : il n'est pas à lui seul l'autorisation. Le chargement par une entreprise extérieure fait l'objet d'un protocole de sécurité. Le trajet et la mission routière entrent aussi dans l'évaluation.
+Piétons et véhicules doivent circuler en sécurité : sens, passages, vitesse, quais, visibilité. La conduite d'un chariot ou d'une nacelle exige une formation adéquate (article R4323-55) ; pour les équipements listés, l'employeur délivre en plus une autorisation de conduite (article R4323-56). L'autorisation n'est valable que si le travailleur détient une attestation d'absence de contre-indications médicales à la conduite, délivrée par le médecin du travail après examen et valable cinq ans (article R4323-56, depuis le 1er octobre 2025). Les avis d'aptitude antérieurs en tiennent lieu pendant cinq ans à compter de leur délivrance. L'employeur conserve une copie de l'attestation, sans aucune autre information médicale. Le CACES est un moyen reconnu d'évaluer les connaissances : il n'est pas à lui seul l'autorisation. Le chargement par une entreprise extérieure fait l'objet d'un protocole de sécurité. Le trajet et la mission routière entrent aussi dans l'évaluation.
 
 ## Calcul : hiérarchiser des constats
 Sur trois mois, un site relève 18 situations de sol encombré et 2 accès en toiture sans protection. La fréquence place le sol en tête ; la gravité place la toiture en tête. On traite d'abord ce qui peut tuer, sans abandonner le reste.
@@ -43,6 +46,8 @@ Le hall fait 4,5 mètres de haut. Un agent de sécurité se propose de remplacer
 = Je ne touche pas, je tiens les personnes à distance, je préviens la personne habilitée et je consigne le constat.
 ? Un cariste a un CACES mais aucune autorisation de l'employeur. Peut-il conduire ?
 = Non : l'autorisation de conduite reste nécessaire pour cet équipement.
+? Il a l'autorisation, mais son attestation médicale date de six ans. Peut-il conduire ?
+= Non : l'attestation vaut cinq ans ; sans elle, l'autorisation n'est plus valable.
 
 ## En ERP : travaux et public
 Les travaux dans un établissement ouvert ajoutent du public, des dégagements à préserver et parfois un SSI en partie hors service. Avant le démarrage : plan de prévention, balisage, maintien des issues, permis de feu si nécessaire, mesures compensatoires, information du poste de sécurité. Le module 6 approfondit l'incendie.

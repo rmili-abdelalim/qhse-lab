@@ -5,8 +5,9 @@
   "points": [
    "Substituer et capter avant de protéger la personne.",
    "La FDS a 16 rubriques ; elle ne remplace pas l’évaluation.",
+   "CMR : catégories 1A ou 1B et procédés désignés ; VLEP contraignante dépassée, arrêt du travail aux postes concernés.",
    "CMR : liste des travailleurs exposés, conservée au moins 40 ans par le service de santé.",
-   "Amiante : repérage avant travaux, 10 fibres par litre sur 8 heures."
+   "Amiante : vigilance si le permis de construire est antérieur au 1er juillet 1997 ; repérage avant travaux, 10 fibres par litre sur 8 heures."
   ],
   "questions": [
    [
@@ -20,6 +21,7 @@
   "titre": "Risques physiques",
   "points": [
    "Bruit : 80, 85 et 87 dB(A) sur 8 heures.",
+   "Protecteurs : à disposition au-dessus de 80, port effectif à partir de 85 (R4434-7).",
    "+3 dB divise par deux la durée à énergie égale.",
    "Éclairage : 40, 60, 120 et 200 lux selon le lieu.",
    "Radon : 300 Bq/m3 en moyenne annuelle."
@@ -37,7 +39,8 @@
   "points": [
    "Rompre un maillon de la chaîne de transmission.",
    "Eau chaude sanitaire : objectif sous 1 000 UFC/L de Legionella pneumophila.",
-   "Exposition au sang : laver, alerter, consulter en urgence.",
+   "Exposition au sang : nettoyer, avis médical urgent ; traitement si indiqué, idéalement avant 4 h, au plus tard 48 h.",
+   "Eau chaude : au moins 50 °C dans la distribution de plus de 3 L ; 50 °C au maximum aux points de toilette.",
    "Aucun statut vaccinal collecté par le préventeur."
   ],
   "questions": [
@@ -53,6 +56,8 @@
   "points": [
    "Habilitation électrique délivrée par l’employeur après formation.",
    "Protection collective avant harnais ; l’échelle n’est pas un poste de travail.",
+   "Autorisation de conduite valable seulement avec une attestation médicale de moins de cinq ans.",
+   "H0V : travaux non électriques seulement, liés à l’exploitation ou la maintenance.",
    "CACES et autorisation de conduite sont deux choses.",
    "Consigner avant d’intervenir."
   ],
@@ -60,6 +65,10 @@
    [
     "CACES égale autorisation ?",
     "Non."
+   ],
+   [
+    "Validité de l’attestation médicale de conduite ?",
+    "Cinq ans."
    ]
   ]
  },
