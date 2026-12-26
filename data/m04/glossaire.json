@@ -1,0 +1,42 @@
+[
+ {
+  "terme": "VIP",
+  "definition": "Visite d’information et de prévention."
+ },
+ {
+  "terme": "SIR",
+  "definition": "Suivi individuel renforcé des postes à risques particuliers."
+ },
+ {
+  "terme": "Examen de reprise",
+  "definition": "Examen par le médecin du travail au retour de certains arrêts."
+ },
+ {
+  "terme": "Ergonomie",
+  "definition": "Adaptation du travail à l’être humain."
+ },
+ {
+  "terme": "TMS",
+  "definition": "Troubles musculosquelettiques."
+ },
+ {
+  "terme": "RPS",
+  "definition": "Risques psychosociaux."
+ },
+ {
+  "terme": "Prévention primaire",
+  "definition": "Action sur la cause du risque."
+ },
+ {
+  "terme": "Travailleur de nuit",
+  "definition": "Salarié remplissant les critères de l’article L3122-5."
+ },
+ {
+  "terme": "Repos compensateur",
+  "definition": "Repos accordé en contrepartie du travail de nuit."
+ },
+ {
+  "terme": "Creux de vigilance",
+  "definition": "Période, souvent en fin de nuit, où l’attention baisse."
+ }
+]

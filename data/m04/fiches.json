@@ -1,0 +1,77 @@
+[
+ {
+  "cours": "4-1",
+  "titre": "Santé au travail et suivi des salariés",
+  "points": [
+   "Visite dans les 3 mois, puis 5 ans au plus ; nuit : avant l’affectation, puis 3 ans au plus.",
+   "Reprise : 30 jours après accident du travail, 60 jours hors travail, maternité, maladie professionnelle.",
+   "Aucun diagnostic dans les documents QHSE."
+  ],
+  "questions": [
+   [
+    "Qui fixe les aménagements proposés ?",
+    "Le médecin du travail les propose."
+   ]
+  ]
+ },
+ {
+  "cours": "4-2",
+  "titre": "Ergonomie et analyse de l’activité",
+  "points": [
+   "Partir de l’activité réelle.",
+   "Essayer avec les utilisateurs avant de généraliser.",
+   "Un équipement sans analyse n’est pas une démarche."
+  ],
+  "questions": [
+   [
+    "Première question avant d’acheter ?",
+    "Que se passe-t-il dans l’activité réelle ?"
+   ]
+  ]
+ },
+ {
+  "cours": "4-3",
+  "titre": "Troubles musculosquelettiques",
+  "points": [
+   "Éviter la manutention d’abord.",
+   "Les limites de poids sont des plafonds.",
+   "La formation complète, elle ne remplace pas."
+  ],
+  "questions": [
+   [
+    "Charge de 20 cartons de 12 kg ?",
+    "240 kg."
+   ]
+  ]
+ },
+ {
+  "cours": "4-4",
+  "titre": "Risques psychosociaux et qualité de vie au travail",
+  "points": [
+   "Agir d’abord sur l’organisation.",
+   "Restitution anonyme et suivie d’actions.",
+   "Détresse : ne pas laisser seul ; 15, 112, 3114."
+  ],
+  "questions": [
+   [
+    "Trois niveaux de prévention ?",
+    "Primaire, secondaire, tertiaire."
+   ]
+  ]
+ },
+ {
+  "cours": "4-5",
+  "titre": "Travail de nuit, horaires atypiques et fatigue",
+  "points": [
+   "Repos quotidien de 11 heures en principe.",
+   "Au-delà de 8 heures de nuit : dérogation encadrée.",
+   "Agir sur cycle, pauses, relève et trajet."
+  ],
+  "questions": [
+   [
+    "Repos quotidien de principe ?",
+    "11 heures."
+   ]
+  ]
+ }
+]

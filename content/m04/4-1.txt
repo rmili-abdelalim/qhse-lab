@@ -1,0 +1,88 @@
+La santé au travail ne consiste pas à trier les personnes. Elle cherche à éviter que le travail abîme la santé, et à adapter le poste quand c'est nécessaire.
+
+@img suivi | Le suivi individuel : à l'embauche, puis périodiquement, à la reprise après certains arrêts, à la mi-carrière et à la demande | Plusieurs rendez-vous, un même but : relier la santé et le travail.
+
+## Qui fait quoi
+@tab Les rôles.
+Acteur | Rôle
+Employeur | Organise la prévention et le suivi, met en œuvre les mesures
+Service de prévention et de santé au travail | Conseille, suit les salariés, intervient sur les lieux
+Médecin du travail | Décide des avis, propose des aménagements, tenu au secret médical
+Infirmier en santé au travail | Réalise des visites dans le cadre d'un protocole
+CSE | Est informé et consulté, peut proposer des actions
+Salarié | Se présente aux visites, signale, peut demander un rendez-vous
+
+Le préventeur QHSE ne reçoit aucun diagnostic. Il travaille avec des avis, des restrictions et des données collectives anonymes.
+
+## Les grands types de suivi
+@tab Repères du Code du travail. Des règles particulières existent pour certaines situations.
+Situation | Rendez-vous | Délai ou rythme maximal | Article
+Cas général | Visite d'information et de prévention | Dans les 3 mois suivant la prise de poste, puis au plus tard tous les 5 ans | R4624-10 et R4624-16
+Travailleur de nuit | Visite avant l'affectation, puis suivi adapté | Tous les 3 ans au plus | R4624-17 et R4624-18
+Poste à risques particuliers | Suivi individuel renforcé avec examen d'aptitude | 4 ans au plus, visite intermédiaire 2 ans au plus après | R4624-23 et R4624-28
+Mi-carrière | Visite de mi-carrière | Date fixée par la branche, sinon l'année des 45 ans | L4624-2-2
+
+## La reprise après un arrêt
+L'examen de reprise est dû après un congé de maternité, après une absence pour maladie professionnelle, après au moins 30 jours d'arrêt pour accident du travail, et après au moins 60 jours pour maladie ou accident non professionnel (article R4624-31). Il a lieu le jour de la reprise ou au plus tard dans les huit jours. Une exception existe quand une visite de préreprise récente a conclu qu'aucun aménagement n'était nécessaire.
+
+## Aménager
+Le médecin du travail peut proposer un aménagement du poste, des horaires ou des tâches. L'employeur le prend en considération ; s'il refuse, il en donne les motifs par écrit. L'aménagement protège une personne ; il ne remplace pas la prévention collective.
+
+## Secret et données
+- Aucun nom associé à une maladie dans un tableau QHSE.
+- L'avis d'aptitude ou l'attestation de suivi va aux seules personnes qui en ont besoin.
+- Des indicateurs collectifs uniquement : nombre de visites à jour, délais.
+
+## Calculs : suivre les visites
+Exemple : 62 salariés, 55 à jour, 4 en retard et 3 à programmer dans le mois. Taux à jour : 55 ÷ 62 = 88,7 %. On suit ce taux et les échéances, jamais le contenu des visites.
+
+@cas Cas : le retour d'un agent
+Un agent de sécurité revient après 45 jours d'arrêt à la suite d'un accident du travail. Le chef d'équipe veut le remettre en ronde dès 20 h et lui demande « ce qu'il a eu ».
+? Que faut-il organiser ?
+= Un examen de reprise par le médecin du travail, demandé dès que la date de fin d'arrêt est connue, le jour de la reprise ou au plus tard dans les huit jours.
+? Le chef peut-il demander le diagnostic ?
+= Non. Il peut demander quelles tâches ou quels horaires sont compatibles, à partir de l'avis du médecin du travail.
+? Que peut faire le préventeur ?
+= Réexaminer les risques de la ronde et préparer des aménagements possibles, sans données médicales.
+
+@exo Qui, quand ?
+? Un travailleur de nuit nouvellement affecté peut-il attendre deux mois sa première visite ?
+= Non : elle a lieu avant l'affectation.
+? Arrêt de 20 jours pour maladie non professionnelle : reprise obligatoire ?
+= Pas au titre de l'article R4624-31. Le salarié peut tout de même demander une visite.
+? Un tableau affiche « M. Y : restriction pour lombalgie ». Conforme ?
+= Non : il associe un nom à une donnée de santé.
+
+## En ERP : le suivi et les missions incendie
+Dans un établissement recevant du public, un agent de sécurité incendie cumule rondes, surveillance, évacuation et secours. Le suivi en santé se prépare avec une description exacte de ces tâches, transmise au service de santé au travail : travail de nuit, escaliers, port de matériel d'intervention, agressions possibles. La formation SSIAP et le suivi médical répondent à deux questions différentes : l'une porte sur les compétences, l'autre sur la compatibilité entre la santé et le poste. Une restriction se traduit en organisation (qui assure quoi), sans affaiblir l'effectif de sécurité prévu pour l'établissement.
+
+@exo Restriction et effectif
+? Un agent ne peut temporairement plus monter d'escaliers. Le planning le place seul la nuit. Que fais-tu ?
+= Je ne le laisse pas seul sur une mission qu'il ne peut pas assurer : j'adapte ses tâches selon l'avis du médecin du travail et je complète l'effectif. Le motif médical n'est pas communiqué.
+
+## Livrable professionnel
+@liv Suivi collectif des visites, exemple rempli
+Entreprise : Tertiaire du Canal (fictive), 62 salariés, situation au 31 mars
+Règle : aucun nom ni donnée médicale dans ce document
+Indicateur | Valeur | Action | Responsable et échéance
+Salariés à jour | 55 sur 62 | Maintenir | Ressources humaines, mensuel
+Visites en retard | 4 | Demander des créneaux au service de santé | Ressources humaines, 15 avril
+Travailleurs de nuit à jour | 8 sur 9 | Programmer avant la prochaine vacation de nuit si possible | Chef de service, 5 avril
+Aménagements à mettre en œuvre | 2 | Vérifier la mise en place avec l'encadrement | Responsable du site, 10 avril
+@fin
+
+## Professional English
+@tab Cinq mots de la santé au travail.
+English | Français
+Occupational health | Santé au travail
+Occupational physician | Médecin du travail
+Fitness for work | Aptitude au poste
+Workplace adjustment | Aménagement de poste
+Medical confidentiality | Secret médical
+
+Phrase utile : « Health data must stay confidential. » (Les données de santé doivent rester confidentielles.)
+
+## Production personnelle (45 min)
+- Dessine le circuit d'une demande de visite dans une entreprise fictive.
+- Propose trois indicateurs collectifs qui ne révèlent rien sur une personne.
+- Rédige un message neutre invitant un salarié à son examen de reprise.

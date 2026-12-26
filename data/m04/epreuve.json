@@ -1,0 +1,104 @@
+{
+ "titre": "Épreuve pratique de fin de module 4",
+ "duree": "1 h 15",
+ "seuil": 14,
+ "contexte": "Centre de congrès des Deux Rives (fictif), établissement recevant du public : une équipe de 10 agents de sécurité, vacations de 12 heures jour et nuit.",
+ "observations": [
+  "Une salariée signale des propos humiliants répétés d’un responsable.",
+  "Les agents de nuit prennent leur pause au poste, sans relève.",
+  "Le poste de sécurité a des reflets et une alarme peu audible pendant les appels.",
+  "Du matériel de scène est porté à la main par les agents avant les événements.",
+  "Un tableau affiché liste les noms et les restrictions médicales."
+ ],
+ "consignes": [
+  "Dis ce que tu fais tout de suite.",
+  "Analyse chaque situation et propose des actions à la source.",
+  "Indique les rôles, les échéances et les indicateurs.",
+  "Rédige une note d’une page à la direction et au CSE, sans donnée personnelle."
+ ],
+ "criteres": [
+  {
+   "bloc": "BC05",
+   "points": 2,
+   "texte": "Le tableau avec données médicales est retiré tout de suite",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC05",
+   "points": 2,
+   "texte": "La salariée est écoutée, protégée et orientée vers la procédure",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "L’alarme est rendue perceptible sans attendre",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "La pause avec relève est organisée",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "La manutention est supprimée ou aidée avant toute formation",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "Le poste est analysé avec les agents",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 2,
+   "texte": "Chaque action a responsable et échéance",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 2,
+   "texte": "Les indicateurs mesurent un résultat",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC09",
+   "points": 2,
+   "texte": "Le CSE est associé",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC09",
+   "points": 2,
+   "texte": "La note ne permet d’identifier personne",
+   "eliminatoire": false
+  }
+ ],
+ "competences": {
+  "BC05": "Agir en responsabilité",
+  "BC06": "Mettre en place une démarche QHSSE",
+  "BC07": "Analyser les risques",
+  "BC09": "Communiquer sur la démarche"
+ },
+ "corrige": [
+  "Tout de suite : retirer le tableau ; recevoir la salariée, évaluer le besoin de protection et saisir les personnes désignées ; rendre l’alarme perceptible ; suspendre les portages les plus lourds.",
+  "Pause : relève planifiée, vérification de l’accord sur les 12 heures et du repos.",
+  "Manutention : prestataire ou chariot, matériel stocké près de son usage ; formation en complément.",
+  "Poste : observation de jour et de nuit, implantation, éclairage, essai.",
+  "Note : situations collectives, actions, dates, indicateurs. Le signalement de harcèlement suit sa propre procédure confidentielle et ne figure pas dans la note."
+ ],
+ "modeles": [
+  [
+   "modeles/epreuve-4.docx",
+   "Copie à remplir (DOCX)"
+  ],
+  [
+   "modeles/synthese-rps.xlsx",
+   "Synthèse anonyme (XLSX)"
+  ]
+ ]
+}

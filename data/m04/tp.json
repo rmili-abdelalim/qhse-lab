@@ -1,0 +1,252 @@
+[
+ {
+  "id": "m4tp1",
+  "titre": "TP 1 : analyser un poste de sécurité",
+  "duree": "1 h 30",
+  "livrable": "Une grille d’observation remplie et trois solutions à essayer",
+  "contexte": "Poste de sécurité d’un immeuble de bureaux (fictif), ouvert jour et nuit : un agent, six écrans, un téléphone, une radio, un registre rangé derrière lui, une chaise non réglable.",
+  "consignes": [
+   "Liste les contraintes observées.",
+   "Propose trois solutions avec un critère de réussite.",
+   "Indique avec qui les essayer."
+  ],
+  "corrige": [
+   "La radio et l’alerte se vérifient en premier. Les solutions se testent avec des agents de jour et de nuit."
+  ],
+  "grille": [
+   "Les contraintes sont des faits",
+   "Chaque solution a un critère vérifiable",
+   "La nuit est traitée",
+   "Les utilisateurs participent"
+  ],
+  "tableaux": [
+   {
+    "legende": "Grille remplie",
+    "tete": [
+     "Contrainte",
+     "Effet",
+     "Solution à essayer",
+     "Critère de réussite",
+     "Responsable et échéance"
+    ],
+    "lignes": [
+     [
+      "Registre derrière l’agent",
+      "Torsions répétées, dos aux écrans",
+      "Registre sur le côté du plan de travail",
+      "Aucune rotation complète observée",
+      "Chef de service, immédiat"
+     ],
+     [
+      "Chaise non réglable",
+      "Inconfort sur 12 heures",
+      "Siège pour usage continu, essayé par les agents",
+      "Réglages utilisés par chacun",
+      "Services généraux, 1 mois"
+     ],
+     [
+      "Six écrans au même niveau d’importance",
+      "Information utile noyée",
+      "Écrans prioritaires en face, les autres en second plan",
+      "Alarme test repérée pendant un appel",
+      "Responsable sécurité, 2 semaines"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4tp2",
+  "titre": "TP 2 : synthétiser une enquête RPS",
+  "duree": "1 h 30",
+  "livrable": "Une synthèse anonyme et un plan d’action",
+  "contexte": "Données fictives. Accueil : 9 réponses, intensité 2,3 ; émotions 2,1 ; autonomie 1,8 ; rapports 0,9 ; valeurs 0,6 ; insécurité 1,0. Bureaux : 14 réponses, intensité 1,9 ; autres familles sous 1,2. Maintenance : 3 réponses. Échelle de 0 à 3.",
+  "consignes": [
+   "Dis quels groupes tu publies.",
+   "Classe les familles à traiter.",
+   "Propose des actions à la source avec un indicateur."
+  ],
+  "corrige": [
+   "Maintenance : 3 réponses, non publiée ; regrouper ou mener un échange collectif. Les moyennes orientent la discussion, elles ne sont pas un score de santé."
+  ],
+  "grille": [
+   "Le petit groupe est masqué",
+   "Aucun nom ni cas individuel",
+   "Les actions visent l’organisation",
+   "Un retour aux salariés est prévu"
+  ],
+  "tableaux": [
+   {
+    "legende": "Synthèse remplie",
+    "tete": [
+     "Groupe",
+     "Réponses",
+     "Publication",
+     "Familles prioritaires"
+    ],
+    "lignes": [
+     [
+      "Accueil",
+      "9",
+      "Oui",
+      "Intensité 2,3 ; émotions 2,1 ; autonomie 1,8"
+     ],
+     [
+      "Bureaux",
+      "14",
+      "Oui",
+      "Intensité 1,9"
+     ],
+     [
+      "Maintenance",
+      "3",
+      "Non, moins de 5",
+      "Échange collectif à organiser"
+     ]
+    ]
+   },
+   {
+    "legende": "Plan d’action rempli",
+    "tete": [
+     "Famille",
+     "Action",
+     "Responsable",
+     "Échéance",
+     "Indicateur de résultat"
+    ],
+    "lignes": [
+     [
+      "Intensité, accueil",
+      "Binôme aux heures de pointe",
+      "Chef de service",
+      "31/01/2027",
+      "Pauses prises chaque jour"
+     ],
+     [
+      "Émotions, accueil",
+      "Alerte, consigne de repli, débriefing",
+      "Responsable sécurité",
+      "15/01/2027",
+      "Alerte testée, incidents suivis"
+     ],
+     [
+      "Autonomie, accueil",
+      "Cas d’exception écrits et personne à appeler",
+      "Direction",
+      "28/02/2027",
+      "Demandes traitées sans blocage"
+     ],
+     [
+      "Intensité, bureaux",
+      "Priorités revues chaque semaine",
+      "Encadrement",
+      "28/02/2027",
+      "Délais irréalistes signalés en baisse"
+     ]
+    ]
+   }
+  ],
+  "fichier": [
+   "modeles/synthese-rps.xlsx",
+   "Modèle de synthèse anonyme (XLSX)"
+  ]
+ },
+ {
+  "id": "m4tp3",
+  "titre": "TP 3 : organiser une équipe de nuit",
+  "duree": "1 h 30",
+  "livrable": "Un cycle vérifié et un plan de prévention de la fatigue",
+  "contexte": "Équipe fictive : vacations de 19 h à 7 h, deux agents, aucune relève de pause prévue, une ronde seule à 3 h, rapport saisi à 5 h. Accord d’entreprise autorisant 12 heures (fictif).",
+  "consignes": [
+   "Calcule les heures de nuit de 13 vacations avec une plage de 21 h à 6 h.",
+   "Vérifie le repos entre deux vacations de nuit consécutives.",
+   "Propose l’organisation d’une vacation et quatre actions."
+  ],
+  "corrige": [
+   "13 × 9 = 117 heures de nuit. De 7 h à 19 h : 12 heures de repos, au moins 11, mais le trajet et le sommeil de jour réduisent le repos réel. L’accord et ses contreparties se vérifient sur le texte."
+  ],
+  "grille": [
+   "Le calcul est juste",
+   "Le repos est vérifié",
+   "La ronde isolée a une protection immédiate",
+   "Le trajet de retour est prévu"
+  ],
+  "tableaux": [
+   {
+    "legende": "Vacation organisée",
+    "tete": [
+     "Horaire",
+     "Agent A",
+     "Agent B"
+    ],
+    "lignes": [
+     [
+      "19 h à 19 h 30",
+      "Passation écrite et orale",
+      "Passation écrite et orale"
+     ],
+     [
+      "19 h 30 à 2 h",
+      "Rondes et rapport principal",
+      "Poste de sécurité"
+     ],
+     [
+      "2 h à 2 h 45",
+      "Pause relevée",
+      "Poste de sécurité"
+     ],
+     [
+      "3 h à 4 h",
+      "Poste, contact radio toutes les 10 minutes",
+      "Ronde avec alarme"
+     ],
+     [
+      "4 h à 4 h 45",
+      "Poste de sécurité",
+      "Pause relevée"
+     ],
+     [
+      "5 h à 7 h",
+      "Ronde de réouverture",
+      "Relecture du rapport et passation"
+     ]
+    ]
+   },
+   {
+    "legende": "Plan rempli",
+    "tete": [
+     "Action",
+     "Responsable",
+     "Échéance",
+     "Preuve"
+    ],
+    "lignes": [
+     [
+      "Alarme travailleur isolé",
+      "Responsable sécurité",
+      "Immédiat",
+      "Essai tracé"
+     ],
+     [
+      "Pauses relevées au planning",
+      "Chef de service",
+      "15/01/2027",
+      "Planning signé"
+     ],
+     [
+      "Rapport principal avant 2 h",
+      "Chef d’équipe",
+      "Immédiat",
+      "Consigne mise à jour"
+     ],
+     [
+      "Repos possible avant le retour",
+      "Direction",
+      "31/01/2027",
+      "Lieu et règle communiqués"
+     ]
+    ]
+   }
+  ]
+ }
+]

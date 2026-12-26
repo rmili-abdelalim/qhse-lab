@@ -43,6 +43,10 @@ Créer `data/m02/` sur le modèle de `data/m01/`, puis adapter le chargement dan
 
 Créé par Abdelalim Rmili — tous droits réservés
 
+## Version 1.7
+
+Module 4 (santé au travail, ergonomie et RPS), avec un volet ERP et incendie par cours. Module 3 : deux peines distinctes pour l’entrave au CSE (L2317-1). Reconstruire : python3 content/build.py 4 ; python3 content/tools_modeles.py.
+
 ## Version 1.3
 
 Module 2 (droit du travail) ajouté, bouton mode nuit en icône. Reconstruire : python3 content/build_m02.py puis python3 content/tools_modeles.py.

@@ -1,0 +1,120 @@
+C = 'consulté le 26/12/2026'
+def R(t, u): return {'titre': t, 'url': u, 'date': C}
+def T(a): return R(f'Code du travail, article {a}', 'https://code.travail.gouv.fr/code-du-travail/' + a.lower())
+REF = {a.lower(): T(a) for a in 'R4624-10 R4624-16 R4624-17 R4624-18 R4624-23 R4624-28 R4624-31 L4624-2-2 R4542-3 R4542-4 R4541-3 R4541-9 L1152-1 L1152-4 L1153-1 L1153-5 L3122-2 L3122-5 L3122-23 L3122-6 L3122-8 L3122-17 R3122-7 L3131-1'.split()}
+REF.update({
+ 'rps': R('INRS, risques psychosociaux : facteurs de risque', 'https://www.inrs.fr/risques/psychosociaux/facteurs-risques'),
+ 'tms': R('INRS, troubles musculosquelettiques', 'https://www.inrs.fr/risques/tms-troubles-musculosquelettiques'),
+ 'ecran': R('INRS, travail sur écran', 'https://www.inrs.fr/risques/travail-ecran'),
+ 'nuit': R('INRS, horaires atypiques : effets sur la santé et accidents', 'https://www.inrs.fr/risques/travail-horaires-atypiques/effets-sur-la-sante-et-accidents.html'),
+ '3114': R('3114, numéro national de prévention du suicide', 'https://3114.fr'),
+})
+DUREE = '2 h 30'
+TEMPS = [['Lecture et prise de notes', '1 h'], ['Exercices et cas, réponses écrites avant le corrigé', '30 min'], ['Livrable à refaire', '15 min'], ['Production personnelle', '45 min']]
+def K(i, titre, obj, retenir, refs): return {'id': i, 'titre': titre, 'objectifs': obj, 'retenir': retenir, 'refs': refs}
+COURS = [
+ K('4-1', 'Santé au travail et suivi des salariés', ['Situer les acteurs', 'Connaître les types de visites et leurs rythmes', 'Protéger les données de santé', 'Suivre des indicateurs collectifs'], ['Visite dans les 3 mois, puis 5 ans au plus ; nuit : avant l’affectation, puis 3 ans au plus.', 'Reprise : 30 jours après accident du travail, 60 jours hors travail, maternité, maladie professionnelle.', 'Aucun diagnostic dans les documents QHSE.'], 'r4624-10 r4624-16 r4624-17 r4624-18 r4624-23 r4624-28 r4624-31 l4624-2-2'),
+ K('4-2', 'Ergonomie et analyse de l’activité', ['Mener une analyse d’activité', 'Régler un poste à écran', 'Observer un poste de sécurité', 'Vérifier une solution'], ['Partir de l’activité réelle.', 'Essayer avec les utilisateurs avant de généraliser.', 'Un équipement sans analyse n’est pas une démarche.'], 'r4542-3 r4542-4 ecran'),
+ K('4-3', 'Troubles musculosquelettiques', ['Identifier les causes combinées', 'Connaître les règles de manutention', 'Calculer une charge cumulée', 'Agir à la source'], ['Éviter la manutention d’abord.', 'Les limites de poids sont des plafonds.', 'La formation complète, elle ne remplace pas.'], 'r4541-3 r4541-9 tms'),
+ K('4-4', 'Risques psychosociaux et qualité de vie au travail', ['Classer les facteurs en six familles', 'Évaluer sans désigner', 'Réagir à un signalement', 'Choisir une action à la source'], ['Agir d’abord sur l’organisation.', 'Restitution anonyme et suivie d’actions.', 'Détresse : ne pas laisser seul ; 15, 112, 3114.'], 'rps l1152-1 l1152-4 l1153-1 l1153-5 3114'),
+ K('4-5', 'Travail de nuit, horaires atypiques et fatigue', ['Appliquer les définitions du travail de nuit', 'Vérifier durées et repos', 'Calculer des heures de nuit', 'Organiser la prévention de la fatigue'], ['Repos quotidien de 11 heures en principe.', 'Au-delà de 8 heures de nuit : dérogation encadrée.', 'Agir sur cycle, pauses, relève et trajet.'], 'l3122-2 l3122-5 l3122-23 l3122-6 l3122-17 r3122-7 l3122-8 l3131-1 r4624-17 r4624-18 nuit'),
+]
+def tab(legende, tete, lignes): return {'legende': legende, 'tete': tete, 'lignes': [l.split('|') for l in lignes]}
+def TPx(i, titre, duree, livrable, contexte, consignes, corrige, grille, tableaux, **plus): return {'id': i, 'titre': titre, 'duree': duree, 'livrable': livrable, 'contexte': contexte, 'consignes': consignes, 'corrige': corrige, 'grille': grille, 'tableaux': tableaux, **plus}
+TP = [
+ TPx('m4tp1', 'TP 1 : analyser un poste de sécurité', '1 h 30', 'Une grille d’observation remplie et trois solutions à essayer',
+  'Poste de sécurité d’un immeuble de bureaux (fictif), ouvert jour et nuit : un agent, six écrans, un téléphone, une radio, un registre rangé derrière lui, une chaise non réglable.',
+  ['Liste les contraintes observées.', 'Propose trois solutions avec un critère de réussite.', 'Indique avec qui les essayer.'],
+  ['La radio et l’alerte se vérifient en premier. Les solutions se testent avec des agents de jour et de nuit.'],
+  ['Les contraintes sont des faits', 'Chaque solution a un critère vérifiable', 'La nuit est traitée', 'Les utilisateurs participent'],
+  [tab('Grille remplie', ['Contrainte', 'Effet', 'Solution à essayer', 'Critère de réussite', 'Responsable et échéance'], [
+   'Registre derrière l’agent|Torsions répétées, dos aux écrans|Registre sur le côté du plan de travail|Aucune rotation complète observée|Chef de service, immédiat',
+   'Chaise non réglable|Inconfort sur 12 heures|Siège pour usage continu, essayé par les agents|Réglages utilisés par chacun|Services généraux, 1 mois',
+   'Six écrans au même niveau d’importance|Information utile noyée|Écrans prioritaires en face, les autres en second plan|Alarme test repérée pendant un appel|Responsable sécurité, 2 semaines'])]),
+ TPx('m4tp2', 'TP 2 : synthétiser une enquête RPS', '1 h 30', 'Une synthèse anonyme et un plan d’action',
+  'Données fictives. Accueil : 9 réponses, intensité 2,3 ; émotions 2,1 ; autonomie 1,8 ; rapports 0,9 ; valeurs 0,6 ; insécurité 1,0. Bureaux : 14 réponses, intensité 1,9 ; autres familles sous 1,2. Maintenance : 3 réponses. Échelle de 0 à 3.',
+  ['Dis quels groupes tu publies.', 'Classe les familles à traiter.', 'Propose des actions à la source avec un indicateur.'],
+  ['Maintenance : 3 réponses, non publiée ; regrouper ou mener un échange collectif. Les moyennes orientent la discussion, elles ne sont pas un score de santé.'],
+  ['Le petit groupe est masqué', 'Aucun nom ni cas individuel', 'Les actions visent l’organisation', 'Un retour aux salariés est prévu'],
+  [tab('Synthèse remplie', ['Groupe', 'Réponses', 'Publication', 'Familles prioritaires'], ['Accueil|9|Oui|Intensité 2,3 ; émotions 2,1 ; autonomie 1,8', 'Bureaux|14|Oui|Intensité 1,9', 'Maintenance|3|Non, moins de 5|Échange collectif à organiser']),
+   tab('Plan d’action rempli', ['Famille', 'Action', 'Responsable', 'Échéance', 'Indicateur de résultat'], [
+   'Intensité, accueil|Binôme aux heures de pointe|Chef de service|31/01/2027|Pauses prises chaque jour', 'Émotions, accueil|Alerte, consigne de repli, débriefing|Responsable sécurité|15/01/2027|Alerte testée, incidents suivis', 'Autonomie, accueil|Cas d’exception écrits et personne à appeler|Direction|28/02/2027|Demandes traitées sans blocage', 'Intensité, bureaux|Priorités revues chaque semaine|Encadrement|28/02/2027|Délais irréalistes signalés en baisse'])],
+  fichier=['modeles/synthese-rps.xlsx', 'Modèle de synthèse anonyme (XLSX)']),
+ TPx('m4tp3', 'TP 3 : organiser une équipe de nuit', '1 h 30', 'Un cycle vérifié et un plan de prévention de la fatigue',
+  'Équipe fictive : vacations de 19 h à 7 h, deux agents, aucune relève de pause prévue, une ronde seule à 3 h, rapport saisi à 5 h. Accord d’entreprise autorisant 12 heures (fictif).',
+  ['Calcule les heures de nuit de 13 vacations avec une plage de 21 h à 6 h.', 'Vérifie le repos entre deux vacations de nuit consécutives.', 'Propose l’organisation d’une vacation et quatre actions.'],
+  ['13 × 9 = 117 heures de nuit. De 7 h à 19 h : 12 heures de repos, au moins 11, mais le trajet et le sommeil de jour réduisent le repos réel. L’accord et ses contreparties se vérifient sur le texte.'],
+  ['Le calcul est juste', 'Le repos est vérifié', 'La ronde isolée a une protection immédiate', 'Le trajet de retour est prévu'],
+  [tab('Vacation organisée', ['Horaire', 'Agent A', 'Agent B'], ['19 h à 19 h 30|Passation écrite et orale|Passation écrite et orale', '19 h 30 à 2 h|Rondes et rapport principal|Poste de sécurité', '2 h à 2 h 45|Pause relevée|Poste de sécurité', '3 h à 4 h|Poste, contact radio toutes les 10 minutes|Ronde avec alarme', '4 h à 4 h 45|Poste de sécurité|Pause relevée', '5 h à 7 h|Ronde de réouverture|Relecture du rapport et passation']),
+   tab('Plan rempli', ['Action', 'Responsable', 'Échéance', 'Preuve'], ['Alarme travailleur isolé|Responsable sécurité|Immédiat|Essai tracé', 'Pauses relevées au planning|Chef de service|15/01/2027|Planning signé', 'Rapport principal avant 2 h|Chef d’équipe|Immédiat|Consigne mise à jour', 'Repos possible avant le retour|Direction|31/01/2027|Lieu et règle communiqués'])]),
+]
+EXAMEN = []
+def lot(c, l):
+    for q, bonne, autres, ex in l:
+        i = len([x for x in EXAMEN if x['cours'] == c]) % 4
+        o = autres[:]; o.insert(i, bonne)
+        EXAMEN.append({'q': q, 'options': o, 'bonne': i, 'explication': ex, 'cours': c})
+lot('4-1', [
+ ('La visite d’information et de prévention, cas général, a lieu :', 'dans les 3 mois après la prise de poste', ['dans l’année', 'après 5 ans', 'jamais avant un arrêt'], 'R4624-10.'),
+ ('Périodicité maximale, cas général :', '5 ans', ['1 an', '10 ans', 'aucune'], 'R4624-16.'),
+ ('Travailleur de nuit, suivi au plus tous les :', '3 ans', ['6 mois', '5 ans', '10 ans'], 'R4624-17.'),
+ ('Sa première visite a lieu :', 'avant l’affectation', ['après un an', 'à sa demande seulement', 'après 270 nuits'], 'R4624-18.'),
+ ('Reprise obligatoire après accident du travail à partir de :', '30 jours d’absence', ['3 jours', '8 jours', '6 mois'], 'R4624-31.'),
+ ('Arrêt non professionnel : reprise obligatoire à partir de :', '60 jours', ['10 jours', '30 jours', '1 an'], 'R4624-31.'),
+ ('Le préventeur reçoit :', 'des restrictions utiles et des données collectives', ['les diagnostics', 'les ordonnances', 'le dossier médical'], 'Secret médical.'),
+ ('Poste à risques particuliers : suivi renouvelé au plus tous les :', '4 ans, avec visite intermédiaire', ['6 ans', '10 ans', '15 ans'], 'R4624-28.')])
+lot('4-2', [
+ ('L’ergonomie part :', 'de l’activité réelle', ['du catalogue', 'de la couleur des murs', 'du seul règlement'], 'Observer avant de choisir.'),
+ ('Sur écran, l’employeur doit prévoir :', 'des interruptions par pauses ou changements de tâche', ['une journée sans pause', 'un écran par main', 'des lunettes pour tous'], 'R4542-4.'),
+ ('Un écran se place de préférence :', 'perpendiculaire à la fenêtre', ['face à la fenêtre', 'dos à l’utilisateur', 'au sol'], 'Limiter les reflets.'),
+ ('Une solution se valide :', 'par un essai avec les utilisateurs', ['par son prix', 'par la publicité', 'sans retour'], 'Vérifier l’effet.'),
+ ('36 interruptions en 3 heures :', '12 par heure', ['3 par heure', '36 par heure', '108 par heure'], '36 ÷ 3.'),
+ ('Une valeur de bruit inconnue :', 'se fait mesurer par une personne compétente', ['se devine', 's’invente', 's’ignore'], 'Pas de valeur supposée.'),
+ ('Ajouter des écrans sans analyse peut :', 'noyer les informations utiles', ['garantir la vigilance', 'supprimer le travail', 'remplacer les alarmes'], 'Charge d’attention.'),
+ ('Un bon critère de réussite est :', 'alarme perçue lors d’un essai pendant un appel', ['matériel acheté', 'réunion tenue', 'facture payée'], 'Résultat observable.')])
+lot('4-3', [
+ ('Les TMS ont :', 'des causes combinées', ['une cause unique', 'une cause toujours soudaine', 'aucun lien avec l’organisation'], 'Physique, organisation, psychosocial.'),
+ ('Premier choix face à une manutention :', 'l’éviter', ['la ceinture', 'l’affiche', 'porter plus vite'], 'R4541-3.'),
+ ('Plafond avec aptitude du médecin du travail :', '105 kg', ['55 kg', '200 kg', 'aucun'], 'R4541-9.'),
+ ('30 cartons de 13 kg :', '390 kg', ['43 kg', '300 kg', '3 900 kg'], '30 × 13.'),
+ ('Une rotation est utile si :', 'les tâches sollicitent différemment le corps', ['elle répète le même geste', 'elle accélère la cadence', 'elle supprime les pauses'], 'Varier réellement.'),
+ ('La formation gestes et postures :', 'complète les actions à la source', ['remplace toute action', 'allège la charge', 'supprime la distance'], 'Complément.'),
+ ('Indicateur de résultat :', 'nombre de portages en escalier observés', ['nombre d’affiches', 'chariots commandés', 'heures de réunion'], 'Il mesure l’effet.'),
+ ('Ascenseur en panne et portage lourd :', 'suspendre et organiser une solution', ['continuer', 'doubler la cadence', 'attendre l’accident'], 'Mesure immédiate.')])
+lot('4-4', [
+ ('Combien de familles de facteurs de RPS ?', 'Six', ['Trois', 'Neuf', 'Douze'], 'Rapport Gollac.'),
+ ('« Signer un contrôle non fait » relève :', 'des conflits de valeurs', ['du bruit', 'de la manutention', 'de l’éclairage'], 'Travail contraire à ses règles.'),
+ ('La prévention primaire :', 'réduit la cause', ['console après', 'apprend seulement à respirer', 'sanctionne'], 'À la source.'),
+ ('Un groupe de 3 réponses :', 'n’est pas publié séparément', ['est affiché avec les noms', 'est ignoré sans échange', 'est envoyé à tous'], 'Anonymat.'),
+ ('Harcèlement moral :', 'article L1152-1', ['article R4541-9', 'article L3122-2', 'article R4624-10'], 'Interdit par la loi.'),
+ ('Danger immédiat pour une personne :', 'ne pas la laisser seule et appeler le 15 ou le 112', ['attendre la réunion', 'lui envoyer un questionnaire', 'noter et partir'], 'Urgence.'),
+ ('Numéro national de prévention du suicide :', '3114', ['3939', '1007', '118 000'], 'Gratuit, jour et nuit.'),
+ ('Après un questionnaire, il faut :', 'restituer et agir', ['classer sans suite', 'chercher qui a répondu', 'noter les personnes'], 'Confiance.')])
+lot('4-5', [
+ ('La plage de nuit comprend obligatoirement :', 'minuit à 5 heures', ['18 h à 20 h', '6 h à 9 h', '12 h à 14 h'], 'L3122-2.'),
+ ('À défaut d’accord, seuil annuel du travailleur de nuit :', '270 heures', ['100 heures', '500 heures', '1 607 heures'], 'L3122-23.'),
+ ('Repos quotidien en principe :', '11 heures', ['8 heures', '9 heures', '6 heures'], 'L3131-1.'),
+ ('Durée quotidienne de nuit, principe :', '8 heures au plus', ['10 heures', '12 heures sans condition', '14 heures'], 'L3122-6, dérogations encadrées.'),
+ ('13 vacations de 9 heures de nuit :', '117 heures', ['104 heures', '156 heures', '22 heures'], '13 × 9.'),
+ ('Le travail de nuit posté est classé par le CIRC :', 'probablement cancérogène, groupe 2A', ['sans effet étudié', 'groupe 4', 'non classé'], 'Justifie la prévention.'),
+ ('Fin à 7 h, reprise à 15 h :', 'repos insuffisant en principe', ['conforme', 'recommandé', 'sans objet la nuit'], '8 heures seulement.'),
+ ('Action la plus utile contre la fatigue :', 'revoir cycle, effectifs et pauses avec relève', ['offrir un café', 'mettre une affiche', 'demander les traitements'], 'Organisation.')])
+def F(cours, titre, points, questions): return {'cours': cours, 'titre': titre, 'points': points, 'questions': questions}
+qr = [[['Qui fixe les aménagements proposés ?', 'Le médecin du travail les propose.']], [['Première question avant d’acheter ?', 'Que se passe-t-il dans l’activité réelle ?']], [['Charge de 20 cartons de 12 kg ?', '240 kg.']], [['Trois niveaux de prévention ?', 'Primaire, secondaire, tertiaire.']], [['Repos quotidien de principe ?', '11 heures.']]]
+FICHES = [F(k['id'], k['titre'], k['retenir'], q) for k, q in zip(COURS, qr)]
+GLOSSAIRE = [{'terme': t, 'definition': d} for t, d in [
+ ('VIP', 'Visite d’information et de prévention.'), ('SIR', 'Suivi individuel renforcé des postes à risques particuliers.'), ('Examen de reprise', 'Examen par le médecin du travail au retour de certains arrêts.'),
+ ('Ergonomie', 'Adaptation du travail à l’être humain.'), ('TMS', 'Troubles musculosquelettiques.'), ('RPS', 'Risques psychosociaux.'), ('Prévention primaire', 'Action sur la cause du risque.'),
+ ('Travailleur de nuit', 'Salarié remplissant les critères de l’article L3122-5.'), ('Repos compensateur', 'Repos accordé en contrepartie du travail de nuit.'), ('Creux de vigilance', 'Période, souvent en fin de nuit, où l’attention baisse.')]]
+def cr(b, p, t, e=False): return {'bloc': b, 'points': p, 'texte': t, 'eliminatoire': e}
+EPREUVE = {'titre': 'Épreuve pratique de fin de module 4', 'duree': '1 h 15', 'seuil': 14,
+ 'contexte': 'Centre de congrès des Deux Rives (fictif), établissement recevant du public : une équipe de 10 agents de sécurité, vacations de 12 heures jour et nuit.',
+ 'observations': ['Une salariée signale des propos humiliants répétés d’un responsable.', 'Les agents de nuit prennent leur pause au poste, sans relève.', 'Le poste de sécurité a des reflets et une alarme peu audible pendant les appels.', 'Du matériel de scène est porté à la main par les agents avant les événements.', 'Un tableau affiché liste les noms et les restrictions médicales.'],
+ 'consignes': ['Dis ce que tu fais tout de suite.', 'Analyse chaque situation et propose des actions à la source.', 'Indique les rôles, les échéances et les indicateurs.', 'Rédige une note d’une page à la direction et au CSE, sans donnée personnelle.'],
+ 'criteres': [cr('BC05', 2, 'Le tableau avec données médicales est retiré tout de suite', True), cr('BC05', 2, 'La salariée est écoutée, protégée et orientée vers la procédure', True),
+  cr('BC07', 2, 'L’alarme est rendue perceptible sans attendre'), cr('BC07', 2, 'La pause avec relève est organisée'), cr('BC07', 2, 'La manutention est supprimée ou aidée avant toute formation'),
+  cr('BC07', 2, 'Le poste est analysé avec les agents'), cr('BC06', 2, 'Chaque action a responsable et échéance'), cr('BC06', 2, 'Les indicateurs mesurent un résultat'),
+  cr('BC09', 2, 'Le CSE est associé'), cr('BC09', 2, 'La note ne permet d’identifier personne')],
+ 'competences': {'BC05': 'Agir en responsabilité', 'BC06': 'Mettre en place une démarche QHSSE', 'BC07': 'Analyser les risques', 'BC09': 'Communiquer sur la démarche'},
+ 'corrige': ['Tout de suite : retirer le tableau ; recevoir la salariée, évaluer le besoin de protection et saisir les personnes désignées ; rendre l’alarme perceptible ; suspendre les portages les plus lourds.', 'Pause : relève planifiée, vérification de l’accord sur les 12 heures et du repos.', 'Manutention : prestataire ou chariot, matériel stocké près de son usage ; formation en complément.', 'Poste : observation de jour et de nuit, implantation, éclairage, essai.', 'Note : situations collectives, actions, dates, indicateurs. Le signalement de harcèlement suit sa propre procédure confidentielle et ne figure pas dans la note.'],
+ 'modeles': [['modeles/epreuve-4.docx', 'Copie à remplir (DOCX)'], ['modeles/synthese-rps.xlsx', 'Synthèse anonyme (XLSX)']]}

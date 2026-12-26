@@ -1,0 +1,87 @@
+Les troubles musculosquelettiques, ou TMS, touchent muscles, tendons et nerfs : épaule, coude, poignet, dos, genou. Ils s'installent souvent lentement, à partir de plusieurs causes qui s'additionnent.
+
+@img tms | Les causes des TMS se combinent : contraintes physiques, organisation du travail et facteurs psychosociaux | Agir sur une seule famille suffit rarement.
+
+## Les causes
+- Physiques : efforts, gestes répétés, postures extrêmes ou maintenues, appuis, vibrations, froid.
+- Organisation : cadence, peu de récupération, faible marge de manœuvre, matériel inadapté.
+- Psychosociales : pression, manque de soutien, tensions.
+
+## La manutention
+Le premier choix est d'éviter la manutention manuelle (article R4541-3), avec des moyens mécaniques ou une autre organisation. Quand elle reste inévitable, l'employeur évalue les risques, aide les salariés et les forme. L'article R4541-9 fixe des limites réglementaires : un travailleur ne porte de façon habituelle plus de 55 kg que si le médecin du travail l'a reconnu apte, sans dépasser 105 kg ; pour les femmes, la limite est de 25 kg. Ces limites sont des plafonds, pas des objectifs : la fréquence, la distance, la hauteur et la prise comptent autant.
+
+## La démarche
+- Repérer les situations : plaintes collectives, absences, restrictions demandées, observation.
+- Analyser l'activité avec les salariés.
+- Agir à la source : supprimer le portage, ajouter une aide, revoir le rangement, le rythme, les effectifs.
+- Former, en complément seulement.
+- Suivre et ajuster.
+
+Une formation « gestes et postures » seule ne raccourcit pas une distance et n'allège pas un carton.
+
+## Calculs : la charge d'une journée
+Exemple : 20 cartons de 12 kg déplacés par jour = 240 kg. Sur 5 jours, 1 200 kg, soit 1,2 tonne par semaine. Le total aide à voir l'ampleur ; il ne remplace pas l'analyse des postures.
+
+## Le corps a besoin de récupérer
+Une même contrainte est plus lourde quand elle dure, se répète et ne laisse pas de temps de repos aux tissus. Trois questions aident à l'estimer : quelle intensité, quelle durée, quelle récupération ? Des pauses courtes et réparties valent souvent mieux qu'un long arrêt tardif.
+
+@tab Repérer et agir dans un immeuble tertiaire.
+Situation | Contrainte | Action à la source
+Ménage des sanitaires | Flexions et bras tendus répétés | Outils à long manche, chariot adapté, temps suffisant
+Accueil avec téléphone | Combiné coincé sur l'épaule | Casque
+Archivage | Prises en hauteur et au sol | Rangement à mi-hauteur, marchepied stable
+Ronde avec matériel | Charge portée longtemps | Ne garder que l'utile, répartir, dépôts en étage
+
+## Signaler tôt
+Une douleur qui revient se signale sans attendre : le salarié peut demander une visite au médecin du travail. L'encadrement traite la situation de travail et ne demande aucun diagnostic. Plusieurs signalements sur une même tâche justifient une analyse, même sans arrêt de travail.
+
+@cas Cas : les ramettes et les bidons
+Dans un immeuble, un agent des services généraux reçoit 30 cartons de papier de 13 kg chaque lundi, les porte au deuxième étage sans ascenseur en service depuis un mois, et signale des douleurs.
+? Calcule la charge du lundi.
+= 30 × 13 = 390 kg, sans compter la descente des bidons vides ni les trajets.
+? Quelle mesure immédiate ?
+= Suspendre le portage en escalier : livraison à l'étage demandée au fournisseur ou fractionnée avec un moyen adapté, et réparation de l'ascenseur datée.
+? Et durablement ?
+= Stockage au rez-de-chaussée proche des besoins, chariot adapté, livraisons plus petites, ascenseur maintenu.
+? Que ne fais-tu pas ?
+= Me limiter à une ceinture dorsale ou à une affiche.
+
+@exo Agir à la source
+? Visser au-dessus de la tête toute la matinée : deux pistes ?
+= Plateforme pour rapprocher la tâche, outil plus léger ou fixation changée, rotation avec une tâche différente.
+? Une rotation entre deux postes qui sollicitent l'épaule est-elle utile ?
+= Peu : elle ne change pas la zone sollicitée.
+? Cite un indicateur de résultat.
+= Nombre de portages en escalier observés par semaine, ramené à zéro.
+
+## En ERP : manutention et dégagements
+La manutention crée un second risque quand le matériel reste dans une circulation : le public doit pouvoir évacuer à tout moment. Avant un événement, prévois le trajet, le stockage, les chariots et les horaires hors présence du public. Ne cale jamais une porte coupe-feu pour faciliter un passage de charges. Le déplacement d'une personne en difficulté et le port de matériel d'intervention se préparent et s'entraînent à part.
+
+@exo La porte et le chariot
+? Une équipe cale une porte coupe-feu pour passer 40 chariots. Quelles actions ?
+= Retirer la cale, puis organiser le passage : porte tenue le temps du passage par une personne et refermée, itinéraire adapté, horaire sans public.
+
+## Livrable professionnel
+@liv Fiche d'action TMS, exemple rempli
+Situation : portage de papier à l'étage, Tertiaire du Canal (fictif)
+Contrainte | Action | Responsable et échéance | Indicateur de résultat
+390 kg portés le lundi | Livraison à l'étage par le fournisseur | Services généraux, semaine prochaine | Aucun portage en escalier
+Ascenseur en panne | Réparation et procédure de secours | Responsable maintenance, 15 jours | Ascenseur en service
+Stockage en hauteur | Cartons entre hanches et poitrine | Services généraux, 1 mois | Aucune prise au-dessus des épaules
+@fin
+
+## Professional English
+@tab Cinq mots des TMS.
+English | Français
+Musculoskeletal disorders | Troubles musculosquelettiques
+Manual handling | Manutention manuelle
+Repetitive movement | Geste répétitif
+Lifting aid | Aide à la manutention
+Workload | Charge de travail
+
+Phrase utile : « Can we remove the need to lift it? » (Peut-on supprimer le besoin de le soulever ?)
+
+## Production personnelle (45 min)
+- Décris une manutention fictive : poids, nombre, distance, hauteur.
+- Calcule la charge quotidienne et hebdomadaire.
+- Propose trois actions, de la suppression à la formation.

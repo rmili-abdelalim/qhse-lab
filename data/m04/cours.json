@@ -1,0 +1,1686 @@
+[
+ {
+  "id": "4-1",
+  "titre": "Santé au travail et suivi des salariés",
+  "objectifs": [
+   "Situer les acteurs",
+   "Connaître les types de visites et leurs rythmes",
+   "Protéger les données de santé",
+   "Suivre des indicateurs collectifs"
+  ],
+  "retenir": [
+   "Visite dans les 3 mois, puis 5 ans au plus ; nuit : avant l’affectation, puis 3 ans au plus.",
+   "Reprise : 30 jours après accident du travail, 60 jours hors travail, maternité, maladie professionnelle.",
+   "Aucun diagnostic dans les documents QHSE."
+  ],
+  "refs": "r4624-10 r4624-16 r4624-17 r4624-18 r4624-23 r4624-28 r4624-31 l4624-2-2",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "30 min"
+   ],
+   [
+    "Livrable à refaire",
+    "15 min"
+   ],
+   [
+    "Production personnelle",
+    "45 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, article R4624-10",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4624-10",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4624-16",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4624-16",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4624-17",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4624-17",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4624-18",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4624-18",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4624-23",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4624-23",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4624-28",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4624-28",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4624-31",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4624-31",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4624-2-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4624-2-2",
+    "date": "consulté le 26/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "La santé au travail ne consiste pas à trier les personnes. Elle cherche à éviter que le travail abîme la santé, et à adapter le poste quand c'est nécessaire."
+   },
+   {
+    "t": "img",
+    "src": "img/suivi.svg",
+    "alt": "Le suivi individuel : à l'embauche, puis périodiquement, à la reprise après certains arrêts, à la mi-carrière et à la demande",
+    "legende": "Plusieurs rendez-vous, un même but : relier la santé et le travail."
+   },
+   {
+    "t": "h",
+    "x": "Qui fait quoi"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Acteur",
+     "Rôle"
+    ],
+    "lignes": [
+     [
+      "Employeur",
+      "Organise la prévention et le suivi, met en œuvre les mesures"
+     ],
+     [
+      "Service de prévention et de santé au travail",
+      "Conseille, suit les salariés, intervient sur les lieux"
+     ],
+     [
+      "Médecin du travail",
+      "Décide des avis, propose des aménagements, tenu au secret médical"
+     ],
+     [
+      "Infirmier en santé au travail",
+      "Réalise des visites dans le cadre d'un protocole"
+     ],
+     [
+      "CSE",
+      "Est informé et consulté, peut proposer des actions"
+     ],
+     [
+      "Salarié",
+      "Se présente aux visites, signale, peut demander un rendez-vous"
+     ]
+    ],
+    "legende": "Les rôles."
+   },
+   {
+    "t": "p",
+    "x": "Le préventeur QHSE ne reçoit aucun diagnostic. Il travaille avec des avis, des restrictions et des données collectives anonymes."
+   },
+   {
+    "t": "h",
+    "x": "Les grands types de suivi"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Situation",
+     "Rendez-vous",
+     "Délai ou rythme maximal",
+     "Article"
+    ],
+    "lignes": [
+     [
+      "Cas général",
+      "Visite d'information et de prévention",
+      "Dans les 3 mois suivant la prise de poste, puis au plus tard tous les 5 ans",
+      "R4624-10 et R4624-16"
+     ],
+     [
+      "Travailleur de nuit",
+      "Visite avant l'affectation, puis suivi adapté",
+      "Tous les 3 ans au plus",
+      "R4624-17 et R4624-18"
+     ],
+     [
+      "Poste à risques particuliers",
+      "Suivi individuel renforcé avec examen d'aptitude",
+      "4 ans au plus, visite intermédiaire 2 ans au plus après",
+      "R4624-23 et R4624-28"
+     ],
+     [
+      "Mi-carrière",
+      "Visite de mi-carrière",
+      "Date fixée par la branche, sinon l'année des 45 ans",
+      "L4624-2-2"
+     ]
+    ],
+    "legende": "Repères du Code du travail. Des règles particulières existent pour certaines situations."
+   },
+   {
+    "t": "h",
+    "x": "La reprise après un arrêt"
+   },
+   {
+    "t": "p",
+    "x": "L'examen de reprise est dû après un congé de maternité, après une absence pour maladie professionnelle, après au moins 30 jours d'arrêt pour accident du travail, et après au moins 60 jours pour maladie ou accident non professionnel (article R4624-31). Il a lieu le jour de la reprise ou au plus tard dans les huit jours. Une exception existe quand une visite de préreprise récente a conclu qu'aucun aménagement n'était nécessaire."
+   },
+   {
+    "t": "h",
+    "x": "Aménager"
+   },
+   {
+    "t": "p",
+    "x": "Le médecin du travail peut proposer un aménagement du poste, des horaires ou des tâches. L'employeur le prend en considération ; s'il refuse, il en donne les motifs par écrit. L'aménagement protège une personne ; il ne remplace pas la prévention collective."
+   },
+   {
+    "t": "h",
+    "x": "Secret et données"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Aucun nom associé à une maladie dans un tableau QHSE.",
+     "L'avis d'aptitude ou l'attestation de suivi va aux seules personnes qui en ont besoin.",
+     "Des indicateurs collectifs uniquement : nombre de visites à jour, délais."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Calculs : suivre les visites"
+   },
+   {
+    "t": "p",
+    "x": "Exemple : 62 salariés, 55 à jour, 4 en retard et 3 à programmer dans le mois. Taux à jour : 55 ÷ 62 = 88,7 %. On suit ce taux et les échéances, jamais le contenu des visites."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas : le retour d'un agent",
+    "x": "Un agent de sécurité revient après 45 jours d'arrêt à la suite d'un accident du travail. Le chef d'équipe veut le remettre en ronde dès 20 h et lui demande « ce qu'il a eu ».",
+    "qr": [
+     [
+      "Que faut-il organiser ?",
+      "Un examen de reprise par le médecin du travail, demandé dès que la date de fin d'arrêt est connue, le jour de la reprise ou au plus tard dans les huit jours."
+     ],
+     [
+      "Le chef peut-il demander le diagnostic ?",
+      "Non. Il peut demander quelles tâches ou quels horaires sont compatibles, à partir de l'avis du médecin du travail."
+     ],
+     [
+      "Que peut faire le préventeur ?",
+      "Réexaminer les risques de la ronde et préparer des aménagements possibles, sans données médicales."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Qui, quand ?",
+    "x": "",
+    "qr": [
+     [
+      "Un travailleur de nuit nouvellement affecté peut-il attendre deux mois sa première visite ?",
+      "Non : elle a lieu avant l'affectation."
+     ],
+     [
+      "Arrêt de 20 jours pour maladie non professionnelle : reprise obligatoire ?",
+      "Pas au titre de l'article R4624-31. Le salarié peut tout de même demander une visite."
+     ],
+     [
+      "Un tableau affiche « M. Y : restriction pour lombalgie ». Conforme ?",
+      "Non : il associe un nom à une donnée de santé."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "En ERP : le suivi et les missions incendie"
+   },
+   {
+    "t": "p",
+    "x": "Dans un établissement recevant du public, un agent de sécurité incendie cumule rondes, surveillance, évacuation et secours. Le suivi en santé se prépare avec une description exacte de ces tâches, transmise au service de santé au travail : travail de nuit, escaliers, port de matériel d'intervention, agressions possibles. La formation SSIAP et le suivi médical répondent à deux questions différentes : l'une porte sur les compétences, l'autre sur la compatibilité entre la santé et le poste. Une restriction se traduit en organisation (qui assure quoi), sans affaiblir l'effectif de sécurité prévu pour l'établissement."
+   },
+   {
+    "t": "cas",
+    "titre": "Restriction et effectif",
+    "x": "",
+    "qr": [
+     [
+      "Un agent ne peut temporairement plus monter d'escaliers. Le planning le place seul la nuit. Que fais-tu ?",
+      "Je ne le laisse pas seul sur une mission qu'il ne peut pas assurer : j'adapte ses tâches selon l'avis du médecin du travail et je complète l'effectif. Le motif médical n'est pas communiqué."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Suivi collectif des visites, exemple rempli",
+    "champs": [
+     "Entreprise : Tertiaire du Canal (fictive), 62 salariés, situation au 31 mars",
+     "Règle : aucun nom ni donnée médicale dans ce document"
+    ],
+    "tete": [
+     "Indicateur",
+     "Valeur",
+     "Action",
+     "Responsable et échéance"
+    ],
+    "lignes": [
+     [
+      "Salariés à jour",
+      "55 sur 62",
+      "Maintenir",
+      "Ressources humaines, mensuel"
+     ],
+     [
+      "Visites en retard",
+      "4",
+      "Demander des créneaux au service de santé",
+      "Ressources humaines, 15 avril"
+     ],
+     [
+      "Travailleurs de nuit à jour",
+      "8 sur 9",
+      "Programmer avant la prochaine vacation de nuit si possible",
+      "Chef de service, 5 avril"
+     ],
+     [
+      "Aménagements à mettre en œuvre",
+      "2",
+      "Vérifier la mise en place avec l'encadrement",
+      "Responsable du site, 10 avril"
+     ]
+    ],
+    "fichier": "modeles/livrable-4-1.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Occupational health",
+      "Santé au travail"
+     ],
+     [
+      "Occupational physician",
+      "Médecin du travail"
+     ],
+     [
+      "Fitness for work",
+      "Aptitude au poste"
+     ],
+     [
+      "Workplace adjustment",
+      "Aménagement de poste"
+     ],
+     [
+      "Medical confidentiality",
+      "Secret médical"
+     ]
+    ],
+    "legende": "Cinq mots de la santé au travail."
+   },
+   {
+    "t": "p",
+    "x": "Phrase utile : « Health data must stay confidential. » (Les données de santé doivent rester confidentielles.)"
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (45 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Dessine le circuit d'une demande de visite dans une entreprise fictive.",
+     "Propose trois indicateurs collectifs qui ne révèlent rien sur une personne.",
+     "Rédige un message neutre invitant un salarié à son examen de reprise."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4-2",
+  "titre": "Ergonomie et analyse de l’activité",
+  "objectifs": [
+   "Mener une analyse d’activité",
+   "Régler un poste à écran",
+   "Observer un poste de sécurité",
+   "Vérifier une solution"
+  ],
+  "retenir": [
+   "Partir de l’activité réelle.",
+   "Essayer avec les utilisateurs avant de généraliser.",
+   "Un équipement sans analyse n’est pas une démarche."
+  ],
+  "refs": "r4542-3 r4542-4 ecran",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "30 min"
+   ],
+   [
+    "Livrable à refaire",
+    "15 min"
+   ],
+   [
+    "Production personnelle",
+    "45 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, article R4542-3",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4542-3",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4542-4",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4542-4",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, travail sur écran",
+    "url": "https://www.inrs.fr/risques/travail-ecran",
+    "date": "consulté le 26/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "L'ergonomie adapte le travail à l'être humain. Elle part de l'activité réelle, pas du catalogue de mobilier."
+   },
+   {
+    "t": "img",
+    "src": "img/ergonomie.svg",
+    "alt": "Trois regards sur un poste : la personne et ses capacités variées, la tâche et ses exigences, l'environnement et l'organisation",
+    "legende": "Modifier un seul élément déplace souvent le problème."
+   },
+   {
+    "t": "h",
+    "x": "Analyser une activité"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Partir d'une demande : plainte, accident, nouveau projet.",
+     "Comprendre le contexte : effectif, horaires, pics, objectifs.",
+     "Observer des situations précises et en parler avec ceux qui travaillent.",
+     "Décrire les contraintes : gestes, postures, efforts, attention, temps, ambiance.",
+     "Chercher des solutions avec les utilisateurs, les essayer, puis les ajuster."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Le travail sur écran"
+   },
+   {
+    "t": "p",
+    "x": "L'employeur analyse les risques des postes à écran et organise l'activité pour l'interrompre périodiquement par des pauses ou des changements de tâche (articles R4542-3 et R4542-4). Repères pratiques : écran face à soi et perpendiculaire à la fenêtre, haut de l'écran proche de la hauteur des yeux, avant-bras soutenus, pieds à plat, reflets supprimés. Ce sont des points de départ : la vision, la taille et la tâche modifient le réglage."
+   },
+   {
+    "t": "h",
+    "x": "Les ambiances"
+   },
+   {
+    "t": "p",
+    "x": "Lumière, bruit, température et air agissent sur l'attention et la fatigue. Une gêne se décrit, puis se mesure si nécessaire par une personne compétente. On ne devine pas une valeur."
+   },
+   {
+    "t": "h",
+    "x": "Le poste de sécurité"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Point",
+     "Question"
+    ],
+    "lignes": [
+     [
+      "Écrans",
+      "Sont-ils lisibles sans tourner la tête en permanence ?"
+     ],
+     [
+      "Alarmes",
+      "Se distinguent-elles des notifications ordinaires ?"
+     ],
+     [
+      "Siège",
+      "Est-il prévu pour un usage jour et nuit, et réglable ?"
+     ],
+     [
+      "Éclairage",
+      "Peut-on l'adapter la nuit sans reflets ?"
+     ],
+     [
+      "Déplacements",
+      "Registre, clés et radios sont-ils à portée ?"
+     ],
+     [
+      "Interruptions",
+      "Combien d'appels et de visiteurs pendant la surveillance ?"
+     ]
+    ],
+    "legende": "Grille d'observation d'un poste de sécurité."
+   },
+   {
+    "t": "h",
+    "x": "Calculs : compter les interruptions"
+   },
+   {
+    "t": "p",
+    "x": "Exemple : 36 interruptions relevées en 3 heures, soit 12 par heure, une toutes les 5 minutes. Ce chiffre ne dit pas tout : note aussi lesquelles étaient évitables."
+   },
+   {
+    "t": "h",
+    "x": "La variabilité, au cœur de l'analyse"
+   },
+   {
+    "t": "p",
+    "x": "Un poste n'est jamais occupé toujours de la même façon. Les personnes diffèrent par la taille, la vue, l'expérience et la fatigue. Les situations aussi : jour calme, évacuation, panne, affluence, nuit. Une solution réglée pour la personne et l'heure moyennes échoue souvent au moment critique."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Variabilité",
+     "Question"
+    ],
+    "lignes": [
+     [
+      "Personnes",
+      "Un agent plus petit ou porteur de lunettes peut-il l'utiliser ?"
+     ],
+     [
+      "Moments",
+      "Fonctionne-t-elle à 3 heures comme à midi ?"
+     ],
+     [
+      "Incidents",
+      "Reste-t-elle utilisable pendant une alarme ?"
+     ],
+     [
+      "Nouveaux arrivants",
+      "Se comprend-elle sans un collègue à côté ?"
+     ]
+    ],
+    "legende": "Questions à poser pour chaque solution."
+   },
+   {
+    "t": "h",
+    "x": "Ergonomie et conception"
+   },
+   {
+    "t": "p",
+    "x": "Il coûte moins cher d'intervenir sur un plan que sur un local construit. Lors d'un réaménagement, demande à associer les utilisateurs avant la commande : essai sur plan, maquette au sol avec du ruban, simulation d'un incident. Note les décisions et leurs raisons."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas : le poste aux sept écrans",
+    "x": "Au poste de sécurité d'un immeuble, on a ajouté un septième écran sur le côté. Les agents se plaignent de la nuque et disent avoir manqué une alarme technique pendant un appel.",
+    "qr": [
+     [
+      "Que fais-tu en premier ?",
+      "Vérifier immédiatement que les alarmes sont perceptibles pendant un appel, et corriger si besoin."
+     ],
+     [
+      "Que vas-tu observer ?",
+      "Quels écrans sont réellement consultés, à quelle fréquence, les mouvements de tête, les appels et les alarmes simultanées, de jour comme de nuit."
+     ],
+     [
+      "Quelle solution évites-tu d'imposer ?",
+      "Acheter des sièges sans revoir l'implantation ni le nombre d'informations à surveiller."
+     ],
+     [
+      "Comment vérifier le résultat ?",
+      "Essai avec les agents, puis observation après quelques semaines : alarmes entendues, gêne décrite, interruptions."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Ergonomie ou équipement ?",
+    "x": "",
+    "qr": [
+     [
+      "Donner un repose-pieds à tout le monde, est-ce une démarche d'ergonomie ?",
+      "Non, pas sans analyse du besoin."
+     ],
+     [
+      "Citer deux sources d'information en plus de l'observation.",
+      "La parole des salariés et les données collectives : incidents, demandes, erreurs."
+     ],
+     [
+      "Pourquoi essayer avant de généraliser ?",
+      "Pour vérifier que la solution convient à des personnes différentes et ne crée pas un autre problème."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "En ERP : le poste central de sécurité"
+   },
+   {
+    "t": "p",
+    "x": "Au poste de sécurité, l'ergonomie touche directement le public : une alarme mal perçue retarde l'alerte et l'évacuation. Observe le système de sécurité incendie (SSI), la vidéo, le téléphone et les clés comme un seul ensemble. Le SSI doit rester visible et accessible depuis le poste habituel, et les consignes se trouver sans chercher. Essaie les solutions pendant un exercice simulé, pas seulement au calme."
+   },
+   {
+    "t": "cas",
+    "titre": "Réaménager sans dégrader",
+    "x": "",
+    "qr": [
+     [
+      "On veut déplacer la centrale incendie derrière l'agent pour libérer le bureau. Ta réponse ?",
+      "Non sans analyse : l'information d'alarme sortirait du champ de vision. Toute modification du SSI ou de son emplacement passe aussi par les personnes compétentes et les règles de l'établissement."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Analyse de poste, exemple rempli",
+    "champs": [
+     "Poste : accueil et surveillance, immeuble fictif",
+     "Demande : douleurs à la nuque et alarme manquée"
+    ],
+    "tete": [
+     "Constat",
+     "Cause probable",
+     "Solution à essayer",
+     "Critère de réussite"
+    ],
+    "lignes": [
+     [
+      "Tête tournée vers l'écran latéral",
+      "Écran fréquent placé sur le côté",
+      "Le placer en face, retirer les écrans peu utiles",
+      "Moins de rotations observées"
+     ],
+     [
+      "Alarme couverte par un appel",
+      "Signal trop discret",
+      "Signal distinct, visuel et sonore",
+      "Alarme perçue lors d'essais pendant un appel"
+     ],
+     [
+      "Reflets la nuit",
+      "Plafonnier derrière l'agent",
+      "Éclairage d'appoint réglable",
+      "Plus de reflet constaté"
+     ]
+    ],
+    "fichier": "modeles/livrable-4-2.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Ergonomics",
+      "Ergonomie"
+     ],
+     [
+      "Workstation",
+      "Poste de travail"
+     ],
+     [
+      "Posture",
+      "Posture"
+     ],
+     [
+      "Screen glare",
+      "Reflet sur écran"
+     ],
+     [
+      "Break",
+      "Pause"
+     ]
+    ],
+    "legende": "Cinq mots d'ergonomie."
+   },
+   {
+    "t": "p",
+    "x": "Phrase utile : « We observe the real activity before choosing a solution. » (Nous observons l'activité réelle avant de choisir une solution.)"
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (45 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Observe ton propre poste d'étude et note cinq contraintes.",
+     "Dessine une implantation avant et après.",
+     "Écris un critère de réussite vérifiable pour chaque changement."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4-3",
+  "titre": "Troubles musculosquelettiques",
+  "objectifs": [
+   "Identifier les causes combinées",
+   "Connaître les règles de manutention",
+   "Calculer une charge cumulée",
+   "Agir à la source"
+  ],
+  "retenir": [
+   "Éviter la manutention d’abord.",
+   "Les limites de poids sont des plafonds.",
+   "La formation complète, elle ne remplace pas."
+  ],
+  "refs": "r4541-3 r4541-9 tms",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "30 min"
+   ],
+   [
+    "Livrable à refaire",
+    "15 min"
+   ],
+   [
+    "Production personnelle",
+    "45 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, article R4541-3",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4541-3",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4541-9",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4541-9",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, troubles musculosquelettiques",
+    "url": "https://www.inrs.fr/risques/tms-troubles-musculosquelettiques",
+    "date": "consulté le 26/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Les troubles musculosquelettiques, ou TMS, touchent muscles, tendons et nerfs : épaule, coude, poignet, dos, genou. Ils s'installent souvent lentement, à partir de plusieurs causes qui s'additionnent."
+   },
+   {
+    "t": "img",
+    "src": "img/tms.svg",
+    "alt": "Les causes des TMS se combinent : contraintes physiques, organisation du travail et facteurs psychosociaux",
+    "legende": "Agir sur une seule famille suffit rarement."
+   },
+   {
+    "t": "h",
+    "x": "Les causes"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Physiques : efforts, gestes répétés, postures extrêmes ou maintenues, appuis, vibrations, froid.",
+     "Organisation : cadence, peu de récupération, faible marge de manœuvre, matériel inadapté.",
+     "Psychosociales : pression, manque de soutien, tensions."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "La manutention"
+   },
+   {
+    "t": "p",
+    "x": "Le premier choix est d'éviter la manutention manuelle (article R4541-3), avec des moyens mécaniques ou une autre organisation. Quand elle reste inévitable, l'employeur évalue les risques, aide les salariés et les forme. L'article R4541-9 fixe des limites réglementaires : un travailleur ne porte de façon habituelle plus de 55 kg que si le médecin du travail l'a reconnu apte, sans dépasser 105 kg ; pour les femmes, la limite est de 25 kg. Ces limites sont des plafonds, pas des objectifs : la fréquence, la distance, la hauteur et la prise comptent autant."
+   },
+   {
+    "t": "h",
+    "x": "La démarche"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Repérer les situations : plaintes collectives, absences, restrictions demandées, observation.",
+     "Analyser l'activité avec les salariés.",
+     "Agir à la source : supprimer le portage, ajouter une aide, revoir le rangement, le rythme, les effectifs.",
+     "Former, en complément seulement.",
+     "Suivre et ajuster."
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Une formation « gestes et postures » seule ne raccourcit pas une distance et n'allège pas un carton."
+   },
+   {
+    "t": "h",
+    "x": "Calculs : la charge d'une journée"
+   },
+   {
+    "t": "p",
+    "x": "Exemple : 20 cartons de 12 kg déplacés par jour = 240 kg. Sur 5 jours, 1 200 kg, soit 1,2 tonne par semaine. Le total aide à voir l'ampleur ; il ne remplace pas l'analyse des postures."
+   },
+   {
+    "t": "h",
+    "x": "Le corps a besoin de récupérer"
+   },
+   {
+    "t": "p",
+    "x": "Une même contrainte est plus lourde quand elle dure, se répète et ne laisse pas de temps de repos aux tissus. Trois questions aident à l'estimer : quelle intensité, quelle durée, quelle récupération ? Des pauses courtes et réparties valent souvent mieux qu'un long arrêt tardif."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Situation",
+     "Contrainte",
+     "Action à la source"
+    ],
+    "lignes": [
+     [
+      "Ménage des sanitaires",
+      "Flexions et bras tendus répétés",
+      "Outils à long manche, chariot adapté, temps suffisant"
+     ],
+     [
+      "Accueil avec téléphone",
+      "Combiné coincé sur l'épaule",
+      "Casque"
+     ],
+     [
+      "Archivage",
+      "Prises en hauteur et au sol",
+      "Rangement à mi-hauteur, marchepied stable"
+     ],
+     [
+      "Ronde avec matériel",
+      "Charge portée longtemps",
+      "Ne garder que l'utile, répartir, dépôts en étage"
+     ]
+    ],
+    "legende": "Repérer et agir dans un immeuble tertiaire."
+   },
+   {
+    "t": "h",
+    "x": "Signaler tôt"
+   },
+   {
+    "t": "p",
+    "x": "Une douleur qui revient se signale sans attendre : le salarié peut demander une visite au médecin du travail. L'encadrement traite la situation de travail et ne demande aucun diagnostic. Plusieurs signalements sur une même tâche justifient une analyse, même sans arrêt de travail."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas : les ramettes et les bidons",
+    "x": "Dans un immeuble, un agent des services généraux reçoit 30 cartons de papier de 13 kg chaque lundi, les porte au deuxième étage sans ascenseur en service depuis un mois, et signale des douleurs.",
+    "qr": [
+     [
+      "Calcule la charge du lundi.",
+      "30 × 13 = 390 kg, sans compter la descente des bidons vides ni les trajets."
+     ],
+     [
+      "Quelle mesure immédiate ?",
+      "Suspendre le portage en escalier : livraison à l'étage demandée au fournisseur ou fractionnée avec un moyen adapté, et réparation de l'ascenseur datée."
+     ],
+     [
+      "Et durablement ?",
+      "Stockage au rez-de-chaussée proche des besoins, chariot adapté, livraisons plus petites, ascenseur maintenu."
+     ],
+     [
+      "Que ne fais-tu pas ?",
+      "Me limiter à une ceinture dorsale ou à une affiche."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Agir à la source",
+    "x": "",
+    "qr": [
+     [
+      "Visser au-dessus de la tête toute la matinée : deux pistes ?",
+      "Plateforme pour rapprocher la tâche, outil plus léger ou fixation changée, rotation avec une tâche différente."
+     ],
+     [
+      "Une rotation entre deux postes qui sollicitent l'épaule est-elle utile ?",
+      "Peu : elle ne change pas la zone sollicitée."
+     ],
+     [
+      "Cite un indicateur de résultat.",
+      "Nombre de portages en escalier observés par semaine, ramené à zéro."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "En ERP : manutention et dégagements"
+   },
+   {
+    "t": "p",
+    "x": "La manutention crée un second risque quand le matériel reste dans une circulation : le public doit pouvoir évacuer à tout moment. Avant un événement, prévois le trajet, le stockage, les chariots et les horaires hors présence du public. Ne cale jamais une porte coupe-feu pour faciliter un passage de charges. Le déplacement d'une personne en difficulté et le port de matériel d'intervention se préparent et s'entraînent à part."
+   },
+   {
+    "t": "cas",
+    "titre": "La porte et le chariot",
+    "x": "",
+    "qr": [
+     [
+      "Une équipe cale une porte coupe-feu pour passer 40 chariots. Quelles actions ?",
+      "Retirer la cale, puis organiser le passage : porte tenue le temps du passage par une personne et refermée, itinéraire adapté, horaire sans public."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Fiche d'action TMS, exemple rempli",
+    "champs": [
+     "Situation : portage de papier à l'étage, Tertiaire du Canal (fictif)"
+    ],
+    "tete": [
+     "Contrainte",
+     "Action",
+     "Responsable et échéance",
+     "Indicateur de résultat"
+    ],
+    "lignes": [
+     [
+      "390 kg portés le lundi",
+      "Livraison à l'étage par le fournisseur",
+      "Services généraux, semaine prochaine",
+      "Aucun portage en escalier"
+     ],
+     [
+      "Ascenseur en panne",
+      "Réparation et procédure de secours",
+      "Responsable maintenance, 15 jours",
+      "Ascenseur en service"
+     ],
+     [
+      "Stockage en hauteur",
+      "Cartons entre hanches et poitrine",
+      "Services généraux, 1 mois",
+      "Aucune prise au-dessus des épaules"
+     ]
+    ],
+    "fichier": "modeles/livrable-4-3.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Musculoskeletal disorders",
+      "Troubles musculosquelettiques"
+     ],
+     [
+      "Manual handling",
+      "Manutention manuelle"
+     ],
+     [
+      "Repetitive movement",
+      "Geste répétitif"
+     ],
+     [
+      "Lifting aid",
+      "Aide à la manutention"
+     ],
+     [
+      "Workload",
+      "Charge de travail"
+     ]
+    ],
+    "legende": "Cinq mots des TMS."
+   },
+   {
+    "t": "p",
+    "x": "Phrase utile : « Can we remove the need to lift it? » (Peut-on supprimer le besoin de le soulever ?)"
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (45 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Décris une manutention fictive : poids, nombre, distance, hauteur.",
+     "Calcule la charge quotidienne et hebdomadaire.",
+     "Propose trois actions, de la suppression à la formation."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4-4",
+  "titre": "Risques psychosociaux et qualité de vie au travail",
+  "objectifs": [
+   "Classer les facteurs en six familles",
+   "Évaluer sans désigner",
+   "Réagir à un signalement",
+   "Choisir une action à la source"
+  ],
+  "retenir": [
+   "Agir d’abord sur l’organisation.",
+   "Restitution anonyme et suivie d’actions.",
+   "Détresse : ne pas laisser seul ; 15, 112, 3114."
+  ],
+  "refs": "rps l1152-1 l1152-4 l1153-1 l1153-5 3114",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "30 min"
+   ],
+   [
+    "Livrable à refaire",
+    "15 min"
+   ],
+   [
+    "Production personnelle",
+    "45 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "INRS, risques psychosociaux : facteurs de risque",
+    "url": "https://www.inrs.fr/risques/psychosociaux/facteurs-risques",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L1152-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l1152-1",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L1152-4",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l1152-4",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L1153-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l1153-1",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L1153-5",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l1153-5",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "3114, numéro national de prévention du suicide",
+    "url": "https://3114.fr",
+    "date": "consulté le 26/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Les risques psychosociaux, ou RPS, sont des risques pour la santé mentale, physique et sociale liés au travail et aux relations au travail. On les prévient en agissant d'abord sur l'organisation."
+   },
+   {
+    "t": "img",
+    "src": "img/rps.svg",
+    "alt": "Six familles de facteurs : intensité et temps de travail, exigences émotionnelles, manque d'autonomie, rapports sociaux dégradés, conflits de valeurs, insécurité de la situation",
+    "legende": "Six familles à passer en revue, pour chaque unité de travail."
+   },
+   {
+    "t": "h",
+    "x": "Les six familles"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Famille",
+     "Exemple dans un immeuble tertiaire ou un ERP"
+    ],
+    "lignes": [
+     [
+      "Intensité et temps de travail",
+      "Rondes impossibles à tenir, rappels sur les repos"
+     ],
+     [
+      "Exigences émotionnelles",
+      "Faire face à des visiteurs agressifs, rester calme après un incident"
+     ],
+     [
+      "Autonomie",
+      "Consignes contradictoires sans possibilité d'adapter"
+     ],
+     [
+      "Rapports sociaux",
+      "Absence de soutien, mise à l'écart, reconnaissance absente"
+     ],
+     [
+      "Conflits de valeurs",
+      "Devoir signer une vérification non faite"
+     ],
+     [
+      "Insécurité",
+      "Changement de prestataire annoncé sans information"
+     ]
+    ],
+    "legende": "Classement issu du collège d'experts présidé par Michel Gollac, repris par l'INRS."
+   },
+   {
+    "t": "h",
+    "x": "Évaluer sans désigner"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Travailler par unité de travail, dans le document unique.",
+     "Croiser des indicateurs collectifs : absences, départs, incidents, plaintes.",
+     "Organiser des échanges ou un questionnaire anonyme, avec l'accord sur les règles de restitution.",
+     "Ne pas publier un résultat pour un groupe trop petit où l'on reconnaîtrait quelqu'un.",
+     "Restituer et agir : un questionnaire sans suite abîme la confiance."
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Une grille n'est ni un diagnostic ni un test de personnalité."
+   },
+   {
+    "t": "h",
+    "x": "Harcèlement et violences"
+   },
+   {
+    "t": "p",
+    "x": "Le harcèlement moral (article L1152-1) et le harcèlement sexuel (article L1153-1) sont interdits, et l'employeur doit les prévenir (articles L1152-4 et L1153-5). Devant un signalement : écouter, protéger, ne pas promettre un secret impossible à tenir, orienter vers la procédure et les personnes désignées, garder les faits datés, limiter la diffusion. Le préventeur ne mène pas seul une enquête et ne tranche pas."
+   },
+   {
+    "t": "h",
+    "x": "En cas de détresse"
+   },
+   {
+    "t": "p",
+    "x": "Une personne en danger immédiat : on ne la laisse pas seule, on appelle le 15 ou le 112. Le 3114 est le numéro national de prévention du suicide, gratuit et ouvert jour et nuit. Le service de santé au travail peut être contacté ensuite."
+   },
+   {
+    "t": "h",
+    "x": "Trois niveaux de prévention"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Niveau",
+     "But",
+     "Exemple"
+    ],
+    "lignes": [
+     [
+      "Primaire",
+      "Réduire la cause",
+      "Revoir les effectifs et les consignes"
+     ],
+     [
+      "Secondaire",
+      "Aider à faire face",
+      "Former à la gestion des agressions"
+     ],
+     [
+      "Tertiaire",
+      "Prendre en charge après",
+      "Débriefing, accompagnement"
+     ]
+    ],
+    "legende": "Du plus efficace au complément."
+   },
+   {
+    "t": "h",
+    "x": "Calculs : un questionnaire"
+   },
+   {
+    "t": "p",
+    "x": "Exemple : 9 agents sur 12 répondent, soit 75 % de participation. 6 sur 9 déclarent ne pas pouvoir prendre leur pause, soit 66,7 %. Avec un si petit groupe, on parle de tendance, pas de preuve statistique."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas complexe : l'accueil sous tension",
+    "x": "À l'accueil d'un bâtiment recevant du public, les agressions verbales ont doublé depuis l'instauration d'un nouveau contrôle d'accès. Un agent reste seul aux heures de pointe. La direction propose une formation au stress.",
+    "qr": [
+     [
+      "La formation suffit-elle ?",
+      "Non : elle aide à faire face mais ne change ni l'attente, ni l'isolement, ni la règle d'accès mal expliquée."
+     ],
+     [
+      "Quelles actions à la source ?",
+      "Deux personnes aux heures de pointe, information des visiteurs en amont, procédure d'accès plus claire, moyen d'alerte et consigne de repli."
+     ],
+     [
+      "Comment suivre ?",
+      "Incidents déclarés par semaine, temps d'attente, retour des agents. Une baisse des déclarations peut aussi signifier que l'on ne déclare plus : le vérifier."
+     ],
+     [
+      "Qu'inscris-tu au document unique ?",
+      "La situation collective, les facteurs, les mesures, sans nom."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Classer",
+    "x": "",
+    "qr": [
+     [
+      "« On me demande de valider un contrôle que je n'ai pas fait. » Quelle famille ?",
+      "Conflits de valeurs ; il faut aussi traiter immédiatement la fiabilité du contrôle."
+     ],
+     [
+      "Trois personnes dans un service : publie-t-on leurs moyennes ?",
+      "Non : elles seraient identifiables. On regroupe ou on traite en entretien collectif."
+     ],
+     [
+      "Un salarié évoque des propos humiliants répétés. Premier réflexe ?",
+      "L'écouter, évaluer le besoin de protection et l'orienter vers la procédure, sans conclure à sa place."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Atelier numérique : la synthèse anonyme"
+   },
+   {
+    "t": "p",
+    "x": "Le modèle tableur calcule des moyennes par groupe sur les six familles, de 0 (jamais) à 3 (souvent). Il masque tout groupe de moins de 5 réponses : ce seuil est une convention pédagogique, à durcir si le groupe reste reconnaissable. Aucune colonne de nom. Une IA peut aider à formuler des questions fictives ; elle ne reçoit aucune réponse réelle."
+   },
+   {
+    "t": "h",
+    "x": "En ERP : après une alarme ou un incident"
+   },
+   {
+    "t": "p",
+    "x": "Une évacuation difficile, une agression ou un malaise dans le public peuvent marquer une équipe. Prévois à l'avance : un temps de retour sur les faits, une relève, un contact identifié et l'accès au service de santé au travail. Ce retour n'est pas un interrogatoire et personne n'est obligé de raconter ce qu'il ressent. Le retour d'expérience technique (alarme, consignes, moyens) se traite séparément et sans chercher un coupable."
+   },
+   {
+    "t": "cas",
+    "titre": "Après l'évacuation",
+    "x": "",
+    "qr": [
+     [
+      "Le lendemain d'une évacuation tendue, le responsable demande à chacun d'expliquer ses erreurs devant tous. Que proposes-tu ?",
+      "Un retour d'expérience sur l'organisation et les moyens, sans mise en cause publique, et un soutien individuel proposé à ceux qui le souhaitent."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Restitution collective, exemple rempli",
+    "champs": [
+     "Unité : accueil (données fictives)",
+     "Participation : 9 sur 12"
+    ],
+    "tete": [
+     "Famille",
+     "Constat collectif",
+     "Action",
+     "Responsable et échéance"
+    ],
+    "lignes": [
+     [
+      "Intensité",
+      "Pauses souvent impossibles",
+      "Relève planifiée à midi",
+      "Chef de service, 1 mois"
+     ],
+     [
+      "Émotions",
+      "Agressions aux heures de pointe",
+      "Binôme et alerte",
+      "Responsable du site, 15 jours"
+     ],
+     [
+      "Autonomie",
+      "Règle d'accès sans marge",
+      "Cas prévus et personne à appeler",
+      "Direction, 1 mois"
+     ]
+    ],
+    "fichier": "modeles/livrable-4-4.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Psychosocial risks",
+      "Risques psychosociaux"
+     ],
+     [
+      "Workload",
+      "Charge de travail"
+     ],
+     [
+      "Bullying",
+      "Harcèlement"
+     ],
+     [
+      "Support",
+      "Soutien"
+     ],
+     [
+      "Anonymous survey",
+      "Enquête anonyme"
+     ]
+    ],
+    "legende": "Cinq mots des RPS."
+   },
+   {
+    "t": "p",
+    "x": "Phrase utile : « We focus on work organisation, not on individuals. » (Nous agissons sur l'organisation du travail, pas sur les personnes.)"
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (45 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Passe les six familles en revue sur un service fictif.",
+     "Propose une action à la source pour deux d'entre elles.",
+     "Rédige les règles de confidentialité d'un questionnaire."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4-5",
+  "titre": "Travail de nuit, horaires atypiques et fatigue",
+  "objectifs": [
+   "Appliquer les définitions du travail de nuit",
+   "Vérifier durées et repos",
+   "Calculer des heures de nuit",
+   "Organiser la prévention de la fatigue"
+  ],
+  "retenir": [
+   "Repos quotidien de 11 heures en principe.",
+   "Au-delà de 8 heures de nuit : dérogation encadrée.",
+   "Agir sur cycle, pauses, relève et trajet."
+  ],
+  "refs": "l3122-2 l3122-5 l3122-23 l3122-6 l3122-17 r3122-7 l3122-8 l3131-1 r4624-17 r4624-18 nuit",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "30 min"
+   ],
+   [
+    "Livrable à refaire",
+    "15 min"
+   ],
+   [
+    "Production personnelle",
+    "45 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, article L3122-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l3122-2",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L3122-5",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l3122-5",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L3122-23",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l3122-23",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L3122-6",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l3122-6",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L3122-17",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l3122-17",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R3122-7",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r3122-7",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L3122-8",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l3122-8",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L3131-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l3131-1",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4624-17",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4624-17",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4624-18",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4624-18",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, horaires atypiques : effets sur la santé et accidents",
+    "url": "https://www.inrs.fr/risques/travail-horaires-atypiques/effets-sur-la-sante-et-accidents.html",
+    "date": "consulté le 26/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "La nuit, l'organisme reste réglé pour dormir. La prévention agit sur les horaires, les effectifs, les pauses, l'environnement et le repos, pas seulement sur la bonne volonté de chacun."
+   },
+   {
+    "t": "img",
+    "src": "img/nuit.svg",
+    "alt": "Prévenir la fatigue : limiter le travail de nuit au nécessaire, construire des cycles, prévoir pauses et relève, organiser les tâches, protéger le repos et le trajet",
+    "legende": "La première question reste : cette tâche doit-elle vraiment se faire la nuit ?"
+   },
+   {
+    "t": "h",
+    "x": "Les repères juridiques"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Sujet",
+     "Repère",
+     "Article"
+    ],
+    "lignes": [
+     [
+      "Travail de nuit",
+      "Au moins 9 heures consécutives comprenant minuit à 5 heures, entre 21 h et 7 h",
+      "L3122-2"
+     ],
+     [
+      "Travailleur de nuit",
+      "Au moins 3 heures de nuit deux fois par semaine selon l'horaire habituel, ou un volume sur une période de référence, 270 heures sur 12 mois à défaut d'accord",
+      "L3122-5 et L3122-23"
+     ],
+     [
+      "Durée quotidienne",
+      "8 heures au plus, avec des dérogations encadrées, notamment pour la garde et la surveillance",
+      "L3122-6, L3122-17, R3122-7"
+     ],
+     [
+      "Contreparties",
+      "Repos compensateur obligatoire",
+      "L3122-8"
+     ],
+     [
+      "Repos quotidien",
+      "11 heures consécutives en principe",
+      "L3131-1"
+     ],
+     [
+      "Suivi en santé",
+      "Visite avant l'affectation puis tous les 3 ans au plus",
+      "R4624-17 et R4624-18"
+     ]
+    ],
+    "legende": "Règles de base ; un accord ou une dérogation peut les préciser ou les modifier."
+   },
+   {
+    "t": "p",
+    "x": "Une vacation de 12 heures n'est donc jamais « normale par nature » : vérifie l'accord applicable ou l'autorisation, et les contreparties."
+   },
+   {
+    "t": "h",
+    "x": "Les effets à prendre au sérieux"
+   },
+   {
+    "t": "p",
+    "x": "Sommeil écourté, somnolence, baisse de vigilance, erreurs et accidents, y compris sur le trajet. À long terme, les expertises sanitaires retiennent des effets sur la santé. Le Centre international de recherche sur le cancer classe le travail de nuit posté comme probablement cancérogène (groupe 2A). Ces informations justifient la prévention collective ; elles ne prédisent rien pour une personne."
+   },
+   {
+    "t": "h",
+    "x": "Agir"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Cycles réguliers, avec des repos suffisants après une série de nuits.",
+     "Pauses réelles avec relève, et possibilité de se restaurer.",
+     "Tâches exigeantes placées hors du creux de vigilance, souvent entre 2 h et 5 h.",
+     "Double contrôle des actions sensibles.",
+     "Lumière suffisante au travail, et moyen d'alerte pour l'agent isolé.",
+     "Retour : prévoir le cas d'une somnolence après la vacation.",
+     "Ne pas rappeler un salarié pendant son repos sans nécessité organisée."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Calculs : compter les heures"
+   },
+   {
+    "t": "p",
+    "x": "Exemple : vacations de 19 h à 7 h, soit 12 heures de présence. Avec une plage de nuit de 21 h à 6 h, 9 heures sont de nuit. Pour 13 vacations dans le mois : 13 × 9 = 117 heures de nuit. La plage exacte et les temps de pause dépendent de l'accord applicable."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas complexe : la vacation de 3 heures du matin",
+    "x": "Une équipe de deux agents travaille de 19 h à 7 h. Un agent doit désormais faire seul la ronde à 3 h, puis saisir le rapport détaillé à 5 h. Deux erreurs de saisie et un endormissement au volant évité de justesse sont signalés.",
+    "qr": [
+     [
+      "Quels risques ?",
+      "Baisse de vigilance au creux de la nuit, isolement, erreurs, accident au retour."
+     ],
+     [
+      "Quelles actions immédiates ?",
+      "Moyen d'alerte et contact régulier pendant la ronde, rapport déplacé ou relu, rappel de la possibilité de ne pas reprendre la route en état de somnolence, avec une solution prévue."
+     ],
+     [
+      "Et ensuite ?",
+      "Revoir les effectifs, les pauses, le cycle, l'accord sur les 12 heures, et mettre à jour le document unique."
+     ],
+     [
+      "Que ne demandes-tu pas aux agents ?",
+      "Leurs antécédents de sommeil ou leurs traitements : ce sujet relève du médecin du travail."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Vérifier",
+    "x": "",
+    "qr": [
+     [
+      "Un salarié finit à 7 h et doit revenir à 15 h. Repos quotidien respecté ?",
+      "Non en principe : 8 heures seulement au lieu de 11."
+     ],
+     [
+      "Deux nuits de 4 heures de travail de nuit par semaine, horaire habituel : travailleur de nuit ?",
+      "Oui."
+     ],
+     [
+      "Offrir du café suffit-il ?",
+      "Non : cela ne traite ni le cycle, ni le repos, ni les effectifs."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "En ERP : tenir la sécurité toute la nuit"
+   },
+   {
+    "t": "p",
+    "x": "L'effectif et la qualification des agents présents se vérifient pour chaque heure, pauses comprises : une pause ne doit pas laisser le poste de sécurité sans surveillance quand celle-ci est exigée. Prépare la passation : état du SSI, zones hors service, travaux et permis de feu en cours, mesures compensatoires. La fatigue augmente le risque d'oubli ; une fiche de passation courte et signée protège l'équipe et le public."
+   },
+   {
+    "t": "cas",
+    "titre": "La passation",
+    "x": "",
+    "qr": [
+     [
+      "Une détection est hors service dans une zone de travaux. La relève arrive à 7 h. Que doit contenir la passation ?",
+      "La zone concernée, la raison, l'heure de début, les mesures compensatoires, les permis en cours, la personne responsable et la condition de remise en service."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Plan de prévention de la fatigue, exemple rempli",
+    "champs": [
+     "Équipe de sécurité de nuit, immeuble fictif"
+    ],
+    "tete": [
+     "Situation",
+     "Action",
+     "Responsable et échéance",
+     "Indicateur"
+    ],
+    "lignes": [
+     [
+      "Pause sans relève",
+      "Relève planifiée à 2 h et 4 h",
+      "Chef de service, 2 semaines",
+      "Pauses prises et non interrompues"
+     ],
+     [
+      "Rapport au creux de la nuit",
+      "Saisie avant 2 h, complément le matin",
+      "Chef d'équipe, immédiat",
+      "Erreurs corrigées par mois"
+     ],
+     [
+      "Ronde seul",
+      "Alarme et appel programmé",
+      "Responsable sécurité, immédiat",
+      "Essais réussis sur tout le parcours"
+     ],
+     [
+      "Retour somnolent",
+      "Solution de repos avant départ",
+      "Direction, 1 mois",
+      "Solution connue de tous"
+     ]
+    ],
+    "fichier": "modeles/livrable-4-5.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Night shift",
+      "Poste de nuit"
+     ],
+     [
+      "Fatigue",
+      "Fatigue"
+     ],
+     [
+      "Alertness",
+      "Vigilance"
+     ],
+     [
+      "Rest period",
+      "Temps de repos"
+     ],
+     [
+      "Handover",
+      "Passation de consignes"
+     ]
+    ],
+    "legende": "Cinq mots de la nuit."
+   },
+   {
+    "t": "p",
+    "x": "Phrase utile : « The shift needs a proper handover. » (La vacation a besoin d'une vraie passation de consignes.)"
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (45 min)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Dessine un cycle fictif de deux semaines et vérifie les repos.",
+     "Calcule les heures de nuit d'un mois fictif.",
+     "Propose une organisation des tâches sur une vacation de nuit."
+    ]
+   }
+  ]
+ }
+]

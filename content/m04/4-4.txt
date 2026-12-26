@@ -1,0 +1,93 @@
+Les risques psychosociaux, ou RPS, sont des risques pour la santé mentale, physique et sociale liés au travail et aux relations au travail. On les prévient en agissant d'abord sur l'organisation.
+
+@img rps | Six familles de facteurs : intensité et temps de travail, exigences émotionnelles, manque d'autonomie, rapports sociaux dégradés, conflits de valeurs, insécurité de la situation | Six familles à passer en revue, pour chaque unité de travail.
+
+## Les six familles
+@tab Classement issu du collège d'experts présidé par Michel Gollac, repris par l'INRS.
+Famille | Exemple dans un immeuble tertiaire ou un ERP
+Intensité et temps de travail | Rondes impossibles à tenir, rappels sur les repos
+Exigences émotionnelles | Faire face à des visiteurs agressifs, rester calme après un incident
+Autonomie | Consignes contradictoires sans possibilité d'adapter
+Rapports sociaux | Absence de soutien, mise à l'écart, reconnaissance absente
+Conflits de valeurs | Devoir signer une vérification non faite
+Insécurité | Changement de prestataire annoncé sans information
+
+## Évaluer sans désigner
+- Travailler par unité de travail, dans le document unique.
+- Croiser des indicateurs collectifs : absences, départs, incidents, plaintes.
+- Organiser des échanges ou un questionnaire anonyme, avec l'accord sur les règles de restitution.
+- Ne pas publier un résultat pour un groupe trop petit où l'on reconnaîtrait quelqu'un.
+- Restituer et agir : un questionnaire sans suite abîme la confiance.
+
+Une grille n'est ni un diagnostic ni un test de personnalité.
+
+## Harcèlement et violences
+Le harcèlement moral (article L1152-1) et le harcèlement sexuel (article L1153-1) sont interdits, et l'employeur doit les prévenir (articles L1152-4 et L1153-5). Devant un signalement : écouter, protéger, ne pas promettre un secret impossible à tenir, orienter vers la procédure et les personnes désignées, garder les faits datés, limiter la diffusion. Le préventeur ne mène pas seul une enquête et ne tranche pas.
+
+## En cas de détresse
+Une personne en danger immédiat : on ne la laisse pas seule, on appelle le 15 ou le 112. Le 3114 est le numéro national de prévention du suicide, gratuit et ouvert jour et nuit. Le service de santé au travail peut être contacté ensuite.
+
+## Trois niveaux de prévention
+@tab Du plus efficace au complément.
+Niveau | But | Exemple
+Primaire | Réduire la cause | Revoir les effectifs et les consignes
+Secondaire | Aider à faire face | Former à la gestion des agressions
+Tertiaire | Prendre en charge après | Débriefing, accompagnement
+
+## Calculs : un questionnaire
+Exemple : 9 agents sur 12 répondent, soit 75 % de participation. 6 sur 9 déclarent ne pas pouvoir prendre leur pause, soit 66,7 %. Avec un si petit groupe, on parle de tendance, pas de preuve statistique.
+
+@cas Cas complexe : l'accueil sous tension
+À l'accueil d'un bâtiment recevant du public, les agressions verbales ont doublé depuis l'instauration d'un nouveau contrôle d'accès. Un agent reste seul aux heures de pointe. La direction propose une formation au stress.
+? La formation suffit-elle ?
+= Non : elle aide à faire face mais ne change ni l'attente, ni l'isolement, ni la règle d'accès mal expliquée.
+? Quelles actions à la source ?
+= Deux personnes aux heures de pointe, information des visiteurs en amont, procédure d'accès plus claire, moyen d'alerte et consigne de repli.
+? Comment suivre ?
+= Incidents déclarés par semaine, temps d'attente, retour des agents. Une baisse des déclarations peut aussi signifier que l'on ne déclare plus : le vérifier.
+? Qu'inscris-tu au document unique ?
+= La situation collective, les facteurs, les mesures, sans nom.
+
+@exo Classer
+? « On me demande de valider un contrôle que je n'ai pas fait. » Quelle famille ?
+= Conflits de valeurs ; il faut aussi traiter immédiatement la fiabilité du contrôle.
+? Trois personnes dans un service : publie-t-on leurs moyennes ?
+= Non : elles seraient identifiables. On regroupe ou on traite en entretien collectif.
+? Un salarié évoque des propos humiliants répétés. Premier réflexe ?
+= L'écouter, évaluer le besoin de protection et l'orienter vers la procédure, sans conclure à sa place.
+
+## Atelier numérique : la synthèse anonyme
+Le modèle tableur calcule des moyennes par groupe sur les six familles, de 0 (jamais) à 3 (souvent). Il masque tout groupe de moins de 5 réponses : ce seuil est une convention pédagogique, à durcir si le groupe reste reconnaissable. Aucune colonne de nom. Une IA peut aider à formuler des questions fictives ; elle ne reçoit aucune réponse réelle.
+
+## En ERP : après une alarme ou un incident
+Une évacuation difficile, une agression ou un malaise dans le public peuvent marquer une équipe. Prévois à l'avance : un temps de retour sur les faits, une relève, un contact identifié et l'accès au service de santé au travail. Ce retour n'est pas un interrogatoire et personne n'est obligé de raconter ce qu'il ressent. Le retour d'expérience technique (alarme, consignes, moyens) se traite séparément et sans chercher un coupable.
+
+@exo Après l'évacuation
+? Le lendemain d'une évacuation tendue, le responsable demande à chacun d'expliquer ses erreurs devant tous. Que proposes-tu ?
+= Un retour d'expérience sur l'organisation et les moyens, sans mise en cause publique, et un soutien individuel proposé à ceux qui le souhaitent.
+
+## Livrable professionnel
+@liv Restitution collective, exemple rempli
+Unité : accueil (données fictives)
+Participation : 9 sur 12
+Famille | Constat collectif | Action | Responsable et échéance
+Intensité | Pauses souvent impossibles | Relève planifiée à midi | Chef de service, 1 mois
+Émotions | Agressions aux heures de pointe | Binôme et alerte | Responsable du site, 15 jours
+Autonomie | Règle d'accès sans marge | Cas prévus et personne à appeler | Direction, 1 mois
+@fin
+
+## Professional English
+@tab Cinq mots des RPS.
+English | Français
+Psychosocial risks | Risques psychosociaux
+Workload | Charge de travail
+Bullying | Harcèlement
+Support | Soutien
+Anonymous survey | Enquête anonyme
+
+Phrase utile : « We focus on work organisation, not on individuals. » (Nous agissons sur l'organisation du travail, pas sur les personnes.)
+
+## Production personnelle (45 min)
+- Passe les six familles en revue sur un service fictif.
+- Propose une action à la source pour deux d'entre elles.
+- Rédige les règles de confidentialité d'un questionnaire.

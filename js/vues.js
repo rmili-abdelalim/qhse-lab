@@ -129,6 +129,7 @@ export function tp(d, id) {
     el('p', { class: 'note' }, `${t.duree}. Livrable : ${t.livrable.toLowerCase()}.`),
     el('p', {}, t.contexte), el('h2', {}, 'Consignes'), el('ol', {}, t.consignes.map((c) => el('li', {}, c))),
     t.simulateur === true && el('div', { class: 'actions' }, lien('#/matrice', 'Ouvrir le simulateur de matrice', 'bouton'), telechargement('modeles/registre-risques.xlsx', 'Modèle tableur (XLSX)')),
+    t.fichier && el('div', { class: 'actions' }, telechargement(t.fichier[0], t.fichier[1])),
     typeof t.simulateur === 'string' && el('div', { class: 'actions' }, lien(t.simulateur, 'Ouvrir l\'atelier DUERP', 'bouton'), telechargement('modeles/duerp.xlsx', 'DUERP et PAPRIPACT (XLSX)')),
     id === 'm2tp1' && el('div', { class: 'actions' }, telechargement('modeles/veille.xlsx', 'Registre de veille (XLSX)')),
     el('label', { class: 'champ', for: 'reponse' }, 'Ma réponse (données fictives uniquement)', zone),
@@ -251,7 +252,7 @@ export function epreuve(d) {
 export function referentiel(d) {
   const r = d.referentiel;
   return [el('h1', {}, 'Correspondance avec la licence visée'),
-    el('p', {}, 'Tableau établi par QHSE Lab à partir de la fiche RNCP40331 et du programme Cnam Paris LP14000A, consultés le 25/12/2026. Il n\'est ni approuvé par le Cnam ni une équivalence. Les modules 1 à 3 sont rédigés.'),
+    el('p', {}, 'Tableau établi par QHSE Lab à partir de la fiche RNCP40331 et du programme Cnam Paris LP14000A, consultés le 25/12/2026. Il n\'est ni approuvé par le Cnam ni une équivalence. Les modules 1 à 4 sont rédigés.'),
     el('ul', {}, [['Fiche RNCP40331', 'https://www.francecompetences.fr/recherche/rncp/40331/'], ['Programme Cnam Paris LP14000A', 'https://www.cnam-paris.fr/choisir-ma-formation/par-discipline/licence-professionnelle-qualite-hygiene-securite-sante-environnement-parcours-evaluation-et-gestion-des-risques-pour-la-sante-securite-dans-les-entreprises-1486944.kjsp']].map(([t, u]) => el('li', {}, el('a', { href: u, target: '_blank', rel: 'noopener noreferrer' }, t)))),
     el('h2', {}, 'Par module'),
     d.modules.map((m) => { const x = r.modules.find((y) => y.n === m.n); return el('section', { class: 'feuillet' }, el('h3', {}, `${m.n}. ${m.titre}`),

@@ -107,12 +107,12 @@ for i, (t, q) in enumerate([('24 h', 'Le salarié informe l’employeur'), ('48 
 save('delais', 246, s)
 
 # Module 3
-def etapes(nom, items, pied):
+def etapes(nom, items, pied, fleches=True):
     s = ''
     for i, t in enumerate(items):
         y = 8+i*52
         s += box(30, y, 300, 38, N, B, 2) + txt(180, y+24, t, 13, E, 'middle', True)
-        if i < len(items)-1: s += down(180, y+38, y+52)
+        if fleches and i < len(items)-1: s += down(180, y+38, y+52)
     y = 8+len(items)*52
     s += box(10, y, 340, 34, J, E) + txt(180, y+22, pied, 12, E, 'middle', True)
     save(nom, y+42, s)
@@ -129,3 +129,10 @@ for f in range(1, 5): s += txt(86+(f-1)*76, 238, str(f), 14, E, 'middle', True)
 s += txt(180, 260, 'Gravité vers le haut, fréquence vers la droite', 12, D, 'middle')
 save('matrice', 272, s)
 etapes('programme', ['Priorités', 'Mesures et moyens', 'Calendrier', 'Réalisation', 'Vérification d’efficacité'], 'Retour au document unique')
+
+# Module 4
+etapes('suivi', ['Embauche : visite', 'Suivi périodique', 'Reprise après certains arrêts', 'Mi-carrière', 'Visite à la demande'], 'Secret médical')
+colonnes('ergonomie', 'Analyser un poste', [('Personne', 'Capacités variées'), ('Tâche', 'Gestes, attention, temps'), ('Cadre', 'Ambiance, organisation')], 'Partir de l’activité réelle')
+colonnes('tms', 'Causes des TMS', [('Physiques', 'Efforts, répétition, postures'), ('Organisation', 'Cadence, récupération'), ('Psychosocial', 'Pression, soutien')], 'Agir à la source')
+etapes('rps', ['Intensité et temps de travail', 'Exigences émotionnelles', 'Manque d’autonomie', 'Rapports sociaux dégradés', 'Conflits de valeurs', 'Insécurité de la situation'], 'Six familles de facteurs', False)
+etapes('nuit', ['Limiter la nuit au nécessaire', 'Construire le cycle', 'Pauses avec relève', 'Organiser les tâches', 'Protéger repos et trajet'], 'Prévention collective')

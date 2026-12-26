@@ -169,3 +169,31 @@ pa['F64'].protection = Protection(locked=False); pa['F64'].fill = PatternFill('s
 ve = wd.create_sheet('Versions'); feuille(ve, ['Version', 'Date', 'Raison', 'Unités revues', 'Avis CSE', 'Transmis au service de santé', 'Auteur (fonction)'], [10, 13, 40, 30, 13, 24, 24], 20)
 dates(ve, 'B2:B21'); verrouiller(ve, 21, '')
 wd.save(OUT / 'duerp.xlsx')
+
+# Module 4 : copie de l'épreuve et synthèse anonyme des RPS (données codées, aucun nom).
+e4 = json.loads((ROOT / 'data/m04/epreuve.json').read_text())
+d = document(e4['titre'], True)
+d.add_paragraph(f"Nom ou pseudonyme :        Date :        Durée : {e4['duree']}"); d.add_paragraph(e4['contexte'])
+for o in e4['observations']: d.add_paragraph(o, style='List Number 2')
+d.add_heading('1. Tout de suite', 1); tableau(d, ['Action', 'Personne alertée'], [['', '']] * 4)
+d.add_heading('2. Analyse et actions', 1); tableau(d, ['Situation', 'Action à la source', 'Responsable et échéance', 'Indicateur'], [['', '', '', '']] * 5)
+d.add_heading('3. Note à la direction et au CSE (sans donnée personnelle)', 1)
+for x in ('Objet :', 'Constats collectifs :', 'Décisions attendues et date :'): d.add_paragraph(x); d.add_paragraph()
+d.save(OUT / 'epreuve-4.docx')
+wr = Workbook(); r = wr.active; r.title = 'Réponses'
+fam = ['Intensité', 'Émotions', 'Autonomie', 'Rapports sociaux', 'Valeurs', 'Insécurité']
+feuille(r, ['Groupe', *fam], [24, 14, 14, 14, 18, 14, 14], 200)
+v = DataValidation(type='whole', operator='between', formula1='0', formula2='3', allow_blank=True); v.showErrorMessage = True; v.errorStyle = 'stop'; v.error = 'Saisis 0, 1, 2 ou 3.'; r.add_data_validation(v); v.add('B2:G201')
+for row in r.iter_rows(min_row=2, max_row=201, max_col=7):
+    for c in row: c.protection = Protection(locked=False)
+r.protection.sheet = True; r.protection.autoFilter = False
+sy = wr.create_sheet('Synthèse'); feuille(sy, ['Groupe', 'Réponses', *fam], [24, 12, 14, 14, 14, 18, 14, 14], 10)
+for n in range(2, 12):
+    sy[f'A{n}'].protection = Protection(locked=False); sy[f'A{n}'].fill = PatternFill('solid', fgColor='FFF2CC')
+    sy[f'B{n}'] = f'=IF(A{n}="","",COUNTIF(\'Réponses\'!$A$2:$A$201,A{n}))'
+    for i, col in enumerate('CDEFGH'):
+        src = 'BCDEFG'[i]
+        sy[f'{col}{n}'] = f'=IF($A{n}="","",IF($B{n}<5,"masqué",IF(COUNTIFS(\'Réponses\'!$A$2:$A$201,$A{n},\'Réponses\'!{src}$2:{src}$201,">=0")<5,"masqué",ROUND(AVERAGEIF(\'Réponses\'!$A$2:$A$201,$A{n},\'Réponses\'!{src}$2:{src}$201),1))))'
+sy['A13'] = 'Écris un groupe par case jaune, comme dans « Réponses ». Échelle 0 (jamais) à 3 (souvent). Moins de 5 réponses : masqué. Aucun nom.'
+sy.protection.sheet = True
+wr.save(OUT / 'synthese-rps.xlsx')

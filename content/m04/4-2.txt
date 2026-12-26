@@ -1,0 +1,94 @@
+L'ergonomie adapte le travail à l'être humain. Elle part de l'activité réelle, pas du catalogue de mobilier.
+
+@img ergonomie | Trois regards sur un poste : la personne et ses capacités variées, la tâche et ses exigences, l'environnement et l'organisation | Modifier un seul élément déplace souvent le problème.
+
+## Analyser une activité
+- Partir d'une demande : plainte, accident, nouveau projet.
+- Comprendre le contexte : effectif, horaires, pics, objectifs.
+- Observer des situations précises et en parler avec ceux qui travaillent.
+- Décrire les contraintes : gestes, postures, efforts, attention, temps, ambiance.
+- Chercher des solutions avec les utilisateurs, les essayer, puis les ajuster.
+
+## Le travail sur écran
+L'employeur analyse les risques des postes à écran et organise l'activité pour l'interrompre périodiquement par des pauses ou des changements de tâche (articles R4542-3 et R4542-4). Repères pratiques : écran face à soi et perpendiculaire à la fenêtre, haut de l'écran proche de la hauteur des yeux, avant-bras soutenus, pieds à plat, reflets supprimés. Ce sont des points de départ : la vision, la taille et la tâche modifient le réglage.
+
+## Les ambiances
+Lumière, bruit, température et air agissent sur l'attention et la fatigue. Une gêne se décrit, puis se mesure si nécessaire par une personne compétente. On ne devine pas une valeur.
+
+## Le poste de sécurité
+@tab Grille d'observation d'un poste de sécurité.
+Point | Question
+Écrans | Sont-ils lisibles sans tourner la tête en permanence ?
+Alarmes | Se distinguent-elles des notifications ordinaires ?
+Siège | Est-il prévu pour un usage jour et nuit, et réglable ?
+Éclairage | Peut-on l'adapter la nuit sans reflets ?
+Déplacements | Registre, clés et radios sont-ils à portée ?
+Interruptions | Combien d'appels et de visiteurs pendant la surveillance ?
+
+## Calculs : compter les interruptions
+Exemple : 36 interruptions relevées en 3 heures, soit 12 par heure, une toutes les 5 minutes. Ce chiffre ne dit pas tout : note aussi lesquelles étaient évitables.
+
+## La variabilité, au cœur de l'analyse
+Un poste n'est jamais occupé toujours de la même façon. Les personnes diffèrent par la taille, la vue, l'expérience et la fatigue. Les situations aussi : jour calme, évacuation, panne, affluence, nuit. Une solution réglée pour la personne et l'heure moyennes échoue souvent au moment critique.
+
+@tab Questions à poser pour chaque solution.
+Variabilité | Question
+Personnes | Un agent plus petit ou porteur de lunettes peut-il l'utiliser ?
+Moments | Fonctionne-t-elle à 3 heures comme à midi ?
+Incidents | Reste-t-elle utilisable pendant une alarme ?
+Nouveaux arrivants | Se comprend-elle sans un collègue à côté ?
+
+## Ergonomie et conception
+Il coûte moins cher d'intervenir sur un plan que sur un local construit. Lors d'un réaménagement, demande à associer les utilisateurs avant la commande : essai sur plan, maquette au sol avec du ruban, simulation d'un incident. Note les décisions et leurs raisons.
+
+@cas Cas : le poste aux sept écrans
+Au poste de sécurité d'un immeuble, on a ajouté un septième écran sur le côté. Les agents se plaignent de la nuque et disent avoir manqué une alarme technique pendant un appel.
+? Que fais-tu en premier ?
+= Vérifier immédiatement que les alarmes sont perceptibles pendant un appel, et corriger si besoin.
+? Que vas-tu observer ?
+= Quels écrans sont réellement consultés, à quelle fréquence, les mouvements de tête, les appels et les alarmes simultanées, de jour comme de nuit.
+? Quelle solution évites-tu d'imposer ?
+= Acheter des sièges sans revoir l'implantation ni le nombre d'informations à surveiller.
+? Comment vérifier le résultat ?
+= Essai avec les agents, puis observation après quelques semaines : alarmes entendues, gêne décrite, interruptions.
+
+@exo Ergonomie ou équipement ?
+? Donner un repose-pieds à tout le monde, est-ce une démarche d'ergonomie ?
+= Non, pas sans analyse du besoin.
+? Citer deux sources d'information en plus de l'observation.
+= La parole des salariés et les données collectives : incidents, demandes, erreurs.
+? Pourquoi essayer avant de généraliser ?
+= Pour vérifier que la solution convient à des personnes différentes et ne crée pas un autre problème.
+
+## En ERP : le poste central de sécurité
+Au poste de sécurité, l'ergonomie touche directement le public : une alarme mal perçue retarde l'alerte et l'évacuation. Observe le système de sécurité incendie (SSI), la vidéo, le téléphone et les clés comme un seul ensemble. Le SSI doit rester visible et accessible depuis le poste habituel, et les consignes se trouver sans chercher. Essaie les solutions pendant un exercice simulé, pas seulement au calme.
+
+@exo Réaménager sans dégrader
+? On veut déplacer la centrale incendie derrière l'agent pour libérer le bureau. Ta réponse ?
+= Non sans analyse : l'information d'alarme sortirait du champ de vision. Toute modification du SSI ou de son emplacement passe aussi par les personnes compétentes et les règles de l'établissement.
+
+## Livrable professionnel
+@liv Analyse de poste, exemple rempli
+Poste : accueil et surveillance, immeuble fictif
+Demande : douleurs à la nuque et alarme manquée
+Constat | Cause probable | Solution à essayer | Critère de réussite
+Tête tournée vers l'écran latéral | Écran fréquent placé sur le côté | Le placer en face, retirer les écrans peu utiles | Moins de rotations observées
+Alarme couverte par un appel | Signal trop discret | Signal distinct, visuel et sonore | Alarme perçue lors d'essais pendant un appel
+Reflets la nuit | Plafonnier derrière l'agent | Éclairage d'appoint réglable | Plus de reflet constaté
+@fin
+
+## Professional English
+@tab Cinq mots d'ergonomie.
+English | Français
+Ergonomics | Ergonomie
+Workstation | Poste de travail
+Posture | Posture
+Screen glare | Reflet sur écran
+Break | Pause
+
+Phrase utile : « We observe the real activity before choosing a solution. » (Nous observons l'activité réelle avant de choisir une solution.)
+
+## Production personnelle (45 min)
+- Observe ton propre poste d'étude et note cinq contraintes.
+- Dessine une implantation avant et après.
+- Écris un critère de réussite vérifiable pour chaque changement.

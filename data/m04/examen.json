@@ -1,0 +1,482 @@
+[
+ {
+  "q": "La visite d’information et de prévention, cas général, a lieu :",
+  "options": [
+   "dans les 3 mois après la prise de poste",
+   "dans l’année",
+   "après 5 ans",
+   "jamais avant un arrêt"
+  ],
+  "bonne": 0,
+  "explication": "R4624-10.",
+  "cours": "4-1"
+ },
+ {
+  "q": "Périodicité maximale, cas général :",
+  "options": [
+   "1 an",
+   "5 ans",
+   "10 ans",
+   "aucune"
+  ],
+  "bonne": 1,
+  "explication": "R4624-16.",
+  "cours": "4-1"
+ },
+ {
+  "q": "Travailleur de nuit, suivi au plus tous les :",
+  "options": [
+   "6 mois",
+   "5 ans",
+   "3 ans",
+   "10 ans"
+  ],
+  "bonne": 2,
+  "explication": "R4624-17.",
+  "cours": "4-1"
+ },
+ {
+  "q": "Sa première visite a lieu :",
+  "options": [
+   "après un an",
+   "à sa demande seulement",
+   "après 270 nuits",
+   "avant l’affectation"
+  ],
+  "bonne": 3,
+  "explication": "R4624-18.",
+  "cours": "4-1"
+ },
+ {
+  "q": "Reprise obligatoire après accident du travail à partir de :",
+  "options": [
+   "30 jours d’absence",
+   "3 jours",
+   "8 jours",
+   "6 mois"
+  ],
+  "bonne": 0,
+  "explication": "R4624-31.",
+  "cours": "4-1"
+ },
+ {
+  "q": "Arrêt non professionnel : reprise obligatoire à partir de :",
+  "options": [
+   "10 jours",
+   "60 jours",
+   "30 jours",
+   "1 an"
+  ],
+  "bonne": 1,
+  "explication": "R4624-31.",
+  "cours": "4-1"
+ },
+ {
+  "q": "Le préventeur reçoit :",
+  "options": [
+   "les diagnostics",
+   "les ordonnances",
+   "des restrictions utiles et des données collectives",
+   "le dossier médical"
+  ],
+  "bonne": 2,
+  "explication": "Secret médical.",
+  "cours": "4-1"
+ },
+ {
+  "q": "Poste à risques particuliers : suivi renouvelé au plus tous les :",
+  "options": [
+   "6 ans",
+   "10 ans",
+   "15 ans",
+   "4 ans, avec visite intermédiaire"
+  ],
+  "bonne": 3,
+  "explication": "R4624-28.",
+  "cours": "4-1"
+ },
+ {
+  "q": "L’ergonomie part :",
+  "options": [
+   "de l’activité réelle",
+   "du catalogue",
+   "de la couleur des murs",
+   "du seul règlement"
+  ],
+  "bonne": 0,
+  "explication": "Observer avant de choisir.",
+  "cours": "4-2"
+ },
+ {
+  "q": "Sur écran, l’employeur doit prévoir :",
+  "options": [
+   "une journée sans pause",
+   "des interruptions par pauses ou changements de tâche",
+   "un écran par main",
+   "des lunettes pour tous"
+  ],
+  "bonne": 1,
+  "explication": "R4542-4.",
+  "cours": "4-2"
+ },
+ {
+  "q": "Un écran se place de préférence :",
+  "options": [
+   "face à la fenêtre",
+   "dos à l’utilisateur",
+   "perpendiculaire à la fenêtre",
+   "au sol"
+  ],
+  "bonne": 2,
+  "explication": "Limiter les reflets.",
+  "cours": "4-2"
+ },
+ {
+  "q": "Une solution se valide :",
+  "options": [
+   "par son prix",
+   "par la publicité",
+   "sans retour",
+   "par un essai avec les utilisateurs"
+  ],
+  "bonne": 3,
+  "explication": "Vérifier l’effet.",
+  "cours": "4-2"
+ },
+ {
+  "q": "36 interruptions en 3 heures :",
+  "options": [
+   "12 par heure",
+   "3 par heure",
+   "36 par heure",
+   "108 par heure"
+  ],
+  "bonne": 0,
+  "explication": "36 ÷ 3.",
+  "cours": "4-2"
+ },
+ {
+  "q": "Une valeur de bruit inconnue :",
+  "options": [
+   "se devine",
+   "se fait mesurer par une personne compétente",
+   "s’invente",
+   "s’ignore"
+  ],
+  "bonne": 1,
+  "explication": "Pas de valeur supposée.",
+  "cours": "4-2"
+ },
+ {
+  "q": "Ajouter des écrans sans analyse peut :",
+  "options": [
+   "garantir la vigilance",
+   "supprimer le travail",
+   "noyer les informations utiles",
+   "remplacer les alarmes"
+  ],
+  "bonne": 2,
+  "explication": "Charge d’attention.",
+  "cours": "4-2"
+ },
+ {
+  "q": "Un bon critère de réussite est :",
+  "options": [
+   "matériel acheté",
+   "réunion tenue",
+   "facture payée",
+   "alarme perçue lors d’un essai pendant un appel"
+  ],
+  "bonne": 3,
+  "explication": "Résultat observable.",
+  "cours": "4-2"
+ },
+ {
+  "q": "Les TMS ont :",
+  "options": [
+   "des causes combinées",
+   "une cause unique",
+   "une cause toujours soudaine",
+   "aucun lien avec l’organisation"
+  ],
+  "bonne": 0,
+  "explication": "Physique, organisation, psychosocial.",
+  "cours": "4-3"
+ },
+ {
+  "q": "Premier choix face à une manutention :",
+  "options": [
+   "la ceinture",
+   "l’éviter",
+   "l’affiche",
+   "porter plus vite"
+  ],
+  "bonne": 1,
+  "explication": "R4541-3.",
+  "cours": "4-3"
+ },
+ {
+  "q": "Plafond avec aptitude du médecin du travail :",
+  "options": [
+   "55 kg",
+   "200 kg",
+   "105 kg",
+   "aucun"
+  ],
+  "bonne": 2,
+  "explication": "R4541-9.",
+  "cours": "4-3"
+ },
+ {
+  "q": "30 cartons de 13 kg :",
+  "options": [
+   "43 kg",
+   "300 kg",
+   "3 900 kg",
+   "390 kg"
+  ],
+  "bonne": 3,
+  "explication": "30 × 13.",
+  "cours": "4-3"
+ },
+ {
+  "q": "Une rotation est utile si :",
+  "options": [
+   "les tâches sollicitent différemment le corps",
+   "elle répète le même geste",
+   "elle accélère la cadence",
+   "elle supprime les pauses"
+  ],
+  "bonne": 0,
+  "explication": "Varier réellement.",
+  "cours": "4-3"
+ },
+ {
+  "q": "La formation gestes et postures :",
+  "options": [
+   "remplace toute action",
+   "complète les actions à la source",
+   "allège la charge",
+   "supprime la distance"
+  ],
+  "bonne": 1,
+  "explication": "Complément.",
+  "cours": "4-3"
+ },
+ {
+  "q": "Indicateur de résultat :",
+  "options": [
+   "nombre d’affiches",
+   "chariots commandés",
+   "nombre de portages en escalier observés",
+   "heures de réunion"
+  ],
+  "bonne": 2,
+  "explication": "Il mesure l’effet.",
+  "cours": "4-3"
+ },
+ {
+  "q": "Ascenseur en panne et portage lourd :",
+  "options": [
+   "continuer",
+   "doubler la cadence",
+   "attendre l’accident",
+   "suspendre et organiser une solution"
+  ],
+  "bonne": 3,
+  "explication": "Mesure immédiate.",
+  "cours": "4-3"
+ },
+ {
+  "q": "Combien de familles de facteurs de RPS ?",
+  "options": [
+   "Six",
+   "Trois",
+   "Neuf",
+   "Douze"
+  ],
+  "bonne": 0,
+  "explication": "Rapport Gollac.",
+  "cours": "4-4"
+ },
+ {
+  "q": "« Signer un contrôle non fait » relève :",
+  "options": [
+   "du bruit",
+   "des conflits de valeurs",
+   "de la manutention",
+   "de l’éclairage"
+  ],
+  "bonne": 1,
+  "explication": "Travail contraire à ses règles.",
+  "cours": "4-4"
+ },
+ {
+  "q": "La prévention primaire :",
+  "options": [
+   "console après",
+   "apprend seulement à respirer",
+   "réduit la cause",
+   "sanctionne"
+  ],
+  "bonne": 2,
+  "explication": "À la source.",
+  "cours": "4-4"
+ },
+ {
+  "q": "Un groupe de 3 réponses :",
+  "options": [
+   "est affiché avec les noms",
+   "est ignoré sans échange",
+   "est envoyé à tous",
+   "n’est pas publié séparément"
+  ],
+  "bonne": 3,
+  "explication": "Anonymat.",
+  "cours": "4-4"
+ },
+ {
+  "q": "Harcèlement moral :",
+  "options": [
+   "article L1152-1",
+   "article R4541-9",
+   "article L3122-2",
+   "article R4624-10"
+  ],
+  "bonne": 0,
+  "explication": "Interdit par la loi.",
+  "cours": "4-4"
+ },
+ {
+  "q": "Danger immédiat pour une personne :",
+  "options": [
+   "attendre la réunion",
+   "ne pas la laisser seule et appeler le 15 ou le 112",
+   "lui envoyer un questionnaire",
+   "noter et partir"
+  ],
+  "bonne": 1,
+  "explication": "Urgence.",
+  "cours": "4-4"
+ },
+ {
+  "q": "Numéro national de prévention du suicide :",
+  "options": [
+   "3939",
+   "1007",
+   "3114",
+   "118 000"
+  ],
+  "bonne": 2,
+  "explication": "Gratuit, jour et nuit.",
+  "cours": "4-4"
+ },
+ {
+  "q": "Après un questionnaire, il faut :",
+  "options": [
+   "classer sans suite",
+   "chercher qui a répondu",
+   "noter les personnes",
+   "restituer et agir"
+  ],
+  "bonne": 3,
+  "explication": "Confiance.",
+  "cours": "4-4"
+ },
+ {
+  "q": "La plage de nuit comprend obligatoirement :",
+  "options": [
+   "minuit à 5 heures",
+   "18 h à 20 h",
+   "6 h à 9 h",
+   "12 h à 14 h"
+  ],
+  "bonne": 0,
+  "explication": "L3122-2.",
+  "cours": "4-5"
+ },
+ {
+  "q": "À défaut d’accord, seuil annuel du travailleur de nuit :",
+  "options": [
+   "100 heures",
+   "270 heures",
+   "500 heures",
+   "1 607 heures"
+  ],
+  "bonne": 1,
+  "explication": "L3122-23.",
+  "cours": "4-5"
+ },
+ {
+  "q": "Repos quotidien en principe :",
+  "options": [
+   "8 heures",
+   "9 heures",
+   "11 heures",
+   "6 heures"
+  ],
+  "bonne": 2,
+  "explication": "L3131-1.",
+  "cours": "4-5"
+ },
+ {
+  "q": "Durée quotidienne de nuit, principe :",
+  "options": [
+   "10 heures",
+   "12 heures sans condition",
+   "14 heures",
+   "8 heures au plus"
+  ],
+  "bonne": 3,
+  "explication": "L3122-6, dérogations encadrées.",
+  "cours": "4-5"
+ },
+ {
+  "q": "13 vacations de 9 heures de nuit :",
+  "options": [
+   "117 heures",
+   "104 heures",
+   "156 heures",
+   "22 heures"
+  ],
+  "bonne": 0,
+  "explication": "13 × 9.",
+  "cours": "4-5"
+ },
+ {
+  "q": "Le travail de nuit posté est classé par le CIRC :",
+  "options": [
+   "sans effet étudié",
+   "probablement cancérogène, groupe 2A",
+   "groupe 4",
+   "non classé"
+  ],
+  "bonne": 1,
+  "explication": "Justifie la prévention.",
+  "cours": "4-5"
+ },
+ {
+  "q": "Fin à 7 h, reprise à 15 h :",
+  "options": [
+   "conforme",
+   "recommandé",
+   "repos insuffisant en principe",
+   "sans objet la nuit"
+  ],
+  "bonne": 2,
+  "explication": "8 heures seulement.",
+  "cours": "4-5"
+ },
+ {
+  "q": "Action la plus utile contre la fatigue :",
+  "options": [
+   "offrir un café",
+   "mettre une affiche",
+   "demander les traitements",
+   "revoir cycle, effectifs et pauses avec relève"
+  ],
+  "bonne": 3,
+  "explication": "Organisation.",
+  "cours": "4-5"
+ }
+]

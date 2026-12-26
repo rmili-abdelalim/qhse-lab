@@ -1,0 +1,82 @@
+La nuit, l'organisme reste réglé pour dormir. La prévention agit sur les horaires, les effectifs, les pauses, l'environnement et le repos, pas seulement sur la bonne volonté de chacun.
+
+@img nuit | Prévenir la fatigue : limiter le travail de nuit au nécessaire, construire des cycles, prévoir pauses et relève, organiser les tâches, protéger le repos et le trajet | La première question reste : cette tâche doit-elle vraiment se faire la nuit ?
+
+## Les repères juridiques
+@tab Règles de base ; un accord ou une dérogation peut les préciser ou les modifier.
+Sujet | Repère | Article
+Travail de nuit | Au moins 9 heures consécutives comprenant minuit à 5 heures, entre 21 h et 7 h | L3122-2
+Travailleur de nuit | Au moins 3 heures de nuit deux fois par semaine selon l'horaire habituel, ou un volume sur une période de référence, 270 heures sur 12 mois à défaut d'accord | L3122-5 et L3122-23
+Durée quotidienne | 8 heures au plus, avec des dérogations encadrées, notamment pour la garde et la surveillance | L3122-6, L3122-17, R3122-7
+Contreparties | Repos compensateur obligatoire | L3122-8
+Repos quotidien | 11 heures consécutives en principe | L3131-1
+Suivi en santé | Visite avant l'affectation puis tous les 3 ans au plus | R4624-17 et R4624-18
+
+Une vacation de 12 heures n'est donc jamais « normale par nature » : vérifie l'accord applicable ou l'autorisation, et les contreparties.
+
+## Les effets à prendre au sérieux
+Sommeil écourté, somnolence, baisse de vigilance, erreurs et accidents, y compris sur le trajet. À long terme, les expertises sanitaires retiennent des effets sur la santé. Le Centre international de recherche sur le cancer classe le travail de nuit posté comme probablement cancérogène (groupe 2A). Ces informations justifient la prévention collective ; elles ne prédisent rien pour une personne.
+
+## Agir
+- Cycles réguliers, avec des repos suffisants après une série de nuits.
+- Pauses réelles avec relève, et possibilité de se restaurer.
+- Tâches exigeantes placées hors du creux de vigilance, souvent entre 2 h et 5 h.
+- Double contrôle des actions sensibles.
+- Lumière suffisante au travail, et moyen d'alerte pour l'agent isolé.
+- Retour : prévoir le cas d'une somnolence après la vacation.
+- Ne pas rappeler un salarié pendant son repos sans nécessité organisée.
+
+## Calculs : compter les heures
+Exemple : vacations de 19 h à 7 h, soit 12 heures de présence. Avec une plage de nuit de 21 h à 6 h, 9 heures sont de nuit. Pour 13 vacations dans le mois : 13 × 9 = 117 heures de nuit. La plage exacte et les temps de pause dépendent de l'accord applicable.
+
+@cas Cas complexe : la vacation de 3 heures du matin
+Une équipe de deux agents travaille de 19 h à 7 h. Un agent doit désormais faire seul la ronde à 3 h, puis saisir le rapport détaillé à 5 h. Deux erreurs de saisie et un endormissement au volant évité de justesse sont signalés.
+? Quels risques ?
+= Baisse de vigilance au creux de la nuit, isolement, erreurs, accident au retour.
+? Quelles actions immédiates ?
+= Moyen d'alerte et contact régulier pendant la ronde, rapport déplacé ou relu, rappel de la possibilité de ne pas reprendre la route en état de somnolence, avec une solution prévue.
+? Et ensuite ?
+= Revoir les effectifs, les pauses, le cycle, l'accord sur les 12 heures, et mettre à jour le document unique.
+? Que ne demandes-tu pas aux agents ?
+= Leurs antécédents de sommeil ou leurs traitements : ce sujet relève du médecin du travail.
+
+@exo Vérifier
+? Un salarié finit à 7 h et doit revenir à 15 h. Repos quotidien respecté ?
+= Non en principe : 8 heures seulement au lieu de 11.
+? Deux nuits de 4 heures de travail de nuit par semaine, horaire habituel : travailleur de nuit ?
+= Oui.
+? Offrir du café suffit-il ?
+= Non : cela ne traite ni le cycle, ni le repos, ni les effectifs.
+
+## En ERP : tenir la sécurité toute la nuit
+L'effectif et la qualification des agents présents se vérifient pour chaque heure, pauses comprises : une pause ne doit pas laisser le poste de sécurité sans surveillance quand celle-ci est exigée. Prépare la passation : état du SSI, zones hors service, travaux et permis de feu en cours, mesures compensatoires. La fatigue augmente le risque d'oubli ; une fiche de passation courte et signée protège l'équipe et le public.
+
+@exo La passation
+? Une détection est hors service dans une zone de travaux. La relève arrive à 7 h. Que doit contenir la passation ?
+= La zone concernée, la raison, l'heure de début, les mesures compensatoires, les permis en cours, la personne responsable et la condition de remise en service.
+
+## Livrable professionnel
+@liv Plan de prévention de la fatigue, exemple rempli
+Équipe de sécurité de nuit, immeuble fictif
+Situation | Action | Responsable et échéance | Indicateur
+Pause sans relève | Relève planifiée à 2 h et 4 h | Chef de service, 2 semaines | Pauses prises et non interrompues
+Rapport au creux de la nuit | Saisie avant 2 h, complément le matin | Chef d'équipe, immédiat | Erreurs corrigées par mois
+Ronde seul | Alarme et appel programmé | Responsable sécurité, immédiat | Essais réussis sur tout le parcours
+Retour somnolent | Solution de repos avant départ | Direction, 1 mois | Solution connue de tous
+@fin
+
+## Professional English
+@tab Cinq mots de la nuit.
+English | Français
+Night shift | Poste de nuit
+Fatigue | Fatigue
+Alertness | Vigilance
+Rest period | Temps de repos
+Handover | Passation de consignes
+
+Phrase utile : « The shift needs a proper handover. » (La vacation a besoin d'une vraie passation de consignes.)
+
+## Production personnelle (45 min)
+- Dessine un cycle fictif de deux semaines et vérifie les repos.
+- Calcule les heures de nuit d'un mois fictif.
+- Propose une organisation des tâches sur une vacation de nuit.
