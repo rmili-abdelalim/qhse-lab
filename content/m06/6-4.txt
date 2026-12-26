@@ -1,0 +1,76 @@
+Les incendies et les pannes arrivent souvent quand le bâtiment change : travaux, entreprise extérieure, équipement isolé. Le travail du préventeur est d'organiser cette période sans perdre de protection.
+
+@img travaux | Avant, pendant, après : plan de prévention, permis de feu, surveillance, remise en service | Toute protection isolée est tracée, limitée dans le temps et compensée.
+
+## Plan de prévention
+Quand une entreprise extérieure intervient, l'entreprise utilisatrice coordonne la prévention des risques liés aux interférences. Une inspection commune précède les travaux. Le plan de prévention est écrit quand l'opération atteint 400 heures sur douze mois, ou quand elle comprend des travaux dangereux fixés par l'arrêté du 19 mars 1993 (article R4512-7). Cette liste comprend notamment le soudage oxyacétylénique exigeant un permis de feu.
+
+## Travaux dans un ERP ouvert
+L'article GN 13 interdit, en présence du public, les travaux qui le mettraient en danger ou gêneraient son évacuation. On déplace l'horaire, on ferme le périmètre avec des issues de remplacement réellement équivalentes, ou on reporte. Certains aménagements demandent une autorisation préalable.
+
+## Le permis de feu
+Aucun article général ne fait du permis de feu une formalité unique pour tous les points chauds ; il est exigé par la liste du plan de prévention pour l'oxyacétylénique, et largement utilisé par les organisations et les assureurs. La brochure INRS ED 6030 propose une démarche et un modèle.
+
+@tab Permis de feu : points de contrôle.
+Moment | À vérifier
+Avant | Autre procédé sans point chaud possible ? Zone dégagée, parois et traversées protégées, ATEX exclue, extincteur adapté, alerte testée, surveillant désigné
+Pendant | Validité datée (lieu, tâche, horaires), surveillance, arrêt si la situation change
+Après | Ronde immédiate puis surveillance prolongée, usuellement au moins deux heures, remise en service de la détection, clôture signée
+
+Les deux heures sont une pratique de référence, à adapter au risque ; ce n'est pas une durée universelle imposée par le Code du travail.
+
+## Isoler une détection
+Isoler une zone enlève une protection. Elle se fait sur demande écrite, pour une zone la plus petite possible et une durée connue, avec une personne qui surveille, une information du poste de sécurité et une remise en service vérifiée et signée. Une zone laissée isolée après le chantier est un écart classique et grave.
+
+## Mesures compensatoires en cas de panne
+Quand un équipement de sécurité est indisponible, on compare la protection perdue à ce qu'on peut offrir à la place : rondes avec moyens d'alerte, effectif supplémentaire, restriction d'activité ou d'accès, arrêt des travaux à risque, voire fermeture. On informe le responsable, on note au registre, on fixe le retour à la normale. Selon la gravité, l'autorité et la commission doivent être informées. Ne confonds pas avec l'article GN 4, qui traite des adaptations du règlement soumises à avis.
+
+@tab Exemples de mesures, à adapter à l'analyse.
+Indisponibilité | Question clé | Pistes
+Détection d'une zone | Peut-on encore détecter et alerter à temps ? | Ronde continue, restriction d'usage, pas de point chaud
+Alarme générale | Comment faire évacuer ? | Moyen de diffusion de remplacement testé, effectif réparti, sinon fermeture
+Désenfumage d'une circulation | Les personnes peuvent-elles encore sortir ? | Réduction d'effectif, fermeture de la zone, réparation urgente
+
+## Vérifications réglementaires en ERP
+@tab Repères pour les quatre premières catégories. Le type d'établissement et les prescriptions peuvent ajouter des obligations.
+Équipement | Fréquence | Texte
+Fonctionnement du SSI et alimentations | Au moins chaque semaine, par l'exploitant | MS 68
+Moyens de secours, dont SSI | Au moins chaque année | MS 73
+SSI de catégorie A ou B, sprinkleur | En plus, tous les 3 ans par personne ou organisme agréé | MS 73
+Désenfumage | Chaque année ; tous les 3 ans par organisme agréé si mécanique avec SSI A ou B | DF 10
+Extincteurs | Vérification annuelle, révision tous les 10 ans | Chapitre MS
+
+Entretien et vérification sont deux choses : le mainteneur répare, le vérificateur constate. En IGH et dans les lieux de travail, d'autres périodicités s'appliquent ; l'électricité d'un lieu de travail est par exemple vérifiée selon ses propres textes.
+
+## Suivre un prestataire
+Contrat clair (périmètre, délais d'intervention, astreinte), qualification des intervenants, accueil et consignes, rapport après chaque passage, réserves numérotées, preuve de levée. Indicateurs : délai de dépannage, réserves ouvertes, visites faites à la date prévue. Une signature au bas d'un rapport non lu ne vaut pas contrôle.
+
+@cas Soudure près du restaurant
+Une entreprise doit souder à l'arc une rambarde à 12 h dans le bâtiment B, pendant le service.
+? Que décides-tu ?
+= Pas de travaux dangereux avec le public présent (GN 13) : reporter hors exploitation, ou fermer réellement la zone sans gêner l'évacuation après avis des responsables.
+? Il demande d'isoler la détection pour la journée.
+= Limiter la zone et la durée à l'intervention, désigner un surveillant, prévenir le poste, remettre en service et vérifier à la fin.
+
+@liv Fiche d'indisponibilité et de mesures compensatoires
+Exemple fictif : détection du niveau -1
+Rubrique | Contenu
+Début et cause | 22 h 10, défaut de boucle
+Protection perdue | Détection automatique du parc, niveau -1
+Personnes | Usagers occasionnels, agent de ronde
+Mesures | Ronde toutes les 30 minutes (choix après analyse), points chauds suspendus, charge des véhicules interdite
+Personnes informées | Chef de service, responsable technique, mainteneur
+Retour à la normale | Essai réussi, heure et signature au registre
+@fin
+
+## Professional English
+Hot work permit | Permis de feu
+Fire watch | Surveillance incendie
+Temporary measure | Mesure provisoire
+"The detection zone is isolated until 4 p.m." | « La zone de détection est isolée jusqu'à 16 h. »
+
+## Bureautique
+Dans le classeur de suivi des vérifications, saisis les dernières dates : la prochaine échéance et l'alerte se calculent. N'efface jamais une ancienne ligne sans conserver le rapport.
+
+## Production personnelle (25 min)
+Rédige un permis de feu et une fiche d'indisponibilité pour le même chantier, et vérifie qu'ils ne se contredisent pas.

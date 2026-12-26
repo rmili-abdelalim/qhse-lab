@@ -1,0 +1,77 @@
+Une urgence se traite avec des consignes. Une crise dépasse les consignes : informations incomplètes, plusieurs services touchés, pression et décisions difficiles. Les deux se préparent.
+
+@img crise | Alerter, protéger, organiser la cellule, tenir la main courante, communiquer, reprendre | La main courante note des faits, des heures et des décisions.
+
+## Incident, urgence, crise
+@tab Trois niveaux, à définir avant d'en avoir besoin.
+Niveau | Exemple fictif | Qui pilote
+Incident | Fausse alarme répétée | Service de sécurité et technique
+Urgence | Départ de feu en local technique | Poste de sécurité selon la consigne, puis sapeurs-pompiers
+Crise | Parc et une partie des bureaux inutilisables plusieurs jours | Cellule de crise de direction
+
+Écris des seuils de déclenchement simples : atteinte aux personnes, indisponibilité d'une activité essentielle, médias, pollution, durée. Quelqu'un doit pouvoir activer la cellule à 3 h du matin.
+
+## La consigne de sécurité incendie
+Elle indique le matériel, les personnes qui le mettent en action, celles qui dirigent l'évacuation, les mesures pour les personnes handicapées, les moyens d'alerte, qui prévient les sapeurs-pompiers et leur numéro, et le devoir de chacun de donner l'alarme (article R4227-38). Les numéros 18 et 112 joignent les secours.
+
+## Évacuer tout le monde
+Prévois les personnes à mobilité réduite, malentendantes, malvoyantes, les visiteurs et le travail isolé : guides désignés, espaces d'attente sécurisés connus des secours, recensement. Un exercice sert à découvrir des blocages, pas à obtenir un bon chrono.
+
+## La cellule de crise
+@tab Fonctions à tenir. Une personne peut en tenir plusieurs sur un petit site.
+Fonction | Mission
+Directeur de crise | Arbitre et décide
+Coordinateur | Anime les points de situation, suit les actions
+Main courante | Note heure, fait, source, décision, responsable
+Technique et sécurité | Dit ce qui est sûr, inconnu, à vérifier
+Ressources humaines | Recense les personnes, informe les salariés, soutient
+Communication | Un seul message validé, pas de spéculation
+Logistique | Repli, accès, transports, fournisseurs
+
+Un point de situation suit toujours le même ordre : faits, personnes, évolution possible, décisions, prochaine échéance. Distingue ce qui est confirmé de ce qui est supposé.
+
+## Continuité d'activité
+La continuité d'activité prépare la reprise des activités essentielles. On identifie ce qui ne peut pas s'arrêter, combien de temps une interruption reste supportable, les ressources nécessaires (personnes, locaux, informatique, fournisseurs) et une solution de repli, puis on l'essaie. L'ISO 22301:2019, avec son amendement de 2024, fixe des exigences pour un système de management de la continuité ; l'ISO 22361:2022 donne des lignes directrices pour la gestion de crise. Aucune des deux ne remplace les obligations réglementaires, et ce cours n'en reproduit pas le texte.
+
+@tab Analyse d'impact simplifiée, exemple fictif.
+Activité | Interruption supportable | Ressource critique | Repli
+Accueil du public | 1 journée | Bâtiment B | Salle du bâtiment A, sous conditions
+Paie | 3 jours | Logiciel et deux personnes | Poste à distance testé
+Poste de sécurité | Aucune | SSI, téléphones | Consigne de repli et effectif présent
+
+## Reprendre et apprendre
+La réoccupation se décide après avis des personnes compétentes et de l'autorité quand elle est saisie : sécurité des structures, installations, air, nettoyage, information des occupants. Le retour d'expérience, à chaud puis à froid, cherche les causes sans désigner de coupable et produit des actions datées.
+
+@cas Fumée dans le parc à 23 h
+Un agent signale de la fumée au niveau -1. Deux salariés travaillent dans le bâtiment A.
+? Les trois premières actions ?
+= Appliquer la consigne : alarme et évacuation de la zone concernée, appel aux sapeurs-pompiers, accueil des secours avec plans et informations ; personne ne s'engage dans la fumée.
+? Quand activer la cellule de crise ?
+= Dès que le seuil écrit est atteint : personnes en danger, activité essentielle touchée ou durée probable ; mieux vaut activer tôt et lever ensuite.
+
+@exo S'entraîner
+? Un journaliste appelle le poste de sécurité ?
+= On transmet au responsable de la communication désigné ; on ne commente pas.
+? La main courante contient « le prestataire a mis le feu ». Problème ?
+= C'est une hypothèse présentée comme un fait : noter ce qui est observé, l'heure et la source.
+
+@liv Main courante de crise
+Exemple fictif : parc de stationnement
+Heure | Fait ou information, avec source | Décision et responsable
+23 h 02 | Fumée au niveau -1, vue par l'agent de ronde | Alarme et appel 18, chef de poste
+23 h 05 | Deux salariés sortis, comptés au point de rassemblement | Accès fermé, agent
+23 h 12 | Arrivée des secours, plans remis | Interlocuteur unique, chef de poste
+23 h 30 | Électricité du niveau coupée, selon les secours | Cellule activée, directeur d'astreinte
+@fin
+
+## Professional English
+Crisis management team | Cellule de crise
+Business continuity | Continuité d'activité
+Log | Main courante
+"What is confirmed and what is still unknown?" | « Qu'est-ce qui est confirmé et qu'est-ce qui reste inconnu ? »
+
+## Bureautique
+Prépare une main courante dans un tableur avec heure automatique saisie en valeur, liste des fonctions, et filtre sur les actions non closes.
+
+## Production personnelle (25 min)
+Rédige un message de dix lignes aux salariés le lendemain matin : faits confirmés, consignes, prochaine information.

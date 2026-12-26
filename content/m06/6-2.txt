@@ -1,0 +1,83 @@
+Avant de choisir une règle, on qualifie le bâtiment. Un ERP, un immeuble de grande hauteur et un lieu de travail n'obéissent pas aux mêmes textes, et un même site peut cumuler les trois.
+
+@img regimes | Trois régimes : Code du travail, ERP, IGH, qui peuvent se cumuler | On applique chaque régime à son périmètre ; la protection des travailleurs reste due partout où l'on travaille.
+
+## Les trois portes d'entrée
+@tab Qualifier avant de chercher la règle.
+Question | Si oui | Texte principal
+Des personnes travaillent-elles ? | Obligations de l'employeur | Code du travail, articles R4227-1 et suivants
+Des personnes extérieures sont-elles admises ? | Établissement recevant du public | Code de la construction, livre I, et arrêté du 25 juin 1980
+Le plancher bas du dernier niveau dépasse-t-il 28 m (50 m pour l'habitation) ? | Immeuble de grande hauteur | Code de la construction, article R146-3 et suivants, et arrêté du 30 décembre 2011
+
+## Lieux de travail
+Le Code du travail fixe notamment : au moins un extincteur à eau pulvérisée de 6 litres pour 200 m² de plancher et au moins un par niveau, avec des appareils adaptés aux risques particuliers (article R4227-29) ; une alarme sonore là où plus de cinquante personnes peuvent être réunies, ou quand certaines matières inflammables sont manipulées (article R4227-34) ; une consigne de sécurité incendie affichée dans ces établissements (R4227-37 et R4227-38) ; des essais et exercices au moins tous les six mois, avec date et observations inscrites sur un registre (R4227-39).
+
+## Les ERP : type, catégorie, groupe
+Le type, une lettre, décrit l'activité : L pour les salles de réunion et de spectacle, M pour les magasins, N pour les restaurants, W pour les administrations, banques et bureaux ouverts au public, O pour les hôtels. La catégorie dépend de l'effectif du public, augmenté du personnel qui ne dispose pas de dégagements indépendants (article R143-19).
+
+@tab Catégories d'ERP (article R143-19).
+Catégorie | Effectif
+1re | Plus de 1 500 personnes
+2e | De 701 à 1 500
+3e | De 301 à 700
+4e | 300 et moins, hors 5e catégorie
+5e | Sous le seuil d'effectif du public fixé pour le type d'activité
+
+Les catégories 1 à 4 forment le premier groupe, la 5e le second. Les règles de calcul de l'effectif et les seuils de 5e catégorie se lisent dans le règlement, type par type : ne les devine pas.
+
+## Les IGH
+La classe d'un IGH dépend de l'usage : GHW pour les bureaux, GHA pour l'habitation, GHO pour l'hôtellerie, GHU pour les établissements sanitaires, GHR pour l'enseignement, entre autres. Au-delà de 200 mètres, on parle d'immeuble de très grande hauteur. L'objectif est de contenir le feu et de permettre aux occupants de rester protégés ou d'évacuer par zones : compartiments, dispositifs d'accès des secours et organisation permanente.
+
+## Les commissions de sécurité
+La commission donne un avis. La décision d'ouvrir, de maintenir ou de fermer revient à l'autorité de police, en général le maire. Elle visite avant ouverture, puis périodiquement, et peut venir sans prévenir.
+
+@tab Repères de périodicité des visites d'ERP (article GE 4). Vérifie le tableau en vigueur, les dispositions du type et les arrêtés locaux.
+Type | 1re catégorie | 2e catégorie | 3e et 4e catégories
+W, bureaux | 3 ans | 5 ans | 5 ans
+N, restaurants | 3 ans | 3 ans | 5 ans
+L, salles | 2 ans | 3 ans | 3 ans en 3e, 5 ans en 4e
+O, hôtels | 2 ans | 2 ans | 2 ans
+
+En IGH, l'article GH 4 fixe la périodicité par classe, par exemple 5 ans en GHW et 3 ans en GHA.
+
+## Le registre de sécurité
+En ERP, l'article R143-44 impose un registre : personnel chargé du service d'incendie, consignes (dont l'évacuation des personnes en situation de handicap), dates des contrôles et vérifications avec leurs observations, dates des travaux et aménagements. Un registre utile permet de répondre en deux minutes à trois questions : qu'est-ce qui a été vérifié, qu'est-ce qui reste ouvert, qui doit agir.
+
+## Préparer et suivre une visite
+Avant : registre à jour, rapports de vérification, prescriptions précédentes et preuves de levée, plans, autorisations de travaux, essais répétés avec le mainteneur. Pendant : une personne guide, une autre note. Après : chaque prescription devient une ligne avec responsable, échéance, budget et preuve.
+
+@cas Qualifier le bâtiment B
+Le bâtiment B (fictif) a une salle de conférence pouvant recevoir 260 personnes et un restaurant de 120 places, avec 25 salariés sans dégagements séparés. Supposons que ces effectifs sont établis selon les règles du règlement.
+? Quel effectif total et quelle catégorie ?
+= 260 + 120 + 25 = 405 personnes : 3e catégorie, sous réserve des règles de calcul propres aux types L et N et du classement du groupement par la commission.
+? Le bâtiment A de bureaux sans public est-il un ERP ?
+= Non d'après ces données : il relève du Code du travail. Une ouverture au public changerait l'analyse.
+
+@exo S'entraîner
+? Une tour de bureaux de 34 mètres : IGH ?
+= Oui, au-delà de 28 mètres pour un usage autre que l'habitation : classe GHW, sous réserve de la mesure réglementaire de la hauteur.
+? La commission rend un avis défavorable : qui décide des suites ?
+= L'autorité de police, qui peut mettre en demeure ou fermer ; l'exploitant traite les prescriptions sans attendre.
+
+@liv Fiche de qualification d'un bâtiment
+Campus des Trois Quais, exemple rempli
+Point | Bâtiment B | Tour C
+Activité | Conférence et restaurant | Bureaux
+Public admis | Oui | À vérifier
+Effectif retenu | 405 (hypothèse) | Sans objet pour le classement IGH
+Hauteur du dernier plancher | 8 m | 34 m
+Régimes | Code du travail et ERP L, N, 3e catégorie | Code du travail et IGH GHW
+Point à confirmer | Règles de calcul L et N | Présence d'un ERP dans la tour
+@fin
+
+## Professional English
+Public-access building | Établissement recevant du public
+High-rise building | Immeuble de grande hauteur
+Safety register | Registre de sécurité
+"The committee issued an unfavourable opinion." | « La commission a rendu un avis défavorable. »
+
+## Bureautique
+Crée un tableau des prescriptions : numéro, texte, priorité, responsable, échéance, preuve, état. Ajoute une liste déroulante pour l'état : ouverte, en cours, levée avec preuve.
+
+## Production personnelle (25 min)
+Remplis la fiche de qualification pour le parc de stationnement fictif et liste trois informations qui te manquent.

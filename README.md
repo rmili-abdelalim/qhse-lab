@@ -43,6 +43,11 @@ Créer `data/m02/` sur le modèle de `data/m01/`, puis adapter le chargement dan
 
 Créé par Abdelalim Rmili — tous droits réservés
 
+## Version 1.11
+
+- Module 6 (sécurité incendie, bâtiments et crise) : 5 cours, 3 TP, 40 questions, épreuve pratique, suivi des échéances, 3 scénarios de décision.
+- Module 5 : exposition au bruit affichée sans arrondi vers le haut (84,99 reste 84,99) et signalée quand elle est proche de 85.
+
 ## Version 1.10
 
 Module 5, corrections après audit : attestation médicale de conduite (R4323-56), limites de H0V, TP bruit (parts d'énergie, protecteurs R4434-7), classeur bruit (seuils comparés avant arrondi, crêtes non évaluées), exposition au sang (4 h / 48 h), légionelles (champs des arrêtés de 2010 et de 1978), CMR 1A/1B et procédés, amiante (1er juillet 1997), dépassement de VLEP (R4412-77).

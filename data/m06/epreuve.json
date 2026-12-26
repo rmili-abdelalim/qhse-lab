@@ -1,0 +1,87 @@
+{
+ "titre": "Épreuve pratique de fin de module 6",
+ "duree": "1 h 15",
+ "seuil": 14,
+ "contexte": "Campus des Trois Quais (entièrement fictif). Tu es chargé de sécurité incendie, sous l’autorité du directeur du site. Visite de la commission du bâtiment B dans trois semaines.",
+ "observations": [
+  "Une issue de secours de la salle de conférence est encombrée de chaises.",
+  "Deux volets de désenfumage ne se sont pas ouverts au dernier essai, il y a un mois.",
+  "La zone de détection de la réserve est restée isolée depuis des travaux de la semaine passée.",
+  "Le dernier rapport annuel des moyens de secours a quatorze mois.",
+  "Une entreprise doit souder à l’oxyacétylène sur une canalisation du parc.",
+  "Le registre ne mentionne aucun exercice cette année."
+ ],
+ "consignes": [
+  "Dis ce que tu fais immédiatement.",
+  "Classe les écarts et justifie.",
+  "Fais un plan d’action : responsable, échéance, preuve.",
+  "Encadre le travail de soudage.",
+  "Rédige la note au directeur avant la commission."
+ ],
+ "criteres": [
+  {
+   "bloc": "BC07",
+   "points": 3,
+   "texte": "L’issue de secours est dégagée immédiatement",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC07",
+   "points": 3,
+   "texte": "La détection isolée est remise en service ou compensée, avec alerte",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC07",
+   "points": 3,
+   "texte": "Le désenfumage défaillant a une réparation datée et une mesure provisoire",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "La vérification en retard et l’exercice sont traités",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC07",
+   "points": 3,
+   "texte": "Le soudage a plan de prévention, permis de feu et surveillance",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC09",
+   "points": 3,
+   "texte": "Le plan d’action donne responsable, échéance et preuve",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC09",
+   "points": 3,
+   "texte": "La note demande des décisions sans annoncer conforme ce qui ne l’est pas",
+   "eliminatoire": false
+  }
+ ],
+ "competences": {
+  "BC07": "Analyser les risques et dysfonctionnements",
+  "BC09": "Animer et communiquer sur la démarche"
+ },
+ "corrige": [
+  "Immédiat : dégager l’issue ; remettre la détection en service après vérification, ou compenser et alerter si elle ne peut pas l’être ; informer le directeur.",
+  "Priorités suivantes : volets de désenfumage (réparation, mesures provisoires, inscription), vérification annuelle en retard, exercice, puis préparation du dossier de visite.",
+  "Chaque ligne du plan a un responsable, une date et une preuve : rapport, essai, photo, mention au registre.",
+  "Soudage : inspection commune, plan de prévention écrit (travaux listés), permis de feu daté, pas en présence du public s’il le met en danger, surveillant, extincteur, surveillance après travaux, détection remise en service.",
+  "Note : faits datés, écarts ouverts, mesures prises, décisions et budget demandés ; rien n’est présenté comme levé sans preuve."
+ ],
+ "modeles": [
+  [
+   "modeles/epreuve-6.docx",
+   "Copie à remplir (DOCX)"
+  ],
+  [
+   "modeles/suivi-verifications.xlsx",
+   "Suivi des vérifications (XLSX)"
+  ]
+ ],
+ "simulateur": "#/scenario/commission"
+}

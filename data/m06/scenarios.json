@@ -1,0 +1,296 @@
+[
+ {
+  "id": "panne",
+  "titre": "Détection en dérangement avant le service",
+  "contexte": "Bâtiment B, fictif. Tu coordonnes la sécurité incendie.",
+  "etapes": [
+   {
+    "heure": "10 h 00",
+    "situation": "La zone de détection de la réserve passe en dérangement.",
+    "choix": [
+     {
+      "texte": "Faire contrôler sur place, noter, alerter le chef de service et le mainteneur",
+      "points": 2,
+      "retour": "La cause et la protection perdue sont établies et tracées."
+     },
+     {
+      "texte": "Acquitter et attendre la maintenance planifiée",
+      "points": 0,
+      "retour": "La réserve reste sans détection, sans compensation."
+     },
+     {
+      "texte": "Isoler tout le niveau pour supprimer le signal",
+      "points": 0,
+      "retour": "Tu agrandis la perte de protection."
+     }
+    ]
+   },
+   {
+    "heure": "10 h 20",
+    "situation": "Le mainteneur ne peut venir qu’à 15 h. Le public arrive à midi.",
+    "choix": [
+     {
+      "texte": "Désigner une ronde avec moyen d’alerte, limiter le stockage et l’accès, informer l’exploitant",
+      "points": 2,
+      "retour": "La compensation est concrète et le décideur est informé."
+     },
+     {
+      "texte": "Demander à l’accueil de « faire attention »",
+      "points": 0,
+      "retour": "Personne n’a de mission précise."
+     },
+     {
+      "texte": "Fermer le site sans analyse ni décideur",
+      "points": 1,
+      "retour": "La fermeture peut être nécessaire, mais elle se décide sur une analyse par la personne habilitée."
+     }
+    ]
+   },
+   {
+    "heure": "11 h 00",
+    "situation": "Le plombier veut braser dans le local voisin.",
+    "choix": [
+     {
+      "texte": "Reporter le point chaud jusqu’au retour de la détection",
+      "points": 2,
+      "retour": "On ne cumule pas perte de détection et source d’allumage."
+     },
+     {
+      "texte": "Autoriser avec un permis de feu verbal",
+      "points": 0,
+      "retour": "Un permis est écrit, et la détection manque."
+     },
+     {
+      "texte": "Autoriser si le plombier a un extincteur",
+      "points": 0,
+      "retour": "Un extincteur ne remplace pas la prévention."
+     }
+    ]
+   },
+   {
+    "heure": "15 h 30",
+    "situation": "La carte est remplacée.",
+    "choix": [
+     {
+      "texte": "Essayer la zone, inscrire au registre, lever les mesures et signer",
+      "points": 2,
+      "retour": "La remise en service est démontrée."
+     },
+     {
+      "texte": "Arrêter la ronde sur parole du mainteneur",
+      "points": 0,
+      "retour": "Aucune preuve que la zone fonctionne."
+     },
+     {
+      "texte": "Noter demain",
+      "points": 0,
+      "retour": "La trace perd sa valeur et peut être oubliée."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "crise",
+  "titre": "Fumée dans le parc à 23 h",
+  "contexte": "Campus fictif, service de nuit.",
+  "etapes": [
+   {
+    "heure": "23 h 02",
+    "situation": "L’agent de ronde voit de la fumée au niveau -1.",
+    "choix": [
+     {
+      "texte": "Alarme selon la consigne, appel des sapeurs-pompiers, évacuation",
+      "points": 2,
+      "retour": "Les personnes et les secours d’abord."
+     },
+     {
+      "texte": "Descendre chercher l’origine avant d’appeler",
+      "points": 0,
+      "retour": "Exposition à la fumée et temps perdu."
+     },
+     {
+      "texte": "Appeler d’abord le directeur",
+      "points": 0,
+      "retour": "Le directeur ne remplace pas les secours."
+     }
+    ]
+   },
+   {
+    "heure": "23 h 08",
+    "situation": "Deux salariés sont sortis. L’agent de ménage manque.",
+    "choix": [
+     {
+      "texte": "Signaler aux secours la personne manquante et sa dernière position connue",
+      "points": 2,
+      "retour": "L’information peut guider la recherche."
+     },
+     {
+      "texte": "Envoyer un salarié la chercher",
+      "points": 0,
+      "retour": "Une victime de plus."
+     },
+     {
+      "texte": "Attendre qu’elle appelle",
+      "points": 0,
+      "retour": "Le doute se traite tout de suite."
+     }
+    ]
+   },
+   {
+    "heure": "23 h 25",
+    "situation": "Le parc sera inutilisable plusieurs jours.",
+    "choix": [
+     {
+      "texte": "Activer la cellule de crise et ouvrir la main courante",
+      "points": 2,
+      "retour": "Le seuil de durée est atteint."
+     },
+     {
+      "texte": "Attendre le matin",
+      "points": 0,
+      "retour": "Les décisions de reprise prennent du retard."
+     },
+     {
+      "texte": "Prévenir tous les salariés sur une messagerie personnelle",
+      "points": 0,
+      "retour": "Canal non maîtrisé, informations non validées."
+     }
+    ]
+   },
+   {
+    "heure": "23 h 40",
+    "situation": "Un journaliste demande si un prestataire a mis le feu.",
+    "choix": [
+     {
+      "texte": "Transmettre au responsable communication sans commenter",
+      "points": 2,
+      "retour": "Une seule voix, des faits confirmés."
+     },
+     {
+      "texte": "Dire que c’est probablement le prestataire",
+      "points": 0,
+      "retour": "Hypothèse présentée comme un fait, tort possible à une personne."
+     },
+     {
+      "texte": "Raccrocher sans rien noter",
+      "points": 1,
+      "retour": "Pas de spéculation, mais l’appel doit être transmis et tracé."
+     }
+    ]
+   },
+   {
+    "heure": "07 h 00",
+    "situation": "La direction veut rouvrir le bâtiment A.",
+    "choix": [
+     {
+      "texte": "Rouvrir après avis des personnes compétentes et informer les occupants",
+      "points": 2,
+      "retour": "La réoccupation se décide sur des éléments vérifiés."
+     },
+     {
+      "texte": "Rouvrir parce qu’il n’y a plus de fumée visible",
+      "points": 0,
+      "retour": "Air, installations et structure non vérifiés."
+     },
+     {
+      "texte": "Fermer un mois par précaution sans analyse",
+      "points": 1,
+      "retour": "Prudent, mais non fondé et coûteux pour la continuité."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "commission",
+  "titre": "Préparer la visite de la commission",
+  "contexte": "Bâtiment B, fictif. Visite annoncée dans trois semaines.",
+  "etapes": [
+   {
+    "heure": "1",
+    "situation": "Trois semaines avant : tu ouvres le dossier.",
+    "choix": [
+     {
+      "texte": "Rassembler registre, rapports, prescriptions précédentes et preuves",
+      "points": 2,
+      "retour": "Tu vois les écarts à temps."
+     },
+     {
+      "texte": "Imprimer les contrats",
+      "points": 0,
+      "retour": "Un contrat ne prouve pas la réalisation."
+     },
+     {
+      "texte": "Attendre la convocation détaillée",
+      "points": 0,
+      "retour": "Le délai se perd."
+     }
+    ]
+   },
+   {
+    "heure": "2",
+    "situation": "Deux semaines avant : une prescription ancienne n’a pas de preuve de levée.",
+    "choix": [
+     {
+      "texte": "La déclarer ouverte, chiffrer, désigner un responsable et une date",
+      "points": 2,
+      "retour": "La transparence permet de décider et de compenser."
+     },
+     {
+      "texte": "L’inscrire comme levée au registre",
+      "points": 0,
+      "retour": "Fausse mention : faute grave et danger réel."
+     },
+     {
+      "texte": "Retirer la page",
+      "points": 0,
+      "retour": "Destruction de trace."
+     }
+    ]
+   },
+   {
+    "heure": "3",
+    "situation": "Trois jours avant : un essai de désenfumage échoue.",
+    "choix": [
+     {
+      "texte": "Réparer en urgence, compenser, inscrire et informer le directeur",
+      "points": 2,
+      "retour": "La défaillance est traitée et visible."
+     },
+     {
+      "texte": "Reporter l’essai après la visite",
+      "points": 0,
+      "retour": "La défaillance demeure."
+     },
+     {
+      "texte": "Bloquer le volet ouvert sans avis",
+      "points": 0,
+      "retour": "Modification non maîtrisée du scénario de sécurité."
+     }
+    ]
+   },
+   {
+    "heure": "4",
+    "situation": "Deux jours après : la commission a formulé trois prescriptions.",
+    "choix": [
+     {
+      "texte": "Créer un plan d’action avec échéances, budget et preuves",
+      "points": 2,
+      "retour": "Chaque prescription devient un travail suivi."
+     },
+     {
+      "texte": "Classer le procès-verbal",
+      "points": 0,
+      "retour": "Rien ne sera levé."
+     },
+     {
+      "texte": "Transférer au prestataire sans suivi",
+      "points": 0,
+      "retour": "L’exploitant garde ses obligations."
+     }
+    ]
+   }
+  ]
+ }
+]

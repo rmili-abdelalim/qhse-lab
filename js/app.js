@@ -3,6 +3,7 @@ import { etat, sauver } from './store.js';
 import * as v from './vues.js';
 import { vueMatrice } from './matrice.js';
 import { vueDuerp } from './duerp.js';
+import { vueVerifications, vueScenario } from './pilotage.js';
 
 const main = document.getElementById('contenu');
 const bTheme = document.getElementById('theme');
@@ -25,13 +26,14 @@ function route() {
   const vues = {
     '': () => v.accueil(donnees, route), module: () => m && v.module(m), cours: () => v.cours(donnees, arg),
     tp: () => v.tp(donnees, arg), examen: () => m && v.examen(m), glossaire: () => v.glossaire(donnees), fiches: () => v.fiches(donnees),
-    matrice: () => vueMatrice(), duerp: () => donnees.mods[3] && vueDuerp(), epreuve: () => m && v.epreuve(m), referentiel: () => v.referentiel(donnees), historique: () => v.historique(), recherche: () => v.recherche(donnees, arg || '')
+    matrice: () => vueMatrice(), duerp: () => donnees.mods[3] && vueDuerp(), epreuve: () => m && v.epreuve(m), referentiel: () => v.referentiel(donnees), historique: () => v.historique(), recherche: () => v.recherche(donnees, arg || ''),
+    verifications: () => donnees.mods[6] && vueVerifications(), scenario: () => donnees.mods[6] && vueScenario(donnees.mods[6].scenarios, arg)
   };
   const contenu = (Object.hasOwn(vues, page) && vues[page]()) || [el('h1', {}, 'Page introuvable'), el('p', {}, el('a', { href: '#/' }, 'Revenir à l\'accueil'))];
   main.replaceChildren(...contenu.flat(Infinity).filter(Boolean));
   document.querySelectorAll('nav a').forEach((a) => {
     const p = a.getAttribute('href').split('/')[1];
-    const actif = p === page || (p === 'module' && ['cours', 'tp', 'examen', 'epreuve', 'referentiel', 'duerp'].includes(page));
+    const actif = p === page || (p === 'module' && ['cours', 'tp', 'examen', 'epreuve', 'referentiel', 'duerp', 'verifications', 'scenario'].includes(page));
     if (actif) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
   document.title = (main.querySelector('h1')?.textContent || 'Accueil') + ' | QHSE Lab';
@@ -52,7 +54,8 @@ try {
   const mods = {};
   await Promise.all(modules.filter((x) => x.disponible).map(async (info) => {
     const lus = await Promise.all(noms.map((f) => json(`data/m${String(info.n).padStart(2, '0')}/${f}.json`)));
-    mods[info.n] = { info, ...Object.fromEntries(noms.map((f, i) => [f, lus[i]])) };
+    const scenarios = info.n === 6 ? await json('data/m06/scenarios.json') : [];
+    mods[info.n] = { scenarios, info, ...Object.fromEntries(noms.map((f, i) => [f, lus[i]])) };
   }));
   const ordre = Object.values(mods).sort((a, b) => a.info.n - b.info.n);
   donnees = { modules, referentiel, mods, cours: ordre.flatMap((x) => x.cours), tp: ordre.flatMap((x) => x.tp), fiches: ordre.flatMap((x) => x.fiches),

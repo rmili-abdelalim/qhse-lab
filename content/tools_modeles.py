@@ -220,8 +220,9 @@ wx = Workbook(); b = wx.active; b.title = 'Bruit'
 feuille(b, ['Phase', 'Niveau en dB(A)', 'Durée en heures', 'Énergie'], [34, 18, 18, 18], 10)
 for n in range(2, 12): b[f'D{n}'] = f'=IF(OR(B{n}="",C{n}=""),0,C{n}*10^(B{n}/10))'
 libre(b, 'A2:C11'); positif(b, 'B2:B11', 0, 160); positif(b, 'C2:C11', 0, 24)
-b['A13'] = 'Exposition sur 8 heures, dB(A)'; b['B13'] = '=IF(SUM(D2:D11)=0,"",ROUND(10*LOG10(SUM(D2:D11)/8),1))'
+b['A13'] = 'Exposition sur 8 heures, dB(A), sans arrondi vers le haut'; b['B13'] = '=IF(SUM(D2:D11)=0,"",ROUNDDOWN(ROUND(10*LOG10(SUM(D2:D11)/8),6),2))'; b['B13'].number_format = '0.00'
 b['A14'] = 'Comparaison (R4431-2), avant arrondi'; b['B14'] = '=IF(SUM(D2:D11)=0,"",IF(ROUND(10*LOG10(SUM(D2:D11)/8),6)>87,"Au-dessus de 87 : vérifier avec protecteurs",IF(ROUND(10*LOG10(SUM(D2:D11)/8),6)>=85,"Action supérieure atteinte (85)",IF(ROUND(10*LOG10(SUM(D2:D11)/8),6)>80,"Action inférieure dépassée (80)","Ne dépasse pas 80"))))'
+b['A18'] = 'Proximité d’un seuil (repère pédagogique : moins de 0,5 dB sous 85)'; b['B18'] = '=IF(SUM(D2:D11)=0,"",IF(AND(ROUND(10*LOG10(SUM(D2:D11)/8),6)>84.5,ROUND(10*LOG10(SUM(D2:D11)/8),6)<85),"Sous 85 : valeur supérieure non atteinte, mais trop proche pour conclure sans l’incertitude de mesure","—"))'
 b['A16'] = 'Protecteurs (R4434-7)'; b['B16'] = '=IF(SUM(D2:D11)=0,"",IF(ROUND(10*LOG10(SUM(D2:D11)/8),6)>=85,"Veiller au port effectif",IF(ROUND(10*LOG10(SUM(D2:D11)/8),6)>80,"Mettre à disposition","Selon l’évaluation des risques")))'
 b['A15'] = 'Durée totale saisie (h)'; b['B15'] = '=SUM(C2:C11)'
 b['A17'] = 'Remplis les colonnes A à C. Les niveaux de crête, en dB(C), ne sont PAS évalués. Une mesure par une personne compétente reste nécessaire.'
@@ -234,3 +235,28 @@ for n in range(2, 14):
     k[f'E{n}'] = f'=IF(OR(N(B{n})=0,C{n}=""),"",ROUND(C{n}*1000000/B{n},1))'; k[f'F{n}'] = f'=IF(OR(N(B{n})=0,D{n}=""),"",ROUND(D{n}*1000/B{n},2))'
 libre(k, 'A2:D13'); positif(k, 'B2:D13'); proteger(k)
 wx.save(OUT / 'expositions.xlsx')
+
+# Module 6 : copie de l'épreuve et suivi des vérifications.
+e6 = json.loads((ROOT / 'data/m06/epreuve.json').read_text())
+d = document(e6['titre'], True)
+d.add_paragraph(f"Nom ou pseudonyme :        Date :        Durée : {e6['duree']}"); d.add_paragraph(e6['contexte'])
+for o in e6['observations']: d.add_paragraph(o, style='List Number 2')
+d.add_heading('1. Tout de suite', 1); tableau(d, ['Action', 'Personne alertée', 'Trace'], [['', '', '']] * 4)
+d.add_heading('2. Plan d’action', 1); tableau(d, ['Écart', 'Priorité et raison', 'Action', 'Responsable et échéance', 'Preuve'], [[''] * 5] * 6)
+d.add_heading('3. Encadrement du soudage', 1); tableau(d, ['Avant', 'Pendant', 'Après'], [['', '', '']] * 4)
+d.add_heading('4. Note au directeur', 1)
+for x in ('Objet :', 'Constats datés :', 'Mesures prises :', 'Décisions et budget demandés :'): d.add_paragraph(x); d.add_paragraph()
+d.save(OUT / 'epreuve-6.docx')
+w6 = Workbook(); v = w6.active; v.title = 'Vérifications'
+feuille(v, ['Équipement ou action', 'Périodicité (jours)', 'Périodicité (mois)', 'Dernière date', 'Prochaine échéance', 'État', 'Responsable', 'Preuve (rapport, registre)'], [46, 18, 18, 16, 20, 18, 22, 36])
+lignes6 = json.loads(subprocess.check_output(['node', '--input-type=module', '-e', "import {VERIFS} from './js/logique.js'; console.log(JSON.stringify(VERIFS))"], cwd=ROOT))
+for r, x in enumerate(lignes6, 2):
+    v[f'A{r}'] = f"{x['nom']} ({x['texte']})"; v[f'B{r}'] = x['jours'] or None; v[f'C{r}'] = x['mois'] or None
+for r in range(2, 62):
+    v[f'E{r}'] = f'=IF(OR(D{r}="",AND(B{r}="",C{r}="")),"",IF(C{r}<>"",EDATE(D{r},C{r}),D{r}+B{r}))'
+    v[f'E{r}'].number_format = 'dd/mm/yyyy'; v[f'D{r}'].number_format = 'dd/mm/yyyy'
+    v[f'F{r}'] = f'=IF(A{r}="","",IF(E{r}="","Sans date",IF(E{r}<TODAY(),"En retard",IF(E{r}-TODAY()<=30,"Sous 30 jours","À jour"))))'
+dates(v, 'D2:D61'); verrouiller(v, 61, 'EF'); rouge(v, 'F2:F61', 'F2="En retard"')
+v['A63'] = 'Remplis la colonne D. Une seule périodicité par ligne. Repères ERP de 1re à 4e catégorie et lieux de travail : vérifie ce qui s’applique à ton cas.'
+v['A64'] = MENTION
+w6.save(OUT / 'suivi-verifications.xlsx')

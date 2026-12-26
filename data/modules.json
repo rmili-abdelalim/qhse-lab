@@ -80,7 +80,8 @@
    "Permis de feu et entreprises extérieures",
    "Plan d'urgence et cellule de crise"
   ],
-  "disponible": false
+  "disponible": true,
+  "resume": "Passer du poste de sécurité à la prévention : qualifier un bâtiment, piloter les vérifications, encadrer les travaux, préparer la commission et la crise."
  },
  {
   "n": 7,

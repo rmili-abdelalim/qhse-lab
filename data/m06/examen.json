@@ -1,0 +1,482 @@
+[
+ {
+  "q": "Un contrat avec une société de sécurité transfère-t-il toutes les obligations ?",
+  "options": [
+   "Non, l’employeur et l’exploitant gardent les leurs",
+   "Oui, dès sa signature",
+   "Oui, si la société est certifiée",
+   "Oui, pour les bâtiments ouverts au public"
+  ],
+  "bonne": 0,
+  "explication": "Le contrat organise des prestations et se contrôle.",
+  "cours": "6-1"
+ },
+ {
+  "q": "Que suppose une délégation de pouvoirs ?",
+  "options": [
+   "Un titre sur l’organigramme",
+   "Compétence, autorité et moyens",
+   "Une ancienneté de dix ans",
+   "Un diplôme SSIAP"
+  ],
+  "bonne": 1,
+  "explication": "Un titre seul ne suffit pas.",
+  "cours": "6-1"
+ },
+ {
+  "q": "Que contient une alerte utile à la direction ?",
+  "options": [
+   "Le seul nom du fautif",
+   "Une copie intégrale du règlement",
+   "Fait, risque, mesure immédiate, décision attendue et échéance",
+   "Un avis général sur la sécurité"
+  ],
+  "bonne": 2,
+  "explication": "Elle permet de décider.",
+  "cours": "6-1"
+ },
+ {
+  "q": "Dans une matrice RACI, combien de personnes approuvent une action ?",
+  "options": [
+   "Toutes celles consultées",
+   "Au moins trois",
+   "Aucune",
+   "Une seule"
+  ],
+  "bonne": 3,
+  "explication": "La décision doit être identifiable.",
+  "cours": "6-1"
+ },
+ {
+  "q": "Quel emploi encadre une équipe de sécurité incendie ?",
+  "options": [
+   "Chef d’équipe SSIAP 2",
+   "Agent SSIAP 1",
+   "Vérificateur technique",
+   "Mainteneur"
+  ],
+  "bonne": 0,
+  "explication": "L’arrêté du 2 mai 2005 distingue trois emplois.",
+  "cours": "6-1"
+ },
+ {
+  "q": "Qui assure le management du service de sécurité incendie ?",
+  "options": [
+   "L’agent SSIAP 1",
+   "Le chef de service SSIAP 3",
+   "La commission de sécurité",
+   "L’assureur"
+  ],
+  "bonne": 1,
+  "explication": "C’est l’une de ses missions.",
+  "cours": "6-1"
+ },
+ {
+  "q": "Quel indicateur aide à piloter les levées ?",
+  "options": [
+   "Nombre de pages du registre",
+   "Couleur des classeurs",
+   "Nombre d’observations ouvertes depuis plus de 90 jours",
+   "Nombre de réunions"
+  ],
+  "bonne": 2,
+  "explication": "Il conduit à une décision.",
+  "cours": "6-1"
+ },
+ {
+  "q": "Face à un danger hors de ton pouvoir de décision, que fais-tu ?",
+  "options": [
+   "Attendre la prochaine commission",
+   "Ne rien noter",
+   "Signer à la place du vérificateur",
+   "Alerter par écrit le décideur et proposer une mesure immédiate"
+  ],
+  "bonne": 3,
+  "explication": "Signaler et suivre.",
+  "cours": "6-1"
+ },
+ {
+  "q": "Quelle catégorie pour un effectif de 450 personnes ?",
+  "options": [
+   "3e",
+   "2e",
+   "4e",
+   "1re"
+  ],
+  "bonne": 0,
+  "explication": "La 3e va de 301 à 700.",
+  "cours": "6-2"
+ },
+ {
+  "q": "À partir de quelle hauteur de plancher un immeuble de bureaux est-il IGH ?",
+  "options": [
+   "Plus de 18 m",
+   "Plus de 28 m",
+   "Plus de 50 m",
+   "Plus de 200 m"
+  ],
+  "bonne": 1,
+  "explication": "50 m vise l’habitation.",
+  "cours": "6-2"
+ },
+ {
+  "q": "Que désigne le type W ?",
+  "options": [
+   "Hôtels",
+   "Magasins",
+   "Administrations, banques et bureaux ouverts au public",
+   "Salles de spectacle"
+  ],
+  "bonne": 2,
+  "explication": "La lettre décrit l’activité.",
+  "cours": "6-2"
+ },
+ {
+  "q": "Que fait la commission de sécurité ?",
+  "options": [
+   "Elle répare les installations",
+   "Elle signe le permis de feu",
+   "Elle emploie les agents SSIAP",
+   "Elle donne un avis à l’autorité de police"
+  ],
+  "bonne": 3,
+  "explication": "La décision revient à l’autorité.",
+  "cours": "6-2"
+ },
+ {
+  "q": "Qu’inscrit-on au registre de sécurité d’un ERP ?",
+  "options": [
+   "Contrôles, observations, consignes, personnel et travaux",
+   "Les salaires",
+   "Les dossiers médicaux",
+   "Les seuls incendies réels"
+  ],
+  "bonne": 0,
+  "explication": "Article R143-44.",
+  "cours": "6-2"
+ },
+ {
+  "q": "Fréquence minimale des essais et exercices dans un lieu de travail soumis à la consigne ?",
+  "options": [
+   "Tous les deux ans",
+   "Tous les six mois",
+   "Tous les cinq ans",
+   "Une seule fois à l’ouverture"
+  ],
+  "bonne": 1,
+  "explication": "Article R4227-39.",
+  "cours": "6-2"
+ },
+ {
+  "q": "Extincteurs à eau pulvérisée dans les lieux de travail : repère minimal ?",
+  "options": [
+   "2 L pour 500 m²",
+   "50 L par bâtiment",
+   "6 L pour 200 m² et au moins un par niveau",
+   "Un seul à l’accueil"
+  ],
+  "bonne": 2,
+  "explication": "Article R4227-29.",
+  "cours": "6-2"
+ },
+ {
+  "q": "Des bureaux sans public relèvent d’abord de quel texte ?",
+  "options": [
+   "Du seul règlement ERP",
+   "Du règlement IGH même à 8 m",
+   "D’aucun texte",
+   "Du Code du travail"
+  ],
+  "bonne": 3,
+  "explication": "Le public déclenche le régime ERP.",
+  "cours": "6-2"
+ },
+ {
+  "q": "Que signifie SSI ?",
+  "options": [
+   "Système de sécurité incendie",
+   "Service de secours intérieur",
+   "Signal sonore individuel",
+   "Sécurité des systèmes informatiques"
+  ],
+  "bonne": 0,
+  "explication": "Sens retenu en incendie.",
+  "cours": "6-3"
+ },
+ {
+  "q": "Quelle catégorie de SSI est la plus complète ?",
+  "options": [
+   "E",
+   "A",
+   "C",
+   "B"
+  ],
+  "bonne": 1,
+  "explication": "La sévérité décroît de A à E.",
+  "cours": "6-3"
+ },
+ {
+  "q": "À quoi sert le désenfumage ?",
+  "options": [
+   "Éteindre le feu",
+   "Détecter la chaleur",
+   "Garder les cheminements praticables et aider les secours",
+   "Couper le gaz"
+  ],
+  "bonne": 2,
+  "explication": "Il extrait une partie des fumées.",
+  "cours": "6-3"
+ },
+ {
+  "q": "Quelle classe de feu concerne les gaz ?",
+  "options": [
+   "A",
+   "D",
+   "F",
+   "C"
+  ],
+  "bonne": 3,
+  "explication": "A solides, B liquides, C gaz.",
+  "cours": "6-3"
+ },
+ {
+  "q": "Quelles zones ATEX concernent les poussières ?",
+  "options": [
+   "20, 21 et 22",
+   "0, 1 et 2",
+   "A, B et C",
+   "1, 2 et 3"
+  ],
+  "bonne": 0,
+  "explication": "0, 1, 2 : gaz et vapeurs.",
+  "cours": "6-3"
+ },
+ {
+  "q": "Où l’évaluation du risque explosion est-elle intégrée ?",
+  "options": [
+   "Au contrat de ménage",
+   "Au document unique, avec le document de protection contre les explosions",
+   "Au bulletin de paie",
+   "Au seul registre du personnel"
+  ],
+  "bonne": 1,
+  "explication": "Article R4227-52.",
+  "cours": "6-3"
+ },
+ {
+  "q": "Quel élément relie détection et commandes ?",
+  "options": [
+   "Le plan de prévention",
+   "La fiche de paie",
+   "Le scénario ou tableau de corrélation",
+   "La matrice RACI"
+  ],
+  "bonne": 2,
+  "explication": "Il dit quelle zone commande quoi.",
+  "cours": "6-3"
+ },
+ {
+  "q": "Un câble traverse une paroi coupe-feu sans rebouchage : effet ?",
+  "options": [
+   "Aucun si le câble est neuf",
+   "Le SSI passe en catégorie A",
+   "Le désenfumage devient inutile",
+   "Le compartimentage est dégradé"
+  ],
+  "bonne": 3,
+  "explication": "La fumée passe.",
+  "cours": "6-3"
+ },
+ {
+  "q": "Quand le plan de prévention est-il écrit au titre des heures ?",
+  "options": [
+   "À partir de 400 heures sur douze mois au plus",
+   "À partir de 40 heures",
+   "À partir de 1 600 heures",
+   "Jamais"
+  ],
+  "bonne": 0,
+  "explication": "Ou pour des travaux dangereux listés.",
+  "cours": "6-4"
+ },
+ {
+  "q": "Des travaux dangereux pour le public dans un ERP ouvert ?",
+  "options": [
+   "Libres avec un cône",
+   "Interdits en présence du public",
+   "Autorisés si courts",
+   "Décidés par le seul intervenant"
+  ],
+  "bonne": 1,
+  "explication": "Article GN 13.",
+  "cours": "6-4"
+ },
+ {
+  "q": "Que comporte un permis de feu ?",
+  "options": [
+   "Le prix des travaux seul",
+   "Le contrat de travail",
+   "Lieu, tâche, horaires, précautions, surveillance et signatures",
+   "La liste du public"
+  ],
+  "bonne": 2,
+  "explication": "Il est daté et limité.",
+  "cours": "6-4"
+ },
+ {
+  "q": "Après un point chaud ?",
+  "options": [
+   "Fermeture immédiate sans ronde",
+   "Détection isolée jusqu’au lendemain",
+   "Aucune action",
+   "Surveillance prolongée, usuellement deux heures au moins"
+  ],
+  "bonne": 3,
+  "explication": "Un feu peut couver.",
+  "cours": "6-4"
+ },
+ {
+  "q": "Fréquence de l’essai de fonctionnement du SSI par l’exploitant en ERP ?",
+  "options": [
+   "Au moins chaque semaine",
+   "Chaque année",
+   "Tous les trois ans",
+   "À la demande de l’assureur"
+  ],
+  "bonne": 0,
+  "explication": "Article MS 68.",
+  "cours": "6-4"
+ },
+ {
+  "q": "Vérification des moyens de secours en exploitation ?",
+  "options": [
+   "Tous les dix ans",
+   "Au moins annuelle, avec en plus une triennale pour certains systèmes",
+   "Uniquement après un feu",
+   "Jamais si un contrat existe"
+  ],
+  "bonne": 1,
+  "explication": "Article MS 73.",
+  "cours": "6-4"
+ },
+ {
+  "q": "Première question devant une protection indisponible ?",
+  "options": [
+   "Qui paiera",
+   "Quel est le modèle du matériel",
+   "Quelle protection est perdue et par quoi la remplacer",
+   "Comment éviter de le noter"
+  ],
+  "bonne": 2,
+  "explication": "La compensation vient de l’analyse.",
+  "cours": "6-4"
+ },
+ {
+  "q": "Quelle différence entre mainteneur et vérificateur ?",
+  "options": [
+   "Aucune",
+   "Le vérificateur répare",
+   "Le mainteneur délivre l’avis de la commission",
+   "Le premier entretient et répare, le second constate"
+  ],
+  "bonne": 3,
+  "explication": "Deux missions distinctes.",
+  "cours": "6-4"
+ },
+ {
+  "q": "Qu’est-ce qui distingue une crise d’une urgence courante ?",
+  "options": [
+   "Les consignes ne suffisent plus : décisions à plusieurs avec incertitude",
+   "La présence d’un bruit",
+   "La durée de la ronde",
+   "Le nombre d’extincteurs"
+  ],
+  "bonne": 0,
+  "explication": "D’où une cellule.",
+  "cours": "6-5"
+ },
+ {
+  "q": "Qu’écrit la main courante ?",
+  "options": [
+   "Les opinions",
+   "Heure, fait, source, décision et responsable",
+   "Les rumeurs sans mention",
+   "Un résumé une semaine après"
+  ],
+  "bonne": 1,
+  "explication": "Elle se tient en temps réel.",
+  "cours": "6-5"
+ },
+ {
+  "q": "Fumée dans un parc : un agent doit-il y entrer pour chercher l’origine ?",
+  "options": [
+   "Oui, seul",
+   "Oui, avec un mouchoir",
+   "Non, il donne l’alarme, fait évacuer et renseigne les secours",
+   "Oui, avant d’appeler"
+  ],
+  "bonne": 2,
+  "explication": "La personne passe avant le matériel.",
+  "cours": "6-5"
+ },
+ {
+  "q": "Qui répond à un journaliste ?",
+  "options": [
+   "Le premier qui décroche",
+   "Le prestataire de ménage",
+   "Personne, jamais",
+   "La personne désignée pour la communication"
+  ],
+  "bonne": 3,
+  "explication": "Un message validé.",
+  "cours": "6-5"
+ },
+ {
+  "q": "Que prépare la continuité d’activité ?",
+  "options": [
+   "La reprise des activités essentielles",
+   "L’extinction du feu",
+   "Le classement ERP",
+   "La paie des vérificateurs"
+  ],
+  "bonne": 0,
+  "explication": "Priorités, ressources, repli.",
+  "cours": "6-5"
+ },
+ {
+  "q": "La consigne de sécurité doit prévoir pour les personnes handicapées ?",
+  "options": [
+   "Rien",
+   "Des mesures spécifiques, dont les espaces d’attente sécurisés",
+   "Leur absence du site",
+   "L’usage de tout ascenseur"
+  ],
+  "bonne": 1,
+  "explication": "Article R4227-38.",
+  "cours": "6-5"
+ },
+ {
+  "q": "À quoi sert le retour d’expérience ?",
+  "options": [
+   "Désigner un coupable",
+   "Effacer la main courante",
+   "Trouver les causes et dater des actions",
+   "Remplacer la consigne par un débriefing"
+  ],
+  "bonne": 2,
+  "explication": "Il améliore le dispositif.",
+  "cours": "6-5"
+ },
+ {
+  "q": "ISO 22361:2022 traite de ?",
+  "options": [
+   "La classification des ERP",
+   "Les extincteurs",
+   "Le permis de feu",
+   "La gestion de crise, sous forme de lignes directrices"
+  ],
+  "bonne": 3,
+  "explication": "Elle ne remplace pas la réglementation.",
+  "cours": "6-5"
+ }
+]

@@ -1,0 +1,178 @@
+[
+ {
+  "id": "m6tp1",
+  "titre": "TP 1 : piloter les vérifications du campus",
+  "duree": "1 h 10",
+  "livrable": "Un échéancier à jour et une note sur les retards",
+  "contexte": "Campus des Trois Quais (fictif), situation au 1er février 2027. SSI de catégorie A au bâtiment B, désenfumage mécanique. Dernières dates : essai hebdomadaire le 12 janvier 2027, vérification annuelle des moyens de secours le 15 décembre 2025, vérification triennale du SSI le 3 mars 2025, désenfumage le 20 février 2026, exercice d’évacuation le 10 juin 2026. Aucune date n’est connue pour la révision décennale des extincteurs.",
+  "consignes": [
+   "Saisis ces dates dans le suivi des échéances.",
+   "Classe : en retard, sous 30 jours, à jour, sans date.",
+   "Dis ce que tu fais pour chaque retard.",
+   "Rédige la note au directeur en cinq lignes."
+  ],
+  "corrige": [
+   "En retard au 1er février 2027 : essai hebdomadaire (dû le 19 janvier), vérification annuelle (due le 15 décembre 2026), exercice (dû le 10 décembre 2026).",
+   "Sous 30 jours : désenfumage (dû le 20 février 2027). À jour : triennale du SSI (due le 3 mars 2028). Sans date : révision décennale, à retrouver sur les appareils et les rapports.",
+   "Actions : reprendre les essais hebdomadaires et tracer, commander la vérification annuelle avec date ferme, programmer l’exercice, confirmer l’intervention désenfumage. La triennale désenfumage par organisme agréé se suit aussi séparément."
+  ],
+  "grille": [
+   "Les retards sont identifiés avec leur date due",
+   "L’absence de date n’est pas traitée comme conforme",
+   "Chaque retard a une action et un responsable",
+   "La note demande une décision datée"
+  ],
+  "tableaux": [
+   {
+    "legende": "Note remplie",
+    "tete": [
+     "Rubrique",
+     "Contenu"
+    ],
+    "lignes": [
+     [
+      "Constat",
+      "Trois échéances dépassées au 1er février"
+     ],
+     [
+      "Risque",
+      "Protection non démontrée, écart à la visite de la commission"
+     ],
+     [
+      "Mesure immédiate",
+      "Essai du SSI ce jour, inscrit au registre"
+     ],
+     [
+      "Décision",
+      "Commande de la vérification annuelle avant le 3 février"
+     ],
+     [
+      "Suivi",
+      "Point chaque lundi jusqu’à la levée"
+     ]
+    ]
+   }
+  ],
+  "simulateur": "#/verifications",
+  "libelle": "Ouvrir le suivi des échéances",
+  "fichier": [
+   "modeles/suivi-verifications.xlsx",
+   "Suivi des vérifications (XLSX)"
+  ]
+ },
+ {
+  "id": "m6tp2",
+  "titre": "TP 2 : détection en dérangement et point chaud",
+  "duree": "1 h 10",
+  "livrable": "Une fiche d’indisponibilité et une décision sur le permis de feu",
+  "contexte": "Bâtiment B (fictif), 10 h, restaurant et salle ouverts à midi. La zone de détection de la réserve du sous-sol est en dérangement. Un plombier demande à braser dans le local voisin à 11 h.",
+  "consignes": [
+   "Déroule le scénario dans le simulateur.",
+   "Écris la protection perdue et les mesures.",
+   "Décide pour le point chaud et justifie.",
+   "Fixe les conditions de retour à la normale."
+  ],
+  "corrige": [
+   "La détection perdue et le point chaud ne se cumulent pas : le brasage est reporté tant que la détection n’est pas rétablie ou que des mesures validées ne la remplacent pas, et jamais s’il met le public en danger.",
+   "Mesures : ronde avec moyen d’alerte, stockage limité, information du poste, du chef de service et du mainteneur, inscription au registre.",
+   "Retour à la normale : réparation, essai réussi, mention signée, puis nouveau permis de feu si les travaux reprennent."
+  ],
+  "grille": [
+   "La protection perdue est nommée",
+   "Le point chaud est suspendu ou strictement conditionné",
+   "Les personnes informées sont listées",
+   "La remise en service est vérifiée et tracée"
+  ],
+  "tableaux": [
+   {
+    "legende": "Fiche remplie",
+    "tete": [
+     "Rubrique",
+     "Contenu"
+    ],
+    "lignes": [
+     [
+      "Zone",
+      "Réserve du sous-sol, défaut depuis 10 h"
+     ],
+     [
+      "Mesures",
+      "Ronde dédiée, pas de point chaud, accès limité"
+     ],
+     [
+      "Informés",
+      "Chef de service, exploitant, mainteneur"
+     ],
+     [
+      "Point chaud",
+      "Reporté, nouveau permis après essai"
+     ],
+     [
+      "Levée",
+      "Essai, heure et signature"
+     ]
+    ]
+   }
+  ],
+  "simulateur": "#/scenario/panne",
+  "libelle": "Lancer le scénario de panne"
+ },
+ {
+  "id": "m6tp3",
+  "titre": "TP 3 : tenir la cellule de crise",
+  "duree": "1 h 10",
+  "livrable": "Une main courante et un message aux salariés",
+  "contexte": "Fumée dans le parc du campus (fictif) à 23 h. Deux salariés dans le bâtiment A, un prestataire de ménage quelque part, un journaliste qui appelle.",
+  "consignes": [
+   "Joue le scénario de crise.",
+   "Exporte la main courante.",
+   "Liste les activités à reprendre en premier.",
+   "Rédige le message du matin."
+  ],
+  "corrige": [
+   "Priorités : personnes, alerte, secours, recensement, puis activation de la cellule.",
+   "La main courante sépare faits et hypothèses, avec heure et source.",
+   "Reprise : poste de sécurité sans interruption, puis les activités au plus court délai supportable, après avis sur la réoccupation.",
+   "Message : faits confirmés, accès fermés, consignes de travail, heure de la prochaine information, contact unique."
+  ],
+  "grille": [
+   "Aucune personne n’est envoyée dans la fumée",
+   "Les personnes sont toutes recherchées et comptées",
+   "Les hypothèses ne sont pas écrites comme des faits",
+   "La communication passe par une seule voix"
+  ],
+  "tableaux": [
+   {
+    "legende": "Message rempli",
+    "tete": [
+     "Rubrique",
+     "Contenu"
+    ],
+    "lignes": [
+     [
+      "Faits",
+      "Fumée dans le parc cette nuit, secours intervenus"
+     ],
+     [
+      "Accès",
+      "Parc fermé jusqu’à nouvel ordre"
+     ],
+     [
+      "Travail",
+      "Équipe du bâtiment B à distance aujourd’hui"
+     ],
+     [
+      "Prochain point",
+      "11 h, par courriel et affichage"
+     ],
+     [
+      "Contact",
+      "Responsable désigné"
+     ]
+    ]
+   }
+  ],
+  "simulateur": "#/scenario/crise",
+  "libelle": "Lancer le scénario de crise"
+ }
+]

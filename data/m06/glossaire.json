@@ -1,0 +1,78 @@
+[
+ {
+  "terme": "ERP",
+  "definition": "Établissement recevant du public."
+ },
+ {
+  "terme": "IGH",
+  "definition": "Immeuble de grande hauteur."
+ },
+ {
+  "terme": "SSI",
+  "definition": "Système de sécurité incendie : collecte, traite et met le bâtiment en sécurité."
+ },
+ {
+  "terme": "CMSI",
+  "definition": "Centralisateur de mise en sécurité incendie, qui commande les dispositifs."
+ },
+ {
+  "terme": "DAS",
+  "definition": "Dispositif actionné de sécurité : porte, clapet, volet, exutoire."
+ },
+ {
+  "terme": "Désenfumage",
+  "definition": "Extraction d’une partie des fumées en début d’incendie."
+ },
+ {
+  "terme": "Compartimentage",
+  "definition": "Découpage qui limite la propagation du feu et des fumées."
+ },
+ {
+  "terme": "Commission de sécurité",
+  "definition": "Instance qui visite et rend un avis à l’autorité de police."
+ },
+ {
+  "terme": "Registre de sécurité",
+  "definition": "Trace des consignes, contrôles, observations et travaux."
+ },
+ {
+  "terme": "Permis de feu",
+  "definition": "Autorisation écrite, datée et limitée, d’un travail par point chaud."
+ },
+ {
+  "terme": "Plan de prévention",
+  "definition": "Document de coordination des risques avec une entreprise extérieure."
+ },
+ {
+  "terme": "Mesure compensatoire",
+  "definition": "Mesure provisoire qui remplace une protection indisponible."
+ },
+ {
+  "terme": "ATEX",
+  "definition": "Atmosphère explosive."
+ },
+ {
+  "terme": "DRPCE",
+  "definition": "Document relatif à la protection contre les explosions."
+ },
+ {
+  "terme": "Mandataire de sécurité",
+  "definition": "Personne désignée en IGH comme interlocuteur et organisateur de la sécurité."
+ },
+ {
+  "terme": "Main courante",
+  "definition": "Journal horodaté des faits et décisions."
+ },
+ {
+  "terme": "PCA",
+  "definition": "Plan de continuité d’activité."
+ },
+ {
+  "terme": "Retour d’expérience",
+  "definition": "Analyse après un événement pour corriger durablement."
+ },
+ {
+  "terme": "RACI",
+  "definition": "Réalise, approuve, consulté, informé."
+ }
+]

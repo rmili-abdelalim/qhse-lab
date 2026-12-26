@@ -1,0 +1,78 @@
+Évaluer le risque incendie, c'est relier un combustible, une source d'énergie, de l'air, des personnes et des moyens. Puis vérifier que la détection, le désenfumage et le compartimentage joueront leur rôle au bon moment.
+
+@img scenario | De l'ignition à la mise en sécurité : prévenir, détecter, alarmer, contenir, désenfumer, évacuer | Chaque barrière peut échouer : on en prévoit plusieurs.
+
+## Le triangle et la propagation
+Le feu a besoin d'un combustible, d'un comburant et d'une énergie d'activation. Il se propage par conduction, convection, rayonnement et projections. Les fumées montent, chauffent et aveuglent bien avant que les flammes n'arrivent : en intérieur, ce sont elles qui menacent d'abord les personnes.
+
+@tab Classes de feux, pour choisir un agent extincteur.
+Classe | Combustible
+A | Solides qui forment des braises : papier, bois
+B | Liquides ou solides liquéfiables
+C | Gaz
+D | Métaux
+F | Huiles et graisses de cuisson
+
+## Une méthode en six questions
+Que peut brûler ? Qu'est-ce qui peut allumer ? Qui est exposé, et peut-il sortir seul ? Comment le feu et la fumée iraient-ils ailleurs ? Qui le détecte, et en combien de temps ? Que se passe-t-il si une barrière manque ? La réponse s'inscrit dans le document unique avec les actions.
+
+## Atmosphères explosives
+Gaz, vapeurs, brouillards ou poussières peuvent former avec l'air un mélange explosif. L'employeur évalue ce risque, classe les emplacements en zones et tient un document relatif à la protection contre les explosions intégré au document unique (article R4227-52). Zones 0, 1 et 2 pour les gaz et vapeurs, 20, 21 et 22 pour les poussières : du plus fréquent au plus rare. Dans le campus fictif, la charge des batteries et le local de produits d'entretien sont à examiner, sans préjuger du résultat.
+
+## Le système de sécurité incendie
+Le SSI rassemble les matériels qui collectent les informations de sécurité incendie, les traitent et mettent le bâtiment en sécurité (article MS 53). Ses fonctions peuvent être le compartimentage, l'évacuation, le désenfumage, l'extinction automatique et l'arrêt d'installations techniques. Il existe cinq catégories, de A, la plus complète, à E.
+
+@tab Lire un SSI de haut en bas.
+Ensemble | Rôle | Question de pilotage
+Détecteurs et déclencheurs manuels | Signaler | Zone lisible et plan à jour au poste ?
+Équipement de contrôle et de signalisation | Localiser et informer | Qui acquitte, en combien de temps ?
+Centralisateur de mise en sécurité | Commander | Scénarios conformes au bâtiment actuel ?
+Dispositifs actionnés de sécurité | Agir : portes, clapets, volets | Position vérifiée aux essais ?
+Équipement d'alarme | Faire évacuer | Audible et perceptible par tous ?
+
+La détection automatique découpe le bâtiment en zones ; la mise en sécurité en découpe d'autres, pour l'alarme, le compartimentage et le désenfumage. Ces découpages ne coïncident pas toujours : le tableau de corrélation, ou scénario, dit quelle détection commande quoi.
+
+## Le désenfumage
+Il extrait une partie des fumées en début d'incendie pour garder les cheminements praticables, limiter la propagation et aider les secours. Il est naturel (amenées d'air et exutoires) ou mécanique (ventilateurs, volets). Une amenée d'air bouchée ou un volet bloqué peuvent suffire à l'inefficacité. En ERP, l'instruction technique n° 246 sert de référence de conception.
+
+## Le compartimentage
+Parois, planchers, portes, clapets et calfeutrements limitent la propagation pendant une durée donnée. Les fuites naissent souvent après la réception : un câble passé dans une paroi sans rebouchage, une porte calée, un ferme-porte dévissé. Une ronde de compartimentage les cherche, et chaque percement doit être prévu dans le permis de travaux.
+
+## Explosion et incendie dans un parc de stationnement
+Véhicules électriques, batteries et stockages sauvages changent le scénario. On vérifie les consignes, l'accès des secours, la ventilation, la détection et l'absence de stockage, sans improviser de technique d'extinction.
+
+@cas La porte et le couloir
+Au troisième étage de la tour C (fictive), une porte coupe-feu à fermeture automatique est maintenue ouverte par un carton, près d'un copieur qui chauffe.
+? Quels maillons du scénario sont touchés ?
+= Source d'énergie et combustible proches, compartimentage neutralisé, fumées pouvant gagner la circulation d'évacuation.
+? Que fais-tu et que corriges-tu ?
+= Retirer le carton, éloigner le combustible, faire vérifier l'appareil ; puis traiter la cause : déplacement du copieur, asservissement contrôlé, sensibilisation et ronde.
+
+@exo S'entraîner
+? Un SSI est-il la même chose qu'une alarme ?
+= Non : l'alarme est une fonction ; le SSI peut aussi commander portes, clapets, désenfumage et arrêts techniques.
+? Pourquoi essayer un désenfumage avec ses amenées d'air ?
+= Sans entrée d'air suffisante, l'extraction ne fonctionne pas comme prévu.
+
+@liv Fiche de scénario incendie
+Parc de stationnement fictif, exemple rempli
+Élément | Constat ou hypothèse | Action
+Source possible | Batterie en charge | Zone de charge définie, consigne
+Combustibles | Véhicules, cartons stockés | Retirer le stockage
+Personnes | Usagers, agent de ronde | Issues dégagées, repérage
+Détection | À confirmer au plan | Vérifier zones et essais
+Désenfumage | Ventilation mécanique | Contrôler rapport annuel
+Barrière en échec | Porte de sas bloquée ouverte | Ronde et remise en état
+@fin
+
+## Professional English
+Fire compartment | Compartiment coupe-feu
+Smoke control | Désenfumage
+Fire detection zone | Zone de détection
+"The damper failed to close during the test." | « Le clapet ne s'est pas fermé à l'essai. »
+
+## Bureautique
+Construis un tableau de corrélation fictif : zones de détection en lignes, commandes en colonnes, une croix à chaque commande. Ajoute la date du dernier essai.
+
+## Production personnelle (25 min)
+Fais la fiche de scénario du restaurant fictif et indique deux barrières indépendantes.

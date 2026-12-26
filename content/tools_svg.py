@@ -143,3 +143,10 @@ colonnes('physiques', 'Où agir', [('Source', 'Machine, entretien, réglage'), (
 etapes('biologique', ['Réservoir', 'Porte de sortie', 'Transmission', 'Porte d’entrée', 'Personne exposée'], 'Rompre un maillon')
 colonnes('accidents', 'Accidents soudains', [('Électricité', 'Habiliter, consigner'), ('Hauteur', 'Protection collective'), ('Circulation', 'Séparer piétons et engins')], 'Machines : protecteurs en place')
 etapes('mesure', ['Poser la question', 'Préparer la mesure', 'Comparer', 'Agir', 'Vérifier'], 'Une mesure sert à décider')
+
+# Module 6
+etapes('coordination', ['Prévenir', 'Organiser', 'Contrôler', 'Rendre compte'], 'Puis améliorer')
+colonnes('regimes', 'Quels textes ?', [('Travail', 'Employeur, Code du travail'), ('ERP', 'Public admis, type et catégorie'), ('IGH', 'Plus de 28 m ou 50 m')], 'Les régimes se cumulent')
+etapes('scenario', ['Prévenir l’allumage', 'Détecter', 'Alarmer', 'Contenir', 'Désenfumer', 'Évacuer'], 'Plusieurs barrières')
+etapes('travaux', ['Inspection et plan', 'Permis de feu', 'Surveillance', 'Remise en service', 'Clôture tracée'], 'Protection compensée')
+etapes('crise', ['Alerter', 'Protéger', 'Activer la cellule', 'Tracer', 'Communiquer', 'Reprendre et apprendre'], 'Faits, heures, décisions')

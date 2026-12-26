@@ -1,0 +1,78 @@
+Tu connais le terrain : la ronde, l'alarme, l'évacuation. Ce module change de point de vue. La question n'est plus seulement « que faire maintenant ? », mais « qui décide, avec quelles preuves, et comment vérifier que le bâtiment restera sûr demain ».
+
+@img coordination | Passer de l'intervention au pilotage : prévenir, organiser, contrôler, rendre compte | Le préventeur coordonne ; il ne remplace ni l'exploitant ni les vérificateurs.
+
+## Le site fictif du module
+Le Campus des Trois Quais, entièrement inventé, réunit un bâtiment A de bureaux non ouverts au public, un bâtiment B avec une salle de conférence et un restaurant ouverts au public, une tour C de bureaux de 34 mètres et un parc de stationnement. Trois régimes de règles s'y croisent. Tu le retrouveras dans les TP et les simulateurs.
+
+## Qui fait quoi
+@tab Rôles autour de la sécurité incendie. Les intitulés d'entreprise varient : vérifie toujours la fiche de poste et les textes.
+Rôle | Ce qu'il porte | Ce qu'il ne fait pas
+Employeur | Santé et sécurité des travailleurs (article L4121-1) | Se décharger en signant un contrat de prestation
+Constructeur, propriétaire, exploitant d'un ERP | Respect des mesures de prévention et de sauvegarde (article R143-3 du Code de la construction) | Attendre la commission pour agir
+Mandataire de sécurité en IGH | Interlocuteur de l'autorité et pivot de l'organisation de l'immeuble | Se substituer aux occupants pour leurs propres obligations
+Agent SSIAP 1 | Prévention, rondes, alerte, évacuation, premiers secours | Encadrer le service
+Chef d'équipe SSIAP 2 | Encadrement de l'équipe, poste de sécurité, consignes | Diriger seul la politique de sécurité
+Chef de service SSIAP 3 | Management du service, conseil du chef d'établissement, suivi des contrôles et de l'entretien | Exploiter à la place du chef d'établissement
+Chargé de sécurité incendie | Fonction d'entreprise : préparer, suivre, alerter, proposer | Exercer un emploi SSIAP sans la qualification exigée
+Responsable QHSE | Système de management, évaluation des risques, indicateurs, actions | Signer à la place de la personne compétente
+
+Dans les ERP et les IGH, l'arrêté du 2 mai 2005 définit les emplois du service de sécurité incendie. Un intitulé d'entreprise comme « chargé de sécurité » ne donne pas les prérogatives d'un de ces emplois.
+
+## Passer du SSIAP 2 au pilotage
+@tab La même situation, vue à deux niveaux.
+Situation | Réflexe opérationnel | Lecture de coordination
+Porte coupe-feu calée ouverte | La refermer, noter | Pourquoi est-elle calée ? Besoin d'un asservissement, d'une consigne, d'un autre flux
+Détecteur en dérangement | Alerter, surveiller la zone | Contrat, délai d'intervention, mesure compensatoire, traçabilité, récurrence
+Prescription de la commission | Informer la hiérarchie | Plan d'action, budget, responsable, échéance, preuve de levée
+Exercice d'évacuation lent | Signaler les blocages | Causes, actions, nouvel exercice, indicateur
+
+## Responsabilité : ce qu'il faut comprendre
+La responsabilité d'une personne s'apprécie au cas par cas, par un juge. Elle dépend de ses missions réelles, de son pouvoir de décision et de ce qu'elle savait. Une délégation de pouvoirs suppose que le délégataire dispose de la compétence, de l'autorité et des moyens nécessaires. Un titre seul ne suffit pas. Un préventeur qui constate un danger a un devoir clair : alerter par écrit la personne qui peut décider, proposer une mesure immédiate, suivre la réponse. L'article 121-3 du Code pénal traite des fautes non intentionnelles ; pour un cas réel, on consulte un juriste.
+
+## Rendre compte et piloter
+Une matrice RACI évite les trous : qui Réalise, qui Approuve, qui est Consulté, qui est Informé. Une seule personne approuve chaque action.
+
+@tab Matrice RACI pour la levée d'une observation sur le désenfumage (exemple).
+Action | Chargé de sécurité | Chef d'établissement | Mainteneur | Vérificateur
+Planifier l'intervention | R | A | C | I
+Réparer | I | A | R | I
+Contrôler la levée | R | A | C | C
+Inscrire au registre | R | A | I | I
+
+Quelques indicateurs utiles : taux de vérifications faites à la date prévue, nombre d'observations ouvertes depuis plus de 90 jours, durée cumulée des zones de détection hors service, taux de participation aux exercices. Un indicateur sert à décider, pas à décorer un tableau.
+
+@cas La prestation qui « couvre tout »
+Le directeur du campus dit : « Nous avons un contrat de sécurité, la responsabilité est chez le prestataire. »
+? Que réponds-tu ?
+= Le contrat organise des prestations. Il ne supprime pas les obligations de l'employeur ni de l'exploitant : on vérifie le travail fait, les rapports et les réserves, et on garde le pouvoir de décision.
+? Quelle preuve demandes-tu chaque mois ?
+= Comptes rendus d'intervention, essais, réserves ouvertes avec échéances, qualifications des intervenants et mentions au registre.
+
+@exo S'entraîner
+? Tu découvres à 3 h qu'une issue est condamnée par un cadenas. Premier geste, puis geste de pilotage ?
+= Faire libérer l'issue ou organiser une mesure immédiate, puis signaler par écrit la cause et proposer une solution de contrôle d'accès compatible avec l'évacuation.
+? Qui approuve le budget d'une réparation ?
+= La personne qui détient le pouvoir de décision et les moyens, désignée dans l'organisation ; le préventeur prépare et propose.
+
+@liv Note d'alerte à la direction
+Objet : observation non levée sur le bâtiment B (exemple fictif)
+Rubrique | Contenu
+Fait constaté | Deux volets de désenfumage ne s'ouvrent pas à l'essai du 12 janvier
+Risque | Fumée maintenue dans la circulation du public en cas de feu
+Mesure immédiate proposée | Ronde renforcée, limitation de l'usage de la salle, information de l'équipe
+Décision attendue | Commande de la réparation sous 48 heures
+Décideur et échéance | Directeur du campus, 14 janvier
+@fin
+
+## Professional English
+Fire safety officer | Chargé de sécurité incendie
+Duty holder | Personne tenue par l'obligation
+Accountability | Obligation de rendre compte
+"Please approve the repair by Friday." | « Merci d'approuver la réparation avant vendredi. »
+
+## Bureautique
+Dans un tableur, ajoute aux observations une colonne « jours ouverts » avec la formule =AUJOURDHUI()-date d'ouverture, puis filtre au-delà de 90 jours.
+
+## Production personnelle (25 min)
+Rédige la matrice RACI d'une action de ton choix sur le campus fictif, puis une note d'alerte de dix lignes.

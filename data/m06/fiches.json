@@ -1,0 +1,125 @@
+[
+ {
+  "cours": "6-1",
+  "titre": "Du poste de sécurité à la prévention",
+  "points": [
+   "Un contrat de prestation ne supprime pas les obligations de l’employeur ni de l’exploitant.",
+   "La responsabilité s’apprécie au cas par cas, selon le pouvoir réel et les moyens.",
+   "Alerter par écrit : fait, risque, mesure immédiate, décision attendue, décideur, échéance.",
+   "Une fonction d’entreprise ne donne pas les prérogatives d’un emploi SSIAP."
+  ],
+  "questions": [
+   [
+    "Que ne supprime pas un contrat de prestation ?",
+    "Les obligations de l’employeur et de l’exploitant."
+   ],
+   [
+    "Les cinq éléments d’une alerte ?",
+    "Fait, risque, mesure immédiate, décision, échéance."
+   ],
+   [
+    "SSIAP 3 : quel rôle ?",
+    "Chef de service."
+   ]
+  ]
+ },
+ {
+  "cours": "6-2",
+  "titre": "ERP, IGH et Code du travail",
+  "points": [
+   "Trois régimes peuvent se cumuler : travail, ERP, IGH.",
+   "Catégories : plus de 1 500, 701 à 1 500, 301 à 700, 300 et moins, puis 5e selon les seuils du type.",
+   "IGH : plus de 28 m, ou 50 m pour l’habitation.",
+   "La commission donne un avis ; l’autorité de police décide.",
+   "Lieux de travail : essais et exercices au moins tous les six mois."
+  ],
+  "questions": [
+   [
+    "Les seuils des catégories ?",
+    "1 500, 700, 300, puis 5e selon le type."
+   ],
+   [
+    "IGH de bureaux ?",
+    "Plus de 28 m."
+   ],
+   [
+    "Qui décide après la commission ?",
+    "L’autorité de police."
+   ]
+  ]
+ },
+ {
+  "cours": "6-3",
+  "titre": "Évaluer le risque incendie et explosion",
+  "points": [
+   "Les fumées menacent les personnes avant les flammes.",
+   "Zones ATEX : 0, 1, 2 pour les gaz ; 20, 21, 22 pour les poussières.",
+   "SSI : collecte, traitement et mise en sécurité ; catégories A à E.",
+   "Détection et mise en sécurité ont leurs propres zones, reliées par un scénario.",
+   "Un percement non rebouché ruine un compartiment."
+  ],
+  "questions": [
+   [
+    "Cinq fonctions d’un SSI ?",
+    "Compartimentage, évacuation, désenfumage, extinction, arrêts techniques."
+   ],
+   [
+    "Zones gaz ?",
+    "0, 1, 2."
+   ],
+   [
+    "But du désenfumage ?",
+    "Cheminements praticables, propagation limitée, aide aux secours."
+   ]
+  ]
+ },
+ {
+  "cours": "6-4",
+  "titre": "Permis de feu et entreprises extérieures",
+  "points": [
+   "Plan de prévention écrit : 400 heures sur douze mois ou travaux dangereux listés.",
+   "Pas de travaux dangereux pour le public en sa présence (GN 13).",
+   "Surveillance après point chaud : au moins deux heures en pratique de référence, à adapter.",
+   "Protection isolée : zone minimale, durée connue, compensation, remise en service signée.",
+   "Entretenir et vérifier sont deux missions distinctes."
+  ],
+  "questions": [
+   [
+    "Plan écrit : quand ?",
+    "400 h sur douze mois ou travaux dangereux listés."
+   ],
+   [
+    "Après un point chaud ?",
+    "Surveillance, puis remise en service et clôture."
+   ],
+   [
+    "Essai du SSI par l’exploitant ?",
+    "Au moins chaque semaine."
+   ]
+  ]
+ },
+ {
+  "cours": "6-5",
+  "titre": "Plan d’urgence et cellule de crise",
+  "points": [
+   "Des seuils écrits pour activer la cellule.",
+   "La consigne prévoit aussi l’évacuation des personnes handicapées.",
+   "Main courante : heure, fait, source, décision, responsable.",
+   "Continuité : activités essentielles, interruption supportable, ressources, repli essayé."
+  ],
+  "questions": [
+   [
+    "Une ligne de main courante ?",
+    "Heure, fait, source, décision, responsable."
+   ],
+   [
+    "Quand activer la cellule ?",
+    "Au seuil écrit."
+   ],
+   [
+    "Continuité : quatre éléments ?",
+    "Activités, délai supportable, ressources, repli."
+   ]
+  ]
+ }
+]

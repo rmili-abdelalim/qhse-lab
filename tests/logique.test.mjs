@@ -1,3 +1,4 @@
+import * as L from '../js/logique.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -52,4 +53,20 @@ test('module 3 : volumes, atelier DUERP et sauvegarde', async () => {
   assert.equal(L.nettoyer({ ...L.vide(), duerp: [{ ...D.EXEMPLE[0], cout: -5 }] }).duerp[0].cout, null);
   assert.deepEqual(L.nettoyer({ version: 1 }).duerp, []);
   assert.equal(L.programme(e.duerp)[0].immediat, true);
+});
+test('module 6 : échéances, scénarios et sauvegarde', () => {
+  const v = (mois, jours = 0) => ({ mois, jours });
+  assert.equal(L.prochaine('2027-01-12', v(0, 7)), '2027-01-19');
+  assert.equal(L.prochaine('2028-02-29', v(12)), '2029-02-28');
+  assert.equal(L.prochaine('2026-08-31', v(6)), '2027-02-28');
+  assert.equal(L.prochaine('2026-02-30', v(12)), '');
+  assert.equal(L.etatEcheance('2027-01-31', '2027-02-01')[0], 'retard');
+  assert.equal(L.etatEcheance('2027-02-01', '2027-02-01')[0], 'bientot');
+  assert.equal(L.etatEcheance('2027-03-03', '2027-02-01')[0], 'bientot');
+  assert.equal(L.etatEcheance('2027-03-04', '2027-02-01')[0], 'ajour');
+  assert.equal(L.etatEcheance('', '2027-02-01')[0], 'sans');
+  const e = L.nettoyer({ version: 1, verifs: { ref: 'x', dates: { secours: '2026-01-01', pirate: '2026-01-01', exercice: '<b>' } }, scenarios: { panne: [0, 9, 'a', 2], autre: [1] } });
+  assert.deepEqual(e.verifs, { ref: '', dates: { secours: '2026-01-01' } });
+  assert.deepEqual(e.scenarios, { panne: [0, 2] });
+  assert.deepEqual(L.nettoyer({ version: 1 }).verifs, { ref: '', dates: {} });
 });

@@ -3,7 +3,7 @@ import json, tempfile, os
 from playwright.sync_api import sync_playwright
 U = 'http://localhost:8765/'
 ex = json.load(open(os.path.join(os.path.dirname(__file__), '../data/m01/examen.json')))
-routes = ['', 'module/1', *[f'cours/1-{i}' for i in range(1, 6)], 'tp/tp1', 'tp/tp2', 'tp/tp3', 'examen', 'matrice', 'epreuve', 'referentiel', 'glossaire', 'fiches', 'historique', 'module/2', 'module/3', 'module/4', 'module/5', *[f'cours/5-{i}' for i in range(1, 6)], 'tp/m5tp1', 'tp/m5tp2', 'tp/m5tp3', 'examen/5', 'epreuve/5', *[f'cours/4-{i}' for i in range(1, 6)], 'tp/m4tp1', 'tp/m4tp2', 'tp/m4tp3', 'examen/4', 'epreuve/4', *[f'cours/3-{i}' for i in range(1, 6)], 'tp/m3tp1', 'tp/m3tp2', 'tp/m3tp3', 'examen/3', 'epreuve/3', 'duerp', *[f'cours/2-{i}' for i in range(1, 6)], 'tp/m2tp1', 'tp/m2tp2', 'tp/m2tp3', 'examen/2', 'epreuve/2', 'recherche/risque', 'inconnue', 'module/7', '__proto__']
+routes = ['', 'module/1', *[f'cours/1-{i}' for i in range(1, 6)], 'tp/tp1', 'tp/tp2', 'tp/tp3', 'examen', 'matrice', 'epreuve', 'referentiel', 'glossaire', 'fiches', 'historique', 'module/2', 'module/3', 'module/4', 'module/5', *[f'cours/5-{i}' for i in range(1, 6)], 'tp/m5tp1', 'tp/m5tp2', 'tp/m5tp3', 'examen/5', 'epreuve/5', *[f'cours/4-{i}' for i in range(1, 6)], 'tp/m4tp1', 'tp/m4tp2', 'tp/m4tp3', 'examen/4', 'epreuve/4', *[f'cours/3-{i}' for i in range(1, 6)], 'tp/m3tp1', 'tp/m3tp2', 'tp/m3tp3', 'examen/3', 'epreuve/3', 'duerp', *[f'cours/2-{i}' for i in range(1, 6)], 'tp/m2tp1', 'tp/m2tp2', 'tp/m2tp3', 'examen/2', 'epreuve/2', *[f'cours/6-{i}' for i in range(1, 6)], 'module/6', 'tp/m6tp1', 'tp/m6tp2', 'tp/m6tp3', 'examen/6', 'epreuve/6', 'verifications', 'scenario/panne', 'scenario/crise', 'scenario/commission', 'recherche/risque', 'inconnue', 'module/7', '__proto__']
 with sync_playwright() as p:
     b = p.chromium.launch()
     for largeur in (1280, 768, 360):
@@ -126,6 +126,32 @@ with sync_playwright() as p:
                 img.scroll_into_view_if_needed(); assert img.evaluate('e => e.complete && e.naturalWidth > 0')
         pg.goto(U + '#/tp/m4tp2'); pg.wait_for_selector('h1'); pg.fill('textarea', 'Ma synthèse rédigée pour les trois groupes de l’enquête fictive.'); pg.click('button:has-text("corrigé")'); pg.wait_for_selector('text=Plan d’action rempli')
         assert pg.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'débordement TP 4'
+        for f in ['suivi-verifications.xlsx', 'epreuve-6.docx', *[f'livrable-6-{i}.docx' for i in range(1, 6)]]:
+            assert pg.request.get(U + 'modeles/' + f).ok, f
+        for i in range(1, 6):
+            pg.goto(U + f'#/cours/6-{i}'); pg.wait_for_selector('h1')
+            assert pg.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'débordement 6-{i}'
+            for img in pg.locator('main img').all():
+                img.scroll_into_view_if_needed(); assert img.evaluate('e => e.complete && e.naturalWidth > 0')
+        pg.goto(U + '#/verifications'); pg.click('text=Charger l\'exemple fictif'); pg.click('button:text-is("Charger l\'exemple")')
+        pg.wait_for_selector('text=3 en retard, 1 sous 30 jours, 3 sans date, 1 à jour')
+        with pg.expect_download() as dl: pg.click('text=Exporter en CSV')
+        assert 'En retard' in open(dl.value.path(), encoding='utf-8-sig').read()
+        pg.reload(); pg.wait_for_selector('text=3 en retard'); assert pg.input_value('#v-secours') == '2025-12-15'
+        pg.screenshot(path=f'/tmp/verifs-{largeur}.png', full_page=True)
+        sc = json.load(open(os.path.join(os.path.dirname(__file__), '../data/m06/scenarios.json')))
+        for x in sc:
+            pg.goto(U + '#/scenario/' + x['id'])
+            for et in x['etapes']:
+                pg.get_by_role('button', name=next(c['texte'] for c in et['choix'] if c['points'] == 2), exact=True).click()
+            pg.wait_for_selector(f"text=Bilan : {2 * len(x['etapes'])} sur {2 * len(x['etapes'])}")
+            assert pg.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'débordement scénario'
+            with pg.expect_download() as dl: pg.click('text=Exporter la main courante')
+            assert x['etapes'][0]['heure'] in open(dl.value.path(), encoding='utf-8-sig').read()
+        pg.screenshot(path=f'/tmp/scenario-{largeur}.png', full_page=True)
+        pg.click('text=Recommencer'); pg.wait_for_selector('text=étape 1 sur')
+        pg.get_by_role('button', name=sc[-1]['etapes'][0]['choix'][1]['texte'], exact=True).click(); pg.wait_for_selector('text=Erreur.')
+        pg.goto(U + '#/tp/m6tp1'); pg.click('button:has-text("corrigé")'); pg.wait_for_selector('text=Note remplie')
         assert not erreurs, erreurs
         print('OK', largeur)
         if largeur == 360:

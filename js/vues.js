@@ -8,6 +8,12 @@ const lien = (href, texte, cls) => el('a', { href, class: cls }, texte);
 const telechargement = (href, texte) => el('a', { href, download: '', class: 'bouton' }, texte);
 const num = (id) => Number(id.split('-')[0]);
 const modTp = (id) => (id.startsWith('m') ? Number(id.slice(1).split('tp')[0]) : 1);
+const rempli = (sim) => {
+  if (sim === true) return etat.matrice.length;
+  if (sim === '#/duerp') return etat.duerp.length;
+  if (sim === '#/verifications') return Object.keys(etat.verifs.dates).length;
+  return etat.scenarios[sim.split('/')[2]]?.length;
+};
 const retour = (n) => el('p', { class: 'sans-impression' }, lien('#/module/' + n, 'Retour au module ' + n));
 const liste = (items) => el('ul', {}, items.map((i) => el('li', {}, i)));
 
@@ -59,7 +65,7 @@ export function module(d) {
     el('h2', {}, 'Travaux pratiques'),
     el('ul', { class: 'registre' }, d.tp.map((t, i) => ligne(String(i + 1), lien('#/tp/' + t.id, t.titre), el('div', { class: 'note' }, `${t.duree}. Livrable : ${t.livrable.toLowerCase()}`)))),
     el('h2', {}, 'Réviser et valider'),
-    el('div', { class: 'actions' }, lien('#/fiches', 'Fiches de révision', 'bouton'), lien('#/glossaire', 'Glossaire', 'bouton'), lien('#/examen/' + n, 'Passer l\'examen', 'bouton plein'), n === 3 && lien('#/duerp', 'Atelier DUERP', 'bouton'), lien('#/epreuve/' + n, 'Épreuve pratique', 'bouton')),
+    el('div', { class: 'actions' }, lien('#/fiches', 'Fiches de révision', 'bouton'), lien('#/glossaire', 'Glossaire', 'bouton'), lien('#/examen/' + n, 'Passer l\'examen', 'bouton plein'), n === 3 && lien('#/duerp', 'Atelier DUERP', 'bouton'), n === 6 && lien('#/verifications', 'Suivi des échéances', 'bouton'), n === 6 && (d.scenarios || []).map((s) => lien('#/scenario/' + s.id, 'Scénario : ' + s.titre, 'bouton')), lien('#/epreuve/' + n, 'Épreuve pratique', 'bouton')),
     el('p', {}, lien('#/referentiel', 'Voir la correspondance avec le RNCP40331 et le Cnam'))
   ];
 }
@@ -130,12 +136,12 @@ export function tp(d, id) {
     el('p', {}, t.contexte), el('h2', {}, 'Consignes'), el('ol', {}, t.consignes.map((c) => el('li', {}, c))),
     t.simulateur === true && el('div', { class: 'actions' }, lien('#/matrice', 'Ouvrir le simulateur de matrice', 'bouton'), telechargement('modeles/registre-risques.xlsx', 'Modèle tableur (XLSX)')),
     t.fichier && el('div', { class: 'actions' }, telechargement(t.fichier[0], t.fichier[1])),
-    typeof t.simulateur === 'string' && el('div', { class: 'actions' }, lien(t.simulateur, 'Ouvrir l\'atelier DUERP', 'bouton'), telechargement('modeles/duerp.xlsx', 'DUERP et PAPRIPACT (XLSX)')),
+    typeof t.simulateur === 'string' && el('div', { class: 'actions' }, lien(t.simulateur, t.libelle || 'Ouvrir l\'atelier DUERP', 'bouton'), t.simulateur === '#/duerp' && telechargement('modeles/duerp.xlsx', 'DUERP et PAPRIPACT (XLSX)')),
     id === 'm2tp1' && el('div', { class: 'actions' }, telechargement('modeles/veille.xlsx', 'Registre de veille (XLSX)')),
     el('label', { class: 'champ', for: 'reponse' }, 'Ma réponse (données fictives uniquement)', zone),
     el('div', { class: 'actions' }, el('button', { type: 'button', class: 'plein', onclick: () => {
       if (!t.simulateur && s.reponse.trim().length < 30) { annoncer('Rédige d\'abord ta réponse, au moins quelques phrases.'); zone.focus(); return; }
-      if (t.simulateur && !(t.simulateur === true ? etat.matrice : etat.duerp).length && s.reponse.trim().length < 30) { annoncer('Cote tes risques dans le simulateur ou rédige-les ici.'); return; }
+      if (t.simulateur && !rempli(t.simulateur) && s.reponse.trim().length < 30) { annoncer('Fais d\'abord l\'exercice dans le simulateur ou rédige ta réponse ici.'); return; }
       if (!s.corrige) { s.corrige = true; garder(); journal('Corrigé consulté : ' + t.titre); }
       montrer();
     } }, 'Voir le corrigé'), pdf('Imprimer ou PDF mon livrable')),
@@ -252,7 +258,7 @@ export function epreuve(d) {
 export function referentiel(d) {
   const r = d.referentiel;
   return [el('h1', {}, 'Correspondance avec la licence visée'),
-    el('p', {}, 'Tableau établi par QHSE Lab à partir de la fiche RNCP40331 et du programme Cnam Paris LP14000A, consultés le 25/12/2026. Il n\'est ni approuvé par le Cnam ni une équivalence. Les modules 1 à 5 sont rédigés.'),
+    el('p', {}, 'Tableau établi par QHSE Lab à partir de la fiche RNCP40331 et du programme Cnam Paris LP14000A, consultés le 25/12/2026. Il n\'est ni approuvé par le Cnam ni une équivalence. Les modules 1 à 6 sont rédigés.'),
     el('ul', {}, [['Fiche RNCP40331', 'https://www.francecompetences.fr/recherche/rncp/40331/'], ['Programme Cnam Paris LP14000A', 'https://www.cnam-paris.fr/choisir-ma-formation/par-discipline/licence-professionnelle-qualite-hygiene-securite-sante-environnement-parcours-evaluation-et-gestion-des-risques-pour-la-sante-securite-dans-les-entreprises-1486944.kjsp']].map(([t, u]) => el('li', {}, el('a', { href: u, target: '_blank', rel: 'noopener noreferrer' }, t)))),
     el('h2', {}, 'Par module'),
     d.modules.map((m) => { const x = r.modules.find((y) => y.n === m.n); return el('section', { class: 'feuillet' }, el('h3', {}, `${m.n}. ${m.titre}`),
