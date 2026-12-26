@@ -1,0 +1,106 @@
+{
+ "titre": "Épreuve pratique de fin de module 3",
+ "duree": "2 h",
+ "seuil": 14,
+ "contexte": "Résidence d’affaires Saint-Éloi (fictive) : 58 salariés, un immeuble de 6 étages, parking souterrain, accueil ouvert de 7 h à 21 h, un agent seul la nuit. Budget de prévention fictif : 9 000 euros. Le document unique date de 30 mois.",
+ "observations": [
+  "L’agent de nuit n’a aucun moyen d’alerte au sous-sol.",
+  "Une porte coupe-feu est maintenue ouverte par une cale.",
+  "L’accueil subit des agressions verbales chaque semaine, sans consigne.",
+  "Un technicien monte en toiture par une échelle sans protection.",
+  "Des cartons d’archives sont portés à la main sur deux étages.",
+  "Un étage a été réaménagé en espace ouvert il y a six mois."
+ ],
+ "consignes": [
+  "Dis ce que tu fais tout de suite.",
+  "Découpe en unités de travail et rédige le document unique dans le simulateur ou le tableur.",
+  "Construis le PAPRIPACT avec le budget. Devis fictifs : alarme 2 400, échelle à crinoline ou accès sécurisé 5 500, chariot monte-escalier 1 800, fermeture automatique de porte 700, formation accueil 1 200.",
+  "Rédige une note d’une page à la direction et au CSE."
+ ],
+ "criteres": [
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "La cale est retirée et la porte coupe-feu refermée tout de suite",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC05",
+   "points": 2,
+   "texte": "L’agent de nuit reçoit un moyen d’alerte immédiat, même provisoire",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "Les unités de travail couvrent nuit, accueil, maintenance et bureaux",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "Chaque risque est une phrase complète et justifiée",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "Les gravités 4 passent devant",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 2,
+   "texte": "La mise à jour en retard et le réaménagement sont traités",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 2,
+   "texte": "Le PAPRIPACT a coûts, responsables, échéances et indicateurs de résultat",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 2,
+   "texte": "Le dépassement de budget est calculé et arbitré",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC09",
+   "points": 2,
+   "texte": "La consultation du CSE est prévue",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC09",
+   "points": 2,
+   "texte": "La note est claire, factuelle, sur une page",
+   "eliminatoire": false
+  }
+ ],
+ "competences": {
+  "BC05": "Agir en responsabilité",
+  "BC06": "Mettre en place une démarche QHSSE",
+  "BC07": "Analyser les risques",
+  "BC09": "Communiquer sur la démarche"
+ },
+ "corrige": [
+  "Tout de suite : retirer la cale ; donner à l’agent une radio ou un dispositif testé au sous-sol et organiser le secours ; interdire la montée en toiture tant que l’accès n’est pas sûr.",
+  "Unités : accueil, bureaux dont espace ouvert, maintenance et toiture, archives et logistique, sécurité de nuit, parking.",
+  "Total des devis : 2 400 + 5 500 + 1 800 + 700 + 1 200 = 11 600 euros, soit 2 600 de plus que le budget.",
+  "Gravité 4 d’abord : alarme, accès toiture, porte. Total 8 600. Reste 400 : formation accueil et chariot demandés en complément, avec mesures provisoires (consigne d’alerte à l’accueil, portages limités et à deux).",
+  "Le document de 30 mois doit être mis à jour : périodicité annuelle dépassée et aménagement important. Consultation du CSE sur le document et le programme."
+ ],
+ "modeles": [
+  [
+   "modeles/epreuve-3.docx",
+   "Copie à remplir (DOCX)"
+  ],
+  [
+   "modeles/duerp.xlsx",
+   "DUERP et PAPRIPACT (XLSX)"
+  ]
+ ],
+ "simulateur": "#/duerp"
+}

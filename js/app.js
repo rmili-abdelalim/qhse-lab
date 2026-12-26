@@ -2,6 +2,7 @@ import { el } from './ui.js';
 import { etat, sauver } from './store.js';
 import * as v from './vues.js';
 import { vueMatrice } from './matrice.js';
+import { vueDuerp } from './duerp.js';
 
 const main = document.getElementById('contenu');
 const bTheme = document.getElementById('theme');
@@ -24,13 +25,13 @@ function route() {
   const vues = {
     '': () => v.accueil(donnees, route), module: () => m && v.module(m), cours: () => v.cours(donnees, arg),
     tp: () => v.tp(donnees, arg), examen: () => m && v.examen(m), glossaire: () => v.glossaire(donnees), fiches: () => v.fiches(donnees),
-    matrice: () => vueMatrice(), epreuve: () => m && v.epreuve(m), referentiel: () => v.referentiel(donnees), historique: () => v.historique(), recherche: () => v.recherche(donnees, arg || '')
+    matrice: () => vueMatrice(), duerp: () => donnees.mods[3] && vueDuerp(), epreuve: () => m && v.epreuve(m), referentiel: () => v.referentiel(donnees), historique: () => v.historique(), recherche: () => v.recherche(donnees, arg || '')
   };
   const contenu = (Object.hasOwn(vues, page) && vues[page]()) || [el('h1', {}, 'Page introuvable'), el('p', {}, el('a', { href: '#/' }, 'Revenir à l\'accueil'))];
   main.replaceChildren(...contenu.flat(Infinity).filter(Boolean));
   document.querySelectorAll('nav a').forEach((a) => {
     const p = a.getAttribute('href').split('/')[1];
-    const actif = p === page || (p === 'module' && ['cours', 'tp', 'examen', 'epreuve', 'referentiel'].includes(page));
+    const actif = p === page || (p === 'module' && ['cours', 'tp', 'examen', 'epreuve', 'referentiel', 'duerp'].includes(page));
     if (actif) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
   document.title = (main.querySelector('h1')?.textContent || 'Accueil') + ' | QHSE Lab';

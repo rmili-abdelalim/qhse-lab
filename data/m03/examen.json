@@ -1,0 +1,482 @@
+[
+ {
+  "q": "Un « danger » est :",
+  "options": [
+   "ce qui peut causer un dommage",
+   "une note de 1 à 16",
+   "un accident déjà survenu",
+   "une amende"
+  ],
+  "bonne": 0,
+  "explication": "Le risque naît de l’exposition.",
+  "cours": "3-1"
+ },
+ {
+  "q": "Quelle phrase de risque est complète ?",
+  "options": [
+   "Escalier",
+   "Chute dans l’escalier en portant un carton, avec fracture possible",
+   "Manque d’attention",
+   "Sécurité des locaux"
+  ],
+  "bonne": 1,
+  "explication": "Source, exposition, conséquence.",
+  "cours": "3-1"
+ },
+ {
+  "q": "Une unité de travail est :",
+  "options": [
+   "obligatoirement un service",
+   "une seule personne",
+   "un regroupement de conditions d’exposition comparables",
+   "un étage entier"
+  ],
+  "bonne": 2,
+  "explication": "Notion à comprendre largement.",
+  "cours": "3-1"
+ },
+ {
+  "q": "Le document unique est dû à partir de :",
+  "options": [
+   "11 salariés",
+   "50 salariés",
+   "300 salariés",
+   "1 salarié"
+  ],
+  "bonne": 3,
+  "explication": "Dès le premier salarié.",
+  "cours": "3-1"
+ },
+ {
+  "q": "Quelle mesure passe en priorité ?",
+  "options": [
+   "La protection collective",
+   "Le gant",
+   "L’affiche",
+   "La signature d’une consigne"
+  ],
+  "bonne": 0,
+  "explication": "Article L4121-2.",
+  "cours": "3-1"
+ },
+ {
+  "q": "L’inventaire du document unique est organisé :",
+  "options": [
+   "par salaire",
+   "par unité de travail",
+   "par date d’embauche",
+   "par fournisseur"
+  ],
+  "bonne": 1,
+  "explication": "Article R4121-1.",
+  "cours": "3-1"
+ },
+ {
+  "q": "Le premier principe de prévention est :",
+  "options": [
+   "équiper chacun",
+   "informer par courriel",
+   "éviter les risques",
+   "assurer l’entreprise"
+  ],
+  "bonne": 2,
+  "explication": "Article L4121-2.",
+  "cours": "3-1"
+ },
+ {
+  "q": "Les résultats de l’évaluation tiennent compte de l’exposition différenciée selon :",
+  "options": [
+   "la nationalité",
+   "le salaire",
+   "la religion",
+   "le sexe"
+  ],
+  "bonne": 3,
+  "explication": "Article L4121-3.",
+  "cours": "3-1"
+ },
+ {
+  "q": "Le travail réel est :",
+  "options": [
+   "ce que la personne fait pour réussir malgré les aléas",
+   "la fiche de poste",
+   "le contrat",
+   "le règlement intérieur"
+  ],
+  "bonne": 0,
+  "explication": "À distinguer du prescrit.",
+  "cours": "3-2"
+ },
+ {
+  "q": "Quelle question ouvre l’entretien ?",
+  "options": [
+   "Vous respectez la consigne ?",
+   "Qu’est-ce qui vous gêne dans cette tâche ?",
+   "Tout va bien ?",
+   "Vous portez les gants ?"
+  ],
+  "bonne": 1,
+  "explication": "Question ouverte.",
+  "cours": "3-2"
+ },
+ {
+  "q": "Lequel est un fait ?",
+  "options": [
+   "L’équipe est négligente",
+   "L’agent s’en moque",
+   "La porte est tenue ouverte par un extincteur",
+   "Le site est mal tenu"
+  ],
+  "bonne": 2,
+  "explication": "Observable.",
+  "cours": "3-2"
+ },
+ {
+  "q": "Devant un danger grave et immédiat pendant l’observation :",
+  "options": [
+   "on note et on continue",
+   "on attend le rapport annuel",
+   "on photographie seulement",
+   "on arrête et on agit"
+  ],
+  "bonne": 3,
+  "explication": "La sécurité d’abord.",
+  "cours": "3-2"
+ },
+ {
+  "q": "Un écart à la consigne est d’abord :",
+  "options": [
+   "une information sur le travail",
+   "une faute certaine",
+   "un motif de sanction immédiate",
+   "sans intérêt"
+  ],
+  "bonne": 0,
+  "explication": "On cherche la cause.",
+  "cours": "3-2"
+ },
+ {
+  "q": "Pour le bruit, faute de certitude, on :",
+  "options": [
+   "devine une valeur",
+   "prévoit un mesurage par une personne compétente",
+   "l’ignore",
+   "demande à une IA la valeur du site"
+  ],
+  "bonne": 1,
+  "explication": "Pas de valeur inventée.",
+  "cours": "3-2"
+ },
+ {
+  "q": "Que ne met-on pas dans les constats ?",
+  "options": [
+   "Le lieu",
+   "L’heure",
+   "L’état de santé d’une personne nommée",
+   "L’activité"
+  ],
+  "bonne": 2,
+  "explication": "Vie privée.",
+  "cours": "3-2"
+ },
+ {
+  "q": "La brochure INRS ED 840 est :",
+  "options": [
+   "un document unique prêt à signer",
+   "une loi",
+   "une certification",
+   "une aide au repérage des risques"
+  ],
+  "bonne": 3,
+  "explication": "Aide, pas modèle imposé.",
+  "cours": "3-2"
+ },
+ {
+  "q": "Gravité 3 et fréquence 4 donnent :",
+  "options": [
+   "12",
+   "7",
+   "34",
+   "1"
+  ],
+  "bonne": 0,
+  "explication": "3 × 4.",
+  "cours": "3-3"
+ },
+ {
+  "q": "À traiter d’abord, hors mise en sécurité :",
+  "options": [
+   "gravité 2, fréquence 4",
+   "gravité 4, fréquence 1",
+   "gravité 1, fréquence 4",
+   "gravité 3, fréquence 2"
+  ],
+  "bonne": 1,
+  "explication": "La gravité 4 passe devant.",
+  "cours": "3-3"
+ },
+ {
+  "q": "Brut 8, maîtrise partielle : résiduel pédagogique ?",
+  "options": [
+   "8",
+   "4",
+   "6",
+   "2"
+  ],
+  "bonne": 2,
+  "explication": "8 × 0,75.",
+  "cours": "3-3"
+ },
+ {
+  "q": "La matrice est :",
+  "options": [
+   "une grille imposée par la loi",
+   "une norme obligatoire",
+   "un calcul du juge",
+   "un choix de l’entreprise, à écrire"
+  ],
+  "bonne": 3,
+  "explication": "Aucune grille imposée.",
+  "cours": "3-3"
+ },
+ {
+  "q": "Deux évaluateurs divergent. Tu :",
+  "options": [
+   "retournes aux faits sur le terrain",
+   "fais la moyenne",
+   "gardes la note la plus basse",
+   "supprimes la ligne"
+  ],
+  "bonne": 0,
+  "explication": "La moyenne cache le désaccord.",
+  "cours": "3-3"
+ },
+ {
+  "q": "Une note de 8 comparée à 4 signifie :",
+  "options": [
+   "un danger exactement double",
+   "un rang plus élevé, sans rapport de proportion",
+   "un coût double",
+   "deux victimes"
+  ],
+  "bonne": 1,
+  "explication": "Échelle ordinale.",
+  "cours": "3-3"
+ },
+ {
+  "q": "Le résiduel peut-il faire descendre la priorité d’une gravité 4 ?",
+  "options": [
+   "Oui, avec une affiche",
+   "Oui, sans accident récent",
+   "Non",
+   "Oui, la nuit"
+  ],
+  "bonne": 2,
+  "explication": "Règle QHSE Lab.",
+  "cours": "3-3"
+ },
+ {
+  "q": "Une bonne justification est :",
+  "options": [
+   "ça me semble élevé",
+   "comme d’habitude",
+   "note demandée par le chef",
+   "deux presque accidents depuis juin"
+  ],
+  "bonne": 3,
+  "explication": "Un fait.",
+  "cours": "3-3"
+ },
+ {
+  "q": "Mise à jour au moins annuelle à partir de :",
+  "options": [
+   "11 salariés",
+   "1 salarié",
+   "50 salariés",
+   "300 salariés"
+  ],
+  "bonne": 0,
+  "explication": "Article R4121-2.",
+  "cours": "3-4"
+ },
+ {
+  "q": "Autre déclencheur de mise à jour :",
+  "options": [
+   "un changement de logo",
+   "un aménagement important des conditions de travail",
+   "un nouvel exercice comptable seulement",
+   "les vacances"
+  ],
+  "bonne": 1,
+  "explication": "Article R4121-2.",
+  "cours": "3-4"
+ },
+ {
+  "q": "Les versions sont conservées au moins :",
+  "options": [
+   "1 an",
+   "5 ans",
+   "40 ans",
+   "10 ans"
+  ],
+  "bonne": 2,
+  "explication": "Conservation longue.",
+  "cours": "3-4"
+ },
+ {
+  "q": "À chaque mise à jour, le document est transmis :",
+  "options": [
+   "au client",
+   "à la presse",
+   "au tribunal",
+   "au service de prévention et de santé au travail"
+  ],
+  "bonne": 3,
+  "explication": "Article L4121-3-1.",
+  "cours": "3-4"
+ },
+ {
+  "q": "Le portail national de dépôt :",
+  "options": [
+   "n’a pas été mis en service",
+   "est obligatoire chaque mois",
+   "remplace le document",
+   "est géré par l’INRS"
+  ],
+  "bonne": 0,
+  "explication": "À suivre dans la veille.",
+  "cours": "3-4"
+ },
+ {
+  "q": "Que ne contient jamais le document ?",
+  "options": [
+   "L’unité de travail",
+   "Le diagnostic d’un salarié",
+   "La cotation",
+   "L’action prévue"
+  ],
+  "bonne": 1,
+  "explication": "Aucune donnée médicale.",
+  "cours": "3-4"
+ },
+ {
+  "q": "Peut-on antidater une mise à jour ?",
+  "options": [
+   "Oui avant un contrôle",
+   "Oui d’un mois",
+   "Non, jamais",
+   "Oui si le directeur signe"
+  ],
+  "bonne": 2,
+  "explication": "La trace doit être vraie.",
+  "cours": "3-4"
+ },
+ {
+  "q": "Un salarié veut consulter le document :",
+  "options": [
+   "seul le directeur peut le lire",
+   "il doit porter plainte",
+   "après dix ans",
+   "il y a accès selon les modalités affichées"
+  ],
+  "bonne": 3,
+  "explication": "Article R4121-4.",
+  "cours": "3-4"
+ },
+ {
+  "q": "Le PAPRIPACT concerne les entreprises d’au moins :",
+  "options": [
+   "50 salariés",
+   "1 salarié",
+   "11 salariés",
+   "1 000 salariés"
+  ],
+  "bonne": 0,
+  "explication": "Article L4121-3-1.",
+  "cours": "3-5"
+ },
+ {
+  "q": "En dessous de ce seuil, on consigne :",
+  "options": [
+   "rien",
+   "une liste d’actions dans le document unique",
+   "seulement le budget",
+   "une certification"
+  ],
+  "bonne": 1,
+  "explication": "Article L4121-3-1.",
+  "cours": "3-5"
+ },
+ {
+  "q": "Le programme annuel comprend notamment :",
+  "options": [
+   "les salaires",
+   "les diagnostics",
+   "coûts estimés, indicateurs et calendrier",
+   "les notes d’examen"
+  ],
+  "bonne": 2,
+  "explication": "Article L4121-3-1.",
+  "cours": "3-5"
+ },
+ {
+  "q": "Quel est un indicateur de résultat ?",
+  "options": [
+   "Appareils achetés",
+   "Affiches posées",
+   "Réunions tenues",
+   "Alerte reçue en tout point lors de l’essai"
+  ],
+  "bonne": 3,
+  "explication": "Il montre l’effet.",
+  "cours": "3-5"
+ },
+ {
+  "q": "Danger grave et budget épuisé :",
+  "options": [
+   "arrêter ou isoler en attendant la mesure",
+   "attendre l’an prochain",
+   "baisser la gravité",
+   "retirer la ligne"
+  ],
+  "bonne": 0,
+  "explication": "La protection n’attend pas.",
+  "cours": "3-5"
+ },
+ {
+  "q": "11 actions faites sur 18 : avancement ?",
+  "options": [
+   "18 %",
+   "environ 61 %",
+   "39 %",
+   "11 %"
+  ],
+  "bonne": 1,
+  "explication": "11 ÷ 18.",
+  "cours": "3-5"
+ },
+ {
+  "q": "Une action est close quand :",
+  "options": [
+   "le devis est demandé",
+   "la réunion est finie",
+   "son efficacité est vérifiée",
+   "le courriel est envoyé"
+  ],
+  "bonne": 2,
+  "explication": "Vérifier sur le terrain.",
+  "cours": "3-5"
+ },
+ {
+  "q": "Le CSE, à partir de 50 salariés, sur le programme annuel :",
+  "options": [
+   "n’est jamais informé",
+   "décide seul",
+   "le finance",
+   "est consulté"
+  ],
+  "bonne": 3,
+  "explication": "Article L2312-27.",
+  "cours": "3-5"
+ }
+]

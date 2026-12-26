@@ -1,0 +1,99 @@
+Coter sert à discuter et à choisir un ordre. Une note ne mesure pas la réalité : elle rend un raisonnement visible et contestable.
+
+## Deux critères, une règle écrite
+La loi impose d'évaluer, pas une grille particulière. L'entreprise définit ses critères et les écrit. QHSE Lab utilise une grille pédagogique : gravité de 1 à 4 et fréquence d'exposition de 1 à 4.
+
+@tab La grille pédagogique de QHSE Lab.
+Niveau | Gravité | Fréquence d'exposition
+1 | Soins légers | Rare
+2 | Arrêt de courte durée | Quelques fois par an
+3 | Séquelles possibles | Chaque semaine
+4 | Décès ou invalidité possible | Chaque jour
+
+@img matrice | Une matrice croise la gravité et la fréquence ; les cases vont de faible à critique | La couleur aide à voir ; la phrase de justification explique.
+
+La note est le produit : de 1 à 16. Faible de 1 à 3, modéré de 4 à 6, élevé de 8 à 9, critique de 12 à 16.
+
+## Les limites du produit
+- Une gravité 4 rare vaut 4, comme une gêne légère quotidienne : on ne les traite pas pareil.
+- Les notes 5, 7, 10 ou 11 n'existent pas : l'écart entre deux notes n'a pas de sens arithmétique.
+- Additionner des notes pour comparer des services n'apprend rien.
+- Deux évaluateurs peuvent coter différemment : la discussion vaut plus que le chiffre.
+
+C'est pourquoi la règle de priorité passe avant le produit : mise en sécurité immédiate d'abord, gravité 4 ensuite, puis la note.
+
+## La maîtrise, à part
+On peut indiquer si les mesures existantes sont faibles, partielles ou bonnes. QHSE Lab calcule alors un risque résiduel avec les coefficients 1, 0,75 et 0,5. C'est une convention pédagogique, ni une norme ni une méthode officielle. Une maîtrise « bonne » non vérifiée ne doit pas faire disparaître un risque grave : le résiduel ne baisse jamais la priorité.
+
+## Justifier en une ligne
+Une bonne justification cite un fait : « passage emprunté toute la journée », « chute de plus de trois mètres possible », « deux presque accidents depuis juin ». « Ça me paraît élevé » n'est pas une justification.
+
+## Calculs pas à pas
+Exemple : rampe de parking, gravité 4, fréquence 3. Note : 4 × 3 = 12, critique. Maîtrise partielle : 12 × 0,75 = 9. La priorité reste « gravité 4 ».
+
+Exemple : reflets sur écran, gravité 1, fréquence 4. Note : 4, modéré. Maîtrise faible : 4 × 1 = 4. On la traitera après les risques graves, mais on la traitera : elle touche beaucoup de monde.
+
+@tab Cinq situations à classer.
+Situation | G | F | Note | Ordre de traitement
+Accès toiture sans protection, mensuel | 4 | 2 | 8 | Gravité 4 : en tête
+Câble en travers du passage, chaque jour | 2 | 4 | 8 | Après la gravité 4
+Agression verbale à l'accueil, chaque semaine | 2 | 3 | 6 | Modéré, à suivre avec l'organisation
+Agent seul la nuit sans alarme | 4 | 4 | 16 | Mise en sécurité immédiate
+Chaise usée | 1 | 4 | 4 | Modéré
+
+## Les risques à méthodes spécifiques
+Certains risques demandent une méthode propre et parfois des mesurages : chimique, bruit, vibrations, incendie et explosion, rayonnements. La grille simple sert à les signaler et à les planifier, pas à conclure.
+
+## Chercher la mesure avant de finir de coter
+Pour chaque risque, remonte les principes de prévention : peut-on supprimer ? protéger collectivement ? organiser ? équiper ? informer ? Écris au moins deux options quand la première est un équipement individuel.
+
+@cas Cas complexe : deux évaluateurs, deux notes
+Pour « manutention de cartons d'archives », la responsable administrative cote gravité 2, fréquence 1. L'agent qui les porte cote gravité 3, fréquence 3. Les archives sont déplacées « deux fois par an », mais l'agent en porte chaque semaine pour les services.
+? Calcule les deux notes.
+= 2 × 1 = 2, faible. 3 × 3 = 9, élevé.
+? Fais-tu la moyenne ?
+= Non. La moyenne cache le désaccord. On vérifie les faits : ici la responsable ne voyait que le déménagement annuel, pas les portages hebdomadaires.
+? Que notes-tu ?
+= La cotation retenue après observation, sa justification (portages chaque semaine, escaliers sans aide) et les actions : chariot, rangement à hauteur, organisation des demandes.
+? Et si aucun accident n'a jamais eu lieu ?
+= Cela ne baisse pas la gravité possible. Les troubles liés aux manutentions s'installent aussi lentement.
+
+@exo Calculer et classer
+? Gravité 3, fréquence 2, maîtrise bonne : brute et résiduelle ?
+= 6, puis 6 × 0,5 = 3. La priorité reste celle de la note brute, « modéré ».
+? Gravité 4, fréquence 1 et gravité 2, fréquence 4 : laquelle d'abord ?
+= La gravité 4, bien que sa note (4) soit plus basse que 8.
+? Peut-on dire qu'un risque à 8 est « deux fois plus dangereux » qu'un risque à 4 ?
+= Non. L'échelle sert à ordonner, pas à mesurer des proportions.
+
+## Atelier numérique : la matrice dans le tableur
+Dans le registre fourni, la note, le résiduel et la priorité se calculent seuls. Modifie la fréquence d'un risque et observe la priorité. Filtre ensuite sur la gravité 4 : c'est ta première réunion d'action.
+
+## Livrable professionnel
+@liv Règle de cotation, exemple rempli
+Entreprise : Tertiaire du Canal (fictive)
+Version : 1, datée et jointe au document unique
+Élément | Règle écrite
+Gravité | 1 soins légers, 2 arrêt court, 3 séquelles, 4 décès ou invalidité possible
+Fréquence | 1 rare, 2 quelques fois par an, 3 chaque semaine, 4 chaque jour
+Priorité | Mise en sécurité, puis gravité 4, puis note
+Justification | Un fait observable par cotation
+Désaccord | Retour sur le terrain avec les personnes concernées
+Révision | Règle revue à chaque mise à jour annuelle
+@fin
+
+## Professional English
+@tab Cinq mots de la cotation.
+English | Français
+Severity | Gravité
+Likelihood | Probabilité
+Frequency | Fréquence
+Residual risk | Risque résiduel
+Risk matrix | Matrice des risques
+
+Phrase utile : « Severity comes first. » (La gravité passe en premier.)
+
+## Production personnelle (1 h)
+- Cote cinq situations de ton bâtiment fictif avec une justification chacune.
+- Fais coter deux d'entre elles par une autre personne et explique l'écart.
+- Écris, en cinq lignes, les limites de ta grille.

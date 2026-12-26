@@ -1,0 +1,82 @@
+[
+ {
+  "cours": "3-1",
+  "titre": "La démarche d’évaluation et les unités de travail",
+  "points": [
+   "Une phrase de risque dit la source, l’exposition et la conséquence.",
+   "L’unité de travail regroupe des conditions comparables.",
+   "Supprimer et protéger collectivement avant d’équiper.",
+   "Préparer : pilote, périmètre, documents, méthode, calendrier."
+  ],
+  "questions": [
+   [
+    "Danger ou risque : un câble ?",
+    "Le câble sous tension est un danger."
+   ]
+  ]
+ },
+ {
+  "cours": "3-2",
+  "titre": "Observer le travail réel",
+  "points": [
+   "Un écart est une information, pas une faute.",
+   "Trois sources : observer, écouter, lire.",
+   "Aucune donnée de santé ni nom dans les constats.",
+   "Moments à observer : nuit, pointe, fin de vacation, intervention rare."
+  ],
+  "questions": [
+   [
+    "Deux sources à croiser avec l’observation ?",
+    "La parole et les écrits."
+   ]
+  ]
+ },
+ {
+  "cours": "3-3",
+  "titre": "Coter et hiérarchiser",
+  "points": [
+   "La note ordonne, elle ne mesure pas.",
+   "Mise en sécurité, puis gravité 4, puis note.",
+   "Une justification cite un fait.",
+   "Échelle pédagogique 1 à 4 ; faible, modéré, élevé, critique."
+  ],
+  "questions": [
+   [
+    "4 × 2 et 2 × 4 : même priorité ?",
+    "Non : la gravité 4 d’abord."
+   ]
+  ]
+ },
+ {
+  "cours": "3-4",
+  "titre": "Construire et mettre à jour le DUERP",
+  "points": [
+   "Au moins annuel à partir de 11 salariés, et à chaque changement important.",
+   "Versions conservées 40 ans au moins.",
+   "Aucune donnée médicale.",
+   "Accès : salariés, CSE, santé au travail, inspection, Carsat."
+  ],
+  "questions": [
+   [
+    "Durée de conservation ?",
+    "Au moins 40 ans."
+   ]
+  ]
+ },
+ {
+  "cours": "3-5",
+  "titre": "Du DUERP au programme de prévention",
+  "points": [
+   "50 salariés et plus : programme annuel.",
+   "Indicateur de résultat, pas seulement de moyen.",
+   "Un danger immédiat n’attend pas le budget.",
+   "Une mesure : quoi, qui, coût, date, indicateur, preuve."
+  ],
+  "questions": [
+   [
+    "Seuil du PAPRIPACT ?",
+    "50 salariés."
+   ]
+  ]
+ }
+]

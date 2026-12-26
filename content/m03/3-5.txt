@@ -1,0 +1,89 @@
+Une évaluation sans action change un classeur, pas le travail. Ce cours transforme les priorités en programme, avec des moyens, des dates et des preuves.
+
+@img programme | Du document unique au terrain : priorités, mesures, moyens et calendrier, réalisation, vérification de l'efficacité, puis retour au document unique | Une action close sans vérification n'est pas terminée.
+
+## Liste d'actions ou PAPRIPACT
+@tab Ce que prévoit l'article L4121-3-1.
+Effectif | Forme attendue
+Moins de 50 salariés | Liste d'actions de prévention et de protection, consignée dans le document unique
+50 salariés et plus | Programme annuel de prévention des risques professionnels et d'amélioration des conditions de travail (PAPRIPACT)
+
+Le programme annuel fixe la liste détaillée des mesures de l'année, avec leurs conditions d'exécution, des indicateurs de résultat et l'estimation du coût. Il identifie les ressources mobilisables et comprend un calendrier. Le CSE est consulté sur ce programme dans les entreprises d'au moins 50 salariés (article L2312-27).
+
+## Une mesure bien définie
+- Quoi : une action observable, pas « sensibiliser ».
+- Contre quel risque : la ligne du document unique.
+- Qui : une personne ou une fonction, pas « tout le monde ».
+- Avec quoi : budget, temps, compétence.
+- Quand : une date.
+- Indicateur de résultat : ce qui montre que le risque a baissé.
+- Preuve : facture, rapport, photo sans personne, relevé d'essai.
+
+## Indicateur de moyen, indicateur de résultat
+@tab Deux familles à ne pas confondre.
+Action | Indicateur de moyen | Indicateur de résultat
+Dispositif pour travailleur isolé | Nombre d'appareils achetés | Délai d'intervention mesuré lors d'un essai
+Formation aux gestes | Personnes formées | Portages lourds supprimés ou réduits à l'observation
+Garde-corps en toiture | Devis signé | Accès protégés sur les accès existants
+
+## Choisir avec un budget limité
+On ne « reporte » pas un danger grave et immédiat faute de budget : on arrête, on isole ou on interdit en attendant. Ensuite on arbitre : gravité, nombre de personnes, efficacité de la mesure, délai, coût.
+
+Exemple : budget de 12 000 euros. Garde-corps en toiture 6 800, dispositif d'alerte pour agents isolés 2 400, fauteuils 3 500, stores 1 900. Total demandé : 14 600. Les deux premières actions coûtent 9 200 et traitent des gravités 4. Il reste 2 800 : stores (1 900) maintenant, fauteuils proposés en deux tranches. Écris ce qui est reporté et pourquoi.
+
+## Suivre
+- Une revue courte chaque mois : retards, blocages, décisions à prendre.
+- Un point au CSE aux réunions santé et sécurité.
+- Une vérification d'efficacité sur le terrain, avec les personnes concernées.
+- Un bilan annuel qui nourrit le programme suivant.
+
+## Calculs de suivi
+Exemple : 18 mesures au programme, 11 réalisées à la fin juin, budget annuel 30 000 euros, 14 400 engagés. Avancement : 11 ÷ 18 = 61 %. Consommation du budget : 14 400 ÷ 30 000 = 48 %. L'écart peut venir d'actions peu coûteuses faites d'abord : vérifie que les plus graves ne sont pas en retard.
+
+@cas Cas complexe : le programme refusé
+La direction de Tertiaire du Canal veut retirer le garde-corps (6 800 euros) et le remplacer par « un harnais et une consigne ». L'accès à la toiture a lieu chaque mois par des salariés et des prestataires.
+? Que dis-tu avec les principes de prévention ?
+= La protection collective a la priorité sur la protection individuelle ; le harnais suppose des points d'ancrage, une formation, des vérifications et un secours, et ne protège que celui qui l'utilise correctement.
+? Que proposes-tu si le garde-corps ne peut pas être posé avant trois mois ?
+= Accès interdit ou strictement encadré avec une protection adaptée et vérifiée, moyens d'accès sûrs, date de pose écrite.
+? La direction maintient son refus. Que fais-tu ?
+= Écrire le risque, les options, les coûts et la recommandation, demander une décision datée, l'inscrire et en informer le CSE selon ses attributions. Tu conseilles ; tu ne falsifies pas la priorité.
+? Que ne fais-tu pas ?
+= Baisser la gravité pour faire sortir la ligne des priorités.
+
+@exo Moyen ou résultat ?
+? « 40 personnes formées à l'évacuation. »
+= Indicateur de moyen.
+? « Évacuation réalisée en 4 minutes lors de l'exercice, contre 7 auparavant. »
+= Indicateur de résultat.
+? Une action est « faite » mais les agents n'utilisent pas le nouvel appareil. Close ?
+= Non. Il faut comprendre pourquoi et corriger.
+
+## Atelier numérique : suivre le programme
+Le modèle tableur contient une feuille PAPRIPACT avec coût, échéance et alerte de retard. Additionne les coûts, filtre les retards, prépare un graphique simple. L'IA peut suggérer des indicateurs à partir d'une mesure fictive : garde seulement ceux que tu sais mesurer.
+
+## Livrable professionnel
+@liv PAPRIPACT, extrait rempli
+Entreprise : Tertiaire du Canal (fictive), 62 salariés, année 2027
+Budget fictif de prévention : 12 000 euros
+Risque et priorité | Mesure | Conditions | Coût | Responsable et échéance | Indicateur de résultat
+Chute en toiture, gravité 4 | Garde-corps et accès réglementé | Entreprise qualifiée, plan de prévention | 6 800 | Directeur technique, 31/03 | Accès existants protégés et vérifiés
+Agent isolé de nuit, gravité 4 | Alarme pour travailleur isolé et couverture du sous-sol | Essais sur tout le parcours, procédure de secours | 2 400 | Responsable sécurité, 31/01 | Alerte reçue en tout point, délai testé
+Reflets sur écrans, modéré | Stores | Choix avec les occupants | 1 900 | Services généraux, 30/06 | Gêne disparue à l'observation
+@fin
+
+## Professional English
+@tab Cinq mots du plan.
+English | Français
+Action plan | Plan d'action
+Annual prevention programme | Programme annuel de prévention
+Deadline | Échéance
+Budget | Budget
+Effectiveness check | Vérification de l'efficacité
+
+Phrase utile : « Who is the action owner? » (Qui est responsable de l'action ?)
+
+## Production personnelle (1 h)
+- Construis un programme de cinq mesures sur ton bâtiment fictif, avec coût et indicateur de résultat.
+- Refais-le avec la moitié du budget et justifie ce que tu reportes, sans reporter les mesures immédiates.
+- Prépare deux minutes de présentation au CSE.

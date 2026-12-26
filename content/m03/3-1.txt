@@ -1,0 +1,89 @@
+Évaluer les risques, ce n'est pas remplir un tableau un vendredi soir. C'est comprendre qui fait quoi, avec quoi, dans quelles conditions, puis décider. Ce cours pose la démarche avant la première ligne du document.
+
+@img demarche | Boucle en cinq étapes : préparer, découper en unités de travail, identifier et analyser, décider les actions, suivre et mettre à jour, puis recommencer | La boucle ne se ferme jamais : chaque changement la relance.
+
+## Ce que demande la loi
+L'employeur évalue les risques pour la santé et la sécurité (article L4121-3 du Code du travail), dans le choix des procédés, des équipements, des substances, des aménagements et de l'organisation des postes. L'évaluation tient compte de l'impact différencié de l'exposition selon le sexe. Les résultats sont transcrits dans le document unique, avec un inventaire par unité de travail (article R4121-1).
+
+Le document unique est dû dès le premier salarié. Aucun modèle n'est imposé : la forme est libre, papier ou numérique, à condition d'être complète, datée, accessible et conservée.
+
+## Trois mots à ne pas confondre
+@tab Danger, risque, situation dangereuse.
+Mot | Sens | Exemple dans un immeuble de bureaux
+Danger | Ce qui peut faire mal | Un conducteur électrique sous tension
+Situation d'exposition | Le moment où une personne y est exposée | Un agent entre dans un local avec de l'eau au sol
+Risque | La combinaison d'un dommage possible et de sa probabilité | Électrisation de l'agent pendant sa ronde
+
+Une phrase de risque complète contient la source, la situation d'exposition et la conséquence. « Électricité » n'aide personne à agir.
+
+## Préparer avant d'observer
+- Désigner qui pilote et qui contribue : salarié compétent, CSE, service de prévention et de santé au travail, encadrement, salariés.
+- Fixer le périmètre : sites, horaires, nuit, week-end, télétravail, interventions à l'extérieur.
+- Réunir les documents : accidents et presque accidents, maladies déclarées, fiches de données de sécurité, rapports de vérification, registre de sécurité, fiche d'entreprise du médecin du travail, plans de prévention.
+- Choisir la méthode de cotation et l'écrire avant de coter.
+- Annoncer le calendrier et ce que l'on fera des remarques.
+
+## Découper en unités de travail
+Une unité de travail regroupe des personnes exposées à des conditions comparables. Ce n'est pas forcément un poste, un métier ou un service. La circulaire DRT n° 6 du 18 avril 2002 la décrit comme une notion à comprendre au sens large : un lieu, une activité ou une situation peuvent la définir.
+
+@tab Trois façons de découper un même bâtiment.
+Découpage | Avantage | Piège
+Par métier (accueil, sécurité, ménage) | Parle aux équipes | Oublie les lieux partagés
+Par lieu (parking, toiture, locaux techniques) | Rien n'échappe sur le plan | Oublie l'organisation et la nuit
+Par activité (ronde, livraison, maintenance) | Suit le travail réel | Demande plus de temps d'observation
+
+Un découpage mixte est souvent le plus juste. Il doit permettre à chaque salarié de se reconnaître dans au moins une unité.
+
+## Les neuf principes, boussole de la décision
+L'article L4121-2 fixe l'ordre d'idées : éviter le risque ; évaluer ce qu'on ne peut pas éviter ; combattre à la source ; adapter le travail à la personne ; tenir compte de la technique ; remplacer le dangereux par ce qui l'est moins ; planifier ; donner la priorité aux protections collectives ; donner les instructions. L'équipement individuel et la consigne viennent après, pas à la place.
+
+@img hierarchie | Pyramide des mesures : supprimer le risque, puis protection collective, puis organisation, puis protection individuelle, puis information et formation | Plus on est en haut, moins la sécurité dépend de la vigilance de chacun.
+
+## Exemple chiffré : la taille du travail
+Exemple : 6 unités de travail, en moyenne 5 situations à risque chacune, 12 minutes de discussion par situation. 6 × 5 = 30 situations. 30 × 12 = 360 minutes, soit 6 heures, sans compter l'observation. Mieux vaut l'annoncer que bâcler.
+
+@cas Cas : le découpage de Tertiaire du Canal
+Société fictive de 62 salariés : deux immeubles de bureaux, un parking, un restaurant d'entreprise géré par un prestataire, des agents de sécurité présents jour et nuit, 14 salariés en télétravail deux jours par semaine.
+? Propose six unités de travail.
+= Par exemple : accueil et poste de sécurité ; rondes et interventions techniques, dont la nuit ; bureaux ; télétravail ; parking et livraisons ; maintenance en toiture et locaux techniques.
+? Le restaurant est géré par un prestataire : l'ignores-tu ?
+= Non. Le prestataire évalue les risques de ses salariés. L'employeur du site traite la coactivité et les risques que le lieu fait peser sur ses propres salariés et sur la coordination.
+? Où places-tu le travail de nuit ?
+= Pas seulement dans une unité à part : c'est une condition qui aggrave plusieurs situations (isolement, fatigue, secours plus lents). Il se note dans chaque unité concernée.
+
+@exo Danger ou risque ?
+? « Escabeau » : est-ce une phrase de risque ?
+= Non, c'est au plus un équipement. Exemple complet : chute depuis un escabeau pendant le changement d'un luminaire, pouvant entraîner une fracture.
+? Faut-il un document unique pour une association avec un seul salarié ?
+= Oui, dès le premier salarié.
+? Une entreprise recopie le document d'une autre. Que manque-t-il ?
+= Ses unités de travail, son travail réel, ses salariés et ses décisions : le document ne décrit pas ses risques.
+
+## Livrable professionnel
+@liv Note de cadrage de l'évaluation, exemple rempli
+Entreprise : Tertiaire du Canal (fictive), 62 salariés
+Objet : mise à jour du document unique pour le premier trimestre
+Rubrique | Contenu
+Pilote | Responsable sécurité, avec l'appui d'un intervenant du service de santé au travail
+Participants | Deux élus du CSE, un agent de nuit, le responsable maintenance, l'accueil
+Périmètre | Deux immeubles, parking, télétravail, interventions de nuit
+Méthode | Gravité et fréquence de 1 à 4, maîtrise indiquée à part
+Calendrier | Observation en janvier, atelier en février, avis du CSE en mars
+Suites | Programme annuel de prévention et suivi trimestriel
+@fin
+
+## Professional English
+@tab Cinq mots de la démarche.
+English | Français
+Hazard | Danger
+Risk assessment | Évaluation des risques
+Work unit | Unité de travail
+Exposure | Exposition
+Prevention measure | Mesure de prévention
+
+Phrase utile : « We assess the risks for each work unit. » (Nous évaluons les risques pour chaque unité de travail.)
+
+## Production personnelle (1 h)
+- Choisis un bâtiment fictif inspiré de ton expérience et découpe-le en 5 à 7 unités.
+- Pour chacune, écris qui y travaille, à quelles heures, et une chose que tu ne sais pas encore.
+- Rédige ta note de cadrage en une page.

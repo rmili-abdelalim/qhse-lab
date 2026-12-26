@@ -1,0 +1,115 @@
+C = 'consulté le 26/12/2026'
+def R(t, u): return {'titre': t, 'url': u, 'date': C}
+def T(a): return R(f'Code du travail, article {a}', 'https://code.travail.gouv.fr/code-du-travail/' + a.lower())
+REF = {a.lower(): T(a) for a in 'L4121-2 L4121-3 L4121-3-1 R4121-1 R4121-1-1 R4121-2 R4121-4 R4741-1 L2312-27'.split()}
+REF.update({
+ 'sp': R('Service-public, document unique d’évaluation des risques (DUERP)', 'https://entreprendre.service-public.gouv.fr/vosdroits/F35360'),
+ 'inrs': R('INRS, document unique d’évaluation des risques', 'https://www.inrs.fr/demarche/document-unique'),
+ 'ed840': R('INRS ED 840, évaluation des risques : aide au repérage', 'https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-840.pdf'),
+ 'ed6564': R('INRS ED 6564, le document unique', 'https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6564.pdf'),
+ 'portail': R('Réponse du ministère du Travail sur le portail de dépôt (synthèse Swim Legal)', 'https://www.swim.legal/blog/reforme-document-unique-reponse-ministere-travail'),
+})
+DUREE = '3 h'
+TEMPS = [['Lecture et prise de notes', '1 h'], ['Exercices et cas, réponses écrites avant le corrigé', '40 min'], ['Livrable à refaire et atelier numérique', '20 min'], ['Production personnelle', '1 h']]
+def K(i, titre, obj, retenir, refs): return {'id': i, 'titre': titre, 'objectifs': obj, 'retenir': retenir, 'refs': refs}
+COURS = [
+ K('3-1', 'La démarche d’évaluation et les unités de travail', ['Distinguer danger, exposition et risque', 'Préparer une évaluation', 'Découper un site en unités de travail', 'Appliquer les principes de prévention'], ['Une phrase de risque dit la source, l’exposition et la conséquence.', 'L’unité de travail regroupe des conditions comparables.', 'Supprimer et protéger collectivement avant d’équiper.'], 'l4121-3 r4121-1 l4121-2 inrs sp'),
+ K('3-2', 'Observer le travail réel', ['Distinguer travail prescrit et travail réel', 'Mener une observation et un entretien', 'Repérer les familles de risques', 'Rédiger des faits sans jugement'], ['Un écart est une information, pas une faute.', 'Trois sources : observer, écouter, lire.', 'Aucune donnée de santé ni nom dans les constats.'], 'ed840 inrs'),
+ K('3-3', 'Coter et hiérarchiser', ['Écrire une règle de cotation', 'Calculer notes et résiduel', 'Connaître les limites d’une matrice', 'Hiérarchiser avec la gravité'], ['La note ordonne, elle ne mesure pas.', 'Mise en sécurité, puis gravité 4, puis note.', 'Une justification cite un fait.'], 'l4121-3 l4121-2 inrs'),
+ K('3-4', 'Construire et mettre à jour le DUERP', ['Citer le contenu du document unique', 'Connaître les déclencheurs de mise à jour', 'Organiser conservation et accès', 'Rédiger une ligne utile'], ['Au moins annuel à partir de 11 salariés, et à chaque changement important.', 'Versions conservées 40 ans au moins.', 'Aucune donnée médicale.'], 'r4121-1 r4121-1-1 r4121-2 r4121-4 l4121-3-1 r4741-1 sp ed6564 portail'),
+ K('3-5', 'Du DUERP au programme de prévention', ['Choisir entre liste d’actions et PAPRIPACT', 'Définir une mesure vérifiable', 'Arbitrer un budget', 'Suivre et vérifier l’efficacité'], ['50 salariés et plus : programme annuel.', 'Indicateur de résultat, pas seulement de moyen.', 'Un danger immédiat n’attend pas le budget.'], 'l4121-3-1 l2312-27 l4121-2 sp inrs'),
+]
+def TPx(i, titre, duree, livrable, contexte, consignes, corrige, grille): return {'id': i, 'titre': titre, 'duree': duree, 'livrable': livrable, 'contexte': contexte, 'consignes': consignes, 'corrige': corrige, 'grille': grille}
+TP = [
+ TPx('m3tp1', 'TP 1 : découper et repérer', '1 h 45', 'Unités de travail et 10 phrases de risque',
+  'Centre d’affaires des Tilleuls (fictif) : 30 salariés, accueil, bureaux, une cuisine partagée, un local d’archives en sous-sol, un technicien de maintenance, un agent de sécurité la nuit.',
+  ['Propose 5 à 6 unités de travail et justifie le découpage.', 'Écris 10 risques en phrases complètes.', 'Indique pour chacun les personnes exposées.', 'Note 3 informations à aller chercher.'],
+  ['Unités possibles : accueil, bureaux, cuisine partagée, archives, maintenance, sécurité de nuit.', 'Exemples : chute dans l’escalier du sous-sol en portant un carton ; électrisation du technicien lors d’un dépannage ; agression de l’agent d’accueil ; absence de secours pour l’agent seul la nuit ; brûlure à la bouilloire ; troubles liés à l’écran.', 'À chercher : accidents et presque accidents, fiches de données de sécurité des produits, rapports de vérification électrique et incendie.'],
+  ['Chaque salarié appartient à une unité', 'Le travail de nuit est traité', 'Chaque phrase dit source, exposition et conséquence', 'Les prestataires sont pris en compte', 'Des informations manquantes sont listées']),
+ TPx('m3tp2', 'TP 2 : construire le DUERP', '1 h 45', 'Un document unique de 8 lignes dans le simulateur ou le tableur',
+  'Tertiaire du Canal (fictif), 62 salariés. Constats : agent seul la nuit sans alarme ; accès toiture sans protection ; câbles devant une armoire ; piétons sur la rampe du parking ; eau près d’un tableau électrique ; reflets sur les écrans ; cartons dans l’escalier ; produit d’entretien transvasé sans étiquette.',
+  ['Saisis les 8 situations par unité de travail.', 'Cote et justifie chacune.', 'Signale les mises en sécurité immédiates.', 'Exporte le document et relis l’ordre des priorités.'],
+  ['Mises en sécurité immédiates : eau près du tableau (accès empêché, personne habilitée), agent seul sans alarme, issue ou escalier encombré.', 'Gravité 4 : toiture, électricité, heurt sur la rampe, agent isolé.', 'Produit transvasé : retirer le contenant non identifié, contenant d’origine étiqueté, fiche de données de sécurité.', 'Deux cotations différentes peuvent être justes si le fait cité les soutient ; l’ordre gravité 4 d’abord doit être respecté.'],
+  ['8 lignes avec unité et phrase complète', 'Une justification factuelle par cotation', 'Les mises en sécurité sont signalées', 'Personne non habilitée : aucune manipulation électrique', 'La gravité 4 passe avant la note']),
+ TPx('m3tp3', 'TP 3 : bâtir le PAPRIPACT', '1 h 45', 'Un programme de 5 mesures et une note d’arbitrage',
+  'Suite du TP 2. Budget fictif : 10 000 euros. Devis fictifs : garde-corps 6 800 ; alarme travailleur isolé 2 400 ; réparation de la fuite 600 ; cheminement piéton 900 ; stores 1 900 ; rangement des câbles 250.',
+  ['Choisis les mesures et justifie.', 'Pour chacune : conditions, coût, responsable, échéance, indicateur de résultat.', 'Dis ce que tu reportes et comment tu protèges en attendant.'],
+  ['Total des devis : 12 850 euros, au-delà du budget.', 'Gravités 4 : 6 800 + 2 400 + 600 + 900 = 10 700, qui dépasse déjà de 700 : on ne supprime pas, on demande une rallonge écrite ou une tranche, avec accès toiture interdit ou protégé en attendant.', 'Câbles (250) : faisable vite, à arbitrer avec la demande de rallonge ; stores reportés avec une organisation provisoire.'],
+  ['Le total est calculé juste', 'Aucun danger grave laissé sans protection', 'Chaque mesure a un indicateur de résultat', 'Le report est écrit et daté', 'La demande à la direction est claire']),
+]
+EXAMEN = []
+def Q(c, q, bonne, autres, ex):
+    i = len([x for x in EXAMEN if x['cours'] == c]) % 4
+    o = autres[:]; o.insert(i, bonne)
+    EXAMEN.append({'q': q, 'options': o, 'bonne': i, 'explication': ex, 'cours': c})
+def lot(c, l):
+    for q in l: Q(c, q[0], q[1], q[2], q[3])
+lot('3-1', [
+ ('Un « danger » est :', 'ce qui peut causer un dommage', ['une note de 1 à 16', 'un accident déjà survenu', 'une amende'], 'Le risque naît de l’exposition.'),
+ ('Quelle phrase de risque est complète ?', 'Chute dans l’escalier en portant un carton, avec fracture possible', ['Escalier', 'Manque d’attention', 'Sécurité des locaux'], 'Source, exposition, conséquence.'),
+ ('Une unité de travail est :', 'un regroupement de conditions d’exposition comparables', ['obligatoirement un service', 'une seule personne', 'un étage entier'], 'Notion à comprendre largement.'),
+ ('Le document unique est dû à partir de :', '1 salarié', ['11 salariés', '50 salariés', '300 salariés'], 'Dès le premier salarié.'),
+ ('Quelle mesure passe en priorité ?', 'La protection collective', ['Le gant', 'L’affiche', 'La signature d’une consigne'], 'Article L4121-2.'),
+ ('L’inventaire du document unique est organisé :', 'par unité de travail', ['par salaire', 'par date d’embauche', 'par fournisseur'], 'Article R4121-1.'),
+ ('Le premier principe de prévention est :', 'éviter les risques', ['équiper chacun', 'informer par courriel', 'assurer l’entreprise'], 'Article L4121-2.'),
+ ('Les résultats de l’évaluation tiennent compte de l’exposition différenciée selon :', 'le sexe', ['la nationalité', 'le salaire', 'la religion'], 'Article L4121-3.')])
+lot('3-2', [
+ ('Le travail réel est :', 'ce que la personne fait pour réussir malgré les aléas', ['la fiche de poste', 'le contrat', 'le règlement intérieur'], 'À distinguer du prescrit.'),
+ ('Quelle question ouvre l’entretien ?', 'Qu’est-ce qui vous gêne dans cette tâche ?', ['Vous respectez la consigne ?', 'Tout va bien ?', 'Vous portez les gants ?'], 'Question ouverte.'),
+ ('Lequel est un fait ?', 'La porte est tenue ouverte par un extincteur', ['L’équipe est négligente', 'L’agent s’en moque', 'Le site est mal tenu'], 'Observable.'),
+ ('Devant un danger grave et immédiat pendant l’observation :', 'on arrête et on agit', ['on note et on continue', 'on attend le rapport annuel', 'on photographie seulement'], 'La sécurité d’abord.'),
+ ('Un écart à la consigne est d’abord :', 'une information sur le travail', ['une faute certaine', 'un motif de sanction immédiate', 'sans intérêt'], 'On cherche la cause.'),
+ ('Pour le bruit, faute de certitude, on :', 'prévoit un mesurage par une personne compétente', ['devine une valeur', 'l’ignore', 'demande à une IA la valeur du site'], 'Pas de valeur inventée.'),
+ ('Que ne met-on pas dans les constats ?', 'L’état de santé d’une personne nommée', ['Le lieu', 'L’heure', 'L’activité'], 'Vie privée.'),
+ ('La brochure INRS ED 840 est :', 'une aide au repérage des risques', ['un document unique prêt à signer', 'une loi', 'une certification'], 'Aide, pas modèle imposé.')])
+lot('3-3', [
+ ('Gravité 3 et fréquence 4 donnent :', '12', ['7', '34', '1'], '3 × 4.'),
+ ('À traiter d’abord, hors mise en sécurité :', 'gravité 4, fréquence 1', ['gravité 2, fréquence 4', 'gravité 1, fréquence 4', 'gravité 3, fréquence 2'], 'La gravité 4 passe devant.'),
+ ('Brut 8, maîtrise partielle : résiduel pédagogique ?', '6', ['8', '4', '2'], '8 × 0,75.'),
+ ('La matrice est :', 'un choix de l’entreprise, à écrire', ['une grille imposée par la loi', 'une norme obligatoire', 'un calcul du juge'], 'Aucune grille imposée.'),
+ ('Deux évaluateurs divergent. Tu :', 'retournes aux faits sur le terrain', ['fais la moyenne', 'gardes la note la plus basse', 'supprimes la ligne'], 'La moyenne cache le désaccord.'),
+ ('Une note de 8 comparée à 4 signifie :', 'un rang plus élevé, sans rapport de proportion', ['un danger exactement double', 'un coût double', 'deux victimes'], 'Échelle ordinale.'),
+ ('Le résiduel peut-il faire descendre la priorité d’une gravité 4 ?', 'Non', ['Oui, avec une affiche', 'Oui, sans accident récent', 'Oui, la nuit'], 'Règle QHSE Lab.'),
+ ('Une bonne justification est :', 'deux presque accidents depuis juin', ['ça me semble élevé', 'comme d’habitude', 'note demandée par le chef'], 'Un fait.')])
+lot('3-4', [
+ ('Mise à jour au moins annuelle à partir de :', '11 salariés', ['1 salarié', '50 salariés', '300 salariés'], 'Article R4121-2.'),
+ ('Autre déclencheur de mise à jour :', 'un aménagement important des conditions de travail', ['un changement de logo', 'un nouvel exercice comptable seulement', 'les vacances'], 'Article R4121-2.'),
+ ('Les versions sont conservées au moins :', '40 ans', ['1 an', '5 ans', '10 ans'], 'Conservation longue.'),
+ ('À chaque mise à jour, le document est transmis :', 'au service de prévention et de santé au travail', ['au client', 'à la presse', 'au tribunal'], 'Article L4121-3-1.'),
+ ('Le portail national de dépôt :', 'n’a pas été mis en service', ['est obligatoire chaque mois', 'remplace le document', 'est géré par l’INRS'], 'À suivre dans la veille.'),
+ ('Que ne contient jamais le document ?', 'Le diagnostic d’un salarié', ['L’unité de travail', 'La cotation', 'L’action prévue'], 'Aucune donnée médicale.'),
+ ('Peut-on antidater une mise à jour ?', 'Non, jamais', ['Oui avant un contrôle', 'Oui d’un mois', 'Oui si le directeur signe'], 'La trace doit être vraie.'),
+ ('Un salarié veut consulter le document :', 'il y a accès selon les modalités affichées', ['seul le directeur peut le lire', 'il doit porter plainte', 'après dix ans'], 'Article R4121-4.')])
+lot('3-5', [
+ ('Le PAPRIPACT concerne les entreprises d’au moins :', '50 salariés', ['1 salarié', '11 salariés', '1 000 salariés'], 'Article L4121-3-1.'),
+ ('En dessous de ce seuil, on consigne :', 'une liste d’actions dans le document unique', ['rien', 'seulement le budget', 'une certification'], 'Article L4121-3-1.'),
+ ('Le programme annuel comprend notamment :', 'coûts estimés, indicateurs et calendrier', ['les salaires', 'les diagnostics', 'les notes d’examen'], 'Article L4121-3-1.'),
+ ('Quel est un indicateur de résultat ?', 'Alerte reçue en tout point lors de l’essai', ['Appareils achetés', 'Affiches posées', 'Réunions tenues'], 'Il montre l’effet.'),
+ ('Danger grave et budget épuisé :', 'arrêter ou isoler en attendant la mesure', ['attendre l’an prochain', 'baisser la gravité', 'retirer la ligne'], 'La protection n’attend pas.'),
+ ('11 actions faites sur 18 : avancement ?', 'environ 61 %', ['18 %', '39 %', '11 %'], '11 ÷ 18.'),
+ ('Une action est close quand :', 'son efficacité est vérifiée', ['le devis est demandé', 'la réunion est finie', 'le courriel est envoyé'], 'Vérifier sur le terrain.'),
+ ('Le CSE, à partir de 50 salariés, sur le programme annuel :', 'est consulté', ['n’est jamais informé', 'décide seul', 'le finance'], 'Article L2312-27.')])
+def F(c, titre, points, questions): return {'cours': c, 'titre': titre, 'points': points, 'questions': questions}
+plus = [['Préparer : pilote, périmètre, documents, méthode, calendrier.'], ['Moments à observer : nuit, pointe, fin de vacation, intervention rare.'], ['Échelle pédagogique 1 à 4 ; faible, modéré, élevé, critique.'], ['Accès : salariés, CSE, santé au travail, inspection, Carsat.'], ['Une mesure : quoi, qui, coût, date, indicateur, preuve.']]
+qr = [[['Danger ou risque : un câble ?', 'Le câble sous tension est un danger.']], [['Deux sources à croiser avec l’observation ?', 'La parole et les écrits.']], [['4 × 2 et 2 × 4 : même priorité ?', 'Non : la gravité 4 d’abord.']], [['Durée de conservation ?', 'Au moins 40 ans.']], [['Seuil du PAPRIPACT ?', '50 salariés.']]]
+FICHES = [F(k['id'], k['titre'], k['retenir'] + p, q) for k, p, q in zip(COURS, plus, qr)]
+for t in TP[1:]: t['simulateur'] = '#/duerp'
+GLOSSAIRE = [{'terme': t, 'definition': d} for t, d in [
+ ('Unité de travail', 'Ensemble de situations où les personnes sont exposées à des conditions comparables.'), ('Situation d’exposition', 'Moment où une personne est au contact d’un danger.'),
+ ('Travail prescrit', 'Ce que les consignes demandent de faire.'), ('Travail réel', 'Ce qui est effectivement fait, avec les aléas.'),
+ ('Gravité', 'Importance du dommage possible.'), ('Fréquence d’exposition', 'Nombre d’occasions où la personne est exposée.'),
+ ('Risque résiduel', 'Risque qui reste après les mesures existantes.'), ('PAPRIPACT', 'Programme annuel de prévention des risques professionnels et d’amélioration des conditions de travail.'),
+ ('Indicateur de résultat', 'Mesure de l’effet obtenu sur le risque.'), ('Indicateur de moyen', 'Mesure de ce qui a été mis en œuvre.'),
+ ('Travailleur isolé', 'Personne hors de vue et de voix des autres, sans secours rapide possible.'), ('Coactivité', 'Présence d’activités de plusieurs entreprises au même endroit.')]]
+def cr(b, p, t, e=False): return {'bloc': b, 'points': p, 'texte': t, 'eliminatoire': e}
+EPREUVE = {'titre': 'Épreuve pratique de fin de module 3', 'duree': '2 h', 'seuil': 14,
+ 'contexte': 'Résidence d’affaires Saint-Éloi (fictive) : 58 salariés, un immeuble de 6 étages, parking souterrain, accueil ouvert de 7 h à 21 h, un agent seul la nuit. Budget de prévention fictif : 9 000 euros. Le document unique date de 30 mois.',
+ 'observations': ['L’agent de nuit n’a aucun moyen d’alerte au sous-sol.', 'Une porte coupe-feu est maintenue ouverte par une cale.', 'L’accueil subit des agressions verbales chaque semaine, sans consigne.', 'Un technicien monte en toiture par une échelle sans protection.', 'Des cartons d’archives sont portés à la main sur deux étages.', 'Un étage a été réaménagé en espace ouvert il y a six mois.'],
+ 'consignes': ['Dis ce que tu fais tout de suite.', 'Découpe en unités de travail et rédige le document unique dans le simulateur ou le tableur.', 'Construis le PAPRIPACT avec le budget. Devis fictifs : alarme 2 400, échelle à crinoline ou accès sécurisé 5 500, chariot monte-escalier 1 800, fermeture automatique de porte 700, formation accueil 1 200.', 'Rédige une note d’une page à la direction et au CSE.'],
+ 'criteres': [cr('BC07', 2, 'La cale est retirée et la porte coupe-feu refermée tout de suite', True), cr('BC05', 2, 'L’agent de nuit reçoit un moyen d’alerte immédiat, même provisoire', True),
+  cr('BC07', 2, 'Les unités de travail couvrent nuit, accueil, maintenance et bureaux'), cr('BC07', 2, 'Chaque risque est une phrase complète et justifiée'), cr('BC07', 2, 'Les gravités 4 passent devant'),
+  cr('BC06', 2, 'La mise à jour en retard et le réaménagement sont traités'), cr('BC06', 2, 'Le PAPRIPACT a coûts, responsables, échéances et indicateurs de résultat'), cr('BC06', 2, 'Le dépassement de budget est calculé et arbitré'),
+  cr('BC09', 2, 'La consultation du CSE est prévue'), cr('BC09', 2, 'La note est claire, factuelle, sur une page')],
+ 'competences': {'BC05': 'Agir en responsabilité', 'BC06': 'Mettre en place une démarche QHSSE', 'BC07': 'Analyser les risques', 'BC09': 'Communiquer sur la démarche'},
+ 'corrige': ['Tout de suite : retirer la cale ; donner à l’agent une radio ou un dispositif testé au sous-sol et organiser le secours ; interdire la montée en toiture tant que l’accès n’est pas sûr.', 'Unités : accueil, bureaux dont espace ouvert, maintenance et toiture, archives et logistique, sécurité de nuit, parking.', 'Total des devis : 2 400 + 5 500 + 1 800 + 700 + 1 200 = 11 600 euros, soit 2 600 de plus que le budget.', 'Gravité 4 d’abord : alarme, accès toiture, porte. Total 8 600. Reste 400 : formation accueil et chariot demandés en complément, avec mesures provisoires (consigne d’alerte à l’accueil, portages limités et à deux).', 'Le document de 30 mois doit être mis à jour : périodicité annuelle dépassée et aménagement important. Consultation du CSE sur le document et le programme.'],
+ 'modeles': [['modeles/epreuve-3.docx', 'Copie à remplir (DOCX)'], ['modeles/duerp.xlsx', 'DUERP et PAPRIPACT (XLSX)']], 'simulateur': '#/duerp'}

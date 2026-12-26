@@ -1,0 +1,100 @@
+La consigne dit ce qui devrait se passer. L'observation montre ce qui se passe. Entre les deux se trouvent la plupart des risques utiles à traiter.
+
+## Travail prescrit et travail réel
+Le travail prescrit, c'est la fiche de poste, la consigne, le mode opératoire. Le travail réel, c'est ce que la personne fait pour y arriver malgré l'alarme intempestive, la porte bloquée, le collègue absent ou le client pressé. Un écart n'est pas une faute : c'est une information.
+
+@img observation | Trois sources se croisent au centre pour décrire le travail réel : observer sur le terrain, écouter les salariés, lire les traces écrites | Une seule source trompe ; trois se corrigent entre elles.
+
+## Observer sans piéger
+- Prévenir, expliquer le but : améliorer le travail, pas noter les personnes.
+- Choisir des moments différents : prise de poste, pointe, nuit, fin de vacation, intervention rare.
+- Regarder les gestes, les déplacements, les outils, les interruptions.
+- Noter des faits : « porte maintenue ouverte par un extincteur », pas « personnel négligent ».
+- Ne rien photographier sans accord, jamais de visages ni de documents confidentiels.
+- Danger grave et immédiat : on arrête l'observation et on agit.
+
+## Poser des questions qui ouvrent
+@tab Questions fermées et questions ouvertes.
+Question qui ferme | Question qui ouvre
+Vous portez bien vos gants ? | Qu'est-ce qui vous gêne avec ces gants ?
+La consigne est claire ? | Racontez-moi la dernière fois où elle n'a pas marché.
+Pas de problème la nuit ? | Que faites-vous quand vous êtes seul et qu'une alarme sonne ?
+
+## Les familles à ne pas oublier
+- Chutes de plain-pied et de hauteur.
+- Circulation et véhicules, y compris les trajets professionnels.
+- Manutention, postures, gestes répétés, travail sur écran.
+- Électricité, incendie et explosion.
+- Produits chimiques et agents biologiques.
+- Bruit, chaleur, froid, éclairage, ventilation.
+- Organisation : travail de nuit, travail isolé, charge, horaires.
+- Risques psychosociaux, violences externes, agressions à l'accueil.
+- Coactivité avec des entreprises extérieures.
+
+La brochure INRS ED 840 aide à ne rien oublier. C'est une aide au repérage, pas un document unique tout prêt.
+
+## Les risques qui se voient mal
+Les risques psychosociaux, le travail de nuit ou le bruit modéré ne laissent pas de flaque au sol. Cherche des indices : absences, départs, tensions, erreurs, demandes de changement de poste. Ces indices concernent des collectifs : ne tire aucune conclusion sur la santé d'une personne. Les résultats d'entretiens se restituent de façon anonyme.
+
+## Mesurer quand il le faut
+Certaines situations demandent un mesurage par une personne compétente : bruit, éclairement, concentrations de polluants. On ne devine pas une valeur. Écris « à mesurer » avec un responsable et une date.
+
+## La fiche d'observation
+@tab Six colonnes suffisent sur le terrain.
+Colonne | Exemple
+Quand et où | Mardi 2 h 40, local serveurs
+Activité observée | Ronde avec contrôle de température
+Fait vu | Câbles au sol devant l'armoire
+Parole recueillie | « Je passe là quatre fois par nuit »
+Effet possible | Chute, arrachement d'alimentation
+Action immédiate | Passage balisé, responsable informé
+
+@cas Cas complexe : la ronde de 3 heures
+Un agent seul effectue sa ronde. La consigne impose 14 points de contrôle en 30 minutes. La badgeuse du parking est en panne : il fait le tour par la rampe des véhicules. Son téléphone ne capte pas au niveau -2.
+? Quels écarts entre prescrit et réel vois-tu ?
+= Le parcours réel passe par la rampe ; la durée imposée pousse à raccourcir ; le moyen d'alerte ne fonctionne pas sur une partie du parcours.
+? Quels risques en phrases complètes ?
+= Heurt par un véhicule sur la rampe pendant la ronde ; absence de secours en cas de malaise ou d'agression au niveau -2 ; fatigue et erreurs liées à la cadence.
+? Que fais-tu avant même de coter ?
+= Signaler le défaut de couverture et prévoir un moyen d'alerte qui fonctionne, interdire ou protéger le passage par la rampe, faire réparer l'accès piéton. La cotation vient ensuite.
+? La consigne « 14 points en 30 minutes » reste-t-elle ?
+= Elle est à réexaminer avec les agents, à partir d'un parcours chronométré dans des conditions normales.
+
+@exo Fait ou jugement ?
+? « L'agent ne fait pas attention. »
+= Jugement. Reformuler avec un fait : l'agent consulte son téléphone de ronde en descendant l'escalier.
+? « La rampe n'a pas de trottoir. »
+= Fait observable.
+? Peut-on écrire dans le document unique « M. X est stressé » ?
+= Non. On décrit une situation de travail collective, jamais l'état de santé d'une personne nommée.
+
+## Atelier numérique : le formulaire de terrain
+Construis un formulaire avec un outil gratuit ou un tableur, avec les six colonnes ci-dessus. Aucun nom, aucune photo de personne. Exporte les réponses dans un tableur et ajoute une colonne « unité de travail » pour filtrer.
+
+Avec une IA : tu peux lui demander des questions d'entretien à partir d'une situation fictive. Ne lui donne jamais de notes d'entretien réelles, de noms ni de plans de site. Ses propositions sont des pistes, pas des observations.
+
+## Livrable professionnel
+@liv Fiche d'observation, exemple rempli
+Site : Tertiaire du Canal (fictif), visite de nuit
+Observateur : préventeur, avec un élu du CSE
+Heure | Activité | Fait | Parole recueillie | Action immédiate
+22 h 10 | Prise de poste | Consignes sur trois feuilles différentes | « Laquelle est la bonne ? » | Version datée à désigner
+02 h 40 | Ronde | Câbles devant l'armoire serveurs | « Je passe là quatre fois » | Balisage, maintenance alertée
+03 h 15 | Parking -2 | Aucun réseau téléphonique | « Je remonte pour appeler » | Radio fournie en attendant
+@fin
+
+## Professional English
+@tab Cinq mots de terrain.
+English | Français
+Site visit | Visite de site
+Lone worker | Travailleur isolé
+Night shift | Poste de nuit
+Near miss | Presque accident
+Interview | Entretien
+
+Phrase utile : « Can you show me how you do it? » (Pouvez-vous me montrer comment vous faites ?)
+
+## Production personnelle (1 h)
+- Observe 15 minutes une activité ordinaire de ta vie, sans filmer personne, et note cinq faits.
+- Transforme cinq jugements en faits.
+- Prépare six questions ouvertes pour un agent de nuit.

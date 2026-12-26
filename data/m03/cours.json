@@ -1,0 +1,1703 @@
+[
+ {
+  "id": "3-1",
+  "titre": "La démarche d’évaluation et les unités de travail",
+  "objectifs": [
+   "Distinguer danger, exposition et risque",
+   "Préparer une évaluation",
+   "Découper un site en unités de travail",
+   "Appliquer les principes de prévention"
+  ],
+  "retenir": [
+   "Une phrase de risque dit la source, l’exposition et la conséquence.",
+   "L’unité de travail regroupe des conditions comparables.",
+   "Supprimer et protéger collectivement avant d’équiper."
+  ],
+  "refs": "l4121-3 r4121-1 l4121-2 inrs sp",
+  "duree": "3 h",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "40 min"
+   ],
+   [
+    "Livrable à refaire et atelier numérique",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "1 h"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, article L4121-3",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4121-3",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4121-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4121-1",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4121-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4121-2",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, document unique d’évaluation des risques",
+    "url": "https://www.inrs.fr/demarche/document-unique",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Service-public, document unique d’évaluation des risques (DUERP)",
+    "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F35360",
+    "date": "consulté le 26/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Évaluer les risques, ce n'est pas remplir un tableau un vendredi soir. C'est comprendre qui fait quoi, avec quoi, dans quelles conditions, puis décider. Ce cours pose la démarche avant la première ligne du document."
+   },
+   {
+    "t": "img",
+    "src": "img/demarche.svg",
+    "alt": "Boucle en cinq étapes : préparer, découper en unités de travail, identifier et analyser, décider les actions, suivre et mettre à jour, puis recommencer",
+    "legende": "La boucle ne se ferme jamais : chaque changement la relance."
+   },
+   {
+    "t": "h",
+    "x": "Ce que demande la loi"
+   },
+   {
+    "t": "p",
+    "x": "L'employeur évalue les risques pour la santé et la sécurité (article L4121-3 du Code du travail), dans le choix des procédés, des équipements, des substances, des aménagements et de l'organisation des postes. L'évaluation tient compte de l'impact différencié de l'exposition selon le sexe. Les résultats sont transcrits dans le document unique, avec un inventaire par unité de travail (article R4121-1)."
+   },
+   {
+    "t": "p",
+    "x": "Le document unique est dû dès le premier salarié. Aucun modèle n'est imposé : la forme est libre, papier ou numérique, à condition d'être complète, datée, accessible et conservée."
+   },
+   {
+    "t": "h",
+    "x": "Trois mots à ne pas confondre"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Mot",
+     "Sens",
+     "Exemple dans un immeuble de bureaux"
+    ],
+    "lignes": [
+     [
+      "Danger",
+      "Ce qui peut faire mal",
+      "Un conducteur électrique sous tension"
+     ],
+     [
+      "Situation d'exposition",
+      "Le moment où une personne y est exposée",
+      "Un agent entre dans un local avec de l'eau au sol"
+     ],
+     [
+      "Risque",
+      "La combinaison d'un dommage possible et de sa probabilité",
+      "Électrisation de l'agent pendant sa ronde"
+     ]
+    ],
+    "legende": "Danger, risque, situation dangereuse."
+   },
+   {
+    "t": "p",
+    "x": "Une phrase de risque complète contient la source, la situation d'exposition et la conséquence. « Électricité » n'aide personne à agir."
+   },
+   {
+    "t": "h",
+    "x": "Préparer avant d'observer"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Désigner qui pilote et qui contribue : salarié compétent, CSE, service de prévention et de santé au travail, encadrement, salariés.",
+     "Fixer le périmètre : sites, horaires, nuit, week-end, télétravail, interventions à l'extérieur.",
+     "Réunir les documents : accidents et presque accidents, maladies déclarées, fiches de données de sécurité, rapports de vérification, registre de sécurité, fiche d'entreprise du médecin du travail, plans de prévention.",
+     "Choisir la méthode de cotation et l'écrire avant de coter.",
+     "Annoncer le calendrier et ce que l'on fera des remarques."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Découper en unités de travail"
+   },
+   {
+    "t": "p",
+    "x": "Une unité de travail regroupe des personnes exposées à des conditions comparables. Ce n'est pas forcément un poste, un métier ou un service. La circulaire DRT n° 6 du 18 avril 2002 la décrit comme une notion à comprendre au sens large : un lieu, une activité ou une situation peuvent la définir."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Découpage",
+     "Avantage",
+     "Piège"
+    ],
+    "lignes": [
+     [
+      "Par métier (accueil, sécurité, ménage)",
+      "Parle aux équipes",
+      "Oublie les lieux partagés"
+     ],
+     [
+      "Par lieu (parking, toiture, locaux techniques)",
+      "Rien n'échappe sur le plan",
+      "Oublie l'organisation et la nuit"
+     ],
+     [
+      "Par activité (ronde, livraison, maintenance)",
+      "Suit le travail réel",
+      "Demande plus de temps d'observation"
+     ]
+    ],
+    "legende": "Trois façons de découper un même bâtiment."
+   },
+   {
+    "t": "p",
+    "x": "Un découpage mixte est souvent le plus juste. Il doit permettre à chaque salarié de se reconnaître dans au moins une unité."
+   },
+   {
+    "t": "h",
+    "x": "Les neuf principes, boussole de la décision"
+   },
+   {
+    "t": "p",
+    "x": "L'article L4121-2 fixe l'ordre d'idées : éviter le risque ; évaluer ce qu'on ne peut pas éviter ; combattre à la source ; adapter le travail à la personne ; tenir compte de la technique ; remplacer le dangereux par ce qui l'est moins ; planifier ; donner la priorité aux protections collectives ; donner les instructions. L'équipement individuel et la consigne viennent après, pas à la place."
+   },
+   {
+    "t": "img",
+    "src": "img/hierarchie.svg",
+    "alt": "Pyramide des mesures : supprimer le risque, puis protection collective, puis organisation, puis protection individuelle, puis information et formation",
+    "legende": "Plus on est en haut, moins la sécurité dépend de la vigilance de chacun."
+   },
+   {
+    "t": "h",
+    "x": "Exemple chiffré : la taille du travail"
+   },
+   {
+    "t": "p",
+    "x": "Exemple : 6 unités de travail, en moyenne 5 situations à risque chacune, 12 minutes de discussion par situation. 6 × 5 = 30 situations. 30 × 12 = 360 minutes, soit 6 heures, sans compter l'observation. Mieux vaut l'annoncer que bâcler."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas : le découpage de Tertiaire du Canal",
+    "x": "Société fictive de 62 salariés : deux immeubles de bureaux, un parking, un restaurant d'entreprise géré par un prestataire, des agents de sécurité présents jour et nuit, 14 salariés en télétravail deux jours par semaine.",
+    "qr": [
+     [
+      "Propose six unités de travail.",
+      "Par exemple : accueil et poste de sécurité ; rondes et interventions techniques, dont la nuit ; bureaux ; télétravail ; parking et livraisons ; maintenance en toiture et locaux techniques."
+     ],
+     [
+      "Le restaurant est géré par un prestataire : l'ignores-tu ?",
+      "Non. Le prestataire évalue les risques de ses salariés. L'employeur du site traite la coactivité et les risques que le lieu fait peser sur ses propres salariés et sur la coordination."
+     ],
+     [
+      "Où places-tu le travail de nuit ?",
+      "Pas seulement dans une unité à part : c'est une condition qui aggrave plusieurs situations (isolement, fatigue, secours plus lents). Il se note dans chaque unité concernée."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Danger ou risque ?",
+    "x": "",
+    "qr": [
+     [
+      "« Escabeau » : est-ce une phrase de risque ?",
+      "Non, c'est au plus un équipement. Exemple complet : chute depuis un escabeau pendant le changement d'un luminaire, pouvant entraîner une fracture."
+     ],
+     [
+      "Faut-il un document unique pour une association avec un seul salarié ?",
+      "Oui, dès le premier salarié."
+     ],
+     [
+      "Une entreprise recopie le document d'une autre. Que manque-t-il ?",
+      "Ses unités de travail, son travail réel, ses salariés et ses décisions : le document ne décrit pas ses risques."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Note de cadrage de l'évaluation, exemple rempli",
+    "champs": [
+     "Entreprise : Tertiaire du Canal (fictive), 62 salariés",
+     "Objet : mise à jour du document unique pour le premier trimestre"
+    ],
+    "tete": [
+     "Rubrique",
+     "Contenu"
+    ],
+    "lignes": [
+     [
+      "Pilote",
+      "Responsable sécurité, avec l'appui d'un intervenant du service de santé au travail"
+     ],
+     [
+      "Participants",
+      "Deux élus du CSE, un agent de nuit, le responsable maintenance, l'accueil"
+     ],
+     [
+      "Périmètre",
+      "Deux immeubles, parking, télétravail, interventions de nuit"
+     ],
+     [
+      "Méthode",
+      "Gravité et fréquence de 1 à 4, maîtrise indiquée à part"
+     ],
+     [
+      "Calendrier",
+      "Observation en janvier, atelier en février, avis du CSE en mars"
+     ],
+     [
+      "Suites",
+      "Programme annuel de prévention et suivi trimestriel"
+     ]
+    ],
+    "fichier": "modeles/livrable-3-1.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Hazard",
+      "Danger"
+     ],
+     [
+      "Risk assessment",
+      "Évaluation des risques"
+     ],
+     [
+      "Work unit",
+      "Unité de travail"
+     ],
+     [
+      "Exposure",
+      "Exposition"
+     ],
+     [
+      "Prevention measure",
+      "Mesure de prévention"
+     ]
+    ],
+    "legende": "Cinq mots de la démarche."
+   },
+   {
+    "t": "p",
+    "x": "Phrase utile : « We assess the risks for each work unit. » (Nous évaluons les risques pour chaque unité de travail.)"
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (1 h)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Choisis un bâtiment fictif inspiré de ton expérience et découpe-le en 5 à 7 unités.",
+     "Pour chacune, écris qui y travaille, à quelles heures, et une chose que tu ne sais pas encore.",
+     "Rédige ta note de cadrage en une page."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3-2",
+  "titre": "Observer le travail réel",
+  "objectifs": [
+   "Distinguer travail prescrit et travail réel",
+   "Mener une observation et un entretien",
+   "Repérer les familles de risques",
+   "Rédiger des faits sans jugement"
+  ],
+  "retenir": [
+   "Un écart est une information, pas une faute.",
+   "Trois sources : observer, écouter, lire.",
+   "Aucune donnée de santé ni nom dans les constats."
+  ],
+  "refs": "ed840 inrs",
+  "duree": "3 h",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "40 min"
+   ],
+   [
+    "Livrable à refaire et atelier numérique",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "1 h"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "INRS ED 840, évaluation des risques : aide au repérage",
+    "url": "https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-840.pdf",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, document unique d’évaluation des risques",
+    "url": "https://www.inrs.fr/demarche/document-unique",
+    "date": "consulté le 26/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "La consigne dit ce qui devrait se passer. L'observation montre ce qui se passe. Entre les deux se trouvent la plupart des risques utiles à traiter."
+   },
+   {
+    "t": "h",
+    "x": "Travail prescrit et travail réel"
+   },
+   {
+    "t": "p",
+    "x": "Le travail prescrit, c'est la fiche de poste, la consigne, le mode opératoire. Le travail réel, c'est ce que la personne fait pour y arriver malgré l'alarme intempestive, la porte bloquée, le collègue absent ou le client pressé. Un écart n'est pas une faute : c'est une information."
+   },
+   {
+    "t": "img",
+    "src": "img/observation.svg",
+    "alt": "Trois sources se croisent au centre pour décrire le travail réel : observer sur le terrain, écouter les salariés, lire les traces écrites",
+    "legende": "Une seule source trompe ; trois se corrigent entre elles."
+   },
+   {
+    "t": "h",
+    "x": "Observer sans piéger"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Prévenir, expliquer le but : améliorer le travail, pas noter les personnes.",
+     "Choisir des moments différents : prise de poste, pointe, nuit, fin de vacation, intervention rare.",
+     "Regarder les gestes, les déplacements, les outils, les interruptions.",
+     "Noter des faits : « porte maintenue ouverte par un extincteur », pas « personnel négligent ».",
+     "Ne rien photographier sans accord, jamais de visages ni de documents confidentiels.",
+     "Danger grave et immédiat : on arrête l'observation et on agit."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Poser des questions qui ouvrent"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Question qui ferme",
+     "Question qui ouvre"
+    ],
+    "lignes": [
+     [
+      "Vous portez bien vos gants ?",
+      "Qu'est-ce qui vous gêne avec ces gants ?"
+     ],
+     [
+      "La consigne est claire ?",
+      "Racontez-moi la dernière fois où elle n'a pas marché."
+     ],
+     [
+      "Pas de problème la nuit ?",
+      "Que faites-vous quand vous êtes seul et qu'une alarme sonne ?"
+     ]
+    ],
+    "legende": "Questions fermées et questions ouvertes."
+   },
+   {
+    "t": "h",
+    "x": "Les familles à ne pas oublier"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Chutes de plain-pied et de hauteur.",
+     "Circulation et véhicules, y compris les trajets professionnels.",
+     "Manutention, postures, gestes répétés, travail sur écran.",
+     "Électricité, incendie et explosion.",
+     "Produits chimiques et agents biologiques.",
+     "Bruit, chaleur, froid, éclairage, ventilation.",
+     "Organisation : travail de nuit, travail isolé, charge, horaires.",
+     "Risques psychosociaux, violences externes, agressions à l'accueil.",
+     "Coactivité avec des entreprises extérieures."
+    ]
+   },
+   {
+    "t": "p",
+    "x": "La brochure INRS ED 840 aide à ne rien oublier. C'est une aide au repérage, pas un document unique tout prêt."
+   },
+   {
+    "t": "h",
+    "x": "Les risques qui se voient mal"
+   },
+   {
+    "t": "p",
+    "x": "Les risques psychosociaux, le travail de nuit ou le bruit modéré ne laissent pas de flaque au sol. Cherche des indices : absences, départs, tensions, erreurs, demandes de changement de poste. Ces indices concernent des collectifs : ne tire aucune conclusion sur la santé d'une personne. Les résultats d'entretiens se restituent de façon anonyme."
+   },
+   {
+    "t": "h",
+    "x": "Mesurer quand il le faut"
+   },
+   {
+    "t": "p",
+    "x": "Certaines situations demandent un mesurage par une personne compétente : bruit, éclairement, concentrations de polluants. On ne devine pas une valeur. Écris « à mesurer » avec un responsable et une date."
+   },
+   {
+    "t": "h",
+    "x": "La fiche d'observation"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Colonne",
+     "Exemple"
+    ],
+    "lignes": [
+     [
+      "Quand et où",
+      "Mardi 2 h 40, local serveurs"
+     ],
+     [
+      "Activité observée",
+      "Ronde avec contrôle de température"
+     ],
+     [
+      "Fait vu",
+      "Câbles au sol devant l'armoire"
+     ],
+     [
+      "Parole recueillie",
+      "« Je passe là quatre fois par nuit »"
+     ],
+     [
+      "Effet possible",
+      "Chute, arrachement d'alimentation"
+     ],
+     [
+      "Action immédiate",
+      "Passage balisé, responsable informé"
+     ]
+    ],
+    "legende": "Six colonnes suffisent sur le terrain."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas complexe : la ronde de 3 heures",
+    "x": "Un agent seul effectue sa ronde. La consigne impose 14 points de contrôle en 30 minutes. La badgeuse du parking est en panne : il fait le tour par la rampe des véhicules. Son téléphone ne capte pas au niveau -2.",
+    "qr": [
+     [
+      "Quels écarts entre prescrit et réel vois-tu ?",
+      "Le parcours réel passe par la rampe ; la durée imposée pousse à raccourcir ; le moyen d'alerte ne fonctionne pas sur une partie du parcours."
+     ],
+     [
+      "Quels risques en phrases complètes ?",
+      "Heurt par un véhicule sur la rampe pendant la ronde ; absence de secours en cas de malaise ou d'agression au niveau -2 ; fatigue et erreurs liées à la cadence."
+     ],
+     [
+      "Que fais-tu avant même de coter ?",
+      "Signaler le défaut de couverture et prévoir un moyen d'alerte qui fonctionne, interdire ou protéger le passage par la rampe, faire réparer l'accès piéton. La cotation vient ensuite."
+     ],
+     [
+      "La consigne « 14 points en 30 minutes » reste-t-elle ?",
+      "Elle est à réexaminer avec les agents, à partir d'un parcours chronométré dans des conditions normales."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Fait ou jugement ?",
+    "x": "",
+    "qr": [
+     [
+      "« L'agent ne fait pas attention. »",
+      "Jugement. Reformuler avec un fait : l'agent consulte son téléphone de ronde en descendant l'escalier."
+     ],
+     [
+      "« La rampe n'a pas de trottoir. »",
+      "Fait observable."
+     ],
+     [
+      "Peut-on écrire dans le document unique « M. X est stressé » ?",
+      "Non. On décrit une situation de travail collective, jamais l'état de santé d'une personne nommée."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Atelier numérique : le formulaire de terrain"
+   },
+   {
+    "t": "p",
+    "x": "Construis un formulaire avec un outil gratuit ou un tableur, avec les six colonnes ci-dessus. Aucun nom, aucune photo de personne. Exporte les réponses dans un tableur et ajoute une colonne « unité de travail » pour filtrer."
+   },
+   {
+    "t": "p",
+    "x": "Avec une IA : tu peux lui demander des questions d'entretien à partir d'une situation fictive. Ne lui donne jamais de notes d'entretien réelles, de noms ni de plans de site. Ses propositions sont des pistes, pas des observations."
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Fiche d'observation, exemple rempli",
+    "champs": [
+     "Site : Tertiaire du Canal (fictif), visite de nuit",
+     "Observateur : préventeur, avec un élu du CSE"
+    ],
+    "tete": [
+     "Heure",
+     "Activité",
+     "Fait",
+     "Parole recueillie",
+     "Action immédiate"
+    ],
+    "lignes": [
+     [
+      "22 h 10",
+      "Prise de poste",
+      "Consignes sur trois feuilles différentes",
+      "« Laquelle est la bonne ? »",
+      "Version datée à désigner"
+     ],
+     [
+      "02 h 40",
+      "Ronde",
+      "Câbles devant l'armoire serveurs",
+      "« Je passe là quatre fois »",
+      "Balisage, maintenance alertée"
+     ],
+     [
+      "03 h 15",
+      "Parking -2",
+      "Aucun réseau téléphonique",
+      "« Je remonte pour appeler »",
+      "Radio fournie en attendant"
+     ]
+    ],
+    "fichier": "modeles/livrable-3-2.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Site visit",
+      "Visite de site"
+     ],
+     [
+      "Lone worker",
+      "Travailleur isolé"
+     ],
+     [
+      "Night shift",
+      "Poste de nuit"
+     ],
+     [
+      "Near miss",
+      "Presque accident"
+     ],
+     [
+      "Interview",
+      "Entretien"
+     ]
+    ],
+    "legende": "Cinq mots de terrain."
+   },
+   {
+    "t": "p",
+    "x": "Phrase utile : « Can you show me how you do it? » (Pouvez-vous me montrer comment vous faites ?)"
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (1 h)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Observe 15 minutes une activité ordinaire de ta vie, sans filmer personne, et note cinq faits.",
+     "Transforme cinq jugements en faits.",
+     "Prépare six questions ouvertes pour un agent de nuit."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3-3",
+  "titre": "Coter et hiérarchiser",
+  "objectifs": [
+   "Écrire une règle de cotation",
+   "Calculer notes et résiduel",
+   "Connaître les limites d’une matrice",
+   "Hiérarchiser avec la gravité"
+  ],
+  "retenir": [
+   "La note ordonne, elle ne mesure pas.",
+   "Mise en sécurité, puis gravité 4, puis note.",
+   "Une justification cite un fait."
+  ],
+  "refs": "l4121-3 l4121-2 inrs",
+  "duree": "3 h",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "40 min"
+   ],
+   [
+    "Livrable à refaire et atelier numérique",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "1 h"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, article L4121-3",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4121-3",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4121-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4121-2",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, document unique d’évaluation des risques",
+    "url": "https://www.inrs.fr/demarche/document-unique",
+    "date": "consulté le 26/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Coter sert à discuter et à choisir un ordre. Une note ne mesure pas la réalité : elle rend un raisonnement visible et contestable."
+   },
+   {
+    "t": "h",
+    "x": "Deux critères, une règle écrite"
+   },
+   {
+    "t": "p",
+    "x": "La loi impose d'évaluer, pas une grille particulière. L'entreprise définit ses critères et les écrit. QHSE Lab utilise une grille pédagogique : gravité de 1 à 4 et fréquence d'exposition de 1 à 4."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Niveau",
+     "Gravité",
+     "Fréquence d'exposition"
+    ],
+    "lignes": [
+     [
+      "1",
+      "Soins légers",
+      "Rare"
+     ],
+     [
+      "2",
+      "Arrêt de courte durée",
+      "Quelques fois par an"
+     ],
+     [
+      "3",
+      "Séquelles possibles",
+      "Chaque semaine"
+     ],
+     [
+      "4",
+      "Décès ou invalidité possible",
+      "Chaque jour"
+     ]
+    ],
+    "legende": "La grille pédagogique de QHSE Lab."
+   },
+   {
+    "t": "img",
+    "src": "img/matrice.svg",
+    "alt": "Une matrice croise la gravité et la fréquence ; les cases vont de faible à critique",
+    "legende": "La couleur aide à voir ; la phrase de justification explique."
+   },
+   {
+    "t": "p",
+    "x": "La note est le produit : de 1 à 16. Faible de 1 à 3, modéré de 4 à 6, élevé de 8 à 9, critique de 12 à 16."
+   },
+   {
+    "t": "h",
+    "x": "Les limites du produit"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Une gravité 4 rare vaut 4, comme une gêne légère quotidienne : on ne les traite pas pareil.",
+     "Les notes 5, 7, 10 ou 11 n'existent pas : l'écart entre deux notes n'a pas de sens arithmétique.",
+     "Additionner des notes pour comparer des services n'apprend rien.",
+     "Deux évaluateurs peuvent coter différemment : la discussion vaut plus que le chiffre."
+    ]
+   },
+   {
+    "t": "p",
+    "x": "C'est pourquoi la règle de priorité passe avant le produit : mise en sécurité immédiate d'abord, gravité 4 ensuite, puis la note."
+   },
+   {
+    "t": "h",
+    "x": "La maîtrise, à part"
+   },
+   {
+    "t": "p",
+    "x": "On peut indiquer si les mesures existantes sont faibles, partielles ou bonnes. QHSE Lab calcule alors un risque résiduel avec les coefficients 1, 0,75 et 0,5. C'est une convention pédagogique, ni une norme ni une méthode officielle. Une maîtrise « bonne » non vérifiée ne doit pas faire disparaître un risque grave : le résiduel ne baisse jamais la priorité."
+   },
+   {
+    "t": "h",
+    "x": "Justifier en une ligne"
+   },
+   {
+    "t": "p",
+    "x": "Une bonne justification cite un fait : « passage emprunté toute la journée », « chute de plus de trois mètres possible », « deux presque accidents depuis juin ». « Ça me paraît élevé » n'est pas une justification."
+   },
+   {
+    "t": "h",
+    "x": "Calculs pas à pas"
+   },
+   {
+    "t": "p",
+    "x": "Exemple : rampe de parking, gravité 4, fréquence 3. Note : 4 × 3 = 12, critique. Maîtrise partielle : 12 × 0,75 = 9. La priorité reste « gravité 4 »."
+   },
+   {
+    "t": "p",
+    "x": "Exemple : reflets sur écran, gravité 1, fréquence 4. Note : 4, modéré. Maîtrise faible : 4 × 1 = 4. On la traitera après les risques graves, mais on la traitera : elle touche beaucoup de monde."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Situation",
+     "G",
+     "F",
+     "Note",
+     "Ordre de traitement"
+    ],
+    "lignes": [
+     [
+      "Accès toiture sans protection, mensuel",
+      "4",
+      "2",
+      "8",
+      "Gravité 4 : en tête"
+     ],
+     [
+      "Câble en travers du passage, chaque jour",
+      "2",
+      "4",
+      "8",
+      "Après la gravité 4"
+     ],
+     [
+      "Agression verbale à l'accueil, chaque semaine",
+      "2",
+      "3",
+      "6",
+      "Modéré, à suivre avec l'organisation"
+     ],
+     [
+      "Agent seul la nuit sans alarme",
+      "4",
+      "4",
+      "16",
+      "Mise en sécurité immédiate"
+     ],
+     [
+      "Chaise usée",
+      "1",
+      "4",
+      "4",
+      "Modéré"
+     ]
+    ],
+    "legende": "Cinq situations à classer."
+   },
+   {
+    "t": "h",
+    "x": "Les risques à méthodes spécifiques"
+   },
+   {
+    "t": "p",
+    "x": "Certains risques demandent une méthode propre et parfois des mesurages : chimique, bruit, vibrations, incendie et explosion, rayonnements. La grille simple sert à les signaler et à les planifier, pas à conclure."
+   },
+   {
+    "t": "h",
+    "x": "Chercher la mesure avant de finir de coter"
+   },
+   {
+    "t": "p",
+    "x": "Pour chaque risque, remonte les principes de prévention : peut-on supprimer ? protéger collectivement ? organiser ? équiper ? informer ? Écris au moins deux options quand la première est un équipement individuel."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas complexe : deux évaluateurs, deux notes",
+    "x": "Pour « manutention de cartons d'archives », la responsable administrative cote gravité 2, fréquence 1. L'agent qui les porte cote gravité 3, fréquence 3. Les archives sont déplacées « deux fois par an », mais l'agent en porte chaque semaine pour les services.",
+    "qr": [
+     [
+      "Calcule les deux notes.",
+      "2 × 1 = 2, faible. 3 × 3 = 9, élevé."
+     ],
+     [
+      "Fais-tu la moyenne ?",
+      "Non. La moyenne cache le désaccord. On vérifie les faits : ici la responsable ne voyait que le déménagement annuel, pas les portages hebdomadaires."
+     ],
+     [
+      "Que notes-tu ?",
+      "La cotation retenue après observation, sa justification (portages chaque semaine, escaliers sans aide) et les actions : chariot, rangement à hauteur, organisation des demandes."
+     ],
+     [
+      "Et si aucun accident n'a jamais eu lieu ?",
+      "Cela ne baisse pas la gravité possible. Les troubles liés aux manutentions s'installent aussi lentement."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Calculer et classer",
+    "x": "",
+    "qr": [
+     [
+      "Gravité 3, fréquence 2, maîtrise bonne : brute et résiduelle ?",
+      "6, puis 6 × 0,5 = 3. La priorité reste celle de la note brute, « modéré »."
+     ],
+     [
+      "Gravité 4, fréquence 1 et gravité 2, fréquence 4 : laquelle d'abord ?",
+      "La gravité 4, bien que sa note (4) soit plus basse que 8."
+     ],
+     [
+      "Peut-on dire qu'un risque à 8 est « deux fois plus dangereux » qu'un risque à 4 ?",
+      "Non. L'échelle sert à ordonner, pas à mesurer des proportions."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Atelier numérique : la matrice dans le tableur"
+   },
+   {
+    "t": "p",
+    "x": "Dans le registre fourni, la note, le résiduel et la priorité se calculent seuls. Modifie la fréquence d'un risque et observe la priorité. Filtre ensuite sur la gravité 4 : c'est ta première réunion d'action."
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Règle de cotation, exemple rempli",
+    "champs": [
+     "Entreprise : Tertiaire du Canal (fictive)",
+     "Version : 1, datée et jointe au document unique"
+    ],
+    "tete": [
+     "Élément",
+     "Règle écrite"
+    ],
+    "lignes": [
+     [
+      "Gravité",
+      "1 soins légers, 2 arrêt court, 3 séquelles, 4 décès ou invalidité possible"
+     ],
+     [
+      "Fréquence",
+      "1 rare, 2 quelques fois par an, 3 chaque semaine, 4 chaque jour"
+     ],
+     [
+      "Priorité",
+      "Mise en sécurité, puis gravité 4, puis note"
+     ],
+     [
+      "Justification",
+      "Un fait observable par cotation"
+     ],
+     [
+      "Désaccord",
+      "Retour sur le terrain avec les personnes concernées"
+     ],
+     [
+      "Révision",
+      "Règle revue à chaque mise à jour annuelle"
+     ]
+    ],
+    "fichier": "modeles/livrable-3-3.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Severity",
+      "Gravité"
+     ],
+     [
+      "Likelihood",
+      "Probabilité"
+     ],
+     [
+      "Frequency",
+      "Fréquence"
+     ],
+     [
+      "Residual risk",
+      "Risque résiduel"
+     ],
+     [
+      "Risk matrix",
+      "Matrice des risques"
+     ]
+    ],
+    "legende": "Cinq mots de la cotation."
+   },
+   {
+    "t": "p",
+    "x": "Phrase utile : « Severity comes first. » (La gravité passe en premier.)"
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (1 h)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Cote cinq situations de ton bâtiment fictif avec une justification chacune.",
+     "Fais coter deux d'entre elles par une autre personne et explique l'écart.",
+     "Écris, en cinq lignes, les limites de ta grille."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3-4",
+  "titre": "Construire et mettre à jour le DUERP",
+  "objectifs": [
+   "Citer le contenu du document unique",
+   "Connaître les déclencheurs de mise à jour",
+   "Organiser conservation et accès",
+   "Rédiger une ligne utile"
+  ],
+  "retenir": [
+   "Au moins annuel à partir de 11 salariés, et à chaque changement important.",
+   "Versions conservées 40 ans au moins.",
+   "Aucune donnée médicale."
+  ],
+  "refs": "r4121-1 r4121-1-1 r4121-2 r4121-4 l4121-3-1 r4741-1 sp ed6564 portail",
+  "duree": "3 h",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "40 min"
+   ],
+   [
+    "Livrable à refaire et atelier numérique",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "1 h"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, article R4121-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4121-1",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4121-1-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4121-1-1",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4121-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4121-2",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4121-4",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4121-4",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4121-3-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4121-3-1",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4741-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4741-1",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Service-public, document unique d’évaluation des risques (DUERP)",
+    "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F35360",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS ED 6564, le document unique",
+    "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6564.pdf",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Réponse du ministère du Travail sur le portail de dépôt (synthèse Swim Legal)",
+    "url": "https://www.swim.legal/blog/reforme-document-unique-reponse-ministere-travail",
+    "date": "consulté le 26/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Le document unique rassemble l'évaluation et les décisions. Il n'est utile que si l'on peut le lire, le retrouver et le faire évoluer."
+   },
+   {
+    "t": "img",
+    "src": "img/contenu.svg",
+    "alt": "Le document unique contient : inventaire par unité de travail, cotation et justification, actions, données d'exposition collectives, date et version",
+    "legende": "Le tableau n'est qu'une partie du dossier."
+   },
+   {
+    "t": "h",
+    "x": "Ce qu'il contient"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "L'inventaire des risques identifiés dans chaque unité de travail (article R4121-1).",
+     "Les résultats de l'évaluation.",
+     "Les données collectives utiles à l'évaluation des expositions aux facteurs de risques professionnels et la proportion de salariés exposés au-delà des seuils, en annexe quand l'entreprise est concernée (article R4121-1-1).",
+     "Les actions de prévention : programme annuel à partir de 50 salariés, liste d'actions en dessous (article L4121-3-1).",
+     "La date, la version, la méthode utilisée et les participants : ce sont de bonnes pratiques qui prouvent le sérieux du travail."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Quand le mettre à jour"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Déclencheur",
+     "Qui est concerné"
+    ],
+    "lignes": [
+     [
+      "Au moins une fois par an",
+      "Entreprises d'au moins 11 salariés"
+     ],
+     [
+      "Décision d'aménagement important modifiant les conditions de santé, de sécurité ou de travail",
+      "Toutes"
+     ],
+     [
+      "Information supplémentaire intéressant l'évaluation d'un risque",
+      "Toutes"
+     ]
+    ],
+    "legende": "Règles de l'article R4121-2."
+   },
+   {
+    "t": "p",
+    "x": "Sous 11 salariés, la périodicité annuelle n'est pas exigée, mais les deux autres déclencheurs restent. Un accident, un presque accident, un nouveau produit, des travaux ou une réorganisation de nuit sont de bonnes raisons de rouvrir le document."
+   },
+   {
+    "t": "h",
+    "x": "Conserver les versions"
+   },
+   {
+    "t": "p",
+    "x": "Les versions successives sont conservées au moins 40 ans. Une version remplacée ne s'efface pas : elle prouve ce qui était connu à une date donnée et peut servir à un ancien salarié des années plus tard."
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Nomme chaque fichier avec l'entreprise, la date et le numéro de version.",
+     "Garde une copie à un second endroit protégé.",
+     "Tiens un journal des modifications : quoi, pourquoi, qui.",
+     "N'antidate jamais."
+    ]
+   },
+   {
+    "t": "p",
+    "x": "La loi de 2021 prévoit un dépôt sur un portail numérique national. Ce portail n'a pas été mis en service : conserve les versions dans l'entreprise et surveille ce point dans ta veille."
+   },
+   {
+    "t": "h",
+    "x": "Qui y accède"
+   },
+   {
+    "t": "p",
+    "x": "Le document est tenu à disposition des salariés, des anciens salariés pour les versions qui les concernent, des élus du CSE, du service de prévention et de santé au travail, de l'inspection du travail et des agents de prévention de la Carsat ou Cramif (article R4121-4). Les modalités d'accès sont affichées. Il est transmis au service de santé au travail à chaque mise à jour (article L4121-3-1)."
+   },
+   {
+    "t": "h",
+    "x": "Ce qu'il ne contient pas"
+   },
+   {
+    "t": "p",
+    "x": "Aucun nom associé à une maladie, à un traitement ou à une aptitude. Aucune donnée médicale. Le document parle de situations de travail."
+   },
+   {
+    "t": "h",
+    "x": "Les sanctions"
+   },
+   {
+    "t": "p",
+    "x": "Ne pas transcrire ou ne pas mettre à jour l'évaluation est puni d'une amende de 1 500 euros au plus pour une personne physique, portée à 3 000 euros en récidive (article R4741-1 du Code du travail et article 132-11 du Code pénal). Une amende administrative peut aussi être prononcée depuis la loi du 11 mai 2026 : vérifie les textes en vigueur. En cas d'accident, un document absent ou périmé pèse aussi dans l'appréciation de la faute inexcusable."
+   },
+   {
+    "t": "h",
+    "x": "Une ligne bien écrite"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Ligne faible",
+     "Ligne utile"
+    ],
+    "lignes": [
+     [
+      "Électricité, note 8, formation",
+      "Parking -1 : contact avec un conducteur accessible dans une armoire non fermée pendant la ronde ; G4 F2 ; fermeture par une personne habilitée ; responsable maintenance ; 15 janvier ; preuve : bon d'intervention"
+     ]
+    ],
+    "legende": "Avant et après."
+   },
+   {
+    "t": "h",
+    "x": "Calculs : suivre l'avancement"
+   },
+   {
+    "t": "p",
+    "x": "Exemple : 24 actions inscrites, 15 réalisées, dont 12 vérifiées efficaces. Taux de réalisation : 15 ÷ 24 = 62,5 %. Taux d'efficacité vérifiée : 12 ÷ 15 = 80 %. Ces taux ne disent rien de la gravité des 9 actions restantes : regarde-les une par une."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas complexe : le document de 2023",
+    "x": "Tertiaire du Canal présente un document daté de mars 2023. Depuis : un étage transformé en espace ouvert, une nouvelle société de nettoyage, un passage des rondes de deux agents à un seul la nuit, un malaise d'un agent en sous-sol. L'effectif est de 62 salariés.",
+    "qr": [
+     [
+      "Quels manquements ou alertes ?",
+      "Aucune mise à jour annuelle, aménagement important et réorganisation de nuit non évalués, information nouvelle non prise en compte, coactivité à réexaminer."
+     ],
+     [
+      "Par quoi commences-tu ?",
+      "Par la situation de l'agent seul la nuit : mesure immédiate d'alerte et de secours, puis l'évaluation des unités modifiées, puis l'ensemble."
+     ],
+     [
+      "Peut-on remplacer la date 2023 par la date du jour et ajouter trois lignes ?",
+      "Non. Il faut une nouvelle version réellement revue, et garder l'ancienne intacte."
+     ],
+     [
+      "Que présentes-tu au CSE ?",
+      "Le document mis à jour, la méthode, les priorités et le programme annuel de prévention, avec les documents transmis à temps."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Conserver et diffuser",
+    "x": "",
+    "qr": [
+     [
+      "Une version de 2024 peut-elle être supprimée en 2027 ?",
+      "Non : au moins 40 ans."
+     ],
+     [
+      "Un salarié demande à consulter le document. Faut-il une décision du directeur ?",
+      "Non : il est à la disposition des salariés ; les modalités d'accès sont affichées."
+     ],
+     [
+      "Entreprise de 8 salariés sans changement depuis 14 mois : mise à jour obligatoire ?",
+      "La périodicité annuelle ne s'impose pas sous 11 salariés, mais une information nouvelle ou un aménagement important la déclencherait."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Atelier numérique : un document filtrable"
+   },
+   {
+    "t": "p",
+    "x": "Dans le modèle tableur, une ligne par risque, sans cellules fusionnées. Ajoute les filtres sur l'unité, la priorité et le responsable. Une feuille « versions » garde la date, l'auteur et la raison de chaque mise à jour. Le simulateur DUERP de QHSE Lab exporte les mêmes colonnes."
+   },
+   {
+    "t": "p",
+    "x": "Automatisation gratuite : une alerte de tableur signale les échéances dépassées ; un rappel d'agenda déclenche la revue annuelle. Une IA peut proposer une reformulation d'une ligne fictive ; elle ne cote pas à ta place et ne reçoit aucune donnée réelle."
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "Journal des versions, exemple rempli",
+    "champs": [
+     "Document unique : Tertiaire du Canal (fictif)",
+     "Conservation : 40 ans au moins, deux emplacements"
+    ],
+    "tete": [
+     "Version",
+     "Date",
+     "Raison",
+     "Unités revues",
+     "Avis CSE",
+     "Transmis au service de santé"
+    ],
+    "lignes": [
+     [
+      "1",
+      "12/03/2023",
+      "Création",
+      "Toutes",
+      "10/03/2023",
+      "20/03/2023"
+     ],
+     [
+      "2",
+      "15/02/2027",
+      "Mise à jour et réorganisation de nuit",
+      "Toutes",
+      "10/02/2027",
+      "18/02/2027"
+     ],
+     [
+      "3",
+      "04/06/2027",
+      "Travaux en toiture",
+      "Maintenance",
+      "02/06/2027",
+      "08/06/2027"
+     ]
+    ],
+    "fichier": "modeles/livrable-3-4.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Single risk assessment document",
+      "Document unique"
+     ],
+     [
+      "Update",
+      "Mise à jour"
+     ],
+     [
+      "Record retention",
+      "Conservation des documents"
+     ],
+     [
+      "Version control",
+      "Gestion des versions"
+     ],
+     [
+      "Occupational health service",
+      "Service de santé au travail"
+     ]
+    ],
+    "legende": "Cinq mots du document."
+   },
+   {
+    "t": "p",
+    "x": "Phrase utile : « This document is updated every year. » (Ce document est mis à jour chaque année.)"
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (1 h)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Construis la structure de ton document fictif : page de garde, méthode, unités, tableau, actions, versions.",
+     "Réécris trois lignes faibles en lignes utiles.",
+     "Liste les déclencheurs de mise à jour de ton site fictif."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3-5",
+  "titre": "Du DUERP au programme de prévention",
+  "objectifs": [
+   "Choisir entre liste d’actions et PAPRIPACT",
+   "Définir une mesure vérifiable",
+   "Arbitrer un budget",
+   "Suivre et vérifier l’efficacité"
+  ],
+  "retenir": [
+   "50 salariés et plus : programme annuel.",
+   "Indicateur de résultat, pas seulement de moyen.",
+   "Un danger immédiat n’attend pas le budget."
+  ],
+  "refs": "l4121-3-1 l2312-27 l4121-2 sp inrs",
+  "duree": "3 h",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "40 min"
+   ],
+   [
+    "Livrable à refaire et atelier numérique",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "1 h"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code du travail, article L4121-3-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4121-3-1",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L2312-27",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l2312-27",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L4121-2",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4121-2",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Service-public, document unique d’évaluation des risques (DUERP)",
+    "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F35360",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, document unique d’évaluation des risques",
+    "url": "https://www.inrs.fr/demarche/document-unique",
+    "date": "consulté le 26/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Une évaluation sans action change un classeur, pas le travail. Ce cours transforme les priorités en programme, avec des moyens, des dates et des preuves."
+   },
+   {
+    "t": "img",
+    "src": "img/programme.svg",
+    "alt": "Du document unique au terrain : priorités, mesures, moyens et calendrier, réalisation, vérification de l'efficacité, puis retour au document unique",
+    "legende": "Une action close sans vérification n'est pas terminée."
+   },
+   {
+    "t": "h",
+    "x": "Liste d'actions ou PAPRIPACT"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Effectif",
+     "Forme attendue"
+    ],
+    "lignes": [
+     [
+      "Moins de 50 salariés",
+      "Liste d'actions de prévention et de protection, consignée dans le document unique"
+     ],
+     [
+      "50 salariés et plus",
+      "Programme annuel de prévention des risques professionnels et d'amélioration des conditions de travail (PAPRIPACT)"
+     ]
+    ],
+    "legende": "Ce que prévoit l'article L4121-3-1."
+   },
+   {
+    "t": "p",
+    "x": "Le programme annuel fixe la liste détaillée des mesures de l'année, avec leurs conditions d'exécution, des indicateurs de résultat et l'estimation du coût. Il identifie les ressources mobilisables et comprend un calendrier. Le CSE est consulté sur ce programme dans les entreprises d'au moins 50 salariés (article L2312-27)."
+   },
+   {
+    "t": "h",
+    "x": "Une mesure bien définie"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Quoi : une action observable, pas « sensibiliser ».",
+     "Contre quel risque : la ligne du document unique.",
+     "Qui : une personne ou une fonction, pas « tout le monde ».",
+     "Avec quoi : budget, temps, compétence.",
+     "Quand : une date.",
+     "Indicateur de résultat : ce qui montre que le risque a baissé.",
+     "Preuve : facture, rapport, photo sans personne, relevé d'essai."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Indicateur de moyen, indicateur de résultat"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Action",
+     "Indicateur de moyen",
+     "Indicateur de résultat"
+    ],
+    "lignes": [
+     [
+      "Dispositif pour travailleur isolé",
+      "Nombre d'appareils achetés",
+      "Délai d'intervention mesuré lors d'un essai"
+     ],
+     [
+      "Formation aux gestes",
+      "Personnes formées",
+      "Portages lourds supprimés ou réduits à l'observation"
+     ],
+     [
+      "Garde-corps en toiture",
+      "Devis signé",
+      "Accès protégés sur les accès existants"
+     ]
+    ],
+    "legende": "Deux familles à ne pas confondre."
+   },
+   {
+    "t": "h",
+    "x": "Choisir avec un budget limité"
+   },
+   {
+    "t": "p",
+    "x": "On ne « reporte » pas un danger grave et immédiat faute de budget : on arrête, on isole ou on interdit en attendant. Ensuite on arbitre : gravité, nombre de personnes, efficacité de la mesure, délai, coût."
+   },
+   {
+    "t": "p",
+    "x": "Exemple : budget de 12 000 euros. Garde-corps en toiture 6 800, dispositif d'alerte pour agents isolés 2 400, fauteuils 3 500, stores 1 900. Total demandé : 14 600. Les deux premières actions coûtent 9 200 et traitent des gravités 4. Il reste 2 800 : stores (1 900) maintenant, fauteuils proposés en deux tranches. Écris ce qui est reporté et pourquoi."
+   },
+   {
+    "t": "h",
+    "x": "Suivre"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Une revue courte chaque mois : retards, blocages, décisions à prendre.",
+     "Un point au CSE aux réunions santé et sécurité.",
+     "Une vérification d'efficacité sur le terrain, avec les personnes concernées.",
+     "Un bilan annuel qui nourrit le programme suivant."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Calculs de suivi"
+   },
+   {
+    "t": "p",
+    "x": "Exemple : 18 mesures au programme, 11 réalisées à la fin juin, budget annuel 30 000 euros, 14 400 engagés. Avancement : 11 ÷ 18 = 61 %. Consommation du budget : 14 400 ÷ 30 000 = 48 %. L'écart peut venir d'actions peu coûteuses faites d'abord : vérifie que les plus graves ne sont pas en retard."
+   },
+   {
+    "t": "cas",
+    "titre": "Cas complexe : le programme refusé",
+    "x": "La direction de Tertiaire du Canal veut retirer le garde-corps (6 800 euros) et le remplacer par « un harnais et une consigne ». L'accès à la toiture a lieu chaque mois par des salariés et des prestataires.",
+    "qr": [
+     [
+      "Que dis-tu avec les principes de prévention ?",
+      "La protection collective a la priorité sur la protection individuelle ; le harnais suppose des points d'ancrage, une formation, des vérifications et un secours, et ne protège que celui qui l'utilise correctement."
+     ],
+     [
+      "Que proposes-tu si le garde-corps ne peut pas être posé avant trois mois ?",
+      "Accès interdit ou strictement encadré avec une protection adaptée et vérifiée, moyens d'accès sûrs, date de pose écrite."
+     ],
+     [
+      "La direction maintient son refus. Que fais-tu ?",
+      "Écrire le risque, les options, les coûts et la recommandation, demander une décision datée, l'inscrire et en informer le CSE selon ses attributions. Tu conseilles ; tu ne falsifies pas la priorité."
+     ],
+     [
+      "Que ne fais-tu pas ?",
+      "Baisser la gravité pour faire sortir la ligne des priorités."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "Moyen ou résultat ?",
+    "x": "",
+    "qr": [
+     [
+      "« 40 personnes formées à l'évacuation. »",
+      "Indicateur de moyen."
+     ],
+     [
+      "« Évacuation réalisée en 4 minutes lors de l'exercice, contre 7 auparavant. »",
+      "Indicateur de résultat."
+     ],
+     [
+      "Une action est « faite » mais les agents n'utilisent pas le nouvel appareil. Close ?",
+      "Non. Il faut comprendre pourquoi et corriger."
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Atelier numérique : suivre le programme"
+   },
+   {
+    "t": "p",
+    "x": "Le modèle tableur contient une feuille PAPRIPACT avec coût, échéance et alerte de retard. Additionne les coûts, filtre les retards, prépare un graphique simple. L'IA peut suggérer des indicateurs à partir d'une mesure fictive : garde seulement ceux que tu sais mesurer."
+   },
+   {
+    "t": "h",
+    "x": "Livrable professionnel"
+   },
+   {
+    "t": "livrable",
+    "titre": "PAPRIPACT, extrait rempli",
+    "champs": [
+     "Entreprise : Tertiaire du Canal (fictive), 62 salariés, année 2027",
+     "Budget fictif de prévention : 12 000 euros"
+    ],
+    "tete": [
+     "Risque et priorité",
+     "Mesure",
+     "Conditions",
+     "Coût",
+     "Responsable et échéance",
+     "Indicateur de résultat"
+    ],
+    "lignes": [
+     [
+      "Chute en toiture, gravité 4",
+      "Garde-corps et accès réglementé",
+      "Entreprise qualifiée, plan de prévention",
+      "6 800",
+      "Directeur technique, 31/03",
+      "Accès existants protégés et vérifiés"
+     ],
+     [
+      "Agent isolé de nuit, gravité 4",
+      "Alarme pour travailleur isolé et couverture du sous-sol",
+      "Essais sur tout le parcours, procédure de secours",
+      "2 400",
+      "Responsable sécurité, 31/01",
+      "Alerte reçue en tout point, délai testé"
+     ],
+     [
+      "Reflets sur écrans, modéré",
+      "Stores",
+      "Choix avec les occupants",
+      "1 900",
+      "Services généraux, 30/06",
+      "Gêne disparue à l'observation"
+     ]
+    ],
+    "fichier": "modeles/livrable-3-5.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "English",
+     "Français"
+    ],
+    "lignes": [
+     [
+      "Action plan",
+      "Plan d'action"
+     ],
+     [
+      "Annual prevention programme",
+      "Programme annuel de prévention"
+     ],
+     [
+      "Deadline",
+      "Échéance"
+     ],
+     [
+      "Budget",
+      "Budget"
+     ],
+     [
+      "Effectiveness check",
+      "Vérification de l'efficacité"
+     ]
+    ],
+    "legende": "Cinq mots du plan."
+   },
+   {
+    "t": "p",
+    "x": "Phrase utile : « Who is the action owner? » (Qui est responsable de l'action ?)"
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (1 h)"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Construis un programme de cinq mesures sur ton bâtiment fictif, avec coût et indicateur de résultat.",
+     "Refais-le avec la moitié du budget et justifie ce que tu reportes, sans reporter les mesures immédiates.",
+     "Prépare deux minutes de présentation au CSE."
+    ]
+   }
+  ]
+ }
+]

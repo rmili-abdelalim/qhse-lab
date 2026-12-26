@@ -3,7 +3,7 @@ import json, tempfile, os
 from playwright.sync_api import sync_playwright
 U = 'http://localhost:8765/'
 ex = json.load(open(os.path.join(os.path.dirname(__file__), '../data/m01/examen.json')))
-routes = ['', 'module/1', *[f'cours/1-{i}' for i in range(1, 6)], 'tp/tp1', 'tp/tp2', 'tp/tp3', 'examen', 'matrice', 'epreuve', 'referentiel', 'glossaire', 'fiches', 'historique', 'module/2', *[f'cours/2-{i}' for i in range(1, 6)], 'tp/m2tp1', 'tp/m2tp2', 'tp/m2tp3', 'examen/2', 'epreuve/2', 'recherche/risque', 'inconnue', 'module/7', '__proto__']
+routes = ['', 'module/1', *[f'cours/1-{i}' for i in range(1, 6)], 'tp/tp1', 'tp/tp2', 'tp/tp3', 'examen', 'matrice', 'epreuve', 'referentiel', 'glossaire', 'fiches', 'historique', 'module/2', 'module/3', *[f'cours/3-{i}' for i in range(1, 6)], 'tp/m3tp1', 'tp/m3tp2', 'tp/m3tp3', 'examen/3', 'epreuve/3', 'duerp', *[f'cours/2-{i}' for i in range(1, 6)], 'tp/m2tp1', 'tp/m2tp2', 'tp/m2tp3', 'examen/2', 'epreuve/2', 'recherche/risque', 'inconnue', 'module/7', '__proto__']
 with sync_playwright() as p:
     b = p.chromium.launch()
     for largeur in (1280, 768, 360):
@@ -78,6 +78,31 @@ with sync_playwright() as p:
                 img.scroll_into_view_if_needed(); assert img.evaluate('e => e.complete && e.naturalWidth > 0')
         if largeur == 360:
             pg.goto(U + '#/cours/2-4'); pg.screenshot(path='/tmp/m2.png', full_page=True)
+        pg.goto(U + '#/duerp'); pg.wait_for_selector('h1')
+        pg.click('text=Charger un exemple rempli'); pg.wait_for_selector('text=3 risque(s), 3 unité(s)'); pg.wait_for_selector('text=Coût estimé : 11')
+        assert 'false' not in pg.inner_text('#d-programme')
+        pg.fill('#d-budget', '10000'); pg.wait_for_selector('text=Dépassement de 1')
+        pg.click('text=Ajouter au document unique'); assert 'Choisis une unité' in pg.inner_text('#annonce')
+        pg.select_option('#d-unite', 'Parking et livraisons'); pg.select_option('#d-propose', '0'); assert 'Heurt' in pg.input_value('#d-risque')
+        pg.select_option('#d-g', '4'); pg.select_option('#d-f', '3'); pg.fill('#d-justif', 'Rampe empruntée chaque nuit'); pg.fill('#d-mesure', '<img src=x onerror=alert(1)>'); pg.fill('#d-cout', '900')
+        pg.click('text=Ajouter au document unique'); pg.wait_for_selector('text=4 risque(s), 4 unité(s)')
+        assert pg.locator('#d-programme img').count() == 0
+        pg.reload(); pg.wait_for_selector('text=4 risque(s), 4 unité(s)')
+        pg.locator('#d-document button:has-text("Modifier")').first.click(); pg.fill('#d-resp', 'Chef de nuit'); pg.click('text=Enregistrer la modification'); pg.wait_for_selector('text=4 risque(s)'); pg.wait_for_selector('text=Chef de nuit')
+        for bouton in ('Exporter le DUERP (CSV)', 'Exporter le programme (CSV)'):
+            with pg.expect_download() as dl: pg.click('text=' + bouton)
+            assert 'Unité de travail' in open(dl.value.path(), encoding='utf-8-sig').read()
+        assert pg.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'débordement'
+        pg.screenshot(path=f'/tmp/duerp-{largeur}.png', full_page=True)
+        pg.click('text=Vider le document'); pg.click('text=Confirmer : tout effacer'); pg.wait_for_selector('text=Ton document unique est vide')
+        for f in ['duerp.xlsx', 'epreuve-3.docx', *[f'livrable-3-{i}.docx' for i in range(1, 6)]]:
+            assert pg.request.get(U + 'modeles/' + f).ok, f
+        for i in range(1, 6):
+            pg.goto(U + f'#/cours/3-{i}'); pg.wait_for_selector('h1')
+            assert pg.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'débordement 3-{i}'
+            if i == 3: pg.screenshot(path=f'/tmp/cours-{largeur}.png', full_page=True)
+            for img in pg.locator('main img').all():
+                img.scroll_into_view_if_needed(); assert img.evaluate('e => e.complete && e.naturalWidth > 0')
         assert not erreurs, erreurs
         print('OK', largeur)
         if largeur == 360:

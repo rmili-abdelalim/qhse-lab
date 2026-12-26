@@ -1,0 +1,50 @@
+[
+ {
+  "terme": "Unité de travail",
+  "definition": "Ensemble de situations où les personnes sont exposées à des conditions comparables."
+ },
+ {
+  "terme": "Situation d’exposition",
+  "definition": "Moment où une personne est au contact d’un danger."
+ },
+ {
+  "terme": "Travail prescrit",
+  "definition": "Ce que les consignes demandent de faire."
+ },
+ {
+  "terme": "Travail réel",
+  "definition": "Ce qui est effectivement fait, avec les aléas."
+ },
+ {
+  "terme": "Gravité",
+  "definition": "Importance du dommage possible."
+ },
+ {
+  "terme": "Fréquence d’exposition",
+  "definition": "Nombre d’occasions où la personne est exposée."
+ },
+ {
+  "terme": "Risque résiduel",
+  "definition": "Risque qui reste après les mesures existantes."
+ },
+ {
+  "terme": "PAPRIPACT",
+  "definition": "Programme annuel de prévention des risques professionnels et d’amélioration des conditions de travail."
+ },
+ {
+  "terme": "Indicateur de résultat",
+  "definition": "Mesure de l’effet obtenu sur le risque."
+ },
+ {
+  "terme": "Indicateur de moyen",
+  "definition": "Mesure de ce qui a été mis en œuvre."
+ },
+ {
+  "terme": "Travailleur isolé",
+  "definition": "Personne hors de vue et de voix des autres, sans secours rapide possible."
+ },
+ {
+  "terme": "Coactivité",
+  "definition": "Présence d’activités de plusieurs entreprises au même endroit."
+ }
+]

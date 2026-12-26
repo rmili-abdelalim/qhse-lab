@@ -105,3 +105,27 @@ for i, (t, q) in enumerate([('24 h', 'Le salarié informe l’employeur'), ('48 
     s += box(10, y, 100, 62, E, E) + txt(60, y+37, t, 16, N, 'middle', True) + box(110, y, 240, 62, N, E, 2) + txt(122, y+26, q, 12, w=30)
     if i < 2: s += down(60, y+62, y+82)
 save('delais', 246, s)
+
+# Module 3
+def etapes(nom, items, pied):
+    s = ''
+    for i, t in enumerate(items):
+        y = 8+i*52
+        s += box(30, y, 300, 38, N, B, 2) + txt(180, y+24, t, 13, E, 'middle', True)
+        if i < len(items)-1: s += down(180, y+38, y+52)
+    y = 8+len(items)*52
+    s += box(10, y, 340, 34, J, E) + txt(180, y+22, pied, 12, E, 'middle', True)
+    save(nom, y+42, s)
+etapes('demarche', ['1. Préparer', '2. Découper en unités', '3. Identifier et analyser', '4. Décider les actions', '5. Suivre et mettre à jour'], 'Puis on recommence')
+colonnes('observation', 'Le travail réel', [('Observer', 'Gestes, lieux, moments'), ('Écouter', 'Les personnes au travail'), ('Lire', 'Accidents, rapports, registres')], 'Croiser les trois')
+etapes('contenu', ['Inventaire par unité', 'Cotation et justification', 'Actions de prévention', 'Données d’exposition', 'Date et version'], 'Conservé au moins 40 ans')
+s = ''
+for i, g in enumerate((4, 3, 2, 1)):
+    s += txt(30, 34+i*54, str(g), 14, E, 'middle', True)
+    for f in range(1, 5):
+        n = g*f; c = '#B3261E' if n >= 12 else '#F08A35' if n >= 8 else '#F2B705' if n >= 4 else '#8FD3AE'
+        s += box(50+(f-1)*76, 6+i*54, 72, 50, c, c) + txt(86+(f-1)*76, 37+i*54, str(n), 18, N if n >= 12 else E, 'middle', True)
+for f in range(1, 5): s += txt(86+(f-1)*76, 238, str(f), 14, E, 'middle', True)
+s += txt(180, 260, 'Gravité vers le haut, fréquence vers la droite', 12, D, 'middle')
+save('matrice', 272, s)
+etapes('programme', ['Priorités', 'Mesures et moyens', 'Calendrier', 'Réalisation', 'Vérification d’efficacité'], 'Retour au document unique')

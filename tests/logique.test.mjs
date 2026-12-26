@@ -36,3 +36,14 @@ test('module 2 : volumes et tirage', () => {
   assert.ok(ex.every((q) => q.options.length === 4 && new Set(q.options).size === 4 && q.explication));
   assert.equal(tirer(ex).length, 20); assert.equal(lire('m02/epreuve.json').criteres.reduce((n, c) => n + c.points, 0), 20);
 });
+test('module 3 : volumes, atelier DUERP et sauvegarde', async () => {
+  const L = await import('../js/logique.js'); const D = await import('../js/duerp-donnees.js');
+  const ex = lire('m03/examen.json');
+  assert.equal(lire('m03/cours.json').length, 5); assert.equal(lire('m03/tp.json').length, 3); assert.equal(ex.length, 40);
+  assert.ok(ex.every((q) => new Set(q.options).size === 4)); assert.equal(lire('m03/epreuve.json').criteres.reduce((n, c) => n + c.points, 0), 20);
+  const e = L.nettoyer({ ...L.vide(), duerp: D.EXEMPLE });
+  assert.deepEqual(e.duerp, D.EXEMPLE);
+  assert.equal(L.nettoyer({ ...L.vide(), duerp: [{ ...D.EXEMPLE[0], cout: -5 }] }).duerp[0].cout, null);
+  assert.deepEqual(L.nettoyer({ version: 1 }).duerp, []);
+  assert.equal(L.programme(e.duerp)[0].immediat, true);
+});

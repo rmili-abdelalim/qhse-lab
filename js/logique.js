@@ -14,7 +14,10 @@ export function priorite(r) {
 export const trier = (l) => [...l].sort((a, b) => priorite(a)[0] - priorite(b)[0] || (brute(b) || 0) - (brute(a) || 0));
 export const COLONNES = ['Unité de travail', 'Risque (source, exposition, conséquence)', 'Personnes exposées', 'Mise en sécurité immédiate', 'Gravité', 'Fréquence', 'Note brute', 'Justification', 'Mesures existantes', 'Maîtrise (convention)', 'Risque résiduel (convention)', 'Action', 'Responsable', 'Échéance', 'Priorité'];
 export const ligneExport = (r) => [r.unite, r.risque, r.personnes, r.immediat ? 'oui' : 'non', r.g ?? '', r.f ?? '', brute(r) ?? '', r.justif, r.existant, MAITRISE[r.maitrise || ''][0], residuel(r) ?? '', r.mesure, r.resp, r.echeance, priorite(r)[1]].map((v) => v ?? '');
-export const vide = () => ({ version: 1, lus: [], dernier: null, tp: {}, examens: [], epreuve: { reponse: '', coche: [], corrige: false }, epreuves: {}, matrice: [], journal: [], theme: null });
+export const programme = (l) => trier(l.filter((r) => r.mesure));
+export const COLONNES_PROGRAMME = ['Unité de travail', 'Risque', 'Priorité', 'Mesure', 'Conditions d\'exécution', 'Coût estimé (euros)', 'Responsable', 'Échéance', 'Indicateur de résultat'];
+export const ligneProgramme = (r) => [r.unite, r.risque, priorite(r)[1], r.mesure, r.conditions, r.cout ?? '', r.resp, r.echeance, r.indicateur].map((v) => v ?? '');
+export const vide = () => ({ version: 1, lus: [], dernier: null, tp: {}, examens: [], epreuve: { reponse: '', coche: [], corrige: false }, epreuves: {}, matrice: [], duerp: [], journal: [], theme: null });
 const texte = (v, max) => (typeof v === 'string' ? v.slice(0, max) : '');
 const entier = (v, min, max) => Number.isInteger(v) && v >= min && v <= max;
 const liste = (v, max) => (Array.isArray(v) ? v.slice(-max) : []);
@@ -41,6 +44,11 @@ export function nettoyer(d) {
     unite: texte(x.unite, 100), risque: texte(x.risque, 300), personnes: texte(x.personnes, 200), g: note(x) ? x.g : null, f: note(x) ? x.f : null,
     justif: texte(x.justif, 300), existant: texte(x.existant, 300), maitrise: Object.hasOwn(MAITRISE, x.maitrise) ? x.maitrise : '',
     mesure: texte(x.mesure, 300), resp: texte(x.resp, 100), echeance: /^\d{4}-\d{2}-\d{2}$/.test(x.echeance) ? x.echeance : '', immediat: x.immediat === true }));
+  e.duerp = liste(d.duerp, 100).filter((x) => x && (note(x) || x.immediat === true)).map((x) => ({
+    unite: texte(x.unite, 100), risque: texte(x.risque, 300), personnes: texte(x.personnes, 200), g: note(x) ? x.g : null, f: note(x) ? x.f : null,
+    justif: texte(x.justif, 300), existant: texte(x.existant, 300), maitrise: Object.hasOwn(MAITRISE, x.maitrise) ? x.maitrise : '',
+    mesure: texte(x.mesure, 300), conditions: texte(x.conditions, 300), resp: texte(x.resp, 100), echeance: /^\d{4}-\d{2}-\d{2}$/.test(x.echeance) ? x.echeance : '',
+    cout: entier(x.cout, 0, 10000000) ? x.cout : null, indicateur: texte(x.indicateur, 300), immediat: x.immediat === true }));
   e.journal = liste(d.journal, 100).filter((x) => x && dateOk(x.date)).map((x) => ({ date: x.date, texte: texte(x.texte, 200) }));
   return e;
 }

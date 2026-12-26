@@ -38,7 +38,8 @@
    "Construire et mettre à jour le DUERP",
    "Du DUERP au programme de prévention"
   ],
-  "disponible": false
+  "disponible": true,
+  "resume": "24 heures estimées : 5 cours (15 h), 3 TP (5 h 15), fiches (1 h), examen (45 min) et épreuve pratique (2 h)."
  },
  {
   "n": 4,

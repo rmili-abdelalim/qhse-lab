@@ -1,0 +1,96 @@
+Le document unique rassemble l'évaluation et les décisions. Il n'est utile que si l'on peut le lire, le retrouver et le faire évoluer.
+
+@img contenu | Le document unique contient : inventaire par unité de travail, cotation et justification, actions, données d'exposition collectives, date et version | Le tableau n'est qu'une partie du dossier.
+
+## Ce qu'il contient
+- L'inventaire des risques identifiés dans chaque unité de travail (article R4121-1).
+- Les résultats de l'évaluation.
+- Les données collectives utiles à l'évaluation des expositions aux facteurs de risques professionnels et la proportion de salariés exposés au-delà des seuils, en annexe quand l'entreprise est concernée (article R4121-1-1).
+- Les actions de prévention : programme annuel à partir de 50 salariés, liste d'actions en dessous (article L4121-3-1).
+- La date, la version, la méthode utilisée et les participants : ce sont de bonnes pratiques qui prouvent le sérieux du travail.
+
+## Quand le mettre à jour
+@tab Règles de l'article R4121-2.
+Déclencheur | Qui est concerné
+Au moins une fois par an | Entreprises d'au moins 11 salariés
+Décision d'aménagement important modifiant les conditions de santé, de sécurité ou de travail | Toutes
+Information supplémentaire intéressant l'évaluation d'un risque | Toutes
+
+Sous 11 salariés, la périodicité annuelle n'est pas exigée, mais les deux autres déclencheurs restent. Un accident, un presque accident, un nouveau produit, des travaux ou une réorganisation de nuit sont de bonnes raisons de rouvrir le document.
+
+## Conserver les versions
+Les versions successives sont conservées au moins 40 ans. Une version remplacée ne s'efface pas : elle prouve ce qui était connu à une date donnée et peut servir à un ancien salarié des années plus tard.
+
+- Nomme chaque fichier avec l'entreprise, la date et le numéro de version.
+- Garde une copie à un second endroit protégé.
+- Tiens un journal des modifications : quoi, pourquoi, qui.
+- N'antidate jamais.
+
+La loi de 2021 prévoit un dépôt sur un portail numérique national. Ce portail n'a pas été mis en service : conserve les versions dans l'entreprise et surveille ce point dans ta veille.
+
+## Qui y accède
+Le document est tenu à disposition des salariés, des anciens salariés pour les versions qui les concernent, des élus du CSE, du service de prévention et de santé au travail, de l'inspection du travail et des agents de prévention de la Carsat ou Cramif (article R4121-4). Les modalités d'accès sont affichées. Il est transmis au service de santé au travail à chaque mise à jour (article L4121-3-1).
+
+## Ce qu'il ne contient pas
+Aucun nom associé à une maladie, à un traitement ou à une aptitude. Aucune donnée médicale. Le document parle de situations de travail.
+
+## Les sanctions
+Ne pas transcrire ou ne pas mettre à jour l'évaluation est puni d'une amende de 1 500 euros au plus pour une personne physique, portée à 3 000 euros en récidive (article R4741-1 du Code du travail et article 132-11 du Code pénal). Une amende administrative peut aussi être prononcée depuis la loi du 11 mai 2026 : vérifie les textes en vigueur. En cas d'accident, un document absent ou périmé pèse aussi dans l'appréciation de la faute inexcusable.
+
+## Une ligne bien écrite
+@tab Avant et après.
+Ligne faible | Ligne utile
+Électricité, note 8, formation | Parking -1 : contact avec un conducteur accessible dans une armoire non fermée pendant la ronde ; G4 F2 ; fermeture par une personne habilitée ; responsable maintenance ; 15 janvier ; preuve : bon d'intervention
+
+## Calculs : suivre l'avancement
+Exemple : 24 actions inscrites, 15 réalisées, dont 12 vérifiées efficaces. Taux de réalisation : 15 ÷ 24 = 62,5 %. Taux d'efficacité vérifiée : 12 ÷ 15 = 80 %. Ces taux ne disent rien de la gravité des 9 actions restantes : regarde-les une par une.
+
+@cas Cas complexe : le document de 2023
+Tertiaire du Canal présente un document daté de mars 2023. Depuis : un étage transformé en espace ouvert, une nouvelle société de nettoyage, un passage des rondes de deux agents à un seul la nuit, un malaise d'un agent en sous-sol. L'effectif est de 62 salariés.
+? Quels manquements ou alertes ?
+= Aucune mise à jour annuelle, aménagement important et réorganisation de nuit non évalués, information nouvelle non prise en compte, coactivité à réexaminer.
+? Par quoi commences-tu ?
+= Par la situation de l'agent seul la nuit : mesure immédiate d'alerte et de secours, puis l'évaluation des unités modifiées, puis l'ensemble.
+? Peut-on remplacer la date 2023 par la date du jour et ajouter trois lignes ?
+= Non. Il faut une nouvelle version réellement revue, et garder l'ancienne intacte.
+? Que présentes-tu au CSE ?
+= Le document mis à jour, la méthode, les priorités et le programme annuel de prévention, avec les documents transmis à temps.
+
+@exo Conserver et diffuser
+? Une version de 2024 peut-elle être supprimée en 2027 ?
+= Non : au moins 40 ans.
+? Un salarié demande à consulter le document. Faut-il une décision du directeur ?
+= Non : il est à la disposition des salariés ; les modalités d'accès sont affichées.
+? Entreprise de 8 salariés sans changement depuis 14 mois : mise à jour obligatoire ?
+= La périodicité annuelle ne s'impose pas sous 11 salariés, mais une information nouvelle ou un aménagement important la déclencherait.
+
+## Atelier numérique : un document filtrable
+Dans le modèle tableur, une ligne par risque, sans cellules fusionnées. Ajoute les filtres sur l'unité, la priorité et le responsable. Une feuille « versions » garde la date, l'auteur et la raison de chaque mise à jour. Le simulateur DUERP de QHSE Lab exporte les mêmes colonnes.
+
+Automatisation gratuite : une alerte de tableur signale les échéances dépassées ; un rappel d'agenda déclenche la revue annuelle. Une IA peut proposer une reformulation d'une ligne fictive ; elle ne cote pas à ta place et ne reçoit aucune donnée réelle.
+
+## Livrable professionnel
+@liv Journal des versions, exemple rempli
+Document unique : Tertiaire du Canal (fictif)
+Conservation : 40 ans au moins, deux emplacements
+Version | Date | Raison | Unités revues | Avis CSE | Transmis au service de santé
+1 | 12/03/2023 | Création | Toutes | 10/03/2023 | 20/03/2023
+2 | 15/02/2027 | Mise à jour et réorganisation de nuit | Toutes | 10/02/2027 | 18/02/2027
+3 | 04/06/2027 | Travaux en toiture | Maintenance | 02/06/2027 | 08/06/2027
+@fin
+
+## Professional English
+@tab Cinq mots du document.
+English | Français
+Single risk assessment document | Document unique
+Update | Mise à jour
+Record retention | Conservation des documents
+Version control | Gestion des versions
+Occupational health service | Service de santé au travail
+
+Phrase utile : « This document is updated every year. » (Ce document est mis à jour chaque année.)
+
+## Production personnelle (1 h)
+- Construis la structure de ton document fictif : page de garde, méthode, unités, tableau, actions, versions.
+- Réécris trois lignes faibles en lignes utiles.
+- Liste les déclencheurs de mise à jour de ton site fictif.

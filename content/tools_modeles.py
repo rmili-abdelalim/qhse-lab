@@ -128,3 +128,44 @@ dates(w, 'I2:I31'); dates(w, 'K2:K31'); verrouiller(w, 31, 'N')
 rouge(w, 'N2:N31', 'N2="En retard"'); rouge(w, 'C2:C31', 'AND(C2<>"",C2<>"Oui",C2<>"Non",C2<>"À vérifier")')
 w.freeze_panes = 'B2'; w.auto_filter.ref = 'A1:N31'; w.page_setup.orientation = 'landscape'; w.sheet_properties.pageSetUpPr.fitToPage = True; w.page_setup.fitToHeight = 0; w.oddFooter.center.text = MENTION
 wv.save(OUT / 'veille.xlsx')
+
+# Module 3 : copie de l'épreuve et classeur DUERP + PAPRIPACT.
+e3 = json.loads((ROOT / 'data/m03/epreuve.json').read_text())
+d = document(e3['titre'], True)
+d.add_paragraph(f"Nom ou pseudonyme :        Date :        Durée : {e3['duree']}"); d.add_paragraph(e3['contexte'])
+for o in e3['observations']: d.add_paragraph(o, style='List Number 2')
+d.add_heading('1. Tout de suite', 1); tableau(d, ['Action', 'Personne alertée'], [['', '']] * 4)
+d.add_heading('2. Unités de travail', 1); tableau(d, ['Unité', 'Qui, quand, où'], [['', '']] * 6)
+d.add_heading('3. DUERP et PAPRIPACT', 1); d.add_paragraph('À remplir dans le modèle « duerp.xlsx » ou dans l’atelier DUERP.')
+d.add_heading('4. Note à la direction et au CSE (une page)', 1)
+for x in ('Objet :', 'Constats :', 'Budget et arbitrage :', 'Décisions attendues et date :'): d.add_paragraph(x); d.add_paragraph()
+d.save(OUT / 'epreuve-3.docx')
+wd = Workbook()
+def feuille(ws, tete, largeurs, n=60):
+    ws.append(tete)
+    for i, l in enumerate(largeurs, 1): ws.column_dimensions[ws.cell(1, i).column_letter].width = l
+    for row in ws.iter_rows(min_row=1, max_row=n + 1, max_col=len(tete)):
+        for c in row:
+            c.border = bord; c.alignment = Alignment(wrap_text=True, vertical='top'); c.font = Font(name='Arial', size=10, bold=c.row == 1, color='FFFFFF' if c.row == 1 else '000000')
+            if c.row == 1: c.fill = PatternFill('solid', fgColor='14213D')
+    ws.freeze_panes = 'C2'; ws.auto_filter.ref = f'A1:{ws.cell(1, len(tete)).column_letter}{n + 1}'; ws.page_setup.orientation = 'landscape'; ws.sheet_properties.pageSetUpPr.fitToPage = True; ws.page_setup.fitToHeight = 0; ws.oddFooter.center.text = MENTION
+def liste_choix(ws, plage, f1):
+    v = DataValidation(type='list', formula1=f1, allow_blank=True); ws.add_data_validation(v); v.add(plage)
+u = wd.active; u.title = 'DUERP'; feuille(u, cols, [22, 46, 24, 16, 9, 11, 9, 30, 26, 16, 16, 34, 20, 13, 32])
+for r in range(2, 62):
+    u[f'G{r}'] = f'=IF(OR(E{r}="",F{r}=""),"",E{r}*F{r})'
+    u[f'K{r}'] = f'=IF(G{r}="","",IF(J{r}="Faible",G{r},IF(J{r}="Partielle",G{r}*0.75,IF(J{r}="Bonne",G{r}*0.5,""))))'
+    u[f'O{r}'] = f'=IF(D{r}="oui","0. Mise en sécurité immédiate",IF(G{r}="","",IF(E{r}=4,"1. Gravité 4",IF(G{r}>=12,"2. Critique",IF(G{r}>=8,"3. Élevé",IF(G{r}>=4,"4. Modéré","5. Faible"))))))'
+for col, f1 in (('D', '"oui,non"'), ('E', '"1,2,3,4"'), ('F', '"1,2,3,4"'), ('J', '"Non évaluée,Faible,Partielle,Bonne"')): liste_choix(u, f'{col}2:{col}61', f1)
+dates(u, 'N2:N61'); verrouiller(u, 61, 'GKO')
+pa = wd.create_sheet('PAPRIPACT')
+feuille(pa, ['Unité de travail', 'Risque', 'Priorité', 'Mesure', 'Conditions d’exécution', 'Coût estimé (euros)', 'Ressources', 'Responsable', 'Échéance', 'Indicateur de résultat', 'Terminée et vérifiée ?', 'Alerte'], [22, 40, 24, 36, 30, 16, 24, 20, 13, 34, 16, 20])
+for r in range(2, 62): pa[f'L{r}'] = f'=IF(D{r}="","",IF(K{r}="Oui","Close",IF(I{r}="","À planifier",IF(I{r}<TODAY(),"En retard","En cours"))))'
+liste_choix(pa, 'K2:K61', '"Oui,Non"'); dates(pa, 'I2:I61')
+vc = DataValidation(type='decimal', operator='between', formula1='0', formula2='10000000', allow_blank=True); vc.error = 'Saisis un coût positif en euros.'; pa.add_data_validation(vc); vc.add('F2:F61')
+verrouiller(pa, 61, 'L'); rouge(pa, 'L2:L61', 'L2="En retard"')
+pa['E63'] = 'Total estimé'; pa['F63'] = '=SUM(F2:F61)'; pa['E64'] = 'Budget'; pa['E65'] = 'Reste'; pa['F65'] = '=IF(F64="","",F64-F63)'
+pa['F64'].protection = Protection(locked=False); pa['F64'].fill = PatternFill('solid', fgColor='FFF2CC'); vc.add('F64')
+ve = wd.create_sheet('Versions'); feuille(ve, ['Version', 'Date', 'Raison', 'Unités revues', 'Avis CSE', 'Transmis au service de santé', 'Auteur (fonction)'], [10, 13, 40, 30, 13, 24, 24], 20)
+dates(ve, 'B2:B21'); verrouiller(ve, 21, '')
+wd.save(OUT / 'duerp.xlsx')
