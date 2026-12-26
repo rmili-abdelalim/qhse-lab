@@ -74,5 +74,17 @@
  {
   "terme": "RACI",
   "definition": "Réalise, approuve, consulté, informé."
+ },
+ {
+  "terme": "GHW1",
+  "definition": "IGH de bureaux dont le plancher bas du dernier niveau dépasse 28 m sans dépasser 50 m."
+ },
+ {
+  "terme": "GHW2",
+  "definition": "IGH de bureaux de plus de 50 m."
+ },
+ {
+  "terme": "Réserve",
+  "definition": "Écart relevé par un contrôle, ouvert jusqu’à preuve de sa levée."
  }
 ]

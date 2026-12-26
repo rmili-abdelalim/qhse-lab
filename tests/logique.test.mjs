@@ -70,3 +70,8 @@ test('module 6 : échéances, scénarios et sauvegarde', () => {
   assert.deepEqual(e.scenarios, { panne: [0, 2] });
   assert.deepEqual(L.nettoyer({ version: 1 }).verifs, { ref: '', dates: {} });
 });
+
+test('les TP du module 6 sont conservés à l’import', () => {
+  const e = L.nettoyer({ version: 1, tp: { m6tp7: { reponse: 'x', coche: [0], corrige: true } } });
+  assert.equal(e.tp.m6tp7.reponse, 'x');
+});

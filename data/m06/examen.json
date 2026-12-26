@@ -168,27 +168,27 @@
   "cours": "6-2"
  },
  {
-  "q": "Extincteurs à eau pulvérisée dans les lieux de travail : repère minimal ?",
+  "q": "Un immeuble de bureaux à 34 m relève de quelle classe ?",
   "options": [
-   "2 L pour 500 m²",
-   "50 L par bâtiment",
-   "6 L pour 200 m² et au moins un par niveau",
-   "Un seul à l’accueil"
+   "GHW2",
+   "GHA",
+   "GHW1",
+   "GHO"
   ],
   "bonne": 2,
-  "explication": "Article R4227-29.",
+  "explication": "GHW2 commence au-delà de 50 m.",
   "cours": "6-2"
  },
  {
-  "q": "Des bureaux sans public relèvent d’abord de quel texte ?",
+  "q": "Périodicité des visites d’un ERP de type L en 3e catégorie ?",
   "options": [
-   "Du seul règlement ERP",
-   "Du règlement IGH même à 8 m",
-   "D’aucun texte",
-   "Du Code du travail"
+   "2 ans",
+   "5 ans",
+   "1 an",
+   "3 ans"
   ],
   "bonne": 3,
-  "explication": "Le public déclenche le régime ERP.",
+  "explication": "Article GE 4, version en vigueur depuis 2015.",
   "cours": "6-2"
  },
  {
@@ -276,15 +276,15 @@
   "cours": "6-3"
  },
  {
-  "q": "Un câble traverse une paroi coupe-feu sans rebouchage : effet ?",
+  "q": "Comment qualifier le désenfumage inopérant d’une salle occupée ?",
   "options": [
-   "Aucun si le câble est neuf",
-   "Le SSI passe en catégorie A",
-   "Le désenfumage devient inutile",
-   "Le compartimentage est dégradé"
+   "Anomalie mineure à planifier",
+   "Sujet du seul mainteneur",
+   "Aucune anomalie si la porte est ouverte",
+   "Anomalie critique : compenser et alerter tout de suite"
   ],
   "bonne": 3,
-  "explication": "La fumée passe.",
+  "explication": "La protection perdue fixe le niveau.",
   "cours": "6-3"
  },
  {
@@ -344,7 +344,7 @@
    "À la demande de l’assureur"
   ],
   "bonne": 0,
-  "explication": "Article MS 68.",
+  "explication": "Article MS 69 ; MS 68 traite de l’entretien.",
   "cours": "6-4"
  },
  {
@@ -372,15 +372,15 @@
   "cours": "6-4"
  },
  {
-  "q": "Quelle différence entre mainteneur et vérificateur ?",
+  "q": "Quand une réserve est-elle levée ?",
   "options": [
-   "Aucune",
-   "Le vérificateur répare",
-   "Le mainteneur délivre l’avis de la commission",
-   "Le premier entretient et répare, le second constate"
+   "Dès la commande des pièces",
+   "Sur appel du prestataire",
+   "Après trente jours",
+   "Après essai ou contrôle avec preuve datée"
   ],
   "bonne": 3,
-  "explication": "Deux missions distinctes.",
+  "explication": "Une commande n’est pas une réparation.",
   "cours": "6-4"
  },
  {

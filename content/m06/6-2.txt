@@ -28,17 +28,41 @@ Les catégories 1 à 4 forment le premier groupe, la 5e le second. Les règles d
 ## Les IGH
 La classe d'un IGH dépend de l'usage : GHW pour les bureaux, GHA pour l'habitation, GHO pour l'hôtellerie, GHU pour les établissements sanitaires, GHR pour l'enseignement, entre autres. Au-delà de 200 mètres, on parle d'immeuble de très grande hauteur. L'objectif est de contenir le feu et de permettre aux occupants de rester protégés ou d'évacuer par zones : compartiments, dispositifs d'accès des secours et organisation permanente.
 
+## Bureaux en IGH : GHW1 et GHW2
+La classe GHW se divise selon la hauteur du plancher bas du dernier niveau. La tour C fictive, à 34 mètres, relève de GHW1.
+
+@tab Deux classes de bureaux (effectifs du service central : article GH W 5).
+Point | GHW1 | GHW2
+Hauteur du plancher bas | Plus de 28 m et jusqu'à 50 m | Plus de 50 m
+Service central, immeuble occupé | Un chef d'équipe | Trois agents en permanence, dont un chef d'équipe
+Service central, immeuble inoccupé | Par dérogation, une personne connaissant parfaitement les consignes | Trois agents, ramenés à deux après avis de la commission
+Service local | Dans chaque compartiment | Dans chaque compartiment
+
+Le service local associe les occupants : un chef de compartiment et des agents désignés par les entreprises, au moins un vingt-cinquième des occupants du compartiment et au minimum six (article GH W 5). Vérifie que les absences, le télétravail et les horaires décalés ne vident pas cette organisation.
+
+## Les obligations qui distinguent l'IGH
+Le service de sécurité est dirigé par un chef de service de sécurité incendie et ses agents ne sont pas détournés de leurs fonctions. Il assure la permanence au poste central, dirige les secours jusqu'à l'arrivée des sapeurs-pompiers, fait des rondes, tient le registre, forme à l'évacuation et surveille les travaux (article GH 62). La commission visite un immeuble GHW tous les 5 ans (article GH 4).
+
+@tab Vérifications par organisme agréé en IGH (article GH 5, extraits).
+Fréquence | Exemples
+Tous les six mois | Ascenseurs à dispositif d'appel prioritaire
+Tous les ans | Installations électriques des parties communes, scénarios du SSI, moyens d'extinction, désenfumage mécanique par échantillon de 20 % des compartiments
+Tous les deux ans | Paratonnerres
+Tous les cinq ans | Évaluation de la charge calorifique
+
+L'échantillonnage tourne : un compartiment non contrôlé cette année doit l'être dans le cycle. Demande le plan de rotation.
+
 ## Les commissions de sécurité
 La commission donne un avis. La décision d'ouvrir, de maintenir ou de fermer revient à l'autorité de police, en général le maire. Elle visite avant ouverture, puis périodiquement, et peut venir sans prévenir.
 
-@tab Repères de périodicité des visites d'ERP (article GE 4). Vérifie le tableau en vigueur, les dispositions du type et les arrêtés locaux.
-Type | 1re catégorie | 2e catégorie | 3e et 4e catégories
-W, bureaux | 3 ans | 5 ans | 5 ans
-N, restaurants | 3 ans | 3 ans | 5 ans
-L, salles | 2 ans | 3 ans | 3 ans en 3e, 5 ans en 4e
-O, hôtels | 2 ans | 2 ans | 2 ans
+@tab Périodicité des visites d'ERP (article GE 4, version en vigueur depuis le 1er janvier 2015).
+Type | 1re catégorie | 2e catégorie | 3e catégorie | 4e catégorie
+W, bureaux | 3 ans | 3 ans | 5 ans | 5 ans
+N, restaurants | 3 ans | 3 ans | 5 ans | 5 ans
+L, salles | 3 ans | 3 ans | 3 ans | 5 ans
+O, hôtels | 3 ans | 3 ans | 3 ans | 3 ans
 
-En IGH, l'article GH 4 fixe la périodicité par classe, par exemple 5 ans en GHW et 3 ans en GHA.
+L'article permet de modifier la fréquence dans certaines conditions, par exemple par arrêté du maire ou du préfet après avis de la commission. Les autres types ont leur propre ligne : consulte le tableau officiel.
 
 ## Le registre de sécurité
 En ERP, l'article R143-44 impose un registre : personnel chargé du service d'incendie, consignes (dont l'évacuation des personnes en situation de handicap), dates des contrôles et vérifications avec leurs observations, dates des travaux et aménagements. Un registre utile permet de répondre en deux minutes à trois questions : qu'est-ce qui a été vérifié, qu'est-ce qui reste ouvert, qui doit agir.
@@ -52,6 +76,15 @@ Le bâtiment B (fictif) a une salle de conférence pouvant recevoir 260 personne
 = 260 + 120 + 25 = 405 personnes : 3e catégorie, sous réserve des règles de calcul propres aux types L et N et du classement du groupement par la commission.
 ? Le bâtiment A de bureaux sans public est-il un ERP ?
 = Non d'après ces données : il relève du Code du travail. Une ouverture au public changerait l'analyse.
+
+@cas Audit d'entrée dans la tour C
+Tu reprends la tour C (fictive, 34 mètres). Le registre montre un chef de service absent depuis un mois sans remplaçant désigné, et aucune liste à jour des agents de compartiment.
+? Quels écarts traites-tu en premier ?
+= La direction du service et la désignation d'un remplaçant qualifié, puis le service local : sans personnes identifiées et formées, l'évacuation du compartiment n'est pas organisée.
+? Quelle preuve demandes-tu pour le service local ?
+= Liste datée par compartiment, présence par plage horaire, formations et exercices inscrits au registre.
+? La hauteur passe à 52 mètres après surélévation (hypothèse) : effet ?
+= La classe devient GHW2 et l'organisation exigée change : c'est un projet soumis à autorisation, à analyser avant travaux.
 
 @exo S'entraîner
 ? Une tour de bureaux de 34 mètres : IGH ?

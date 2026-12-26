@@ -28,7 +28,7 @@ Prescription de la commission | Informer la hiérarchie | Plan d'action, budget,
 Exercice d'évacuation lent | Signaler les blocages | Causes, actions, nouvel exercice, indicateur
 
 ## Responsabilité : ce qu'il faut comprendre
-La responsabilité d'une personne s'apprécie au cas par cas, par un juge. Elle dépend de ses missions réelles, de son pouvoir de décision et de ce qu'elle savait. Une délégation de pouvoirs suppose que le délégataire dispose de la compétence, de l'autorité et des moyens nécessaires. Un titre seul ne suffit pas. Un préventeur qui constate un danger a un devoir clair : alerter par écrit la personne qui peut décider, proposer une mesure immédiate, suivre la réponse. L'article 121-3 du Code pénal traite des fautes non intentionnelles ; pour un cas réel, on consulte un juriste.
+La responsabilité d'une personne s'apprécie au cas par cas, par un juge. Elle dépend de ses missions réelles, de son pouvoir de décision et de ce qu'elle savait. Une délégation de pouvoirs suppose que le délégataire dispose de la compétence, de l'autorité et des moyens nécessaires. Un titre seul ne suffit pas. Un préventeur qui constate un danger a un devoir clair : alerter par écrit la personne qui peut décider, proposer une mesure immédiate, suivre la réponse. L'article 121-3 du Code pénal traite des fautes non intentionnelles : il regarde notamment les diligences normales au vu des missions, des compétences, du pouvoir et des moyens de la personne. Pour un cas réel, on consulte un juriste.
 
 ## Rendre compte et piloter
 Une matrice RACI évite les trous : qui Réalise, qui Approuve, qui est Consulté, qui est Informé. Une seule personne approuve chaque action.

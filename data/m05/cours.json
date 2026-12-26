@@ -545,6 +545,10 @@
     "x": "Sans attendre la fin des travaux de réduction, si le risque ne peut pas être évité autrement (article R4434-7) : au-dessus de 80 dB(A), l'employeur met des protecteurs adaptés à disposition ; à partir de 85 dB(A), il veille à ce qu'ils soient réellement portés. Les seuils de crête s'évaluent à part."
    },
    {
+    "t": "p",
+    "x": "Exemple : 4 heures à 88 dB(A), en négligeant le bruit des 4 heures restantes, donnent environ 84,99 dB(A) sur 8 heures (88 moins 3,01), arrondis à 85 dB(A) à l'affichage. La valeur non arrondie reste juste sous 85 : avec l'incertitude de mesure, on ne conclut pas à une marge de sécurité."
+   },
+   {
     "t": "h",
     "x": "Calcul : l'exposition sur la journée"
    },

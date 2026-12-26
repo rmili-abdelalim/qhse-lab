@@ -43,6 +43,12 @@ Créer `data/m02/` sur le modèle de `data/m01/`, puis adapter le chargement dan
 
 Créé par Abdelalim Rmili — tous droits réservés
 
+## Version 1.12
+
+- Audit du module 6 : GE 4 (version 2015), MS 69 pour l’essai hebdomadaire du SSI, liens officiels, GHW1 et GHW2, anomalies, réserves et prestataires.
+- Module 6 porté à 24 h (4 études de cas), formation à 264 h.
+- Module 5 : exemple 4 h à 88 dB(A).
+
 ## Version 1.11
 
 - Module 6 (sécurité incendie, bâtiments et crise) : 5 cours, 3 TP, 40 questions, épreuve pratique, suivi des échéances, 3 scénarios de décision.

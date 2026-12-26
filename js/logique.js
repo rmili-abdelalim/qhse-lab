@@ -30,7 +30,7 @@ export function nettoyer(d) {
   e.dernier = /^\d{1,2}-[1-5]$/.test(d.dernier) ? d.dernier : null;
   e.theme = ['jour', 'nuit'].includes(d.theme) ? d.theme : null;
   const ids = ['tp1', 'tp2', 'tp3'];
-  for (let m = 2; m <= 12; m++) for (let n = 1; n <= 3; n++) ids.push(`m${m}tp${n}`);
+  for (let m = 2; m <= 12; m++) for (let n = 1; n <= 7; n++) ids.push(`m${m}tp${n}`);
   for (const k of ids) {
     const t = d.tp && d.tp[k];
     if (t) e.tp[k] = { reponse: texte(t.reponse, 10000), coche: liste(t.coche, 10).filter((i) => entier(i, 0, 9)), corrige: t.corrige === true };
@@ -74,13 +74,13 @@ export function tirer(banque, n = 4, alea = Math.random) {
 
 // Module 6 : repères de périodicité (ERP des quatre premières catégories, lieux de travail). À adapter au site.
 export const VERIFS = [
-  { id: 'ssi-semaine', nom: 'Essai de fonctionnement du SSI et des alimentations', texte: 'MS 68', jours: 7, mois: 0 },
+  { id: 'ssi-semaine', nom: 'Essai de fonctionnement du SSI et des alimentations', texte: 'MS 69', jours: 7, mois: 0 },
   { id: 'secours', nom: 'Vérification annuelle des moyens de secours, dont SSI', texte: 'MS 73', jours: 0, mois: 12 },
   { id: 'ssi-3ans', nom: 'Vérification triennale SSI A ou B et sprinkleur', texte: 'MS 73', jours: 0, mois: 36 },
   { id: 'desenfumage', nom: 'Vérification annuelle du désenfumage', texte: 'DF 10', jours: 0, mois: 12 },
   { id: 'desenfumage-3ans', nom: 'Triennale désenfumage mécanique avec SSI A ou B', texte: 'DF 10', jours: 0, mois: 36 },
-  { id: 'extincteurs', nom: 'Vérification annuelle des extincteurs', texte: 'chapitre MS', jours: 0, mois: 12 },
-  { id: 'extincteurs-10ans', nom: 'Révision des extincteurs', texte: 'chapitre MS', jours: 0, mois: 120 },
+  { id: 'extincteurs', nom: 'Vérification annuelle des extincteurs', texte: 'MS 38', jours: 0, mois: 12 },
+  { id: 'extincteurs-10ans', nom: 'Révision des extincteurs', texte: 'MS 38', jours: 0, mois: 120 },
   { id: 'exercice', nom: 'Essais et exercice d’évacuation, lieux de travail', texte: 'R4227-39', jours: 0, mois: 6 }];
 const iso = (d) => d.toISOString().slice(0, 10);
 export const jourValide = (s) => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s + 'T00:00:00Z')) && iso(new Date(s + 'T00:00:00Z')) === s;

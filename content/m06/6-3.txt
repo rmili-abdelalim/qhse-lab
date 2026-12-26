@@ -17,7 +17,7 @@ F | Huiles et graisses de cuisson
 Que peut brûler ? Qu'est-ce qui peut allumer ? Qui est exposé, et peut-il sortir seul ? Comment le feu et la fumée iraient-ils ailleurs ? Qui le détecte, et en combien de temps ? Que se passe-t-il si une barrière manque ? La réponse s'inscrit dans le document unique avec les actions.
 
 ## Atmosphères explosives
-Gaz, vapeurs, brouillards ou poussières peuvent former avec l'air un mélange explosif. L'employeur évalue ce risque, classe les emplacements en zones et tient un document relatif à la protection contre les explosions intégré au document unique (article R4227-52). Zones 0, 1 et 2 pour les gaz et vapeurs, 20, 21 et 22 pour les poussières : du plus fréquent au plus rare. Dans le campus fictif, la charge des batteries et le local de produits d'entretien sont à examiner, sans préjuger du résultat.
+Gaz, vapeurs, brouillards ou poussières peuvent former avec l'air un mélange explosif. L'employeur évalue ce risque, classe les emplacements en zones et tient un document relatif à la protection contre les explosions intégré au document unique (article R4227-52). L'arrêté du 8 juillet 2003 relatif à la protection des travailleurs définit les zones : 0, 1 et 2 pour les gaz, vapeurs et brouillards, 20, 21 et 22 pour les poussières, du plus fréquent au plus rare. Dans le campus fictif, la charge des batteries et le local de produits d'entretien sont à examiner, sans préjuger du résultat.
 
 ## Le système de sécurité incendie
 Le SSI rassemble les matériels qui collectent les informations de sécurité incendie, les traitent et mettent le bâtiment en sécurité (article MS 53). Ses fonctions peuvent être le compartimentage, l'évacuation, le désenfumage, l'extinction automatique et l'arrêt d'installations techniques. Il existe cinq catégories, de A, la plus complète, à E.
@@ -34,6 +34,30 @@ La détection automatique découpe le bâtiment en zones ; la mise en sécurité
 
 ## Le désenfumage
 Il extrait une partie des fumées en début d'incendie pour garder les cheminements praticables, limiter la propagation et aider les secours. Il est naturel (amenées d'air et exutoires) ou mécanique (ventilateurs, volets). Une amenée d'air bouchée ou un volet bloqué peuvent suffire à l'inefficacité. En ERP, l'instruction technique n° 246 sert de référence de conception.
+
+## Anomalies du SSI : qualifier avant d'agir
+Au poste, tous les voyants n'ont pas le même sens. La priorité se juge sur la protection réellement perdue, pas sur la couleur du voyant.
+
+@tab Grille de qualification, convention pédagogique QHSE Lab.
+Niveau | Exemples | Réaction | Qui sait
+Critique | SSI hors service, alarme générale impossible, désenfumage d'une zone occupée inopérant | Mesures compensatoires immédiates, restriction ou fermeture envisagée | Direction et exploitant tout de suite
+Majeur | Une zone de détection en dérangement, une porte asservie qui ne se ferme pas | Compensation le jour même, dépannage daté | Chef de service et mainteneur
+Mineur | Voyant de synthèse, étiquette manquante, sans perte de fonction | Traitement planifié | Suivi ordinaire
+
+En cas de doute, classe au niveau supérieur puis reclasse après constat. Un même défaut mineur qui revient trois fois devient un sujet de pilotage : cause à rechercher avec le mainteneur.
+
+## Désenfumage indisponible
+Identifie la zone, le type (naturel ou mécanique), ce qui manque (amenée d'air, volet, ventilateur, commande, alimentation) et les personnes concernées. Puis décide : réduire l'effectif, fermer la zone, suspendre les travaux à risque. Une commande manuelle qui fonctionne ne prouve pas que le scénario automatique fonctionne, et l'inverse est vrai aussi. La levée exige un essai complet du scénario touché et une mention signée au registre.
+
+## Lire un essai
+Demande à voir la chaîne entière : détection sollicitée, information au tableau, commande, mouvement de chaque dispositif, position confirmée, débit mesuré quand il s'agit de mécanique, puis réarmement. Note ce qui n'a pas été essayé : un essai partiel n'est pas une levée.
+
+@cas Trois volets sur dix
+À l'essai, trois volets sur dix d'une circulation du bâtiment B (fictif) ne s'ouvrent pas. La salle est louée ce soir.
+? Niveau et première décision ?
+= Critique pour la zone desservie : la direction et l'exploitant sont alertés ; on ne maintient pas l'accueil du public sans une décision écrite fondée sur une analyse, et l'annulation ou le déplacement est à envisager.
+? Le mainteneur ouvre les volets et les bloque. Est-ce une solution ?
+= Pas sans analyse : cela modifie le scénario et le compartimentage de l'extraction. La mesure doit être validée par les personnes compétentes et tracée.
 
 ## Le compartimentage
 Parois, planchers, portes, clapets et calfeutrements limitent la propagation pendant une durée donnée. Les fuites naissent souvent après la réception : un câble passé dans une paroi sans rebouchage, une porte calée, un ferme-porte dévissé. Une ronde de compartimentage les cherche, et chaque percement doit être prévu dans le permis de travaux.

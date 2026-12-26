@@ -46,7 +46,7 @@ export function accueil(d, rafraichir) {
       m.disponible ? lien('#/module/' + m.n, m.titre) : el('strong', {}, m.titre),
       el('div', { class: m.disponible ? 'ok' : 'note' }, m.disponible ? `${lus(m.n)} cours sur 5 lus${suite(m.n)}` : `À venir, ${m.heures} heures`),
       !m.disponible && el('details', {}, el('summary', {}, 'Voir les 5 cours prévus'), liste(m.cours))))),
-    el('p', { class: 'note' }, '256 heures prévues sur les 12 modules, plus 20 à 30 heures de projet final.'),
+    el('p', { class: 'note' }, '264 heures prévues sur les 12 modules, plus 20 à 30 heures de projet final.'),
     el('h2', {}, 'Sauvegarde'),
     el('p', {}, 'La progression reste dans ce navigateur. Exporte-la pour la garder ou la déplacer.'),
     el('div', { class: 'actions' },

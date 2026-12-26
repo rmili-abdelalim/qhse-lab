@@ -30,6 +30,7 @@
    "Trois régimes peuvent se cumuler : travail, ERP, IGH.",
    "Catégories : plus de 1 500, 701 à 1 500, 301 à 700, 300 et moins, puis 5e selon les seuils du type.",
    "IGH : plus de 28 m, ou 50 m pour l’habitation.",
+   "Bureaux : GHW1 jusqu’à 50 m, GHW2 au-delà.",
    "La commission donne un avis ; l’autorité de police décide.",
    "Lieux de travail : essais et exercices au moins tous les six mois."
   ],
@@ -56,6 +57,7 @@
    "Zones ATEX : 0, 1, 2 pour les gaz ; 20, 21, 22 pour les poussières.",
    "SSI : collecte, traitement et mise en sécurité ; catégories A à E.",
    "Détection et mise en sécurité ont leurs propres zones, reliées par un scénario.",
+   "Qualifier l’anomalie par la protection perdue.",
    "Un percement non rebouché ruine un compartiment."
   ],
   "questions": [
@@ -81,6 +83,8 @@
    "Pas de travaux dangereux pour le public en sa présence (GN 13).",
    "Surveillance après point chaud : au moins deux heures en pratique de référence, à adapter.",
    "Protection isolée : zone minimale, durée connue, compensation, remise en service signée.",
+   "Essai hebdomadaire du SSI : MS 69 ; entretien : MS 68.",
+   "Une réserve ne se ferme qu’avec une preuve.",
    "Entretenir et vérifier sont deux missions distinctes."
   ],
   "questions": [

@@ -174,5 +174,219 @@
   ],
   "simulateur": "#/scenario/crise",
   "libelle": "Lancer le scénario de crise"
+ },
+ {
+  "id": "m6tp4",
+  "titre": "Étude de cas 1 : SSI indisponible un soir de réception",
+  "duree": "1 h 15",
+  "livrable": "Un dossier de décision écrit",
+  "contexte": "Bâtiment B (fictif), 16 h. Une carte du CMSI est défaillante : les commandes de désenfumage et de compartimentage de la salle ne répondent plus. L’alarme sonne encore à l’essai. 220 personnes attendues à 19 h. Pièce annoncée dans quatre jours.",
+  "consignes": [
+   "Qualifie l’anomalie et dis ce qui est perdu et ce qui reste.",
+   "Écris les options, avec pour chacune la décision nécessaire.",
+   "Rédige l’alerte au directeur.",
+   "Définis les conditions de reprise."
+  ],
+  "corrige": [
+   "Critique : désenfumage et compartimentage asservis ne sont plus assurés pour une salle qui doit recevoir du public. Que l’alarme fonctionne ne suffit pas.",
+   "Proposition : ne pas accueillir le public dans la salle tant que la mise en sécurité n’est pas rétablie ou qu’une solution validée par les personnes compétentes ne la remplace pas ; déplacer ou annuler.",
+   "Une ronde seule ne remplace pas un désenfumage.",
+   "Reprise : pièce remplacée, essai complet des scénarios, mention signée au registre."
+  ],
+  "grille": [
+   "La perte et ce qui fonctionne encore sont distingués",
+   "La réception n’est pas maintenue sur la seule présence d’agents",
+   "Le décideur et l’heure limite sont nommés",
+   "La reprise exige un essai complet"
+  ],
+  "tableaux": [
+   {
+    "legende": "Corrigé en tableau",
+    "tete": [
+     "Rubrique",
+     "Contenu"
+    ],
+    "lignes": [
+     [
+      "Niveau",
+      "Critique"
+     ],
+     [
+      "Décision demandée à 16 h 30",
+      "Déplacer ou annuler la réception"
+     ],
+     [
+      "Mesures",
+      "Salle fermée, poste et mainteneur informés, registre renseigné"
+     ],
+     [
+      "Reprise",
+      "Essai complet des scénarios touchés"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m6tp5",
+  "titre": "Étude de cas 2 : conformité ERP et IGH avant acquisition",
+  "duree": "1 h 15",
+  "livrable": "Un dossier de décision écrit",
+  "contexte": "Une société veut reprendre la tour C (34 m, bureaux) et le bâtiment B (ERP L et N, 3e catégorie, fictif). Elle demande un avis en une page : dernier avis de commission de la tour il y a six ans ; registre B sans preuve de levée pour deux prescriptions ; organisation du service local non documentée.",
+  "consignes": [
+   "Qualifie chaque bâtiment et ses textes.",
+   "Liste les documents à obtenir.",
+   "Classe les écarts.",
+   "Formule l’avis sans conclure au-delà des preuves."
+  ],
+  "corrige": [
+   "Tour C : GHW1, visite périodique tous les 5 ans, donc échéance dépassée ou visite à documenter ; service local et service central à démontrer.",
+   "Bâtiment B : la périodicité dépend du classement retenu au procès-verbal : 3 ans en type L de 3e catégorie, 5 ans en type N ; faire confirmer pour ce groupement.",
+   "Documents : derniers procès-verbaux et arrêtés, registres, rapports GH 5 et moyens de secours, plans, dossier SSI, contrats, liste des réserves.",
+   "Avis : conformité non démontrée ; conditions à lever avant décision, avec coût et délai à chiffrer."
+  ],
+  "grille": [
+   "La tour est classée GHW1 avec la bonne périodicité",
+   "La périodicité du bâtiment B est à confirmer par le procès-verbal",
+   "L’absence de preuve n’est pas traitée comme une conformité",
+   "L’avis reste dans les limites de la compétence"
+  ],
+  "tableaux": [
+   {
+    "legende": "Corrigé en tableau",
+    "tete": [
+     "Rubrique",
+     "Contenu"
+    ],
+    "lignes": [
+     [
+      "Tour C",
+      "GHW1, commission 5 ans, avis de six ans : à régulariser"
+     ],
+     [
+      "Bâtiment B",
+      "Deux prescriptions sans preuve : ouvertes"
+     ],
+     [
+      "Service local",
+      "Liste, formation, exercices à produire"
+     ],
+     [
+      "Avis",
+      "Conformité non démontrée à ce stade"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m6tp6",
+  "titre": "Étude de cas 3 : reprendre un prestataire défaillant",
+  "duree": "1 h 15",
+  "livrable": "Un dossier de décision écrit",
+  "contexte": "Campus fictif. En six mois : deux visites sur cinq reportées, 14 réserves ouvertes dont 4 de plus de 90 jours, délai moyen sur critique de 9 h pour 4 h au contrat, rapports sans liste des points essayés.",
+  "consignes": [
+   "Dis ce qui est urgent pour la sécurité.",
+   "Construis le plan de redressement sur 60 jours.",
+   "Choisis quatre indicateurs.",
+   "Prépare la décision si le redressement échoue."
+  ],
+  "corrige": [
+   "Urgent : requalifier les 14 réserves, compenser les critiques, vérifier les essais non faits.",
+   "Plan : réunion de crise contractuelle, mise en demeure préparée avec le service juridique ou achats, calendrier de rattrapage, format de rapport exigé, point hebdomadaire.",
+   "Indicateurs : visites faites à date, délai sur critique, réserves de plus de 90 jours, part des levées avec preuve.",
+   "Échec : appliquer les clauses du contrat et préparer le remplacement sans interruption de la maintenance ni perte des données et codes d’accès."
+  ],
+  "grille": [
+   "La sécurité immédiate précède le litige",
+   "Chaque action a un responsable et une date",
+   "Les indicateurs ont une cible",
+   "La transition évite toute rupture de maintenance"
+  ],
+  "tableaux": [
+   {
+    "legende": "Corrigé en tableau",
+    "tete": [
+     "Rubrique",
+     "Contenu"
+    ],
+    "lignes": [
+     [
+      "Semaine 1",
+      "Réserves requalifiées, compensations"
+     ],
+     [
+      "Semaines 2 à 4",
+      "Rattrapage des visites et des essais"
+     ],
+     [
+      "Jour 60",
+      "Décision : poursuivre ou remplacer"
+     ],
+     [
+      "Cibles",
+      "100 % des visites, critique sous 4 h, aucune levée sans preuve"
+     ]
+    ]
+   }
+  ],
+  "simulateur": "#/verifications",
+  "libelle": "Ouvrir le suivi des échéances",
+  "fichier": [
+   "modeles/suivi-verifications.xlsx",
+   "Suivi des réserves (XLSX)"
+  ]
+ },
+ {
+  "id": "m6tp7",
+  "titre": "Étude de cas 4 : la nuit où tout se cumule",
+  "duree": "1 h 15",
+  "livrable": "Un dossier de décision écrit",
+  "contexte": "Tour C (fictive), 1 h. Désenfumage d’un compartiment signalé en défaut depuis la veille sans mesure inscrite ; une entreprise arrive à 6 h pour des travaux par point chaud dans ce compartiment ; un agent est absent.",
+  "consignes": [
+   "Ordonne tes actions avant 6 h.",
+   "Dis qui tu réveilles et pourquoi.",
+   "Décide pour les travaux.",
+   "Écris la relève pour l’équipe de jour."
+  ],
+  "corrige": [
+   "Constater et qualifier le défaut, mettre en place la compensation, inscrire au registre ; signaler l’absence et obtenir le remplacement exigé par l’organisation de l’immeuble.",
+   "Astreinte de direction et mainteneur : protection perdue et effectif incomplet dépassent la seule décision du poste.",
+   "Point chaud refusé dans le compartiment tant que la protection n’est pas rétablie ou valablement compensée.",
+   "Relève : faits horodatés, ce qui est rétabli, ce qui reste ouvert, qui décide et à quelle heure."
+  ],
+  "grille": [
+   "Le défaut non tracé est repris sans attendre",
+   "L’effectif manquant est signalé et comblé",
+   "Le point chaud est refusé ou reporté",
+   "La relève distingue fait, mesure et décision en attente"
+  ],
+  "tableaux": [
+   {
+    "legende": "Corrigé en tableau",
+    "tete": [
+     "Rubrique",
+     "Contenu"
+    ],
+    "lignes": [
+     [
+      "1 h 10",
+      "Constat et compensation"
+     ],
+     [
+      "1 h 20",
+      "Astreinte et mainteneur prévenus, remplaçant demandé"
+     ],
+     [
+      "6 h 00",
+      "Travaux reportés"
+     ],
+     [
+      "Relève",
+      "Faits, mesures, décisions attendues"
+     ]
+    ]
+   }
+  ]
  }
 ]

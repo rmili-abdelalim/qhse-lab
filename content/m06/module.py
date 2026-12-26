@@ -8,10 +8,19 @@ REF.update({
  'r143-19': LF('Code de la construction, article R143-19 (catégories d’ERP)', 'codes/article_lc/LEGIARTI000043818977'),
  'r143-44': LF('Code de la construction, article R143-44 (registre de sécurité)', 'codes/article_lc/LEGIARTI000043819037'),
  'visites': LF('Code de la construction, visites des ERP', 'codes/section_lc/LEGITEXT000006074096/LEGISCTA000043819015'),
- 'ge4': LF('arrêté du 25 juin 1980, article GE 4', 'loda/article_lc/LEGIARTI000020304166/1980-08-15'),
+ 'ge4': LF('arrêté du 25 juin 1980, article GE 4', 'codes/article_lc/LEGIARTI000029642660'),
  'ms46': LF('arrêté du 25 juin 1980, article MS 46', 'codes/article_lc/LEGIARTI000021838331'),
  'ms53': LF('arrêté du 25 juin 1980, article MS 53 (SSI)', 'codes/article_lc/LEGIARTI000020317726'),
- 'ms68': LF('arrêté du 25 juin 1980, article MS 68', 'codes/article_lc/LEGIARTI000020317749'),
+ 'ms38': LF('arrêté du 25 juin 1980, article MS 38 (extincteurs)', 'codes/article_lc/LEGIARTI000020382888'),
+ 'ms68': LF('arrêté du 25 juin 1980, article MS 68 (entretien du SSI)', 'codes/article_lc/LEGIARTI000020317749'),
+ 'ms69': LF('arrêté du 25 juin 1980, article MS 69 (exploitation du SSI)', 'loda/article_lc/LEGIARTI000020317748'),
+ 'df10': LF('arrêté du 25 juin 1980, article DF 10 (désenfumage)', 'codes/article_lc/LEGIARTI000020382687'),
+ 'r146-3': LF('Code de la construction, article R146-3 (IGH)', 'codes/article_lc/LEGIARTI000043819081'),
+ '121-3': LF('Code pénal, article 121-3', 'codes/article_lc/LEGIARTI000006417208'),
+ 'atex': LF('arrêté du 8 juillet 2003, atmosphères explosives et travailleurs', 'jorf/id/JORFTEXT000000605816/'),
+ 'ghw5': LF('arrêté du 30 décembre 2011, article GH W 5', 'loda/article_lc/LEGIARTI000033336961'),
+ 'gh5': LF('arrêté du 30 décembre 2011, article GH 5', 'loda/article_lc/LEGIARTI000052234026'),
+ 'gh62': LF('arrêté du 30 décembre 2011, article GH 62', 'loda/article_lc/LEGIARTI000025170370'),
  'ms73': LF('arrêté du 25 juin 1980, article MS 73', 'codes/article_lc/LEGIARTI000020317755'),
  'gn13': LF('arrêté du 25 juin 1980, article GN 13 (travaux)', 'codes/article_lc/LEGIARTI000020303866'),
  'gh4': LF('arrêté du 30 décembre 2011, IGH (article GH 4)', 'jorf/id/JORFSCTA000025167132'),
@@ -20,16 +29,19 @@ REF.update({
  'iso22301': R('ISO 22301:2019, continuité d’activité (présentation)', 'https://www.iso.org/standard/88412.html'),
  'iso22361': R('ISO 22361:2022, gestion de crise (présentation)', 'https://www.iso.org/fr/standard/50267.html'),
 })
-DUREE = '2 h'
+DUREE = '2 h'  # 6-2 à 6-4 : 3 h, voir plus bas
+TEMPS3 = [['Lecture et prise de notes', '1 h 20'], ['Exercices et cas, réponses écrites avant le corrigé', '50 min'], ['Livrable à refaire', '25 min'], ['Production personnelle', '25 min']]
 TEMPS = [['Lecture et prise de notes', '45 min'], ['Exercices et cas, réponses écrites avant le corrigé', '30 min'], ['Livrable à refaire', '20 min'], ['Production personnelle', '25 min']]
 def K(i, titre, obj, retenir, refs): return {'id': i, 'titre': titre, 'objectifs': obj, 'retenir': retenir, 'refs': refs}
 COURS = [
- K('6-1', 'Du poste de sécurité à la prévention', ['Situer les rôles et leurs limites', 'Passer du réflexe au pilotage', 'Rédiger une alerte utile', 'Répartir les actions avec une matrice RACI'], ['Un contrat de prestation ne supprime pas les obligations de l’employeur ni de l’exploitant.', 'La responsabilité s’apprécie au cas par cas, selon le pouvoir réel et les moyens.', 'Alerter par écrit : fait, risque, mesure immédiate, décision attendue, décideur, échéance.', 'Une fonction d’entreprise ne donne pas les prérogatives d’un emploi SSIAP.'], 'l4121-1 r143-3 ssiap ms46'),
- K('6-2', 'ERP, IGH et Code du travail', ['Qualifier un bâtiment', 'Déterminer type et catégorie d’ERP', 'Situer le rôle des commissions', 'Tenir un registre de sécurité utile'], ['Trois régimes peuvent se cumuler : travail, ERP, IGH.', 'Catégories : plus de 1 500, 701 à 1 500, 301 à 700, 300 et moins, puis 5e selon les seuils du type.', 'IGH : plus de 28 m, ou 50 m pour l’habitation.', 'La commission donne un avis ; l’autorité de police décide.', 'Lieux de travail : essais et exercices au moins tous les six mois.'], 'r4227-29 r4227-34 r4227-39 r143-19 r143-44 visites ge4 gh4'),
- K('6-3', 'Évaluer le risque incendie et explosion', ['Analyser un scénario incendie', 'Situer l’ATEX et le document de protection contre les explosions', 'Lire un système de sécurité incendie', 'Contrôler désenfumage et compartimentage'], ['Les fumées menacent les personnes avant les flammes.', 'Zones ATEX : 0, 1, 2 pour les gaz ; 20, 21, 22 pour les poussières.', 'SSI : collecte, traitement et mise en sécurité ; catégories A à E.', 'Détection et mise en sécurité ont leurs propres zones, reliées par un scénario.', 'Un percement non rebouché ruine un compartiment.'], 'r4227-52 ms53'),
- K('6-4', 'Permis de feu et entreprises extérieures', ['Savoir quand le plan de prévention est écrit', 'Encadrer un travail par point chaud', 'Définir des mesures compensatoires', 'Suivre vérifications et prestataires'], ['Plan de prévention écrit : 400 heures sur douze mois ou travaux dangereux listés.', 'Pas de travaux dangereux pour le public en sa présence (GN 13).', 'Surveillance après point chaud : au moins deux heures en pratique de référence, à adapter.', 'Protection isolée : zone minimale, durée connue, compensation, remise en service signée.', 'Entretenir et vérifier sont deux missions distinctes.'], 'r4512-7 gn13 ed6030 ms68 ms73'),
+ K('6-1', 'Du poste de sécurité à la prévention', ['Situer les rôles et leurs limites', 'Passer du réflexe au pilotage', 'Rédiger une alerte utile', 'Répartir les actions avec une matrice RACI'], ['Un contrat de prestation ne supprime pas les obligations de l’employeur ni de l’exploitant.', 'La responsabilité s’apprécie au cas par cas, selon le pouvoir réel et les moyens.', 'Alerter par écrit : fait, risque, mesure immédiate, décision attendue, décideur, échéance.', 'Une fonction d’entreprise ne donne pas les prérogatives d’un emploi SSIAP.'], 'l4121-1 r143-3 ssiap ms46 121-3'),
+ K('6-2', 'ERP, IGH et Code du travail', ['Qualifier un bâtiment', 'Déterminer type et catégorie d’ERP', 'Situer le rôle des commissions', 'Tenir un registre de sécurité utile'], ['Trois régimes peuvent se cumuler : travail, ERP, IGH.', 'Catégories : plus de 1 500, 701 à 1 500, 301 à 700, 300 et moins, puis 5e selon les seuils du type.', 'IGH : plus de 28 m, ou 50 m pour l’habitation.', 'Bureaux : GHW1 jusqu’à 50 m, GHW2 au-delà.', 'La commission donne un avis ; l’autorité de police décide.', 'Lieux de travail : essais et exercices au moins tous les six mois.'], 'r4227-29 r4227-34 r4227-39 r143-19 r143-44 visites ge4 r146-3 gh4 ghw5 gh5 gh62'),
+ K('6-3', 'Évaluer le risque incendie et explosion', ['Analyser un scénario incendie', 'Situer l’ATEX et le document de protection contre les explosions', 'Lire un système de sécurité incendie', 'Contrôler désenfumage et compartimentage'], ['Les fumées menacent les personnes avant les flammes.', 'Zones ATEX : 0, 1, 2 pour les gaz ; 20, 21, 22 pour les poussières.', 'SSI : collecte, traitement et mise en sécurité ; catégories A à E.', 'Détection et mise en sécurité ont leurs propres zones, reliées par un scénario.', 'Qualifier l’anomalie par la protection perdue.', 'Un percement non rebouché ruine un compartiment.'], 'r4227-52 atex ms53 df10'),
+ K('6-4', 'Permis de feu et entreprises extérieures', ['Savoir quand le plan de prévention est écrit', 'Encadrer un travail par point chaud', 'Définir des mesures compensatoires', 'Suivre vérifications et prestataires'], ['Plan de prévention écrit : 400 heures sur douze mois ou travaux dangereux listés.', 'Pas de travaux dangereux pour le public en sa présence (GN 13).', 'Surveillance après point chaud : au moins deux heures en pratique de référence, à adapter.', 'Protection isolée : zone minimale, durée connue, compensation, remise en service signée.', 'Essai hebdomadaire du SSI : MS 69 ; entretien : MS 68.', 'Une réserve ne se ferme qu’avec une preuve.', 'Entretenir et vérifier sont deux missions distinctes.'], 'r4512-7 gn13 ed6030 ms38 ms68 ms69 ms73 df10'),
  K('6-5', 'Plan d’urgence et cellule de crise', ['Distinguer incident, urgence et crise', 'Organiser une cellule de crise', 'Tenir une main courante', 'Préparer la continuité et le retour d’expérience'], ['Des seuils écrits pour activer la cellule.', 'La consigne prévoit aussi l’évacuation des personnes handicapées.', 'Main courante : heure, fait, source, décision, responsable.', 'Continuité : activités essentielles, interruption supportable, ressources, repli essayé.'], 'r4227-37 r4227-38 iso22301 iso22361'),
 ]
+for k in COURS:
+    if k['id'] in ('6-2', '6-3', '6-4'): k['duree'], k['temps'] = '3 h', TEMPS3
 def tab(legende, tete, lignes): return {'legende': legende, 'tete': tete, 'lignes': [l.split('|') for l in lignes]}
 def TPx(i, titre, duree, livrable, contexte, consignes, corrige, grille, tableaux, **plus): return {'id': i, 'titre': titre, 'duree': duree, 'livrable': livrable, 'contexte': contexte, 'consignes': consignes, 'corrige': corrige, 'grille': grille, 'tableaux': tableaux, **plus}
 TP = [
@@ -55,6 +67,30 @@ TP = [
   [tab('Message rempli', ['Rubrique', 'Contenu'], ['Faits|Fumée dans le parc cette nuit, secours intervenus', 'Accès|Parc fermé jusqu’à nouvel ordre', 'Travail|Équipe du bâtiment B à distance aujourd’hui', 'Prochain point|11 h, par courriel et affichage', 'Contact|Responsable désigné'])],
   simulateur='#/scenario/crise', libelle='Lancer le scénario de crise'),
 ]
+def CAS(i, titre, contexte, consignes, corrige, grille, lignes, **plus):
+    return TPx(i, titre, '1 h 15', 'Un dossier de décision écrit', contexte, consignes, corrige, grille, [tab('Corrigé en tableau', ['Rubrique', 'Contenu'], lignes)], **plus)
+TP += [
+ CAS('m6tp4', 'Étude de cas 1 : SSI indisponible un soir de réception', 'Bâtiment B (fictif), 16 h. Une carte du CMSI est défaillante : les commandes de désenfumage et de compartimentage de la salle ne répondent plus. L’alarme sonne encore à l’essai. 220 personnes attendues à 19 h. Pièce annoncée dans quatre jours.',
+  ['Qualifie l’anomalie et dis ce qui est perdu et ce qui reste.', 'Écris les options, avec pour chacune la décision nécessaire.', 'Rédige l’alerte au directeur.', 'Définis les conditions de reprise.'],
+  ['Critique : désenfumage et compartimentage asservis ne sont plus assurés pour une salle qui doit recevoir du public. Que l’alarme fonctionne ne suffit pas.', 'Proposition : ne pas accueillir le public dans la salle tant que la mise en sécurité n’est pas rétablie ou qu’une solution validée par les personnes compétentes ne la remplace pas ; déplacer ou annuler.', 'Une ronde seule ne remplace pas un désenfumage.', 'Reprise : pièce remplacée, essai complet des scénarios, mention signée au registre.'],
+  ['La perte et ce qui fonctionne encore sont distingués', 'La réception n’est pas maintenue sur la seule présence d’agents', 'Le décideur et l’heure limite sont nommés', 'La reprise exige un essai complet'],
+  ['Niveau|Critique', 'Décision demandée à 16 h 30|Déplacer ou annuler la réception', 'Mesures|Salle fermée, poste et mainteneur informés, registre renseigné', 'Reprise|Essai complet des scénarios touchés']),
+ CAS('m6tp5', 'Étude de cas 2 : conformité ERP et IGH avant acquisition', 'Une société veut reprendre la tour C (34 m, bureaux) et le bâtiment B (ERP L et N, 3e catégorie, fictif). Elle demande un avis en une page : dernier avis de commission de la tour il y a six ans ; registre B sans preuve de levée pour deux prescriptions ; organisation du service local non documentée.',
+  ['Qualifie chaque bâtiment et ses textes.', 'Liste les documents à obtenir.', 'Classe les écarts.', 'Formule l’avis sans conclure au-delà des preuves.'],
+  ['Tour C : GHW1, visite périodique tous les 5 ans, donc échéance dépassée ou visite à documenter ; service local et service central à démontrer.', 'Bâtiment B : la périodicité dépend du classement retenu au procès-verbal : 3 ans en type L de 3e catégorie, 5 ans en type N ; faire confirmer pour ce groupement.', 'Documents : derniers procès-verbaux et arrêtés, registres, rapports GH 5 et moyens de secours, plans, dossier SSI, contrats, liste des réserves.', 'Avis : conformité non démontrée ; conditions à lever avant décision, avec coût et délai à chiffrer.'],
+  ['La tour est classée GHW1 avec la bonne périodicité', 'La périodicité du bâtiment B est à confirmer par le procès-verbal', 'L’absence de preuve n’est pas traitée comme une conformité', 'L’avis reste dans les limites de la compétence'],
+  ['Tour C|GHW1, commission 5 ans, avis de six ans : à régulariser', 'Bâtiment B|Deux prescriptions sans preuve : ouvertes', 'Service local|Liste, formation, exercices à produire', 'Avis|Conformité non démontrée à ce stade']),
+ CAS('m6tp6', 'Étude de cas 3 : reprendre un prestataire défaillant', 'Campus fictif. En six mois : deux visites sur cinq reportées, 14 réserves ouvertes dont 4 de plus de 90 jours, délai moyen sur critique de 9 h pour 4 h au contrat, rapports sans liste des points essayés.',
+  ['Dis ce qui est urgent pour la sécurité.', 'Construis le plan de redressement sur 60 jours.', 'Choisis quatre indicateurs.', 'Prépare la décision si le redressement échoue.'],
+  ['Urgent : requalifier les 14 réserves, compenser les critiques, vérifier les essais non faits.', 'Plan : réunion de crise contractuelle, mise en demeure préparée avec le service juridique ou achats, calendrier de rattrapage, format de rapport exigé, point hebdomadaire.', 'Indicateurs : visites faites à date, délai sur critique, réserves de plus de 90 jours, part des levées avec preuve.', 'Échec : appliquer les clauses du contrat et préparer le remplacement sans interruption de la maintenance ni perte des données et codes d’accès.'],
+  ['La sécurité immédiate précède le litige', 'Chaque action a un responsable et une date', 'Les indicateurs ont une cible', 'La transition évite toute rupture de maintenance'],
+  ['Semaine 1|Réserves requalifiées, compensations', 'Semaines 2 à 4|Rattrapage des visites et des essais', 'Jour 60|Décision : poursuivre ou remplacer', 'Cibles|100 % des visites, critique sous 4 h, aucune levée sans preuve'], simulateur='#/verifications', libelle='Ouvrir le suivi des échéances', fichier=['modeles/suivi-verifications.xlsx', 'Suivi des réserves (XLSX)']),
+ CAS('m6tp7', 'Étude de cas 4 : la nuit où tout se cumule', 'Tour C (fictive), 1 h. Désenfumage d’un compartiment signalé en défaut depuis la veille sans mesure inscrite ; une entreprise arrive à 6 h pour des travaux par point chaud dans ce compartiment ; un agent est absent.',
+  ['Ordonne tes actions avant 6 h.', 'Dis qui tu réveilles et pourquoi.', 'Décide pour les travaux.', 'Écris la relève pour l’équipe de jour.'],
+  ['Constater et qualifier le défaut, mettre en place la compensation, inscrire au registre ; signaler l’absence et obtenir le remplacement exigé par l’organisation de l’immeuble.', 'Astreinte de direction et mainteneur : protection perdue et effectif incomplet dépassent la seule décision du poste.', 'Point chaud refusé dans le compartiment tant que la protection n’est pas rétablie ou valablement compensée.', 'Relève : faits horodatés, ce qui est rétabli, ce qui reste ouvert, qui décide et à quelle heure.'],
+  ['Le défaut non tracé est repris sans attendre', 'L’effectif manquant est signalé et comblé', 'Le point chaud est refusé ou reporté', 'La relève distingue fait, mesure et décision en attente'],
+  ['1 h 10|Constat et compensation', '1 h 20|Astreinte et mainteneur prévenus, remplaçant demandé', '6 h 00|Travaux reportés', 'Relève|Faits, mesures, décisions attendues']),
+]
 EXAMEN = []
 def lot(c, l):
     for q, bonne, autres, ex in l:
@@ -78,8 +114,8 @@ lot('6-2', [
  ('Que fait la commission de sécurité ?', 'Elle donne un avis à l’autorité de police', ['Elle répare les installations', 'Elle signe le permis de feu', 'Elle emploie les agents SSIAP'], 'La décision revient à l’autorité.'),
  ('Qu’inscrit-on au registre de sécurité d’un ERP ?', 'Contrôles, observations, consignes, personnel et travaux', ['Les salaires', 'Les dossiers médicaux', 'Les seuls incendies réels'], 'Article R143-44.'),
  ('Fréquence minimale des essais et exercices dans un lieu de travail soumis à la consigne ?', 'Tous les six mois', ['Tous les deux ans', 'Tous les cinq ans', 'Une seule fois à l’ouverture'], 'Article R4227-39.'),
- ('Extincteurs à eau pulvérisée dans les lieux de travail : repère minimal ?', '6 L pour 200 m² et au moins un par niveau', ['2 L pour 500 m²', '50 L par bâtiment', 'Un seul à l’accueil'], 'Article R4227-29.'),
- ('Des bureaux sans public relèvent d’abord de quel texte ?', 'Du Code du travail', ['Du seul règlement ERP', 'Du règlement IGH même à 8 m', 'D’aucun texte'], 'Le public déclenche le régime ERP.'),
+ ('Un immeuble de bureaux à 34 m relève de quelle classe ?', 'GHW1', ['GHW2', 'GHA', 'GHO'], 'GHW2 commence au-delà de 50 m.'),
+ ('Périodicité des visites d’un ERP de type L en 3e catégorie ?', '3 ans', ['2 ans', '5 ans', '1 an'], 'Article GE 4, version en vigueur depuis 2015.'),
 ])
 lot('6-3', [
  ('Que signifie SSI ?', 'Système de sécurité incendie', ['Service de secours intérieur', 'Signal sonore individuel', 'Sécurité des systèmes informatiques'], 'Sens retenu en incendie.'),
@@ -89,17 +125,17 @@ lot('6-3', [
  ('Quelles zones ATEX concernent les poussières ?', '20, 21 et 22', ['0, 1 et 2', 'A, B et C', '1, 2 et 3'], '0, 1, 2 : gaz et vapeurs.'),
  ('Où l’évaluation du risque explosion est-elle intégrée ?', 'Au document unique, avec le document de protection contre les explosions', ['Au contrat de ménage', 'Au bulletin de paie', 'Au seul registre du personnel'], 'Article R4227-52.'),
  ('Quel élément relie détection et commandes ?', 'Le scénario ou tableau de corrélation', ['Le plan de prévention', 'La fiche de paie', 'La matrice RACI'], 'Il dit quelle zone commande quoi.'),
- ('Un câble traverse une paroi coupe-feu sans rebouchage : effet ?', 'Le compartimentage est dégradé', ['Aucun si le câble est neuf', 'Le SSI passe en catégorie A', 'Le désenfumage devient inutile'], 'La fumée passe.'),
+ ('Comment qualifier le désenfumage inopérant d’une salle occupée ?', 'Anomalie critique : compenser et alerter tout de suite', ['Anomalie mineure à planifier', 'Sujet du seul mainteneur', 'Aucune anomalie si la porte est ouverte'], 'La protection perdue fixe le niveau.'),
 ])
 lot('6-4', [
  ('Quand le plan de prévention est-il écrit au titre des heures ?', 'À partir de 400 heures sur douze mois au plus', ['À partir de 40 heures', 'À partir de 1 600 heures', 'Jamais'], 'Ou pour des travaux dangereux listés.'),
  ('Des travaux dangereux pour le public dans un ERP ouvert ?', 'Interdits en présence du public', ['Libres avec un cône', 'Autorisés si courts', 'Décidés par le seul intervenant'], 'Article GN 13.'),
  ('Que comporte un permis de feu ?', 'Lieu, tâche, horaires, précautions, surveillance et signatures', ['Le prix des travaux seul', 'Le contrat de travail', 'La liste du public'], 'Il est daté et limité.'),
  ('Après un point chaud ?', 'Surveillance prolongée, usuellement deux heures au moins', ['Fermeture immédiate sans ronde', 'Détection isolée jusqu’au lendemain', 'Aucune action'], 'Un feu peut couver.'),
- ('Fréquence de l’essai de fonctionnement du SSI par l’exploitant en ERP ?', 'Au moins chaque semaine', ['Chaque année', 'Tous les trois ans', 'À la demande de l’assureur'], 'Article MS 68.'),
+ ('Fréquence de l’essai de fonctionnement du SSI par l’exploitant en ERP ?', 'Au moins chaque semaine', ['Chaque année', 'Tous les trois ans', 'À la demande de l’assureur'], 'Article MS 69 ; MS 68 traite de l’entretien.'),
  ('Vérification des moyens de secours en exploitation ?', 'Au moins annuelle, avec en plus une triennale pour certains systèmes', ['Tous les dix ans', 'Uniquement après un feu', 'Jamais si un contrat existe'], 'Article MS 73.'),
  ('Première question devant une protection indisponible ?', 'Quelle protection est perdue et par quoi la remplacer', ['Qui paiera', 'Quel est le modèle du matériel', 'Comment éviter de le noter'], 'La compensation vient de l’analyse.'),
- ('Quelle différence entre mainteneur et vérificateur ?', 'Le premier entretient et répare, le second constate', ['Aucune', 'Le vérificateur répare', 'Le mainteneur délivre l’avis de la commission'], 'Deux missions distinctes.'),
+ ('Quand une réserve est-elle levée ?', 'Après essai ou contrôle avec preuve datée', ['Dès la commande des pièces', 'Sur appel du prestataire', 'Après trente jours'], 'Une commande n’est pas une réparation.'),
 ])
 lot('6-5', [
  ('Qu’est-ce qui distingue une crise d’une urgence courante ?', 'Les consignes ne suffisent plus : décisions à plusieurs avec incertitude', ['La présence d’un bruit', 'La durée de la ronde', 'Le nombre d’extincteurs'], 'D’où une cellule.'),
@@ -128,7 +164,7 @@ GLOSSAIRE = [{'terme': t, 'definition': d} for t, d in [
  ('Permis de feu', 'Autorisation écrite, datée et limitée, d’un travail par point chaud.'), ('Plan de prévention', 'Document de coordination des risques avec une entreprise extérieure.'),
  ('Mesure compensatoire', 'Mesure provisoire qui remplace une protection indisponible.'), ('ATEX', 'Atmosphère explosive.'), ('DRPCE', 'Document relatif à la protection contre les explosions.'),
  ('Mandataire de sécurité', 'Personne désignée en IGH comme interlocuteur et organisateur de la sécurité.'), ('Main courante', 'Journal horodaté des faits et décisions.'),
- ('PCA', 'Plan de continuité d’activité.'), ('Retour d’expérience', 'Analyse après un événement pour corriger durablement.'), ('RACI', 'Réalise, approuve, consulté, informé.')]]
+ ('PCA', 'Plan de continuité d’activité.'), ('Retour d’expérience', 'Analyse après un événement pour corriger durablement.'), ('RACI', 'Réalise, approuve, consulté, informé.'), ('GHW1', 'IGH de bureaux dont le plancher bas du dernier niveau dépasse 28 m sans dépasser 50 m.'), ('GHW2', 'IGH de bureaux de plus de 50 m.'), ('Réserve', 'Écart relevé par un contrôle, ouvert jusqu’à preuve de sa levée.')]]
 EPREUVE = {'titre': 'Épreuve pratique de fin de module 6', 'duree': '1 h 15', 'seuil': 14,
  'contexte': 'Campus des Trois Quais (entièrement fictif). Tu es chargé de sécurité incendie, sous l’autorité du directeur du site. Visite de la commission du bâtiment B dans trois semaines.',
  'observations': ['Une issue de secours de la salle de conférence est encombrée de chaises.', 'Deux volets de désenfumage ne se sont pas ouverts au dernier essai, il y a un mois.', 'La zone de détection de la réserve est restée isolée depuis des travaux de la semaine passée.', 'Le dernier rapport annuel des moyens de secours a quatorze mois.', 'Une entreprise doit souder à l’oxyacétylène sur une canalisation du parc.', 'Le registre ne mentionne aucun exercice cette année.'],

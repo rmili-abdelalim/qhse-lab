@@ -34,16 +34,48 @@ Désenfumage d'une circulation | Les personnes peuvent-elles encore sortir ? | R
 ## Vérifications réglementaires en ERP
 @tab Repères pour les quatre premières catégories. Le type d'établissement et les prescriptions peuvent ajouter des obligations.
 Équipement | Fréquence | Texte
-Fonctionnement du SSI et alimentations | Au moins chaque semaine, par l'exploitant | MS 68
+Fonctionnement du SSI et alimentations | Au moins chaque semaine, par l'exploitant ou son représentant | MS 69
+Entretien du SSI, contrat obligatoire en catégories A et B | Périodicité fixée par le contrat ou les consignes | MS 68
 Moyens de secours, dont SSI | Au moins chaque année | MS 73
 SSI de catégorie A ou B, sprinkleur | En plus, tous les 3 ans par personne ou organisme agréé | MS 73
 Désenfumage | Chaque année ; tous les 3 ans par organisme agréé si mécanique avec SSI A ou B | DF 10
-Extincteurs | Vérification annuelle, révision tous les 10 ans | Chapitre MS
+Extincteurs | Vérification annuelle, révision tous les 10 ans | MS 38
 
 Entretien et vérification sont deux choses : le mainteneur répare, le vérificateur constate. En IGH et dans les lieux de travail, d'autres périodicités s'appliquent ; l'électricité d'un lieu de travail est par exemple vérifiée selon ses propres textes.
 
 ## Suivre un prestataire
 Contrat clair (périmètre, délais d'intervention, astreinte), qualification des intervenants, accueil et consignes, rapport après chaque passage, réserves numérotées, preuve de levée. Indicateurs : délai de dépannage, réserves ouvertes, visites faites à la date prévue. Une signature au bas d'un rapport non lu ne vaut pas contrôle.
+
+## Préparer le contrat
+Avant de signer : périmètre matériel listé, périodicités, délai d'intervention selon le niveau de l'anomalie, astreinte, pièces, qualifications, accès aux logiciels et au dossier technique, format du rapport, conditions de fin de contrat et de transmission des données. Un délai d'intervention n'est pas un délai de réparation : demande les deux.
+
+## Cycle d'une réserve
+@tab De l'ouverture à la levée.
+Étape | Ce qui est écrit | Piège
+Ouverte | Numéro, date, équipement, constat, niveau, source | Regrouper dix défauts en une ligne
+Compensée | Mesure provisoire, responsable, durée | Mesure qui s'installe pour des mois
+Commandée | Devis accepté, intervenant, date prévue | Croire qu'une commande vaut réparation
+Réparée | Rapport d'intervention | Clôturer sans essai
+Levée | Essai ou contrôle, preuve, nom et date | Levée déclarée par téléphone
+
+Seule la dernière étape ferme la ligne. Quand le texte ou la prescription impose un organisme, la levée suit la forme demandée.
+
+## La réunion mensuelle avec le prestataire
+Quinze à trente minutes, avec le même ordre : anomalies critiques, indisponibilités en cours, réserves de plus de 30 et 90 jours, visites prévues et faites, défauts répétés, décisions à prendre. Chaque décision a un responsable et une date, et le compte rendu est envoyé.
+
+@tab Indicateurs, exemple fictif d'un mois.
+Indicateur | Valeur | Lecture
+Visites faites à la date prévue | 7 sur 8 | Une visite à reprogrammer
+Délai moyen d'intervention sur critique | 5 h pour 4 h au contrat | Écart à traiter
+Réserves ouvertes depuis plus de 90 jours | 3 | Arbitrage à demander
+Réserves closes avec preuve | 12 sur 15 | 3 à rouvrir
+
+@cas Le rapport dit « conforme »
+Le rapport annuel conclut « installation conforme » mais mentionne en page 6 que deux clapets n'ont pas été essayés, faute d'accès.
+? Que fais-tu ?
+= Ouvrir une réserve, organiser l'accès, faire essayer les clapets ; la conclusion générale ne couvre pas ce qui n'a pas été essayé.
+? Le prestataire veut clore ses réserves par courriel.
+= Demander pour chacune l'intervention, l'essai et la preuve ; rouvrir ce qui n'est pas démontré.
 
 @cas Soudure près du restaurant
 Une entreprise doit souder à l'arc une rambarde à 12 h dans le bâtiment B, pendant le service.

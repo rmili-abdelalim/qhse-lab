@@ -259,4 +259,12 @@ for r in range(2, 62):
 dates(v, 'D2:D61'); verrouiller(v, 61, 'EF'); rouge(v, 'F2:F61', 'F2="En retard"')
 v['A63'] = 'Remplis la colonne D. Une seule périodicité par ligne. Repères ERP de 1re à 4e catégorie et lieux de travail : vérifie ce qui s’applique à ton cas.'
 v['A64'] = MENTION
+rs = w6.create_sheet('Réserves')
+feuille(rs, ['N°', 'Ouverte le', 'Équipement et constat', 'Niveau', 'Mesure provisoire', 'Responsable', 'Échéance', 'Preuve de levée', 'Levée le', 'Jours ouverts', 'État'], [8, 14, 44, 12, 32, 20, 14, 32, 14, 14, 20])
+for r in range(2, 62):
+    rs[f'J{r}'] = f'=IF(B{r}="","",IF(AND(I{r}<>"",H{r}<>""),I{r}-B{r},TODAY()-B{r}))'
+    rs[f'K{r}'] = f'=IF(C{r}="","",IF(AND(I{r}<>"",H{r}<>""),"Levée",IF(I{r}<>"","Preuve manquante",IF(G{r}="","À planifier",IF(G{r}<TODAY(),"En retard","Ouverte")))))'
+    for k in 'BGI': rs[f'{k}{r}'].number_format = 'dd/mm/yyyy'
+liste_choix(rs, 'D2:D61', '"Critique,Majeur,Mineur"'); [dates(rs, p) for p in ('B2:B61', 'G2:G61', 'I2:I61')]; verrouiller(rs, 61, 'JK'); rouge(rs, 'K2:K61', 'OR(K2="En retard",K2="Preuve manquante")')
+rs['C63'] = 'Une réserve n’est levée qu’avec une date ET une preuve. Niveaux : convention pédagogique QHSE Lab.'
 w6.save(OUT / 'suivi-verifications.xlsx')
