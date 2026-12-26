@@ -22,6 +22,155 @@
    "Chaque phrase dit source, exposition et conséquence",
    "Les prestataires sont pris en compte",
    "Des informations manquantes sont listées"
+  ],
+  "tableaux": [
+   {
+    "legende": "Les six unités de travail",
+    "tete": [
+     "Unité",
+     "Qui",
+     "Quand et où",
+     "Pourquoi à part"
+    ],
+    "lignes": [
+     [
+      "Accueil",
+      "Agent d’accueil",
+      "Jour, hall",
+      "Contact avec le public"
+     ],
+     [
+      "Bureaux",
+      "24 salariés",
+      "Jour, étages",
+      "Travail sur écran"
+     ],
+     [
+      "Cuisine partagée",
+      "Tous",
+      "Midi, pause",
+      "Brûlures et sols"
+     ],
+     [
+      "Archives",
+      "Personnel administratif",
+      "Ponctuel, sous-sol",
+      "Escalier et manutention"
+     ],
+     [
+      "Maintenance",
+      "Technicien",
+      "Jour, locaux techniques",
+      "Électricité et hauteur"
+     ],
+     [
+      "Sécurité de nuit",
+      "Agent seul",
+      "Nuit, tout le site",
+      "Isolement"
+     ]
+    ]
+   },
+   {
+    "legende": "Les dix phrases de risque",
+    "tete": [
+     "N°",
+     "Unité",
+     "Risque : source, exposition, conséquence",
+     "Personnes exposées"
+    ],
+    "lignes": [
+     [
+      "1",
+      "Accueil",
+      "Agression lors d’un refus d’accès, avec blessure ou choc émotionnel",
+      "Agent d’accueil"
+     ],
+     [
+      "2",
+      "Accueil",
+      "Chute sur le hall mouillé par temps de pluie, avec entorse",
+      "Accueil et occupants"
+     ],
+     [
+      "3",
+      "Bureaux",
+      "Douleurs par travail prolongé sur un écran mal réglé",
+      "Salariés de bureau"
+     ],
+     [
+      "4",
+      "Bureaux",
+      "Chute sur un câble dans un passage, avec fracture",
+      "Occupants"
+     ],
+     [
+      "5",
+      "Cuisine",
+      "Brûlure par eau bouillante en manipulant la bouilloire",
+      "Tous"
+     ],
+     [
+      "6",
+      "Archives",
+      "Chute dans l’escalier en portant un carton",
+      "Personnel administratif"
+     ],
+     [
+      "7",
+      "Archives",
+      "Évacuation bloquée par des cartons devant la porte en cas de feu",
+      "Personnes au sous-sol"
+     ],
+     [
+      "8",
+      "Maintenance",
+      "Électrisation lors d’un dépannage sur une armoire",
+      "Technicien"
+     ],
+     [
+      "9",
+      "Maintenance",
+      "Chute d’un escabeau lors du changement d’un luminaire",
+      "Technicien"
+     ],
+     [
+      "10",
+      "Sécurité de nuit",
+      "Absence de secours en cas de malaise pendant une ronde",
+      "Agent de nuit"
+     ]
+    ]
+   },
+   {
+    "legende": "Les trois informations à chercher",
+    "tete": [
+     "Information",
+     "Où la trouver",
+     "Qui la demande",
+     "Pour quand"
+    ],
+    "lignes": [
+     [
+      "Accidents et presque accidents sur 3 ans",
+      "Registre et déclarations",
+      "Responsable sécurité",
+      "15/01/2027"
+     ],
+     [
+      "Produits utilisés et fiches de données de sécurité",
+      "Prestataire de ménage",
+      "Services généraux",
+      "15/01/2027"
+     ],
+     [
+      "Rapports de vérification électrique et incendie",
+      "Registre de sécurité",
+      "Responsable maintenance",
+      "22/01/2027"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -40,7 +189,8 @@
    "Mises en sécurité immédiates : eau près du tableau (accès empêché, personne habilitée), agent seul sans alarme, issue ou escalier encombré.",
    "Gravité 4 : toiture, électricité, heurt sur la rampe, agent isolé.",
    "Produit transvasé : retirer le contenant non identifié, contenant d’origine étiqueté, fiche de données de sécurité.",
-   "Deux cotations différentes peuvent être justes si le fait cité les soutient ; l’ordre gravité 4 d’abord doit être respecté."
+   "Deux cotations différentes peuvent être justes si le fait cité les soutient ; l’ordre gravité 4 d’abord doit être respecté.",
+   "Consultation : le projet est présenté au CSE pour avis avant validation, puis transmis au service de prévention et de santé au travail."
   ],
   "grille": [
    "8 lignes avec unité et phrase complète",
@@ -49,7 +199,190 @@
    "Personne non habilitée : aucune manipulation électrique",
    "La gravité 4 passe avant la note"
   ],
-  "simulateur": "#/duerp"
+  "simulateur": "#/duerp",
+  "tableaux": [
+   {
+    "legende": "DUERP rempli : risques et cotation",
+    "tete": [
+     "N°",
+     "Unité",
+     "Risque",
+     "G",
+     "F",
+     "Note",
+     "Priorité",
+     "Justification"
+    ],
+    "lignes": [
+     [
+      "1",
+      "Sécurité de nuit",
+      "Absence de secours pour l’agent seul sans alarme",
+      "4",
+      "4",
+      "16",
+      "0, immédiate",
+      "Seul chaque nuit, aucun moyen d’alerte"
+     ],
+     [
+      "2",
+      "Maintenance",
+      "Électrisation près d’un tableau avec eau au sol",
+      "4",
+      "2",
+      "8",
+      "0, immédiate",
+      "Fuite vue à côté du tableau, passage des rondes"
+     ],
+     [
+      "3",
+      "Archives",
+      "Chute et évacuation gênée par des cartons dans l’escalier",
+      "3",
+      "3",
+      "9",
+      "0, immédiate",
+      "Escalier servant à évacuer, encombré chaque semaine"
+     ],
+     [
+      "4",
+      "Parking",
+      "Heurt d’un piéton par un véhicule sur la rampe",
+      "4",
+      "3",
+      "12",
+      "1, gravité 4",
+      "Rampe empruntée chaque semaine par les piétons"
+     ],
+     [
+      "5",
+      "Toiture",
+      "Chute de hauteur à la ventilation",
+      "4",
+      "2",
+      "8",
+      "1, gravité 4",
+      "Accès mensuel sans garde-corps"
+     ],
+     [
+      "6",
+      "Locaux techniques",
+      "Chute sur des câbles devant une armoire",
+      "2",
+      "4",
+      "8",
+      "3, élevé",
+      "Passage quotidien"
+     ],
+     [
+      "7",
+      "Entretien",
+      "Brûlure ou intoxication par un produit sans étiquette",
+      "3",
+      "3",
+      "9",
+      "3, élevé",
+      "Flacon transvasé utilisé chaque semaine"
+     ],
+     [
+      "8",
+      "Bureaux",
+      "Fatigue visuelle due aux reflets sur les écrans",
+      "1",
+      "4",
+      "4",
+      "4, modéré",
+      "Gêne signalée chaque jour"
+     ]
+    ]
+   },
+   {
+    "legende": "DUERP rempli : actions (personnes, mesure, suivi)",
+    "tete": [
+     "N°",
+     "Personnes",
+     "Mesure",
+     "Responsable",
+     "Échéance",
+     "Coût (euros)",
+     "Indicateur de résultat"
+    ],
+    "lignes": [
+     [
+      "1",
+      "Agents de nuit",
+      "Radio tout de suite, puis alarme travailleur isolé",
+      "Responsable sécurité",
+      "31/01/2027",
+      "2 400",
+      "Alerte reçue sur tout le parcours"
+     ],
+     [
+      "2",
+      "Technicien, agents",
+      "Accès empêché, personne habilitée, réparation de la fuite",
+      "Responsable maintenance",
+      "26/12/2026",
+      "600",
+      "Sol sec et contrôle écrit"
+     ],
+     [
+      "3",
+      "Personnel, occupants",
+      "Dégager l’escalier, déplacer le stockage",
+      "Services généraux",
+      "26/12/2026",
+      "0",
+      "Aucun carton lors des rondes du mois"
+     ],
+     [
+      "4",
+      "Salariés, agents",
+      "Cheminement piéton marqué et séparé",
+      "Services généraux",
+      "28/02/2027",
+      "900",
+      "Aucun piéton observé sur la voie des véhicules"
+     ],
+     [
+      "5",
+      "Technicien, prestataires",
+      "Accès interdit sans protection, puis garde-corps",
+      "Directeur technique",
+      "31/03/2027",
+      "6 800",
+      "Accès protégé et vérifié"
+     ],
+     [
+      "6",
+      "Technicien, agents",
+      "Ranger et fixer les câbles",
+      "Responsable maintenance",
+      "15/01/2027",
+      "250",
+      "Passage libre à chaque ronde"
+     ],
+     [
+      "7",
+      "Personnel d’entretien",
+      "Retirer le flacon, contenants d’origine, fiche de données de sécurité",
+      "Prestataire et services généraux",
+      "26/12/2026",
+      "50",
+      "100 % des contenants étiquetés"
+     ],
+     [
+      "8",
+      "Personnel administratif",
+      "Stores et repositionnement des postes",
+      "Services généraux",
+      "30/06/2027",
+      "1 900",
+      "Reflets disparus à l’observation"
+     ]
+    ]
+   }
+  ]
  },
  {
   "id": "m3tp3",
@@ -63,9 +396,9 @@
    "Dis ce que tu reportes et comment tu protèges en attendant."
   ],
   "corrige": [
-   "Total des devis : 12 850 euros, au-delà du budget.",
-   "Gravités 4 : 6 800 + 2 400 + 600 + 900 = 10 700, qui dépasse déjà de 700 : on ne supprime pas, on demande une rallonge écrite ou une tranche, avec accès toiture interdit ou protégé en attendant.",
-   "Câbles (250) : faisable vite, à arbitrer avec la demande de rallonge ; stores reportés avec une organisation provisoire."
+   "Note d’arbitrage remplie. Objet : programme de prévention 2027. « Quatre risques de gravité 4 coûtent 10 700 euros pour un budget de 10 000. Avec le rangement des câbles, le programme atteint 10 950 euros. Je demande un complément de 950 euros avant le 15 janvier 2027. »",
+   "« En cas de refus : le garde-corps passe en seconde tranche datée ; d’ici là, l’accès à la toiture reste interdit et toute intervention est reportée ou faite avec un moyen d’accès protégé et vérifié. »",
+   "« Stores reportés au second semestre : les postes gênés sont déplacés ou tournés. Le programme est soumis à la consultation du CSE. »"
   ],
   "grille": [
    "Le total est calculé juste",
@@ -74,6 +407,92 @@
    "Le report est écrit et daté",
    "La demande à la direction est claire"
   ],
-  "simulateur": "#/duerp"
+  "simulateur": "#/duerp",
+  "tableaux": [
+   {
+    "legende": "PAPRIPACT rempli : les 5 mesures",
+    "tete": [
+     "Risque",
+     "Mesure",
+     "Conditions et ressources",
+     "Coût (euros)",
+     "Responsable",
+     "Échéance",
+     "Indicateur de résultat"
+    ],
+    "lignes": [
+     [
+      "Agent isolé, G4",
+      "Alarme travailleur isolé",
+      "Essais sur tout le parcours, procédure de secours",
+      "2 400",
+      "Responsable sécurité",
+      "31/01/2027",
+      "Alerte reçue partout, délai testé"
+     ],
+     [
+      "Eau près du tableau, G4",
+      "Réparation de la fuite",
+      "Personne habilitée, accès empêché jusque-là",
+      "600",
+      "Responsable maintenance",
+      "31/12/2026",
+      "Sol sec après contrôle à 1 mois"
+     ],
+     [
+      "Heurt sur la rampe, G4",
+      "Cheminement piéton",
+      "Travaux hors pointe, information des usagers",
+      "900",
+      "Services généraux",
+      "28/02/2027",
+      "Aucun piéton sur la voie à l’observation"
+     ],
+     [
+      "Chute en toiture, G4",
+      "Garde-corps",
+      "Entreprise qualifiée, plan de prévention",
+      "6 800",
+      "Directeur technique",
+      "31/03/2027",
+      "Accès protégé et vérifié"
+     ],
+     [
+      "Câbles, élevé",
+      "Rangement et fixation",
+      "Intervention interne, 2 heures",
+      "250",
+      "Responsable maintenance",
+      "15/01/2027",
+      "Passage libre à chaque ronde"
+     ]
+    ]
+   },
+   {
+    "legende": "Budget",
+    "tete": [
+     "Ligne",
+     "Montant (euros)"
+    ],
+    "lignes": [
+     [
+      "Total des 5 mesures",
+      "10 950"
+     ],
+     [
+      "Budget disponible",
+      "10 000"
+     ],
+     [
+      "Complément à demander",
+      "950"
+     ],
+     [
+      "Reporté : stores",
+      "1 900"
+     ]
+    ]
+   }
+  ]
  }
 ]

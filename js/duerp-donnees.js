@@ -1,4 +1,4 @@
-// Données fictives de l’atelier DUERP. [libellé, phrase de risque, personnes exposées]
+// Données fictives de l’atelier DUERP. [libellé, phrase de risque, personnes exposées, premier réflexe]
 export const UNITES = {
  "Accueil et poste de sécurité": [
   [
@@ -97,6 +97,38 @@ export const UNITES = {
    "Horaires de nuit",
    "Fatigue et baisse de vigilance liées au travail de nuit",
    "Agents de nuit"
+  ]
+ ],
+ "Sécurité incendie et évacuation": [
+  [
+   "Défaut du SSI",
+   "Détection ou alarme incendie tardive à cause d’un défaut du système de sécurité incendie",
+   "Occupants, public, agents de sécurité",
+   "Identifie la zone touchée, alerte le responsable, organise la surveillance de la zone, fais dépanner et trace au registre de sécurité."
+  ],
+  [
+   "Porte coupe-feu bloquée",
+   "Propagation rapide des fumées par une porte coupe-feu maintenue ouverte",
+   "Occupants, public",
+   "Retire la cale tout de suite et vérifie que la porte se ferme."
+  ],
+  [
+   "Dégagement encombré",
+   "Évacuation ralentie ou bloquée par du stockage dans un dégagement",
+   "Occupants, public",
+   "Dégage tout de suite, puis traite la cause du stockage."
+  ],
+  [
+   "Désenfumage indisponible",
+   "Enfumage des circulations en cas d’incendie par indisponibilité du désenfumage",
+   "Occupants, public, secours",
+   "Signale, écris des mesures compensatoires et fais dépanner avec une date."
+  ],
+  [
+   "Coactivité pendant des travaux",
+   "Départ de feu lors de travaux par point chaud avec détection neutralisée",
+   "Occupants, entreprises extérieures",
+   "Plan de prévention, permis de feu, surveillance après travaux et remise en service vérifiée de la détection."
   ]
  ]
 };

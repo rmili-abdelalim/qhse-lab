@@ -34,8 +34,18 @@ Le document est tenu à disposition des salariés, des anciens salariés pour le
 ## Ce qu'il ne contient pas
 Aucun nom associé à une maladie, à un traitement ou à une aptitude. Aucune donnée médicale. Le document parle de situations de travail.
 
+## Le CSE est consulté
+Lorsqu'un CSE existe (il est à mettre en place à partir de 11 salariés pendant 12 mois consécutifs), il est consulté sur le document unique et sur ses mises à jour (article L4121-3). La CSSCT, quand elle existe, contribue à l'évaluation. La consultation n'est pas une simple information : transmets le projet assez tôt, recueille l'avis et garde la trace au procès-verbal. À partir de 50 salariés s'ajoute la consultation sur le programme annuel (article L2312-27).
+
 ## Les sanctions
-Ne pas transcrire ou ne pas mettre à jour l'évaluation est puni d'une amende de 1 500 euros au plus pour une personne physique, portée à 3 000 euros en récidive (article R4741-1 du Code du travail et article 132-11 du Code pénal). Une amende administrative peut aussi être prononcée depuis la loi du 11 mai 2026 : vérifie les textes en vigueur. En cas d'accident, un document absent ou périmé pèse aussi dans l'appréciation de la faute inexcusable.
+@tab Trois voies à ne pas confondre.
+Situation | Sanction | Texte
+Résultats non transcrits ou non mis à jour | Contravention de 5e classe : 1 500 euros au plus, 3 000 en récidive ; personne morale : 7 500, puis 15 000 en récidive | R4741-1 ; Code pénal 131-41, 132-11, 132-15
+Document unique absent, sans poursuites pénales | Avertissement ou amende administrative de 4 000 euros au plus par travailleur concerné | L8115-1, 6° et L8115-3
+Récidive administrative | 8 000 euros au plus dans les 2 ans suivant une amende ; 6 000 euros dans l'année suivant un avertissement | L8115-3
+Entrave au CSE (accès au document, consultation) | Délit : jusqu'à un an d'emprisonnement et 7 500 euros | L2317-1
+
+L'amende administrative vient de la loi n° 2026-534 du 25 juin 2026 (article 48), publiée au Journal officiel le 26 juin 2026. Elle vise l'absence de document unique ; un document non mis à jour relève de la contravention ci-dessus. En cas d'accident, un document absent ou périmé pèse aussi dans l'appréciation de la faute inexcusable.
 
 ## Une ligne bien écrite
 @tab Avant et après.

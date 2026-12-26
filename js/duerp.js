@@ -22,6 +22,7 @@ export function vueDuerp() {
   const cout = el('input', { id: 'd-cout', type: 'number', min: '0', max: '10000000', step: '1', inputmode: 'numeric' }), indicateur = champ('indicateur', 300);
   const budget = el('input', { id: 'd-budget', type: 'number', min: '0', step: '1', inputmode: 'numeric', oninput: () => dessiner() });
   const retour = el('p', { role: 'status', id: 'd-note' });
+  const erreurBudget = el('p', { class: 'ko', role: 'alert', id: 'd-erreur-budget' });
   const valider = el('button', { type: 'button', class: 'plein', onclick: () => ajouter() }, 'Ajouter au document unique');
   const zoneDu = el('div', { id: 'd-document' }), zonePa = el('div', { id: 'd-programme' });
   const champs = [risque, personnes, justif, existant, gravite, frequence, maitrise, mesure, conditions, resp, echeance, cout, indicateur];
@@ -33,7 +34,9 @@ export function vueDuerp() {
       (r.g && r.f ? `Note ${brute(r)}, ${niveau(r.g, r.f)[1]}. Priorité ${priorite(r)[1]}.` + (residuel(r) ? ` Résiduel pédagogique ${residuel(r)}.` : '') : 'Choisis une gravité et une fréquence.');
   }
   gravite.addEventListener('change', noter); frequence.addEventListener('change', noter); maitrise.addEventListener('change', noter);
+  const reflexe = el('p', { class: 'note', role: 'status', id: 'd-reflexe' });
   const situations = () => {
+    reflexe.textContent = '';
     const l = UNITES[unite.value] || [];
     propose.replaceChildren(el('option', { value: '' }, l.length ? 'Choisis une situation ou écris la tienne' : 'Écris ta situation'), ...l.map((s, i) => el('option', { value: String(i) }, s[0])));
   };
@@ -41,8 +44,9 @@ export function vueDuerp() {
   propose.addEventListener('change', () => {
     const s = UNITES[unite.value]?.[Number(propose.value)];
     if (propose.value !== '' && s) { risque.value = s[1]; personnes.value = s[2]; }
+    reflexe.textContent = propose.value !== '' && s && s[3] ? 'Premier réflexe : ' + s[3] : '';
   });
-  const reinitialiser = () => { champs.forEach((c) => (c.value = '')); immediat.checked = false; propose.value = ''; modifie = null; valider.textContent = 'Ajouter au document unique'; noter(); };
+  const reinitialiser = () => { champs.forEach((c) => (c.value = '')); immediat.checked = false; propose.value = ''; reflexe.textContent = ''; modifie = null; valider.textContent = 'Ajouter au document unique'; noter(); };
 
   function ajouter() {
     const v = (c) => c.value.trim();
@@ -69,6 +73,9 @@ export function vueDuerp() {
   }
 
   function dessiner() {
+    const invalide = budget.validity.badInput || (budget.value !== '' && !(Number.isFinite(Number(budget.value)) && Number(budget.value) >= 0));
+    budget.setAttribute('aria-invalid', String(invalide));
+    erreurBudget.textContent = invalide ? 'Budget refusé : saisis un montant positif ou nul, en chiffres.' : '';
     if (!etat.duerp.length) {
       zoneDu.replaceChildren(el('p', { class: 'note' }, 'Ton document unique est vide.'), el('button', { type: 'button', class: 'sans-impression', onclick: () => { etat.duerp = EXEMPLE.map((x) => ({ ...x })); sauver(); dessiner(); annoncer('Exemple fictif chargé.'); } }, 'Charger un exemple rempli'));
       zonePa.replaceChildren(el('p', { class: 'note' }, 'Le programme se construit à partir des actions saisies.'));
@@ -87,7 +94,7 @@ export function vueDuerp() {
             el('button', { type: 'button', onclick: () => { if (modifie === r) reinitialiser(); etat.duerp.splice(etat.duerp.indexOf(r), 1); sauver(); dessiner(); } }, 'Retirer')))))))));
     const prog = programme(etat.duerp);
     const total = prog.reduce((n, r) => n + (r.cout || 0), 0);
-    const b = budget.value === '' ? null : Number(budget.value);
+    const b = budget.value === '' || invalide ? null : Number(budget.value);
     const sansCout = prog.filter((r) => r.cout === null).length;
     zonePa.replaceChildren(...[
       el('p', {}, `${prog.length} mesure(s). Coût estimé : ${euros(total)}${sansCout ? `, ${sansCout} sans coût` : ''}.`),
@@ -110,14 +117,14 @@ export function vueDuerp() {
     el('h1', {}, 'Atelier DUERP : immeuble tertiaire'),
     el('p', {}, 'Tertiaire du Canal, société fictive de 62 salariés. Ne saisis aucune donnée d\'un vrai lieu de travail, aucun nom, aucune information de santé.'),
     el('div', { class: 'feuillet sans-impression' },
-      el('h2', {}, '1. La situation'), label('Unité de travail', unite), label('Situations proposées', propose), label('Risque : source, exposition, conséquence', risque), label('Personnes exposées', personnes),
+      el('h2', {}, '1. La situation'), label('Unité de travail', unite), label('Situations proposées', propose), reflexe, label('Risque : source, exposition, conséquence', risque), label('Personnes exposées', personnes),
       el('h2', {}, '2. La cotation'), el('label', { class: 'choix' }, immediat, 'Mise en sécurité immédiate nécessaire'),
       label('Gravité', gravite), label('Fréquence d\'exposition', frequence), label('Justification (un fait)', justif), label('Mesures existantes', existant), label('Maîtrise (convention pédagogique)', maitrise), retour,
       el('h2', {}, '3. L\'action'), label('Mesure', mesure), label('Conditions d\'exécution', conditions), label('Responsable (fonction)', resp), label('Échéance', echeance), label('Coût estimé fictif, en euros', cout), label('Indicateur de résultat', indicateur),
       el('div', { class: 'actions' }, valider, el('button', { type: 'button', onclick: reinitialiser }, 'Effacer la saisie'))),
     el('h2', {}, 'Mon document unique'), zoneDu,
     el('h2', {}, 'Programme de prévention (PAPRIPACT)'), el('p', { class: 'note' }, 'À partir de 50 salariés, programme annuel avec mesures, conditions, coûts, indicateurs, ressources et calendrier (article L4121-3-1). Complète les ressources dans le modèle tableur.'),
-    label('Budget fictif en euros (facultatif)', budget), zonePa,
+    label('Budget fictif en euros (facultatif)', budget), erreurBudget, zonePa,
     el('div', { class: 'actions' },
       el('button', { type: 'button', onclick: () => csv('qhse-lab-duerp.csv', [COLONNES, ...trier(etat.duerp).map(ligneExport)]) }, 'Exporter le DUERP (CSV)'),
       el('button', { type: 'button', onclick: () => csv('qhse-lab-papripact.csv', [COLONNES_PROGRAMME, ...programme(etat.duerp).map(ligneProgramme)]) }, 'Exporter le programme (CSV)'),

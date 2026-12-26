@@ -454,6 +454,54 @@
    },
    {
     "t": "h",
+    "x": "Incendie : immeuble tertiaire et ERP"
+   },
+   {
+    "t": "p",
+    "x": "Un même bâtiment peut relever de deux logiques. Le document unique protège les travailleurs (Code du travail). La réglementation des établissements recevant du public (arrêté du 25 juin 1980) protège aussi le public. L'une ne remplace pas l'autre. Le module 6 approfondira ce sujet."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Situation",
+     "Risque pour les personnes",
+     "Premier réflexe"
+    ],
+    "lignes": [
+     [
+      "Défaut du système de sécurité incendie (SSI)",
+      "Détection ou alarme tardive",
+      "Identifier la zone touchée, alerter le responsable, surveiller la zone, faire dépanner, tracer au registre de sécurité"
+     ],
+     [
+      "Porte coupe-feu bloquée ouverte",
+      "Propagation du feu et des fumées",
+      "Retirer la cale, vérifier la fermeture"
+     ],
+     [
+      "Dégagement encombré",
+      "Évacuation ralentie ou impossible",
+      "Dégager tout de suite, trouver la cause du stockage"
+     ],
+     [
+      "Désenfumage indisponible",
+      "Fumées dans les circulations",
+      "Signaler, mesures compensatoires écrites, dépannage daté"
+     ],
+     [
+      "Travaux avec entreprises extérieures",
+      "Départ de feu, détection neutralisée, issue condamnée",
+      "Plan de prévention, permis de feu, remise en service vérifiée"
+     ]
+    ],
+    "legende": "Cinq situations de terrain et la première réaction."
+   },
+   {
+    "t": "p",
+    "x": "Pour un agent SSIAP, ces constats sont quotidiens. La démarche QHSE ajoute la cause, le responsable, l'échéance et la preuve que le problème ne revient pas."
+   },
+   {
+    "t": "h",
     "x": "Les risques qui se voient mal"
    },
    {
@@ -1026,9 +1074,10 @@
   "retenir": [
    "Au moins annuel à partir de 11 salariés, et à chaque changement important.",
    "Versions conservées 40 ans au moins.",
+   "CSE consulté, lorsqu’il existe, sur le document et ses mises à jour.",
    "Aucune donnée médicale."
   ],
-  "refs": "r4121-1 r4121-1-1 r4121-2 r4121-4 l4121-3-1 r4741-1 sp ed6564 portail",
+  "refs": "r4121-1 r4121-1-1 r4121-2 r4121-4 l4121-3-1 l4121-3 r4741-1 l8115-1 l8115-3 loi2026 sp ed6564 portail",
   "duree": "3 h",
   "temps": [
    [
@@ -1075,8 +1124,28 @@
     "date": "consulté le 26/12/2026"
    },
    {
+    "titre": "Code du travail, article L4121-3",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4121-3",
+    "date": "consulté le 26/12/2026"
+   },
+   {
     "titre": "Code du travail, article R4741-1",
     "url": "https://code.travail.gouv.fr/code-du-travail/r4741-1",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L8115-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l8115-1",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L8115-3",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l8115-3",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Loi n° 2026-534 du 25 juin 2026, amende DUERP (présentation Tennaxia)",
+    "url": "https://www.tennaxia.com/blog/creation-de-sanctions-administratives-en-cas-dabsence-de-document-unique",
     "date": "consulté le 26/12/2026"
    },
    {
@@ -1189,11 +1258,50 @@
    },
    {
     "t": "h",
-    "x": "Les sanctions"
+    "x": "Le CSE est consulté"
    },
    {
     "t": "p",
-    "x": "Ne pas transcrire ou ne pas mettre à jour l'évaluation est puni d'une amende de 1 500 euros au plus pour une personne physique, portée à 3 000 euros en récidive (article R4741-1 du Code du travail et article 132-11 du Code pénal). Une amende administrative peut aussi être prononcée depuis la loi du 11 mai 2026 : vérifie les textes en vigueur. En cas d'accident, un document absent ou périmé pèse aussi dans l'appréciation de la faute inexcusable."
+    "x": "Lorsqu'un CSE existe (il est à mettre en place à partir de 11 salariés pendant 12 mois consécutifs), il est consulté sur le document unique et sur ses mises à jour (article L4121-3). La CSSCT, quand elle existe, contribue à l'évaluation. La consultation n'est pas une simple information : transmets le projet assez tôt, recueille l'avis et garde la trace au procès-verbal. À partir de 50 salariés s'ajoute la consultation sur le programme annuel (article L2312-27)."
+   },
+   {
+    "t": "h",
+    "x": "Les sanctions"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Situation",
+     "Sanction",
+     "Texte"
+    ],
+    "lignes": [
+     [
+      "Résultats non transcrits ou non mis à jour",
+      "Contravention de 5e classe : 1 500 euros au plus, 3 000 en récidive ; personne morale : 7 500, puis 15 000 en récidive",
+      "R4741-1 ; Code pénal 131-41, 132-11, 132-15"
+     ],
+     [
+      "Document unique absent, sans poursuites pénales",
+      "Avertissement ou amende administrative de 4 000 euros au plus par travailleur concerné",
+      "L8115-1, 6° et L8115-3"
+     ],
+     [
+      "Récidive administrative",
+      "8 000 euros au plus dans les 2 ans suivant une amende ; 6 000 euros dans l'année suivant un avertissement",
+      "L8115-3"
+     ],
+     [
+      "Entrave au CSE (accès au document, consultation)",
+      "Délit : jusqu'à un an d'emprisonnement et 7 500 euros",
+      "L2317-1"
+     ]
+    ],
+    "legende": "Trois voies à ne pas confondre."
+   },
+   {
+    "t": "p",
+    "x": "L'amende administrative vient de la loi n° 2026-534 du 25 juin 2026 (article 48), publiée au Journal officiel le 26 juin 2026. Elle vise l'absence de document unique ; un document non mis à jour relève de la contravention ci-dessus. En cas d'accident, un document absent ou périmé pèse aussi dans l'appréciation de la faute inexcusable."
    },
    {
     "t": "h",

@@ -78,7 +78,13 @@ with sync_playwright() as p:
                 img.scroll_into_view_if_needed(); assert img.evaluate('e => e.complete && e.naturalWidth > 0')
         if largeur == 360:
             pg.goto(U + '#/cours/2-4'); pg.screenshot(path='/tmp/m2.png', full_page=True)
+        pg.goto(U + '#/tp/m3tp2'); pg.wait_for_selector('h1')
+        pg.fill('textarea', 'Ma réponse rédigée pour le document unique, assez longue.'); pg.click('button:has-text("corrigé")')
+        pg.wait_for_selector('text=DUERP rempli : risques et cotation')
+        assert pg.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'débordement TP'
         pg.goto(U + '#/duerp'); pg.wait_for_selector('h1')
+        pg.select_option('#d-unite', 'Sécurité incendie et évacuation'); pg.select_option('#d-propose', '0'); assert 'registre de sécurité' in pg.inner_text('#d-reflexe')
+        pg.fill('#d-budget', '-500'); pg.wait_for_selector('text=Budget refusé'); assert 'Reste' not in pg.inner_text('#d-programme'); pg.fill('#d-budget', ''); pg.reload()
         pg.click('text=Charger un exemple rempli'); pg.wait_for_selector('text=3 risque(s), 3 unité(s)'); pg.wait_for_selector('text=Coût estimé : 11')
         assert 'false' not in pg.inner_text('#d-programme')
         pg.fill('#d-budget', '10000'); pg.wait_for_selector('text=Dépassement de 1')

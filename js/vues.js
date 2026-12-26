@@ -117,7 +117,7 @@ export function tp(d, id) {
   const corrige = el('div', {});
   const montrer = () => {
     majScore();
-    corrige.replaceChildren(el('div', { class: 'feuillet exemple' }, el('h2', {}, 'Corrigé proposé'), liste(t.corrige)),
+    corrige.replaceChildren(el('div', { class: 'feuillet exemple' }, el('h2', {}, 'Corrigé proposé'), liste(t.corrige), (t.tableaux || []).map((x) => bloc({ t: 'tableau', ...x }))),
       el('fieldset', {}, el('legend', {}, 'Compare avec ta réponse'), t.grille.map((g, i) => el('label', { class: 'choix' }, el('input', { type: 'checkbox', checked: s.coche.includes(i), onchange: (e) => {
         s.coche = e.target.checked ? [...new Set([...s.coche, i])] : s.coche.filter((x) => x !== i); garder(); majScore();
       } }), g))), score);

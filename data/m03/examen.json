@@ -360,15 +360,15 @@
   "cours": "3-4"
  },
  {
-  "q": "Peut-on antidater une mise à jour ?",
+  "q": "Lorsqu’un CSE existe, sur la mise à jour du document unique, il :",
   "options": [
-   "Oui avant un contrôle",
-   "Oui d’un mois",
-   "Non, jamais",
-   "Oui si le directeur signe"
+   "n’est informé qu’après un accident",
+   "n’a aucun rôle sous 50 salariés",
+   "est consulté",
+   "signe à la place de l’employeur"
   ],
   "bonne": 2,
-  "explication": "La trace doit être vraie.",
+  "explication": "Article L4121-3.",
   "cours": "3-4"
  },
  {

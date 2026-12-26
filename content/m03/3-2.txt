@@ -33,6 +33,19 @@ Pas de problème la nuit ? | Que faites-vous quand vous êtes seul et qu'une ala
 
 La brochure INRS ED 840 aide à ne rien oublier. C'est une aide au repérage, pas un document unique tout prêt.
 
+## Incendie : immeuble tertiaire et ERP
+Un même bâtiment peut relever de deux logiques. Le document unique protège les travailleurs (Code du travail). La réglementation des établissements recevant du public (arrêté du 25 juin 1980) protège aussi le public. L'une ne remplace pas l'autre. Le module 6 approfondira ce sujet.
+
+@tab Cinq situations de terrain et la première réaction.
+Situation | Risque pour les personnes | Premier réflexe
+Défaut du système de sécurité incendie (SSI) | Détection ou alarme tardive | Identifier la zone touchée, alerter le responsable, surveiller la zone, faire dépanner, tracer au registre de sécurité
+Porte coupe-feu bloquée ouverte | Propagation du feu et des fumées | Retirer la cale, vérifier la fermeture
+Dégagement encombré | Évacuation ralentie ou impossible | Dégager tout de suite, trouver la cause du stockage
+Désenfumage indisponible | Fumées dans les circulations | Signaler, mesures compensatoires écrites, dépannage daté
+Travaux avec entreprises extérieures | Départ de feu, détection neutralisée, issue condamnée | Plan de prévention, permis de feu, remise en service vérifiée
+
+Pour un agent SSIAP, ces constats sont quotidiens. La démarche QHSE ajoute la cause, le responsable, l'échéance et la preuve que le problème ne revient pas.
+
 ## Les risques qui se voient mal
 Les risques psychosociaux, le travail de nuit ou le bruit modéré ne laissent pas de flaque au sol. Cherche des indices : absences, départs, tensions, erreurs, demandes de changement de poste. Ces indices concernent des collectifs : ne tire aucune conclusion sur la santé d'une personne. Les résultats d'entretiens se restituent de façon anonyme.
 

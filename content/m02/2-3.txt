@@ -12,7 +12,7 @@ Effectif | Rôle principal en santé et sécurité
 
 Dans les entreprises d'au moins 50 salariés, au moins quatre réunions du CSE par an portent en tout ou partie sur la santé, la sécurité et les conditions de travail (article L2315-27), avec des réunions supplémentaires notamment après un accident aux conséquences graves ou qui auraient pu l'être. De 11 à 49 salariés, la règle est différente : l'employeur reçoit les élus au moins une fois par mois (article L2315-21).
 
-Document unique : l'article L4121-3 prévoit la consultation du CSE sur le document et ses mises à jour. L'INRS la présente dans sa partie réservée aux entreprises d'au moins 50 salariés, et les lectures divergent pour un CSE de 11 à 49 : associe-le dans tous les cas et fais confirmer le caractère obligatoire. En dessous de 50, le document unique contient une liste d'actions ; à partir de 50, l'employeur établit un programme annuel de prévention (article L4121-3-1).
+Document unique : l'article L4121-3 prévoit la consultation du CSE sur le document et ses mises à jour. Le texte vise le CSE sans seuil de 50 salariés : lorsqu'il existe, consulte-le, y compris de 11 à 49 salariés, et fais confirmer le caractère obligatoire. En dessous de 50, le document unique contient une liste d'actions ; à partir de 50, l'employeur établit un programme annuel de prévention (article L4121-3-1).
 
 ## La CSSCT
 La commission santé, sécurité et conditions de travail est obligatoire dans les entreprises et établissements distincts d'au moins 300 salariés et dans certains établissements à risques (article L2315-36). L'inspecteur du travail peut l'imposer ailleurs. Elle reçoit des missions du CSE, mais ne rend pas les avis consultatifs et ne décide pas du recours à un expert (article L2315-38).
