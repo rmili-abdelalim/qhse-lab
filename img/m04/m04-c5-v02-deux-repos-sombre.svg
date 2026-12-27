@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1041" viewBox="0 0 720 1041" role="img" aria-labelledby="titre description">
+<title id="titre">Deux repos distincts</title><desc id="description">Exemple : onze heures dix effectives, trois heures dix au-delà de huit heures ; huit heures dix effectivement travaillées entre 21h et 6h, un pour cent égale quatre minutes cinquante-quatre secondes, soit environ cinq minutes.</desc>
+<rect width="720" height="1041" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Deux repos distincts</text>
+<rect x="24" y="103" width="672" height="229" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="59" rx="14" fill="#173D4D"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Dépassement de 8 h</text>
+<text x="46" y="209" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Repos au moins égal au dépassement,</text>
+<text x="46" y="250" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">à prendre dès que possible après la</text>
+<text x="46" y="291" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">période travaillée.</text>
+<rect x="24" y="346" width="672" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="394.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">11 h 10 − 8 h = 3 h 10</text>
+<rect x="24" y="453" width="672" height="229" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="463" width="652" height="59" rx="14" fill="#352B50"/>
+<text x="46" y="496" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Repos conventionnel IDCC 1351</text>
+<text x="46" y="559" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">1 % des heures travaillées entre 21 h</text>
+<text x="46" y="600" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">et 6 h. Uniquement dans la branche</text>
+<text x="46" y="641" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">concernée.</text>
+<rect x="24" y="696" width="672" height="116" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="744.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">8 h 10 × 1 % = 4 min 54 s</text>
+<text x="360.0" y="785.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">≈ 5 min</text>
+<rect x="24" y="837" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="885.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Ces deux repos ne se confondent</text>
+<text x="360.0" y="926.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">pas.</text>
+<text x="360" y="1001" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">R3122-3 · avenant du 25/09/2001</text>
+</g></svg>

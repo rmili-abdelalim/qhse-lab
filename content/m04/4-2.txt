@@ -12,6 +12,8 @@ L'ergonomie adapte le travail à l'être humain. Elle part de l'activité réell
 ## Le travail sur écran
 L'employeur analyse les risques des postes à écran et organise l'activité pour l'interrompre périodiquement par des pauses ou des changements de tâche (articles R4542-3 et R4542-4). Repères pratiques : écran face à soi et perpendiculaire à la fenêtre, haut de l'écran proche de la hauteur des yeux, avant-bras soutenus, pieds à plat, reflets supprimés. Ce sont des points de départ : la vision, la taille et la tâche modifient le réglage.
 
+L’article R4542-4 vise les pauses ou les changements d’activité. Le placement perpendiculaire aux fenêtres vient d’une recommandation de l’INRS (ED 6538), pas du Code du travail.
+
 ## Les ambiances
 Lumière, bruit, température et air agissent sur l'attention et la fatigue. Une gêne se décrit, puis se mesure si nécessaire par une personne compétente. On ne devine pas une valeur.
 

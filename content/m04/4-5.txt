@@ -15,6 +15,8 @@ Contreparties | Repos compensateur obligatoire | L3122-8
 Repos quotidien | 11 heures consécutives en principe | L3131-1
 Suivi en santé | Visite avant l'affectation puis tous les 3 ans au plus | R4624-17 et R4624-18
 
+La plage de 21 h à 6 h est celle qui s’applique à défaut d’accord (article L3122-20) et dans la branche prévention-sécurité. Un accord peut en fixer une autre, dans les limites de l’article L3122-2.
+
 ## La convention de la prévention et de la sécurité
 La convention collective des entreprises de prévention et de sécurité (IDCC 1351) comporte un avenant du 25 septembre 2001 sur le travail de nuit. Elle concerne les salariés des entreprises qui l'appliquent ; un agent de sécurité interne à une autre entreprise relève de la convention de son employeur.
 

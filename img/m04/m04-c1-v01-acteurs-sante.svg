@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1574" viewBox="0 0 720 1574" role="img" aria-labelledby="titre description">
+<title id="titre">Qui fait quoi en santé au travail ?</title><desc id="description">Six acteurs : employeur, service de prévention et de santé au travail, médecin, infirmier, CSE et salarié. Le préventeur ne reçoit aucun diagnostic médical.</desc>
+<rect width="720" height="1574" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Qui fait quoi en santé au</text>
+<text x="360" y="96" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">travail ?</text>
+<rect x="24" y="148" width="672" height="75" rx="22" fill="#17344B"/>
+<text x="360.0" y="196.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">Prévention et suivi des salariés</text>
+<path d="M48 292 H80" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="48" cy="292" r="7" fill="#006886"/>
+<rect x="80" y="247" width="616" height="147" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="257" width="596" height="59" rx="14" fill="#E5F4F8"/>
+<text x="102" y="290" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Employeur</text>
+<text x="102" y="353" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Organise prévention et suivi.</text>
+<path d="M48 453 H80" fill="none" stroke="#6C48A2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="48" cy="453" r="7" fill="#6C48A2"/>
+<rect x="80" y="408" width="616" height="229" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="418" width="596" height="59" rx="14" fill="#F2EBFA"/>
+<text x="102" y="451" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">SPST</text>
+<text x="102" y="514" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Service de prévention et de santé</text>
+<text x="102" y="555" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">au travail : conseille et assure le</text>
+<text x="102" y="596" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">suivi.</text>
+<path d="M48 696 H80" fill="none" stroke="#A34E14" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="48" cy="696" r="7" fill="#A34E14"/>
+<rect x="80" y="651" width="616" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="661" width="596" height="59" rx="14" fill="#FFF0E1"/>
+<text x="102" y="694" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Médecin du travail</text>
+<text x="102" y="757" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Avis, aménagements, secret</text>
+<text x="102" y="798" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">médical.</text>
+<path d="M48 898 H80" fill="none" stroke="#206B4B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="48" cy="898" r="7" fill="#206B4B"/>
+<rect x="80" y="853" width="616" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="863" width="596" height="59" rx="14" fill="#E5F3EA"/>
+<text x="102" y="896" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Infirmier</text>
+<text x="102" y="959" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Visites selon ses compétences et le</text>
+<text x="102" y="1000" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">protocole.</text>
+<path d="M48 1100 H80" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="48" cy="1100" r="7" fill="#006886"/>
+<rect x="80" y="1055" width="616" height="147" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="1065" width="596" height="59" rx="14" fill="#E5F4F8"/>
+<text x="102" y="1098" font-size="32" font-weight="700" text-anchor="start" fill="#006886">CSE</text>
+<text x="102" y="1161" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Informé et consulté.</text>
+<path d="M48 1261 H80" fill="none" stroke="#6C48A2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="48" cy="1261" r="7" fill="#6C48A2"/>
+<rect x="80" y="1216" width="616" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="1226" width="596" height="59" rx="14" fill="#F2EBFA"/>
+<text x="102" y="1259" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Salarié</text>
+<text x="102" y="1322" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Se présente, signale, peut</text>
+<text x="102" y="1363" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">demander un rendez-vous.</text>
+<path d="M48 223 V1261" fill="none" stroke="#465B6C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="1430" width="672" height="116" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="360.0" y="1478.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Préventeur QHSE : aucun</text>
+<text x="360.0" y="1519.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">diagnostic médical.</text>
+</g></svg>

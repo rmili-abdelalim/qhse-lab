@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="920" viewBox="0 0 720 920" role="img" aria-labelledby="titre description">
+<title id="titre">Agir à la source</title><desc id="description">Priorités pour une manutention : supprimer le portage, aide mécanique, réorganisation du rangement, rythme et effectifs, puis formation en complément.</desc>
+<rect width="720" height="920" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Agir à la source</text>
+<rect x="24" y="103" width="672" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="59" rx="14" fill="#173D4D"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">1. Supprimer le portage</text>
+<text x="46" y="209" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Éviter la manutention manuelle.</text>
+<path d="M360 252 L360 282" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.0 269.0 L360 282 L368.0 269.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="284" width="672" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="294" width="652" height="59" rx="14" fill="#352B50"/>
+<text x="46" y="327" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">2. Aide mécanique</text>
+<text x="46" y="390" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Chariot ou équipement adapté.</text>
+<path d="M360 433 L360 463" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.0 450.0 L360 463 L368.0 450.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="465" width="672" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="475" width="652" height="59" rx="14" fill="#4B3427"/>
+<text x="46" y="508" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">3. Revoir l’organisation</text>
+<text x="46" y="571" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Rangement, rythme, effectifs.</text>
+<path d="M360 614 L360 644" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.0 631.0 L360 644 L368.0 631.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="646" width="672" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="656" width="652" height="59" rx="14" fill="#1D433A"/>
+<text x="46" y="689" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">4. Former en complément</text>
+<text x="46" y="752" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Information et formation pratique.</text>
+<rect x="24" y="817" width="672" height="75" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="865.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Puis suivre et ajuster.</text>
+</g></svg>

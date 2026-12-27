@@ -1,4 +1,4 @@
-Les troubles musculosquelettiques, ou TMS, touchent muscles, tendons et nerfs : épaule, coude, poignet, dos, genou. Ils s'installent souvent lentement, à partir de plusieurs causes qui s'additionnent.
+Les troubles musculosquelettiques, ou TMS, touchent muscles, tendons et nerfs : notamment épaule, coude, poignet, dos, genou. Ils s'installent souvent lentement, à partir de plusieurs causes qui s'additionnent.
 
 @img tms | Les causes des TMS se combinent : contraintes physiques, organisation du travail et facteurs psychosociaux | Agir sur une seule famille suffit rarement.
 
@@ -9,6 +9,8 @@ Les troubles musculosquelettiques, ou TMS, touchent muscles, tendons et nerfs : 
 
 ## La manutention
 Le premier choix est d'éviter la manutention manuelle (article R4541-3), avec des moyens mécaniques ou une autre organisation. Quand elle reste inévitable, l'employeur évalue les risques, aide les salariés et les forme. L'article R4541-9 fixe des limites réglementaires : un travailleur ne porte de façon habituelle plus de 55 kg que si le médecin du travail l'a reconnu apte, sans dépasser 105 kg ; pour les femmes, la limite est de 25 kg. Ces limites sont des plafonds, pas des objectifs : la fréquence, la distance, la hauteur et la prise comptent autant.
+
+La formation pratique à la sécurité reste obligatoire pour les salariés qui manutentionnent (article R4541-8). La placer en complément des actions à la source ne la rend pas facultative.
 
 ## La démarche
 - Repérer les situations : plaintes collectives, absences, restrictions demandées, observation.

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1560" viewBox="0 0 720 1560" role="img" aria-labelledby="titre description">
+<title id="titre">Visite de reprise</title><desc id="description">Arbre : quatre motifs déclenchant la visite, puis vérification des quatre conditions de la dispense pour les arrêts délivrés depuis le 15 juin 2026 ; sinon visite au plus tard dans les huit jours suivant la reprise.</desc>
+<rect width="720" height="1560" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Visite de reprise</text>
+<rect x="24" y="103" width="672" height="311" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="59" rx="14" fill="#E5F4F8"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Visite prévue après :</text>
+<text x="46" y="209" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Congé maternité</text>
+<text x="46" y="250" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Maladie professionnelle</text>
+<text x="46" y="291" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Accident du travail ≥ 30 jours</text>
+<text x="46" y="332" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Maladie ou accident non professionnel</text>
+<text x="46" y="373" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">≥ 60 jours</text>
+<path d="M360 415 L360 442" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.0 429.0 L360 442 L368.0 429.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="444" width="672" height="116" rx="22" fill="#17344B"/>
+<text x="360.0" y="492.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">Toutes les conditions de dispense</text>
+<text x="360.0" y="533.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">sont-elles réunies ?</text>
+<rect x="24" y="580" width="672" height="75" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="360.0" y="628.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Arrêt délivré à partir du 15/06/2026</text>
+<rect x="24" y="667" width="672" height="116" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="360.0" y="715.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Préreprise dans les 30 jours avant la</text>
+<text x="360.0" y="756.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">reprise</text>
+<rect x="24" y="795" width="672" height="116" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="360.0" y="843.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Médecin : aucun aménagement</text>
+<text x="360.0" y="884.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">nécessaire</text>
+<rect x="24" y="923" width="672" height="116" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="360.0" y="971.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Aucune demande du médecin, de</text>
+<text x="360.0" y="1012.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">l’employeur ni du salarié</text>
+<path d="M360 1061 V1083 H185 V1111" fill="none" stroke="#206B4B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360 1083 H535 V1111" fill="none" stroke="#A34E14" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="1111" width="322" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="185.0" y="1180.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Oui, toutes</text>
+<rect x="374" y="1111" width="322" height="116" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="535.0" y="1159.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Non, au moins</text>
+<text x="535.0" y="1200.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">une manque</text>
+<rect x="24" y="1243" width="322" height="229" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="1253" width="302" height="59" rx="14" fill="#E5F3EA"/>
+<text x="46" y="1286" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Dispense</text>
+<text x="46" y="1349" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Visite non</text>
+<text x="46" y="1390" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">requise.</text>
+<rect x="374" y="1243" width="322" height="229" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="384" y="1253" width="302" height="59" rx="14" fill="#FFF0E1"/>
+<text x="396" y="1286" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Visite due</text>
+<text x="396" y="1349" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">À la reprise ou</text>
+<text x="396" y="1390" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">au plus tard</text>
+<text x="396" y="1431" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">dans les 8 jours.</text>
+<text x="360" y="1520" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">R4624-31 · décret du 12 juin 2026</text>
+</g></svg>

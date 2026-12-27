@@ -180,6 +180,14 @@
     "legende": "Repères du Code du travail. Des règles particulières existent pour certaines situations."
    },
    {
+    "t": "p",
+    "x": "Ces délais sont des maximums, pas un calendrier identique pour tous : le médecin du travail adapte le suivi à la personne et au poste, et des dispenses de visite existent sous conditions."
+   },
+   {
+    "t": "p",
+    "x": "Mi-carrière : depuis la loi du 27 juillet 2026, la visite sensibilise aussi aux maladies cardio-neuro-vasculaires et un dépistage précoce est proposé (article L4624-2-2). Elle peut être réalisée par un infirmier en pratique avancée, qui ne propose pas les aménagements et peut orienter vers le médecin. Le préventeur n’a accès à aucun résultat médical."
+   },
+   {
     "t": "h",
     "x": "La reprise après un arrêt"
    },
@@ -429,7 +437,7 @@
    "Essayer avec les utilisateurs avant de généraliser.",
    "Un équipement sans analyse n’est pas une démarche."
   ],
-  "refs": "r4542-3 r4542-4 ecran",
+  "refs": "r4542-3 r4542-4 ecran ed6538",
   "duree": "2 h 30",
   "temps": [
    [
@@ -464,6 +472,11 @@
     "titre": "INRS, travail sur écran",
     "url": "https://www.inrs.fr/risques/travail-ecran",
     "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, ED 6538 (travail sur écran)",
+    "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6538.pdf",
+    "date": "consulté le 27/12/2026"
    }
   ],
   "blocs": [
@@ -498,6 +511,10 @@
    {
     "t": "p",
     "x": "L'employeur analyse les risques des postes à écran et organise l'activité pour l'interrompre périodiquement par des pauses ou des changements de tâche (articles R4542-3 et R4542-4). Repères pratiques : écran face à soi et perpendiculaire à la fenêtre, haut de l'écran proche de la hauteur des yeux, avant-bras soutenus, pieds à plat, reflets supprimés. Ce sont des points de départ : la vision, la taille et la tâche modifient le réglage."
+   },
+   {
+    "t": "p",
+    "x": "L’article R4542-4 vise les pauses ou les changements d’activité. Le placement perpendiculaire aux fenêtres vient d’une recommandation de l’INRS (ED 6538), pas du Code du travail."
    },
    {
     "t": "h",
@@ -761,7 +778,7 @@
    "Les limites de poids sont des plafonds.",
    "La formation complète, elle ne remplace pas."
   ],
-  "refs": "r4541-3 r4541-9 tms",
+  "refs": "r4541-3 r4541-9 tms r4541-8",
   "duree": "2 h 30",
   "temps": [
    [
@@ -796,12 +813,17 @@
     "titre": "INRS, troubles musculosquelettiques",
     "url": "https://www.inrs.fr/risques/tms-troubles-musculosquelettiques",
     "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4541-8",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4541-8",
+    "date": "consulté le 27/12/2026"
    }
   ],
   "blocs": [
    {
     "t": "p",
-    "x": "Les troubles musculosquelettiques, ou TMS, touchent muscles, tendons et nerfs : épaule, coude, poignet, dos, genou. Ils s'installent souvent lentement, à partir de plusieurs causes qui s'additionnent."
+    "x": "Les troubles musculosquelettiques, ou TMS, touchent muscles, tendons et nerfs : notamment épaule, coude, poignet, dos, genou. Ils s'installent souvent lentement, à partir de plusieurs causes qui s'additionnent."
    },
    {
     "t": "img",
@@ -828,6 +850,10 @@
    {
     "t": "p",
     "x": "Le premier choix est d'éviter la manutention manuelle (article R4541-3), avec des moyens mécaniques ou une autre organisation. Quand elle reste inévitable, l'employeur évalue les risques, aide les salariés et les forme. L'article R4541-9 fixe des limites réglementaires : un travailleur ne porte de façon habituelle plus de 55 kg que si le médecin du travail l'a reconnu apte, sans dépasser 105 kg ; pour les femmes, la limite est de 25 kg. Ces limites sont des plafonds, pas des objectifs : la fréquence, la distance, la hauteur et la prise comptent autant."
+   },
+   {
+    "t": "p",
+    "x": "La formation pratique à la sécurité reste obligatoire pour les salariés qui manutentionnent (article R4541-8). La placer en complément des actions à la source ne la rend pas facultative."
    },
    {
     "t": "h",
@@ -1067,7 +1093,7 @@
    "Restitution anonyme et suivie d’actions.",
    "Détresse : ne pas laisser seul ; 15, 112, 3114."
   ],
-  "refs": "rps l1152-1 l1152-4 l1153-1 l1153-5 3114",
+  "refs": "rps l1152-1 l1152-4 l1153-1 l1153-5 3114 site3114",
   "duree": "2 h 30",
   "temps": [
    [
@@ -1117,6 +1143,11 @@
     "titre": "3114, numéro national de prévention du suicide",
     "url": "https://3114.fr",
     "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "3114, site officiel",
+    "url": "https://3114.fr/",
+    "date": "consulté le 27/12/2026"
    }
   ],
   "blocs": [
@@ -1201,6 +1232,10 @@
    {
     "t": "p",
     "x": "Une personne en danger immédiat : on ne la laisse pas seule, on appelle le 15 ou le 112. Le 3114 est le numéro national de prévention du suicide, gratuit et ouvert jour et nuit. Le service de santé au travail peut être contacté ensuite."
+   },
+   {
+    "t": "p",
+    "x": "Le 3114 est ouvert 24 h sur 24, aussi aux proches et aux professionnels inquiets. Il ne remplace pas le 15 ou le 112 quand le danger est immédiat."
    },
    {
     "t": "h",
@@ -1416,7 +1451,7 @@
    "Au-delà de 8 heures : repos au moins égal au dépassement (R3122-3), distinct du 1 % conventionnel.",
    "Agir sur cycle, pauses, relève et trajet."
   ],
-  "refs": "l3122-2 l3122-5 l3122-23 l3122-6 l3122-17 r3122-7 l3122-8 l3122-7 l3122-18 r3122-3 accord2014 l3121-16 l3121-1 l3121-2 ccn l3131-1 r4624-17 r4624-18 nuit",
+  "refs": "l3122-2 l3122-5 l3122-23 l3122-6 l3122-17 r3122-7 l3122-8 l3122-7 l3122-18 r3122-3 accord2014 l3121-16 l3121-1 l3121-2 ccn l3131-1 r4624-17 r4624-18 nuit l3122-3 l3122-20",
   "duree": "2 h 30",
   "temps": [
    [
@@ -1531,6 +1566,16 @@
     "titre": "INRS, horaires atypiques : effets sur la santé et accidents",
     "url": "https://www.inrs.fr/risques/travail-horaires-atypiques/effets-sur-la-sante-et-accidents.html",
     "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L3122-3",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l3122-3",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Code du travail, article L3122-20",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l3122-20",
+    "date": "consulté le 27/12/2026"
    }
   ],
   "blocs": [
@@ -1603,6 +1648,10 @@
      ]
     ],
     "legende": "Règles de base ; un accord ou une dérogation peut les préciser ou les modifier."
+   },
+   {
+    "t": "p",
+    "x": "La plage de 21 h à 6 h est celle qui s’applique à défaut d’accord (article L3122-20) et dans la branche prévention-sécurité. Un accord peut en fixer une autre, dans les limites de l’article L3122-2."
    },
    {
     "t": "h",

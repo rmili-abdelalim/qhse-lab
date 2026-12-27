@@ -415,7 +415,7 @@
      "d": "img/m03/m03-c4-v02-declencheurs-maj-sombre.svg",
      "w": 720,
      "h": 751,
-     "alt": "Trois déclencheurs : update annuel à partir de 11 salariés, aménagement important et nouvelle information sur un risque."
+     "alt": "Trois déclencheurs : mise à jour annuelle à partir de 11 salariés, aménagement important et nouvelle information sur un risque."
     }
    ],
    "Conserver les versions": [
@@ -456,6 +456,165 @@
      "h": 1162,
      "alt": "Exemple fictif avec budget de 12 000 €, 9 200 € prioritaires, 1 900 € de stores, reste 900 € et fauteuils de 3 500 € reportés.",
      "legende": "Exemple d’arbitrage fictif : reporter une dépense ne permet jamais de différer la mise en sécurité d’un danger grave et immédiat."
+    }
+   ]
+  }
+ },
+ "4-1": {
+  "tete": {
+   "l": "img/m04/m04-c1-v01-acteurs-sante.svg",
+   "d": "img/m04/m04-c1-v01-acteurs-sante-sombre.svg",
+   "w": 720,
+   "h": 1574,
+   "alt": "Six acteurs : employeur, service de prévention et de santé au travail, médecin, infirmier, CSE et salarié. Le préventeur ne reçoit aucun diagnostic médical."
+  },
+  "sections": {
+   "Les grands types de suivi": [
+    {
+     "l": "img/m04/m04-c1-v02-rythmes-suivi.svg",
+     "d": "img/m04/m04-c1-v02-rythmes-suivi-sombre.svg",
+     "w": 720,
+     "h": 1161,
+     "alt": "Quatre cas : visite générale dans les trois mois puis cinq ans maximum ; nuit avant affectation puis trois ans maximum ; suivi renforcé avant affectation et médecin au plus quatre ans, visite intermédiaire deux ans ; mi-carrière accord de branche ou 45 ans.",
+     "legende": "Délais maximums. Le médecin du travail adapte le suivi ; des dispenses existent sous conditions."
+    }
+   ],
+   "Quand la visite de reprise n'est pas requise": [
+    {
+     "l": "img/m04/m04-c1-v03-arbre-reprise.svg",
+     "d": "img/m04/m04-c1-v03-arbre-reprise-sombre.svg",
+     "w": 720,
+     "h": 1560,
+     "alt": "Arbre : quatre motifs déclenchant la visite, puis vérification des quatre conditions de la dispense pour les arrêts délivrés depuis le 15 juin 2026 ; sinon visite au plus tard dans les huit jours suivant la reprise.",
+     "legende": "Schéma limité à l’article R4624-31 : il ne veut pas dire qu’une visite est obligatoire après tout arrêt."
+    }
+   ]
+  }
+ },
+ "4-2": {
+  "tete": {
+   "l": "img/m04/m04-c2-v01-demarche-ergonomie.svg",
+   "d": "img/m04/m04-c2-v01-demarche-ergonomie-sombre.svg",
+   "w": 720,
+   "h": 1142,
+   "alt": "Démarche d’ergonomie en cinq étapes : demande, contexte, observation, contraintes et solutions essayées avec les utilisateurs."
+  },
+  "sections": {
+   "Le travail sur écran": [
+    {
+     "l": "img/m04/m04-c2-v02-poste-ecran-800.webp",
+     "d": "img/m04/m04-c2-v02-poste-ecran-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Avant, agent voûté, pieds sans appui et écran avec reflet ; après, posture plus neutre, pieds à plat, avant-bras soutenus et écran sans reflet.",
+     "g": "img/m04/m04-c2-v02-poste-ecran-1600.webp",
+     "legende": "Repères de départ à adapter à la personne ; orienter l'écran perpendiculairement aux fenêtres pour limiter les reflets."
+    }
+   ],
+   "En ERP : le poste central de sécurité": [
+    {
+     "l": "img/m04/m04-c2-v03-poste-securite-800.webp",
+     "d": "img/m04/m04-c2-v03-poste-securite-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Poste de sécurité de nuit avec agent assis, vidéosurveillance, tableau incendie fictif, téléphone, radio et clés.",
+     "g": "img/m04/m04-c2-v03-poste-securite-1600.webp",
+     "legende": "Organiser le poste comme un ensemble, rapprocher les équipements fréquemment utilisés et limiter les reflets. Illustration de principe, pas une preuve de conformité."
+    }
+   ]
+  }
+ },
+ "4-3": {
+  "tete": {
+   "l": "img/m04/m04-c3-v01-causes-tms.svg",
+   "d": "img/m04/m04-c3-v01-causes-tms-sombre.svg",
+   "w": 720,
+   "h": 1002,
+   "alt": "Trois familles de facteurs combinées : physiques, organisationnels et psychosociaux. Exemples de zones touchées : épaule, coude, poignet, dos, genou."
+  },
+  "sections": {
+   "La démarche": [
+    {
+     "l": "img/m04/m04-c3-v02-agir-manutention.svg",
+     "d": "img/m04/m04-c3-v02-agir-manutention-sombre.svg",
+     "w": 720,
+     "h": 920,
+     "alt": "Priorités pour une manutention : supprimer le portage, aide mécanique, réorganisation du rangement, rythme et effectifs, puis formation en complément.",
+     "legende": "La formation est « en complément » des actions à la source, mais reste obligatoire (R4541-8)."
+    }
+   ],
+   "En ERP : manutention et dégagements": [
+    {
+     "l": "img/m04/m04-c3-v03-chariot-cartons-800.webp",
+     "d": "img/m04/m04-c3-v03-chariot-cartons-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Avant, agent tenant un carton loin du corps et cartons encombrant le passage ; après, chariot adapté et cartons rangés hors du couloir, porte coupe-feu fermée.",
+     "g": "img/m04/m04-c3-v03-chariot-cartons-1600.webp",
+     "legende": "Éviter le portage, choisir une aide adaptée et maintenir les dégagements libres."
+    }
+   ]
+  }
+ },
+ "4-4": {
+  "tete": {
+   "l": "img/m04/m04-c4-v01-six-familles.svg",
+   "d": "img/m04/m04-c4-v01-six-familles-sombre.svg",
+   "w": 720,
+   "h": 1285,
+   "alt": "Six familles : intensité et temps de travail, exigences émotionnelles, autonomie, rapports sociaux, conflits de valeurs et insécurité de la situation de travail."
+  },
+  "sections": {
+   "Trois niveaux de prévention": [
+    {
+     "l": "img/m04/m04-c4-v02-trois-niveaux.svg",
+     "d": "img/m04/m04-c4-v02-trois-niveaux-sombre.svg",
+     "w": 720,
+     "h": 865,
+     "alt": "Primaire : réduire les causes, secondaire : aider à faire face, tertiaire : prendre en charge les conséquences. Priorité au primaire."
+    }
+   ],
+   "En cas de détresse": [
+    {
+     "l": "img/m04/m04-c4-v03-reflexe-detresse.svg",
+     "d": "img/m04/m04-c4-v03-reflexe-detresse-sombre.svg",
+     "w": 720,
+     "h": 931,
+     "alt": "En danger immédiat, rester avec la personne si cela ne met pas en danger, appeler le 15 ou le 112. Pour soutien et conseil, le 3114 est gratuit et disponible 24h/24. Orienter vers le service de santé au travail ensuite.",
+     "legende": "Le 3114 ne remplace pas un appel au 15 ou au 112 quand le danger est immédiat."
+    }
+   ]
+  }
+ },
+ "4-5": {
+  "tete": {
+   "l": "img/m04/m04-c5-v01-frise-nuit.svg",
+   "d": "img/m04/m04-c5-v01-frise-nuit-sombre.svg",
+   "w": 720,
+   "h": 1325,
+   "alt": "Exemple de présence de douze heures ; plage conventionnelle 21h à 6h ; vigilance souvent plus faible vers 2h–5h. Pause de 20 minutes consécutives dès six heures de travail, distinguer amplitude et travail effectif ; dérogation nécessaire pour dépasser la limite de huit heures de travail effectif.",
+   "legende": "Exemple : 21 h à 6 h est la plage à défaut d’accord. Le creux de 2 h à 5 h est un repère indicatif, variable selon la personne."
+  },
+  "sections": {
+   "Deux repos à ne pas confondre": [
+    {
+     "l": "img/m04/m04-c5-v02-deux-repos.svg",
+     "d": "img/m04/m04-c5-v02-deux-repos-sombre.svg",
+     "w": 720,
+     "h": 1041,
+     "alt": "Exemple : onze heures dix effectives, trois heures dix au-delà de huit heures ; huit heures dix effectivement travaillées entre 21h et 6h, un pour cent égale quatre minutes cinquante-quatre secondes, soit environ cinq minutes.",
+     "legende": "Exemple de la branche prévention-sécurité : 4 min 54 s, soit environ 5 minutes. Ce n’est ni une règle universelle ni un arrondi de paie."
+    }
+   ],
+   "En ERP : tenir la sécurité toute la nuit": [
+    {
+     "l": "img/m04/m04-c5-v03-passation-800.webp",
+     "d": "img/m04/m04-c5-v03-passation-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Deux agents relisent ensemble une fiche de consignes au poste de sécurité, au petit matin.",
+     "g": "img/m04/m04-c5-v03-passation-1600.webp",
+     "legende": "Une passation claire, avec les anomalies, consignes et actions restant à traiter."
     }
    ]
   }

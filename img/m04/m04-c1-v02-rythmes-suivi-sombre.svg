@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1161" viewBox="0 0 720 1161" role="img" aria-labelledby="titre description">
+<title id="titre">Les rythmes du suivi</title><desc id="description">Quatre cas : visite générale dans les trois mois puis cinq ans maximum ; nuit avant affectation puis trois ans maximum ; suivi renforcé avant affectation et médecin au plus quatre ans, visite intermédiaire deux ans ; mi-carrière accord de branche ou 45 ans.</desc>
+<rect width="720" height="1161" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Les rythmes du suivi</text>
+<rect x="24" y="103" width="672" height="229" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="59" rx="14" fill="#173D4D"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Cas général : VIP</text>
+<text x="46" y="209" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Dans les 3 mois suivant la prise de</text>
+<text x="46" y="250" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">poste.</text>
+<text x="46" y="291" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Renouvellement : 5 ans au plus.</text>
+<rect x="24" y="352" width="672" height="188" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="362" width="652" height="59" rx="14" fill="#352B50"/>
+<text x="46" y="395" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Travail de nuit</text>
+<text x="46" y="458" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">VIP avant affectation.</text>
+<text x="46" y="499" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Suivi adapté : 3 ans au plus.</text>
+<rect x="24" y="560" width="672" height="229" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="570" width="652" height="59" rx="14" fill="#4B3427"/>
+<text x="46" y="603" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Poste à risques particuliers</text>
+<text x="46" y="666" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Examen d’aptitude avant affectation.</text>
+<text x="46" y="707" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Médecin : 4 ans au plus.</text>
+<text x="46" y="748" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Visite intermédiaire : 2 ans au plus.</text>
+<rect x="24" y="809" width="672" height="188" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="819" width="652" height="59" rx="14" fill="#1D433A"/>
+<text x="46" y="852" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">Mi-carrière</text>
+<text x="46" y="915" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Échéance de branche ou, à défaut,</text>
+<text x="46" y="956" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">année des 45 ans.</text>
+<text x="360" y="1039" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">VIP : visite d’information et de</text>
+<text x="360" y="1080" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">prévention. Modalités individuelles et</text>
+<text x="360" y="1121" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">exceptions à vérifier.</text>
+</g></svg>

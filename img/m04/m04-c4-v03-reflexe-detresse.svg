@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="931" viewBox="0 0 720 931" role="img" aria-labelledby="titre description">
+<title id="titre">Face à une détresse</title><desc id="description">En danger immédiat, rester avec la personne si cela ne met pas en danger, appeler le 15 ou le 112. Pour soutien et conseil, le 3114 est gratuit et disponible 24h/24. Orienter vers le service de santé au travail ensuite.</desc>
+<rect width="720" height="931" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Face à une détresse</text>
+<rect x="24" y="103" width="672" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="59" rx="14" fill="#FFF0E1"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">1 · Danger immédiat</text>
+<text x="46" y="209" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Ne pas laisser la personne seule, si</text>
+<text x="46" y="250" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">cela ne vous met pas en danger.</text>
+<rect x="24" y="311" width="672" height="178" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="360" y="361" font-size="32" font-weight="700" text-anchor="middle" fill="#A34E14">2 · Urgence</text>
+<text x="360" y="428" font-size="52" font-weight="700" text-anchor="middle" fill="#172F43">15 ou 112</text>
+<text x="360" y="468" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Suivre les consignes des secours.</text>
+<rect x="24" y="507" width="672" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="517" width="652" height="59" rx="14" fill="#E5F4F8"/>
+<text x="46" y="550" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Soutien et conseil : 3114</text>
+<text x="46" y="613" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Prévention du suicide, gratuit, 24 h/24</text>
+<text x="46" y="654" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">et 7 j/7.</text>
+<rect x="24" y="715" width="672" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="725" width="652" height="59" rx="14" fill="#E5F3EA"/>
+<text x="46" y="758" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">3 · Relais après l’urgence</text>
+<text x="46" y="821" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Relais vers le service de prévention et</text>
+<text x="46" y="862" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">de santé au travail.</text>
+</g></svg>

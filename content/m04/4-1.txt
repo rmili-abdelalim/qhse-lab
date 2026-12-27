@@ -22,6 +22,10 @@ Travailleur de nuit | Visite avant l'affectation, puis suivi adapté | Tous les 
 Poste à risques particuliers | Suivi individuel renforcé avec examen d'aptitude | 4 ans au plus, visite intermédiaire 2 ans au plus après | R4624-23 et R4624-28
 Mi-carrière | Visite de mi-carrière | Date fixée par la branche, sinon l'année des 45 ans | L4624-2-2
 
+Ces délais sont des maximums, pas un calendrier identique pour tous : le médecin du travail adapte le suivi à la personne et au poste, et des dispenses de visite existent sous conditions.
+
+Mi-carrière : depuis la loi du 27 juillet 2026, la visite sensibilise aussi aux maladies cardio-neuro-vasculaires et un dépistage précoce est proposé (article L4624-2-2). Elle peut être réalisée par un infirmier en pratique avancée, qui ne propose pas les aménagements et peut orienter vers le médecin. Le préventeur n’a accès à aucun résultat médical.
+
 ## La reprise après un arrêt
 L'examen de reprise est dû après un congé de maternité, après une absence pour maladie professionnelle, après au moins 30 jours d'arrêt pour accident du travail, et après au moins 60 jours pour maladie ou accident non professionnel (article R4624-31). Il a lieu le jour de la reprise ou au plus tard dans les huit jours. Depuis le décret n° 2026-503 du 12 juin 2026, une dispense est possible.
 

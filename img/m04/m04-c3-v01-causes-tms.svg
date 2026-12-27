@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1002" viewBox="0 0 720 1002" role="img" aria-labelledby="titre description">
+<title id="titre">Des causes qui s’additionnent</title><desc id="description">Trois familles de facteurs combinées : physiques, organisationnels et psychosociaux. Exemples de zones touchées : épaule, coude, poignet, dos, genou.</desc>
+<rect width="720" height="1002" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Des causes qui s’additionnent</text>
+<rect x="24" y="103" width="590" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="570" height="59" rx="14" fill="#E5F4F8"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Physiques</text>
+<text x="46" y="209" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Efforts, répétition, postures,</text>
+<text x="46" y="250" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">vibrations, froid.</text>
+<path d="M614 158 H664" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="309" width="590" height="229" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="319" width="570" height="59" rx="14" fill="#F2EBFA"/>
+<text x="46" y="352" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Organisation</text>
+<text x="46" y="415" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Cadence, peu de récupération,</text>
+<text x="46" y="456" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">faible marge de manœuvre,</text>
+<text x="46" y="497" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">matériel.</text>
+<path d="M614 364 H664" fill="none" stroke="#6C48A2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="556" width="590" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="566" width="570" height="59" rx="14" fill="#FFF0E1"/>
+<text x="46" y="599" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Psychosociales</text>
+<text x="46" y="662" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Pression, manque de soutien,</text>
+<text x="46" y="703" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">tensions.</text>
+<path d="M614 611 H664" fill="none" stroke="#A34E14" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M664 158 V774 H360" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360 774 L360 800" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.0 787.0 L360 800 L368.0 787.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="800" width="672" height="116" rx="22" fill="#17344B"/>
+<text x="360.0" y="848.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">TMS : épaule, coude, poignet, dos,</text>
+<text x="360.0" y="889.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">genou</text>
+<text x="360" y="962" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Zones citées à titre d’exemples.</text>
+</g></svg>
