@@ -1,0 +1,86 @@
+Au campus, une même intervention touche la qualité (le travail est-il conforme ?), la santé et la sécurité (qui est exposé ?) et l'environnement (quels rejets, quels déchets ?). Un système intégré évite trois classeurs qui se contredisent. Il n'efface pas les différences entre les trois domaines.
+
+@img qse | Qualité, sécurité et environnement réunis dans un seul système | On met en commun la méthode, pas l'évaluation des risques.
+
+## Trois normes, une structure commune
+@tab Les références, avec leur édition.
+Domaine | Norme | État au 27 décembre 2026
+Qualité | ISO 9001:2026 | Publiée le 16 septembre 2026
+Environnement | ISO 14001:2026 | Publiée en avril 2026
+Santé et sécurité au travail | ISO 45001:2018 et amendement de 2024 | En vigueur ; révision en préparation, attendue en 2027
+Audit des systèmes | ISO 19011:2026 | Lignes directrices, non certifiable
+
+Les trois normes d'exigences partagent les grandes rubriques : contexte, direction, planification, support, réalisation, évaluation, amélioration.
+
+## Mettre en commun, garder distinct
+@tab Règle de travail.
+En commun | Distinct
+Maîtrise documentaire | Évaluation des risques professionnels et document unique
+Compétences et formation | Aspects et impacts environnementaux
+Audit interne et revue de direction | Exigences des clients sur la prestation
+Non-conformités et actions | Participation et consultation des travailleurs
+Veille réglementaire | Textes applicables à chaque domaine
+
+Aucune certification ne remplace le document unique, la consultation du CSE quand elle est requise ou les vérifications réglementaires.
+
+## Une analyse intégrée d'une intervention
+@tab Remplacement d'une batterie du SSI, exemple fictif.
+Angle | Question | Maîtrise
+Qualité | La bonne référence est-elle posée et essayée ? | Fiche, essai, registre
+Sécurité | Risque électrique, manutention, perte de protection ? | Habilitation, consignation, compensation
+Environnement | Que devient la batterie usagée ? | Collecte par une filière, bordereau quand il est exigé
+
+## L'audit interne
+Un audit compare des preuves à des critères. Il prépare un programme selon l'importance des activités et les résultats passés. L'auditeur reste impartial : on n'audite pas son propre travail. Un constat cite le critère et la preuve ; on distingue écart, point fort et piste de progrès.
+
+@tab Entretien d'audit : des questions qui obtiennent des faits.
+Plutôt que | Demander
+« Vous respectez la procédure ? » | « Montrez-moi la dernière intervention traitée. »
+« C'est à jour ? » | « Où trouvez-vous la version en vigueur la nuit ? »
+« Tout va bien ? » | « Qu'avez-vous fait la dernière fois que l'essai a échoué ? »
+
+## La revue de direction
+La direction examine à intervalles prévus les suites des revues précédentes, les changements, les résultats et indicateurs, les audits, les réclamations, les ressources, les risques et opportunités, puis décide. Un compte rendu sans décision, sans moyens et sans responsable n'a pas fait son travail.
+
+## Construire un tableau de bord court
+@tab Six indicateurs, exemple fictif.
+Indicateur | Domaine | Valeur | Cible
+Réserves closes avec preuve | Qualité | 85 % | 100 %
+Couverture des rondes | Qualité | 96 % | 98 %
+Anomalies critiques compensées le jour même | Sécurité | 100 % | 100 %
+Actions du programme de prévention à l'heure | Sécurité | 70 % | 90 %
+Extincteurs réformés avec preuve de filière | Environnement | 90 % | 100 %
+Déchets techniques avec justificatif exigé | Environnement | 100 % | 100 %
+
+@cas La revue qui reporte tout
+La direction reporte pour la troisième fois le budget d'une réserve sur le désenfumage, en gardant la certification comme argument.
+? Que réponds-tu ?
+= La certification ne couvre pas ce risque : présenter la protection perdue, les mesures en place, leur limite, les options chiffrées et la décision demandée avec échéance, par écrit.
+? Que doit contenir le compte rendu ?
+= La décision ou le refus, son auteur, les mesures maintenues et la date de réexamen.
+
+@exo S'entraîner
+? Tu rédiges les consignes du poste : peux-tu les auditer ?
+= Pas de façon impartiale ; une autre personne compétente audite cette partie.
+? Citer un élément qui ne se fusionne pas entre les trois domaines.
+= L'évaluation des risques professionnels, qui suit ses propres obligations.
+
+@liv Programme d'audit interne
+Exemple fictif : année 2027
+Processus | Trimestre et critère | Auditeur indépendant
+Suivi des réserves | T1, ISO 9001 et procédure interne | Responsable RH formé à l'audit
+Permis de feu | T2, consignes et plan de prévention | Coordinateur d'un autre site
+Déchets techniques | T3, procédure et registre | Acheteur formé
+@fin
+
+## Professional English
+Integrated management system | Système de management intégré
+Internal audit | Audit interne
+Management review | Revue de direction
+"Could you show me an example?" | « Pouvez-vous me montrer un exemple ? »
+
+## Bureautique
+Prépare un tableau de bord d'une page : six indicateurs, cible, tendance, commentaire et décision attendue. Vérifie qu'il reste lisible imprimé en noir et blanc.
+
+## Production personnelle (25 min)
+Prépare cinq questions d'audit ouvertes sur le permis de feu et la preuve attendue pour chacune.

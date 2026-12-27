@@ -661,7 +661,7 @@
     "qr": [
      [
       "4 heures à 88 dB(A), le reste calme : exposition sur 8 heures ?",
-      "88 + 10 × log10(4 ÷ 8) = 85 dB(A) : valeur d'action supérieure atteinte."
+      "88 + 10 × log10(4 ÷ 8) = 84,99 dB(A), affiché 85 dB(A) après arrondi. La valeur non arrondie reste juste sous la valeur d'action supérieure de 85 : on traite la situation comme proche du seuil, on confirme par un mesurage avec son incertitude et on agit sans attendre pour réduire le bruit."
      ],
      [
       "Une cage d'escalier mesure 45 lux. Conclusion ?",

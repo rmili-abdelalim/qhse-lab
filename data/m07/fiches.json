@@ -1,0 +1,124 @@
+[
+ {
+  "cours": "7-1",
+  "titre": "Principes de la qualité",
+  "points": [
+   "La qualité répond à des exigences.",
+   "Sept principes dans l’ISO 9000.",
+   "Une exigence vérifiable dit qui, quoi, quand et quelle preuve.",
+   "Un taux sans sa couverture trompe.",
+   "Une demande du client n’écarte pas une obligation."
+  ],
+  "questions": [
+   [
+    "La qualité en une phrase ?",
+    "L’aptitude à satisfaire des exigences."
+   ],
+   [
+    "Couverture ou conformité : 48 faites sur 56 ?",
+    "Couverture : 85,7 %."
+   ],
+   [
+    "Une exigence vérifiable ?",
+    "Qui, quoi, quand, preuve."
+   ]
+  ]
+ },
+ {
+  "cours": "7-2",
+  "titre": "ISO 9001:2026",
+  "points": [
+   "Publiée le 16 septembre 2026 ; transition jusqu’au 30 septembre 2029.",
+   "Articles d’exigences : 4 à 10.",
+   "Culture qualité et éthique, risques et opportunités distincts, changements planifiés.",
+   "Un certificat ne prouve pas qu’une installation fonctionne."
+  ],
+  "questions": [
+   [
+    "Date de l’ISO 9001:2026 ?",
+    "16 septembre 2026."
+   ],
+   [
+    "Fin de transition ?",
+    "30 septembre 2029."
+   ],
+   [
+    "Trois évolutions ?",
+    "Culture et éthique, risques et opportunités distincts, changements."
+   ]
+  ]
+ },
+ {
+  "cours": "7-3",
+  "titre": "Processus et maîtrise documentaire",
+  "points": [
+   "Un processus a un pilote, des entrées, des sorties et un indicateur.",
+   "Une consigne se révise, un enregistrement ne se réécrit pas.",
+   "La bonne version au bon endroit, la nuit aussi.",
+   "Une moyenne ne masque pas un critère de sécurité faible."
+  ],
+  "questions": [
+   [
+    "Quatre éléments d’un processus ?",
+    "Entrées, activités, sorties, contrôle."
+   ],
+   [
+    "Erreur dans un registre ?",
+    "Mention datée, ancienne lisible."
+   ],
+   [
+    "Maîtriser un prestataire ?",
+    "Choisir, informer, contrôler, réévaluer."
+   ]
+  ]
+ },
+ {
+  "cours": "7-4",
+  "titre": "Non-conformités et coût de la non-qualité",
+  "points": [
+   "Protéger d’abord.",
+   "Constat = exigence, fait, preuve.",
+   "Non-qualité : défaillances internes et externes.",
+   "La fréquence n’est pas la gravité.",
+   "Clore après vérification de l’efficacité."
+  ],
+  "questions": [
+   [
+    "Correction ou action corrective ?",
+    "Le défaut ou sa cause."
+   ],
+   [
+    "Non-qualité ?",
+    "Défaillances internes et externes."
+   ],
+   [
+    "Clôture ?",
+    "Après efficacité constatée."
+   ]
+  ]
+ },
+ {
+  "cours": "7-5",
+  "titre": "Système de management intégré QSE",
+  "points": [
+   "Méthode commune, évaluations des risques distinctes.",
+   "On n’audite pas son propre travail.",
+   "Une revue de direction produit des décisions, des moyens et des responsables.",
+   "Aucune certification ne remplace les obligations réglementaires."
+  ],
+  "questions": [
+   [
+    "Trois normes d’exigences ?",
+    "ISO 9001, 14001, 45001."
+   ],
+   [
+    "Règle de l’auditeur ?",
+    "Impartialité."
+   ],
+   [
+    "Sortie d’une revue ?",
+    "Décisions, moyens, responsables."
+   ]
+  ]
+ }
+]

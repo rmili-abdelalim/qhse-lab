@@ -6,7 +6,7 @@ import { VERIFS, EXEMPLE_VERIFS, prochaine, etatEcheance, jourValide, bilanScena
 const jour = (d) => (d ? d.split('-').reverse().join('/') : '');
 const aujourdhui = () => { const d = new Date(); return new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); };
 const csv = (nom, lignes) => telecharger(nom, '\ufeff' + lignes.map((l) => l.map(celluleCsv).join(';')).join('\r\n'), 'text/csv;charset=utf-8');
-const retour = () => el('p', { class: 'sans-impression' }, el('a', { href: '#/module/6' }, 'Retour au module 6'));
+const retour = (n = 6) => el('p', { class: 'sans-impression' }, el('a', { href: '#/module/' + n }, 'Retour au module ' + n));
 const court = (v) => (!v.mois ? `${v.jours} j` : v.mois === 12 ? '1 an' : v.mois % 12 ? `${v.mois} m.` : `${v.mois / 12} ans`);
 const periode = (v) => (v.mois ? `${v.mois} mois` : `${v.jours} jours`);
 
@@ -44,6 +44,7 @@ export function vueVerifications() {
 }
 
 export function vueScenario(scenarios, id) {
+  const n = ['ecart', 'audit'].includes(id) ? 7 : 6;
   const s = scenarios.find((x) => x.id === id);
   if (!s) return null;
   const zone = el('div');

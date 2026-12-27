@@ -1,0 +1,71 @@
+Dans la sécurité incendie, la qualité n'est pas un slogan : c'est un essai réellement fait, un registre lisible, une réserve levée avec preuve et un occupant qui sait à qui s'adresser. Ce module apprend à organiser cela pour que le résultat ne dépende pas de la personne de service ce jour-là.
+
+@img qualite | Cycle : comprendre le besoin, planifier, réaliser, vérifier, corriger et améliorer | La qualité part d'un besoin et revient vers celui qui l'exprime.
+
+## Le site et le service fictifs du module
+Trois Quais Services, organisme entièrement inventé, assure pour le campus des Trois Quais la sécurité incendie et le suivi technique des bâtiments : rondes, poste de sécurité, pilotage des mainteneurs, permis de feu, accueil des intervenants. Son client est l'exploitant du campus. Tu y tiens la fonction de coordination qualité et prévention.
+
+## Qualité : de quoi parle-t-on ?
+La qualité est l'aptitude d'un ensemble de caractéristiques à satisfaire des exigences. Une exigence peut venir du client (contrat), d'un texte (périodicité réglementaire), d'un usage implicite (le poste répond au téléphone) ou de l'organisme lui-même. Un service peut être agréable et non conforme : un agent très apprécié qui ne renseigne pas le registre.
+
+@tab Quatre notions à ne pas mélanger.
+Notion | Question | Exemple fictif
+Conformité | L'exigence est-elle respectée ? | Essai hebdomadaire du SSI fait et noté
+Satisfaction | Comment le client perçoit-il le service ? | Délai de réponse jugé trop long
+Performance | Atteint-on l'objectif visé ? | 95 % des rondes à l'heure
+Efficience | Avec quels moyens ? | Même résultat avec moins de ressaisies
+
+## Les sept principes de management de la qualité
+Ils sont décrits par l'ISO 9000, dont l'édition 2026 sert de vocabulaire à la famille. Ce ne sont pas des exigences certifiables : ce sont des repères de conduite.
+
+@tab Les sept principes, traduits sur le terrain.
+Principe | Geste concret au campus
+Orientation client | Recueillir ce que l'exploitant attend vraiment d'un compte rendu
+Leadership | La direction arbitre quand qualité et délai s'opposent
+Implication du personnel | Les agents proposent les corrections de consigne
+Approche processus | Suivre une réserve de bout en bout, à travers les métiers
+Amélioration | Traiter la cause d'un retard, pas seulement le retard
+Décision fondée sur des preuves | Décider à partir de dates, d'essais et de mesures
+Relations avec les parties intéressées | Organiser le travail avec mainteneurs, locataires, commission
+
+## Client, bénéficiaire et parties intéressées
+L'exploitant paie et signe. Les salariés et le public bénéficient. La commission, l'inspection du travail, l'assureur et les prestataires attendent aussi quelque chose. Liste leurs attentes pertinentes, puis distingue ce qui est obligatoire, contractuel ou souhaité. Une demande du client ne permet pas d'écarter une obligation réglementaire.
+
+## Rendre une exigence vérifiable
+« Intervenir rapidement » ne se contrôle pas. « Un agent sur place en moins de dix minutes après l'alerte au poste, de jour comme de nuit, preuve dans la main courante » se contrôle. Écris qui, quoi, quand, avec quel résultat et quelle preuve. Fixe la cible après avoir mesuré la situation actuelle.
+
+## Un calcul utile : le taux de conformité
+Taux = contrôles conformes ÷ contrôles réalisés × 100. Sur 48 rondes, 45 sont complètes : 45 ÷ 48 × 100 = 93,75 %. Attention au dénominateur : si 56 rondes étaient prévues, la couverture n'est que 48 ÷ 56 = 85,7 %. Annoncer 93,75 % sans la couverture trompe le lecteur.
+
+@cas Le client est content, le registre est vide
+L'exploitant félicite l'équipe de nuit pour sa réactivité. En contrôlant, tu constates que trois essais hebdomadaires ne figurent pas au registre.
+? Le service est-il de qualité ?
+= La satisfaction est réelle mais une exigence n'est pas démontrée. Il faut vérifier si les essais ont été faits, corriger la pratique et ne pas reconstituer des mentions antidatées.
+? Que dis-tu à l'équipe ?
+= On cherche ensemble pourquoi la trace manque (registre loin du poste, consigne floue, charge) sans demander d'inventer des écritures.
+
+@exo S'entraîner
+? Reformule « les visiteurs sont bien accueillis ».
+= Exemple : chaque intervenant extérieur est enregistré, informé des consignes et muni d'un badge avant d'accéder, preuve au registre d'accès, contrôle mensuel par sondage.
+? 52 permis de feu, 47 clôturés avec l'heure de fin de surveillance : taux ?
+= 47 ÷ 52 × 100 = 90,4 %. Les cinq autres sont à examiner un par un.
+
+@liv Fiche exigences du service
+Exemple fictif : poste de sécurité
+Exigence | Origine | Critère vérifiable | Preuve
+Essai hebdomadaire du SSI | Règlement, article MS 69 | Une mention datée chaque semaine | Registre
+Réponse à une alerte technique | Contrat | Sur place en moins de 10 minutes | Main courante
+Information des intervenants | Organisation interne | 100 % avant accès | Registre d'accès
+@fin
+
+## Professional English
+Requirement | Exigence
+Customer satisfaction | Satisfaction client
+Interested party | Partie intéressée
+"How will we know the requirement is met?" | « Comment saurons-nous que l'exigence est respectée ? »
+
+## Bureautique
+Dans un tableur, construis les colonnes prévu, réalisé, conforme, puis deux formules : couverture et conformité. Protège les formules et teste une ligne avec zéro prévu.
+
+## Production personnelle (25 min)
+Choisis une tâche que tu connais du terrain et écris trois exigences vérifiables avec leur origine et leur preuve, sans citer de lieu réel.

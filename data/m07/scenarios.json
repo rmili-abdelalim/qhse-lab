@@ -1,0 +1,184 @@
+[
+ {
+  "id": "ecart",
+  "titre": "La porte coupe-feu calée",
+  "contexte": "Bâtiment B, fictif. Cinquième constat en trois mois.",
+  "etapes": [
+   {
+    "heure": "21 h 10",
+    "situation": "La porte coupe-feu de la desserte est calée par un carton pendant une livraison.",
+    "choix": [
+     {
+      "texte": "Retirer la cale, vérifier la fermeture complète et noter",
+      "points": 2,
+      "retour": "La protection est rétablie et tracée."
+     },
+     {
+      "texte": "Remplir d’abord la fiche, fermer ensuite",
+      "points": 0,
+      "retour": "La protection passe avant le formulaire."
+     },
+     {
+      "texte": "Laisser jusqu’à la fin de la livraison",
+      "points": 0,
+      "retour": "Le compartiment reste ouvert."
+     }
+    ]
+   },
+   {
+    "heure": "21 h 25",
+    "situation": "Le livreur explique que le quai habituel est fermé la nuit.",
+    "choix": [
+     {
+      "texte": "Noter ce fait et vérifier l’horaire et le circuit réels",
+      "points": 2,
+      "retour": "Une piste de cause, à confirmer."
+     },
+     {
+      "texte": "Écrire « négligence du livreur »",
+      "points": 0,
+      "retour": "Jugement sans analyse."
+     },
+     {
+      "texte": "Clore la fiche, la porte est fermée",
+      "points": 0,
+      "retour": "La cause reste."
+     }
+    ]
+   },
+   {
+    "heure": "J + 7",
+    "situation": "Le changement d’horaire du quai est confirmé, jamais analysé avec la sécurité.",
+    "choix": [
+     {
+      "texte": "Proposer l’analyse des changements et une solution de passage validée",
+      "points": 2,
+      "retour": "L’action porte sur la cause."
+     },
+     {
+      "texte": "Refaire un rappel oral seulement",
+      "points": 1,
+      "retour": "Utile mais insuffisant : la cause demeure."
+     },
+     {
+      "texte": "Faire bloquer la porte ouverte en permanence",
+      "points": 0,
+      "retour": "Danger grave et non autorisé."
+     }
+    ]
+   },
+   {
+    "heure": "J + 60",
+    "situation": "L’action est en place depuis six semaines.",
+    "choix": [
+     {
+      "texte": "Contrôler par rondes aléatoires selon le critère prévu avant de clore",
+      "points": 2,
+      "retour": "L’efficacité est démontrée ou non."
+     },
+     {
+      "texte": "Clore car l’action est faite",
+      "points": 0,
+      "retour": "Une action faite n’est pas une action efficace."
+     },
+     {
+      "texte": "Clore sur la parole du livreur",
+      "points": 0,
+      "retour": "Pas de preuve."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "audit",
+  "titre": "Entretien d’audit au poste",
+  "contexte": "Audit interne fictif du permis de feu. Tu es l’auditeur.",
+  "etapes": [
+   {
+    "heure": "Q1",
+    "situation": "Tu commences l’entretien avec le chef d’équipe, un peu inquiet.",
+    "choix": [
+     {
+      "texte": "Expliquer le but, puis demander à voir le dernier permis traité",
+      "points": 2,
+      "retour": "Cadre clair et preuve réelle."
+     },
+     {
+      "texte": "Annoncer que tu cherches des fautes",
+      "points": 0,
+      "retour": "L’entretien se ferme."
+     },
+     {
+      "texte": "Demander s’il respecte la procédure",
+      "points": 1,
+      "retour": "Question fermée, peu informative."
+     }
+    ]
+   },
+   {
+    "heure": "Q2",
+    "situation": "Un permis n’indique pas la fin de surveillance.",
+    "choix": [
+     {
+      "texte": "Demander comment la fin est constatée et chercher une autre preuve",
+      "points": 2,
+      "retour": "Tu vérifies avant de conclure."
+     },
+     {
+      "texte": "Lui faire compléter l’heure de mémoire",
+      "points": 0,
+      "retour": "Falsification d’un enregistrement."
+     },
+     {
+      "texte": "Ignorer, un seul cas",
+      "points": 0,
+      "retour": "Écart non tracé."
+     }
+    ]
+   },
+   {
+    "heure": "Q3",
+    "situation": "Tu découvres qu’une zone de détection est peut-être restée isolée après des travaux.",
+    "choix": [
+     {
+      "texte": "Interrompre pour faire vérifier immédiatement et alerter",
+      "points": 2,
+      "retour": "Le risque immédiat passe avant l’audit."
+     },
+     {
+      "texte": "L’écrire dans le rapport à la fin du mois",
+      "points": 0,
+      "retour": "Le bâtiment reste exposé."
+     },
+     {
+      "texte": "La remettre en service toi-même sans avertir",
+      "points": 0,
+      "retour": "Hors de ton rôle et sans contrôle."
+     }
+    ]
+   },
+   {
+    "heure": "Q4",
+    "situation": "Tu conclus après avoir vu 12 permis.",
+    "choix": [
+     {
+      "texte": "Présenter les écarts avec preuves, les points forts et les limites de l’échantillon",
+      "points": 2,
+      "retour": "Conclusion vérifiable."
+     },
+     {
+      "texte": "Déclarer tout le système conforme",
+      "points": 0,
+      "retour": "L’échantillon ne le permet pas."
+     },
+     {
+      "texte": "Nommer le responsable fautif",
+      "points": 0,
+      "retour": "Un audit porte sur le système."
+     }
+    ]
+   }
+  ]
+ }
+]

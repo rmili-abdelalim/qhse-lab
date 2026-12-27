@@ -43,6 +43,12 @@ Créer `data/m02/` sur le modèle de `data/m01/`, puis adapter le chargement dan
 
 Créé par Abdelalim Rmili — tous droits réservés
 
+## Version 1.13
+
+- Module 7 : management de la qualité et ISO 9001:2026 (5 cours, 3 TP, 2 scénarios, épreuve, registre qualité).
+- Module 6 : champ des exercices semestriels, désenfumage immédiat dans l’épreuve, article R146-4.
+- Module 5 : exercice sur 84,99 dB(A).
+
 ## Version 1.12
 
 - Audit du module 6 : GE 4 (version 2015), MS 69 pour l’essai hebdomadaire du SSI, liens officiels, GHW1 et GHW2, anomalies, réserves et prestataires.

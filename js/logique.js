@@ -51,7 +51,7 @@ export function nettoyer(d) {
     cout: entier(x.cout, 0, 10000000) ? x.cout : null, indicateur: texte(x.indicateur, 300), immediat: x.immediat === true }));
   const vf = d.verifs || {};
   e.verifs = { ref: jourValide(vf.ref) ? vf.ref : '', dates: Object.fromEntries(VERIFS.filter((v) => jourValide(vf.dates?.[v.id])).map((v) => [v.id, vf.dates[v.id]])) };
-  for (const k of ['panne', 'crise', 'commission']) {
+  for (const k of ['panne', 'crise', 'commission', 'ecart', 'audit']) {
     const c = d.scenarios?.[k];
     if (Array.isArray(c)) e.scenarios[k] = c.slice(0, 10).filter((i) => entier(i, 0, 2));
   }
@@ -81,7 +81,7 @@ export const VERIFS = [
   { id: 'desenfumage-3ans', nom: 'Triennale désenfumage mécanique avec SSI A ou B', texte: 'DF 10', jours: 0, mois: 36 },
   { id: 'extincteurs', nom: 'Vérification annuelle des extincteurs', texte: 'MS 38', jours: 0, mois: 12 },
   { id: 'extincteurs-10ans', nom: 'Révision des extincteurs', texte: 'MS 38', jours: 0, mois: 120 },
-  { id: 'exercice', nom: 'Essais et exercice d’évacuation, lieux de travail', texte: 'R4227-39', jours: 0, mois: 6 }];
+  { id: 'exercice', nom: 'Essais et exercice d’évacuation, établissements soumis à la consigne', texte: 'R4227-37 et R4227-39', jours: 0, mois: 6 }];
 const iso = (d) => d.toISOString().slice(0, 10);
 export const jourValide = (s) => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s + 'T00:00:00Z')) && iso(new Date(s + 'T00:00:00Z')) === s;
 export function prochaine(derniere, v) {

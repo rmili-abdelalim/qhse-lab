@@ -65,7 +65,7 @@ export function module(d) {
     el('h2', {}, 'Travaux pratiques'),
     el('ul', { class: 'registre' }, d.tp.map((t, i) => ligne(String(i + 1), lien('#/tp/' + t.id, t.titre), el('div', { class: 'note' }, `${t.duree}. Livrable : ${t.livrable.toLowerCase()}`)))),
     el('h2', {}, 'Réviser et valider'),
-    el('div', { class: 'actions' }, lien('#/fiches', 'Fiches de révision', 'bouton'), lien('#/glossaire', 'Glossaire', 'bouton'), lien('#/examen/' + n, 'Passer l\'examen', 'bouton plein'), n === 3 && lien('#/duerp', 'Atelier DUERP', 'bouton'), n === 6 && lien('#/verifications', 'Suivi des échéances', 'bouton'), n === 6 && (d.scenarios || []).map((s) => lien('#/scenario/' + s.id, 'Scénario : ' + s.titre, 'bouton')), lien('#/epreuve/' + n, 'Épreuve pratique', 'bouton')),
+    el('div', { class: 'actions' }, lien('#/fiches', 'Fiches de révision', 'bouton'), lien('#/glossaire', 'Glossaire', 'bouton'), lien('#/examen/' + n, 'Passer l\'examen', 'bouton plein'), n === 3 && lien('#/duerp', 'Atelier DUERP', 'bouton'), n === 6 && lien('#/verifications', 'Suivi des échéances', 'bouton'), (d.scenarios || []).map((s) => lien('#/scenario/' + s.id, 'Scénario : ' + s.titre, 'bouton')), lien('#/epreuve/' + n, 'Épreuve pratique', 'bouton')),
     el('p', {}, lien('#/referentiel', 'Voir la correspondance avec le RNCP40331 et le Cnam'))
   ];
 }
@@ -258,7 +258,7 @@ export function epreuve(d) {
 export function referentiel(d) {
   const r = d.referentiel;
   return [el('h1', {}, 'Correspondance avec la licence visée'),
-    el('p', {}, 'Tableau établi par QHSE Lab à partir de la fiche RNCP40331 et du programme Cnam Paris LP14000A, consultés le 25/12/2026. Il n\'est ni approuvé par le Cnam ni une équivalence. Les modules 1 à 6 sont rédigés.'),
+    el('p', {}, 'Tableau établi par QHSE Lab à partir de la fiche RNCP40331 et du programme Cnam Paris LP14000A, consultés le 25/12/2026. Il n\'est ni approuvé par le Cnam ni une équivalence. Les modules 1 à 7 sont rédigés.'),
     el('ul', {}, [['Fiche RNCP40331', 'https://www.francecompetences.fr/recherche/rncp/40331/'], ['Programme Cnam Paris LP14000A', 'https://www.cnam-paris.fr/choisir-ma-formation/par-discipline/licence-professionnelle-qualite-hygiene-securite-sante-environnement-parcours-evaluation-et-gestion-des-risques-pour-la-sante-securite-dans-les-entreprises-1486944.kjsp']].map(([t, u]) => el('li', {}, el('a', { href: u, target: '_blank', rel: 'noopener noreferrer' }, t)))),
     el('h2', {}, 'Par module'),
     d.modules.map((m) => { const x = r.modules.find((y) => y.n === m.n); return el('section', { class: 'feuillet' }, el('h3', {}, `${m.n}. ${m.titre}`),

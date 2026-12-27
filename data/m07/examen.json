@@ -1,0 +1,482 @@
+[
+ {
+  "cours": "7-1",
+  "q": "Qu’est-ce que la qualité au sens de l’ISO 9000 ?",
+  "options": [
+   "L’aptitude à satisfaire des exigences",
+   "Le niveau de prix le plus élevé",
+   "L’absence de toute réclamation",
+   "La possession d’un certificat"
+  ],
+  "bonne": 0,
+  "explication": "La qualité se juge par rapport à des exigences."
+ },
+ {
+  "cours": "7-1",
+  "q": "Combien de principes de management de la qualité ?",
+  "options": [
+   "Cinq",
+   "Sept",
+   "Neuf",
+   "Douze"
+  ],
+  "bonne": 1,
+  "explication": "Orientation client, leadership, implication, processus, amélioration, preuves, relations."
+ },
+ {
+  "cours": "7-1",
+  "q": "Laquelle de ces exigences est vérifiable ?",
+  "options": [
+   "Intervenir rapidement",
+   "Être réactif",
+   "Un agent sur place en moins de dix minutes, noté en main courante",
+   "Faire au mieux"
+  ],
+  "bonne": 2,
+  "explication": "Elle donne un critère et une preuve."
+ },
+ {
+  "cours": "7-1",
+  "q": "48 rondes faites dont 45 conformes, 56 prévues : couverture ?",
+  "options": [
+   "93,8 %",
+   "80,4 %",
+   "96 %",
+   "85,7 %"
+  ],
+  "bonne": 3,
+  "explication": "La couverture rapporte le réalisé au prévu : 48 ÷ 56."
+ },
+ {
+  "cours": "7-1",
+  "q": "Un client satisfait alors qu’un essai n’est pas tracé : que conclure ?",
+  "options": [
+   "Une exigence n’est pas démontrée",
+   "Le service est conforme",
+   "La trace est inutile",
+   "Il faut antidater la mention"
+  ],
+  "bonne": 0,
+  "explication": "Satisfaction et conformité sont distinctes."
+ },
+ {
+  "cours": "7-1",
+  "q": "Que désigne une partie intéressée ?",
+  "options": [
+   "Le seul client payeur",
+   "Une personne ou un organisme qui peut affecter ou être affecté",
+   "Le seul actionnaire",
+   "Le seul certificateur"
+  ],
+  "bonne": 1,
+  "explication": "Ses attentes pertinentes sont analysées."
+ },
+ {
+  "cours": "7-1",
+  "q": "Une demande du client contredit un texte obligatoire ?",
+  "options": [
+   "Le client l’emporte",
+   "On choisit le moins cher",
+   "Le texte s’impose et on l’explique au client",
+   "On attend un incident"
+  ],
+  "bonne": 2,
+  "explication": "Le contrat n’écarte pas une obligation."
+ },
+ {
+  "cours": "7-1",
+  "q": "Que mesure l’efficience ?",
+  "options": [
+   "Le respect d’une exigence",
+   "La perception du client",
+   "La taille de l’équipe",
+   "Le résultat obtenu au regard des moyens utilisés"
+  ],
+  "bonne": 3,
+  "explication": "Elle rapporte résultats et ressources."
+ },
+ {
+  "cours": "7-2",
+  "q": "Quand l’ISO 9001:2026 a-t-elle été publiée ?",
+  "options": [
+   "Le 16 septembre 2026",
+   "Le 16 septembre 2025",
+   "En avril 2024",
+   "Le 30 septembre 2029"
+  ],
+  "bonne": 0,
+  "explication": "Elle remplace l’édition 2015."
+ },
+ {
+  "cours": "7-2",
+  "q": "Jusqu’à quand court la transition des certificats 2015 ?",
+  "options": [
+   "Le 30 septembre 2027",
+   "Le 30 septembre 2029",
+   "Le 31 décembre 2026",
+   "Sans limite"
+  ],
+  "bonne": 1,
+  "explication": "Période de trois ans."
+ },
+ {
+  "cours": "7-2",
+  "q": "Quels articles portent les exigences ?",
+  "options": [
+   "Les articles 1 à 3",
+   "La seule annexe A",
+   "Les articles 4 à 10",
+   "Les articles 1 à 12"
+  ],
+  "bonne": 2,
+  "explication": "Les premiers articles cadrent la norme."
+ },
+ {
+  "cours": "7-2",
+  "q": "Quelle évolution figure dans l’édition 2026 ?",
+  "options": [
+   "Suppression de l’approche processus",
+   "Fin de la revue de direction",
+   "Obligation d’un logiciel unique",
+   "Culture qualité et comportement éthique"
+  ],
+  "bonne": 3,
+  "explication": "La direction les promeut."
+ },
+ {
+  "cours": "7-2",
+  "q": "Que prouve un certificat ISO 9001 ?",
+  "options": [
+   "Qu’un système a été audité sur un périmètre donné",
+   "Que le bâtiment est conforme à la réglementation",
+   "Que le désenfumage fonctionne",
+   "Que tous les agents sont habilités"
+  ],
+  "bonne": 0,
+  "explication": "Il ne remplace aucune vérification."
+ },
+ {
+  "cours": "7-2",
+  "q": "Qui accrédite les certificateurs en France ?",
+  "options": [
+   "L’INRS",
+   "Le Cofrac",
+   "La commission de sécurité",
+   "Le CSE"
+  ],
+  "bonne": 1,
+  "explication": "On vérifie l’accréditation du certificateur."
+ },
+ {
+  "cours": "7-2",
+  "q": "Exclure une exigence parce qu’elle est difficile ?",
+  "options": [
+   "Oui, librement",
+   "Oui, si le client l’ignore",
+   "Non, seulement si elle ne s’applique pas, avec justification",
+   "Oui, la première année"
+  ],
+  "bonne": 2,
+  "explication": "L’exclusion ne doit pas affecter la conformité du service."
+ },
+ {
+  "cours": "7-2",
+  "q": "Un objectif utile comporte ?",
+  "options": [
+   "Un slogan",
+   "Une date seule",
+   "Le nom de la norme",
+   "Départ, cible, échéance, responsable et moyens"
+  ],
+  "bonne": 3,
+  "explication": "Sinon il ne se pilote pas."
+ },
+ {
+  "cours": "7-3",
+  "q": "Qu’est-ce qu’un processus ?",
+  "options": [
+   "Des activités liées qui transforment des entrées en résultats",
+   "Un organigramme",
+   "Un classeur",
+   "Une réunion annuelle"
+  ],
+  "bonne": 0,
+  "explication": "Il traverse souvent plusieurs métiers."
+ },
+ {
+  "cours": "7-3",
+  "q": "Différence entre consigne et enregistrement ?",
+  "options": [
+   "Aucune",
+   "La consigne se révise, l’enregistrement garde ce qui s’est passé",
+   "L’enregistrement se réécrit chaque mois",
+   "La consigne ne change jamais"
+  ],
+  "bonne": 1,
+  "explication": "Deux usages d’information documentée."
+ },
+ {
+  "cours": "7-3",
+  "q": "Comment corriger une erreur dans un registre ?",
+  "options": [
+   "En effaçant",
+   "En arrachant la page",
+   "Par une mention datée et signée qui laisse l’ancienne lisible",
+   "En recopiant le registre"
+  ],
+  "bonne": 2,
+  "explication": "La trace reste honnête."
+ },
+ {
+  "cours": "7-3",
+  "q": "Que faire d’une version obsolète au poste ?",
+  "options": [
+   "La laisser à côté de la nouvelle",
+   "La corriger au stylo sans date",
+   "La distribuer aux visiteurs",
+   "La retirer et l’archiver à part"
+  ],
+  "bonne": 3,
+  "explication": "Une seule version applicable."
+ },
+ {
+  "cours": "7-3",
+  "q": "Qui fait vivre la fiche processus ?",
+  "options": [
+   "Le pilote du processus",
+   "Le certificateur",
+   "Le prestataire seul",
+   "Personne après validation"
+  ],
+  "bonne": 0,
+  "explication": "Il suit les indicateurs et les interfaces."
+ },
+ {
+  "cours": "7-3",
+  "q": "Poids 30, 30, 25, 15 % et notes 3, 2, 4, 4 : note pondérée ?",
+  "options": [
+   "3,25",
+   "3,10",
+   "2,90",
+   "3,40"
+  ],
+  "bonne": 1,
+  "explication": "0,90 + 0,60 + 1,00 + 0,60."
+ },
+ {
+  "cours": "7-3",
+  "q": "Un critère de sécurité faible dans une bonne moyenne ?",
+  "options": [
+   "Ignorer, la moyenne suffit",
+   "Supprimer le critère",
+   "Fixer un minimum par critère et agir",
+   "Changer les poids après coup"
+  ],
+  "bonne": 2,
+  "explication": "La moyenne peut masquer un risque."
+ },
+ {
+  "cours": "7-3",
+  "q": "Avant de changer de logiciel de main courante ?",
+  "options": [
+   "Basculer un soir sans prévenir",
+   "Effacer l’ancien d’abord",
+   "Attendre la prochaine certification",
+   "Analyser risques, essais, formation, reprise des données et retour arrière"
+  ],
+  "bonne": 3,
+  "explication": "Les changements se planifient."
+ },
+ {
+  "cours": "7-4",
+  "q": "Définition d’une non-conformité ?",
+  "options": [
+   "La non-satisfaction d’une exigence",
+   "Toute réclamation exagérée",
+   "Une faute d’un salarié",
+   "Un risque futur"
+  ],
+  "bonne": 0,
+  "explication": "Elle se rapporte à une exigence."
+ },
+ {
+  "cours": "7-4",
+  "q": "Refermer une porte coupe-feu calée, c’est ?",
+  "options": [
+   "Une action corrective",
+   "Une correction",
+   "Une revue de direction",
+   "Un audit"
+  ],
+  "bonne": 1,
+  "explication": "Le défaut est supprimé, pas sa cause."
+ },
+ {
+  "cours": "7-4",
+  "q": "Un bon constat contient ?",
+  "options": [
+   "Un jugement sur la personne",
+   "Une rumeur",
+   "Exigence, fait daté et preuve",
+   "La sanction envisagée"
+  ],
+  "bonne": 2,
+  "explication": "Il doit pouvoir être vérifié."
+ },
+ {
+  "cours": "7-4",
+  "q": "Quels coûts forment la non-qualité ?",
+  "options": [
+   "La prévention et l’évaluation",
+   "La formation seule",
+   "Les salaires",
+   "Les défaillances internes et externes"
+  ],
+  "bonne": 3,
+  "explication": "Ce sont les coûts subis."
+ },
+ {
+  "cours": "7-4",
+  "q": "Prévention 4 000, évaluation 3 000, défaillances 17 000 : coût total ?",
+  "options": [
+   "24 000",
+   "17 000",
+   "7 000",
+   "21 000"
+  ],
+  "bonne": 0,
+  "explication": "Somme des trois."
+ },
+ {
+  "cours": "7-4",
+  "q": "Dans un Pareto, la première famille est ?",
+  "options": [
+   "Forcément la plus grave",
+   "La plus fréquente",
+   "La plus récente",
+   "La moins chère"
+  ],
+  "bonne": 1,
+  "explication": "La gravité s’examine en plus."
+ },
+ {
+  "cours": "7-4",
+  "q": "Quand clore la fiche ?",
+  "options": [
+   "Dès la correction",
+   "Après la réunion",
+   "Quand l’efficacité est constatée",
+   "Au bout d’un an sans regarder"
+  ],
+  "bonne": 2,
+  "explication": "Le critère est fixé à l’avance."
+ },
+ {
+  "cours": "7-4",
+  "q": "Une zone en dérangement quatre fois, close après réarmement : manque ?",
+  "options": [
+   "Un cinquième réarmement",
+   "La suppression de la zone",
+   "Rien",
+   "La recherche de cause et la vérification d’efficacité"
+  ],
+  "bonne": 3,
+  "explication": "Réarmer n’élimine pas la cause."
+ },
+ {
+  "cours": "7-5",
+  "q": "Quelle norme porte sur l’environnement ?",
+  "options": [
+   "ISO 14001:2026",
+   "ISO 45001:2018",
+   "ISO 19011:2026",
+   "ISO 9000:2026"
+  ],
+  "bonne": 0,
+  "explication": "Publiée en avril 2026."
+ },
+ {
+  "cours": "7-5",
+  "q": "L’ISO 19011:2026 donne ?",
+  "options": [
+   "Des exigences certifiables de sécurité",
+   "Des lignes directrices pour l’audit des systèmes de management",
+   "La classification des ERP",
+   "Les seuils de bruit"
+  ],
+  "bonne": 1,
+  "explication": "Elle n’est pas certifiable."
+ },
+ {
+  "cours": "7-5",
+  "q": "Qu’est-ce qui reste distinct dans un système intégré ?",
+  "options": [
+   "La méthode d’audit",
+   "La gestion des versions",
+   "Les évaluations des risques propres à chaque domaine",
+   "Le suivi des actions"
+  ],
+  "bonne": 2,
+  "explication": "La méthode est commune, pas les risques."
+ },
+ {
+  "cours": "7-5",
+  "q": "Peut-on auditer son propre travail ?",
+  "options": [
+   "Oui toujours",
+   "Oui si l’on est cadre",
+   "Oui avec une signature",
+   "Non, il faut préserver l’impartialité"
+  ],
+  "bonne": 3,
+  "explication": "Un autre auditeur intervient."
+ },
+ {
+  "cours": "7-5",
+  "q": "Quelle question d’audit obtient le mieux un fait ?",
+  "options": [
+   "Montrez-moi la dernière intervention traitée",
+   "Vous respectez la procédure ?",
+   "Tout va bien ?",
+   "C’est à jour, non ?"
+  ],
+  "bonne": 0,
+  "explication": "Elle demande une preuve."
+ },
+ {
+  "cours": "7-5",
+  "q": "Que doit produire la revue de direction ?",
+  "options": [
+   "Un simple compte rendu de présence",
+   "Des décisions, des moyens et des responsables",
+   "Un nouveau logo",
+   "La suppression des audits"
+  ],
+  "bonne": 1,
+  "explication": "Elle pilote le système."
+ },
+ {
+  "cours": "7-5",
+  "q": "La certification remplace-t-elle le document unique ?",
+  "options": [
+   "Oui, pour trois ans",
+   "Oui, en cas d’audit réussi",
+   "Non",
+   "Oui, pour les bureaux"
+  ],
+  "bonne": 2,
+  "explication": "Les obligations demeurent."
+ },
+ {
+  "cours": "7-5",
+  "q": "Où en est l’ISO 45001 fin décembre 2026 ?",
+  "options": [
+   "Remplacée en 2026",
+   "Retirée sans successeur",
+   "Fusionnée avec l’ISO 9001",
+   "Édition 2018 amendée en vigueur, révision en préparation"
+  ],
+  "bonne": 3,
+  "explication": "La révision est attendue en 2027."
+ }
+]

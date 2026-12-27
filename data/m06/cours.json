@@ -352,9 +352,9 @@
    "IGH : plus de 28 m, ou 50 m pour l’habitation.",
    "Bureaux : GHW1 jusqu’à 50 m, GHW2 au-delà.",
    "La commission donne un avis ; l’autorité de police décide.",
-   "Lieux de travail : essais et exercices au moins tous les six mois."
+   "Dans les établissements de l’article R4227-34 (plus de cinquante personnes habituellement réunies, ou certaines matières inflammables) : essais et exercices au moins tous les six mois (R4227-37 et R4227-39)."
   ],
-  "refs": "r4227-29 r4227-34 r4227-39 r143-19 r143-44 visites ge4 r146-3 gh4 ghw5 gh5 gh62",
+  "refs": "r4227-29 r4227-34 r4227-37 r4227-39 r143-19 r143-44 visites ge4 r146-3 r146-4 gh4 ghw5 gh5 gh62",
   "duree": "3 h",
   "temps": [
    [
@@ -386,6 +386,11 @@
     "date": "consulté le 26/12/2026"
    },
    {
+    "titre": "Code du travail, article R4227-37",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4227-37",
+    "date": "consulté le 26/12/2026"
+   },
+   {
     "titre": "Code du travail, article R4227-39",
     "url": "https://code.travail.gouv.fr/code-du-travail/r4227-39",
     "date": "consulté le 26/12/2026"
@@ -413,6 +418,11 @@
    {
     "titre": "Légifrance, Code de la construction, article R146-3 (IGH)",
     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043819081",
+    "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Légifrance, Code de la construction, article R146-4 (classes d’IGH)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043819083",
     "date": "consulté le 26/12/2026"
    },
    {
@@ -1745,6 +1755,14 @@
    {
     "t": "p",
     "x": "Elle indique le matériel, les personnes qui le mettent en action, celles qui dirigent l'évacuation, les mesures pour les personnes handicapées, les moyens d'alerte, qui prévient les sapeurs-pompiers et leur numéro, et le devoir de chacun de donner l'alarme (article R4227-38). Les numéros 18 et 112 joignent les secours."
+   },
+   {
+    "t": "h",
+    "x": "Exercices semestriels : qui est concerné ?"
+   },
+   {
+    "t": "p",
+    "x": "La consigne de sécurité incendie est obligatoire dans les établissements de l'article R4227-34 : ceux où peuvent être réunies habituellement plus de cinquante personnes et ceux où sont manipulées les matières inflammables visées par le texte (article R4227-37). Les essais et exercices au moins tous les six mois de l'article R4227-39 s'attachent à cette consigne. Les autres établissements établissent des instructions pour assurer l'évacuation ; des exercices y restent une bonne pratique, sans les présenter comme la même obligation. En ERP, les règles propres à l'établissement s'ajoutent."
    },
    {
     "t": "h",

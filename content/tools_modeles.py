@@ -268,3 +268,32 @@ for r in range(2, 62):
 liste_choix(rs, 'D2:D61', '"Critique,Majeur,Mineur"'); [dates(rs, p) for p in ('B2:B61', 'G2:G61', 'I2:I61')]; verrouiller(rs, 61, 'JK'); rouge(rs, 'K2:K61', 'OR(K2="En retard",K2="Preuve manquante")')
 rs['C63'] = 'Une réserve n’est levée qu’avec une date ET une preuve. Niveaux : convention pédagogique QHSE Lab.'
 w6.save(OUT / 'suivi-verifications.xlsx')
+
+# Module 7 : copie de l'épreuve et registre qualité.
+e7 = json.loads((ROOT / 'data/m07/epreuve.json').read_text())
+d = document(e7['titre'], True)
+d.add_paragraph(f"Nom ou pseudonyme :        Date :        Durée : {e7['duree']}"); d.add_paragraph(e7['contexte'])
+for o in e7['observations']: d.add_paragraph(o, style='List Number 2')
+d.add_heading('1. Tout de suite', 1); tableau(d, ['Action', 'Personne alertée', 'Trace'], [['', '', '']] * 3)
+d.add_heading('2. Non-conformités', 1); tableau(d, ['Exigence', 'Fait constaté', 'Preuve'], [['', '', '']] * 3)
+d.add_heading('3. Cause et efficacité', 1); tableau(d, ['Cause à vérifier', 'Action', 'Critère, date, vérificateur'], [['', '', '']] * 2)
+d.add_heading('4. Indicateurs', 1); tableau(d, ['Indicateur', 'Calcul', 'Cible', 'Responsable'], [[''] * 4] * 3)
+d.add_heading('5. Réponse à la demande d’antidater', 1); d.add_paragraph(); d.add_paragraph()
+d.save(OUT / 'epreuve-7.docx')
+w7 = Workbook(); q = w7.active; q.title = 'Non-conformités'
+feuille(q, ['N°', 'Ouverte le', 'Exigence', 'Constat et preuve', 'Correction', 'Cause vérifiée', 'Action corrective', 'Échéance', 'Efficacité vérifiée le', 'Preuve d’efficacité', 'État'], [8, 14, 28, 40, 28, 28, 32, 14, 20, 32, 22])
+for r in range(2, 62):
+    q[f'K{r}'] = f'=IF(D{r}="","",IF(AND(I{r}<>"",J{r}<>"",G{r}<>""),"Close",IF(I{r}<>"","Preuve manquante",IF(H{r}="","À planifier",IF(H{r}<TODAY(),"En retard","Ouverte")))))'
+    for k in 'BHI': q[f'{k}{r}'].number_format = 'dd/mm/yyyy'
+[dates(q, p) for p in ('B2:B61', 'H2:H61', 'I2:I61')]; verrouiller(q, 61, 'K'); rouge(q, 'K2:K61', 'OR(K2="En retard",K2="Preuve manquante")')
+q['C63'] = 'Close seulement avec action, date de vérification ET preuve d’efficacité. ' + MENTION
+c = w7.create_sheet('Coût de non-qualité')
+feuille(c, ['Catégorie', 'Montant (€)'], [52, 20], 4)
+for r, t in enumerate(['Prévention', 'Évaluation', 'Défaillances internes', 'Défaillances externes'], 2): c[f'A{r}'] = t
+libre(c, 'B2:B5'); positif(c, 'B2:B5')
+c['A7'] = 'Coût de la non-qualité'; c['B7'] = '=IF(COUNT(B4:B5)=0,"",SUM(B4:B5))'
+c['A8'] = 'Coût total d’obtention de la qualité'; c['B8'] = '=IF(COUNT(B2:B5)=0,"",SUM(B2:B5))'
+c['A9'] = 'Chiffre d’affaires (à saisir)'; c['B9'].protection = Protection(locked=False)
+c['A10'] = 'Part de la non-qualité'; c['B10'] = '=IF(OR(N(B9)<=0,B7=""),"",B7/B9)'; c['B10'].number_format = '0.00%'
+c['A12'] = 'Saisis B2 à B5 et B9. Données fictives uniquement.'; proteger(c)
+w7.save(OUT / 'pilotage-qualite.xlsx')

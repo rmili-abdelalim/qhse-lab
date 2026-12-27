@@ -27,7 +27,7 @@ function route() {
     '': () => v.accueil(donnees, route), module: () => m && v.module(m), cours: () => v.cours(donnees, arg),
     tp: () => v.tp(donnees, arg), examen: () => m && v.examen(m), glossaire: () => v.glossaire(donnees), fiches: () => v.fiches(donnees),
     matrice: () => vueMatrice(), duerp: () => donnees.mods[3] && vueDuerp(), epreuve: () => m && v.epreuve(m), referentiel: () => v.referentiel(donnees), historique: () => v.historique(), recherche: () => v.recherche(donnees, arg || ''),
-    verifications: () => donnees.mods[6] && vueVerifications(), scenario: () => donnees.mods[6] && vueScenario(donnees.mods[6].scenarios, arg)
+    verifications: () => donnees.mods[6] && vueVerifications(), scenario: () => vueScenario(Object.values(donnees.mods).flatMap((x) => x.scenarios), arg)
   };
   const contenu = (Object.hasOwn(vues, page) && vues[page]()) || [el('h1', {}, 'Page introuvable'), el('p', {}, el('a', { href: '#/' }, 'Revenir à l\'accueil'))];
   main.replaceChildren(...contenu.flat(Infinity).filter(Boolean));
@@ -54,7 +54,7 @@ try {
   const mods = {};
   await Promise.all(modules.filter((x) => x.disponible).map(async (info) => {
     const lus = await Promise.all(noms.map((f) => json(`data/m${String(info.n).padStart(2, '0')}/${f}.json`)));
-    const scenarios = info.n === 6 ? await json('data/m06/scenarios.json') : [];
+    const scenarios = [6, 7].includes(info.n) ? await json(`data/m0${info.n}/scenarios.json`) : [];
     mods[info.n] = { scenarios, info, ...Object.fromEntries(noms.map((f, i) => [f, lus[i]])) };
   }));
   const ordre = Object.values(mods).sort((a, b) => a.info.n - b.info.n);

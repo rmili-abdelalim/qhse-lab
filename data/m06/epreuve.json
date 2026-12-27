@@ -34,8 +34,8 @@
   {
    "bloc": "BC07",
    "points": 3,
-   "texte": "Le désenfumage défaillant a une réparation datée et une mesure provisoire",
-   "eliminatoire": false
+   "texte": "Le désenfumage défaillant est traité immédiatement : compensation ou restriction, alerte, réparation datée",
+   "eliminatoire": true
   },
   {
    "bloc": "BC07",
@@ -67,8 +67,8 @@
   "BC09": "Animer et communiquer sur la démarche"
  },
  "corrige": [
-  "Immédiat : dégager l’issue ; remettre la détection en service après vérification, ou compenser et alerter si elle ne peut pas l’être ; informer le directeur.",
-  "Priorités suivantes : volets de désenfumage (réparation, mesures provisoires, inscription), vérification annuelle en retard, exercice, puis préparation du dossier de visite.",
+  "Immédiat : dégager l’issue ; traiter les deux volets de désenfumage comme une anomalie critique (le défaut date d’un mois : mesures compensatoires ce jour, réparation en urgence, restriction ou fermeture de la zone desservie selon l’analyse, directeur et mainteneur alertés, registre) ; remettre la détection en service après vérification, ou compenser et alerter si elle ne peut pas l’être ; informer le directeur.",
+  "Priorités suivantes : essai complet des volets après réparation, vérification annuelle en retard, exercice, puis préparation du dossier de visite.",
   "Chaque ligne du plan a un responsable, une date et une preuve : rapport, essai, photo, mention au registre.",
   "Soudage : inspection commune, plan de prévention écrit (travaux listés), permis de feu daté, pas en présence du public s’il le met en danger, surveillant, extincteur, surveillance après travaux, détection remise en service.",
   "Note : faits datés, écarts ouverts, mesures prises, décisions et budget demandés ; rien n’est présenté comme levé sans preuve."

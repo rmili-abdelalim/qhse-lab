@@ -1,0 +1,75 @@
+L'ISO 9001 fixe des exigences pour un système de management de la qualité. L'édition 2026 a été publiée le 16 septembre 2026 et remplace celle de 2015. Les certificats 2015 disposent d'une période de transition jusqu'au 30 septembre 2029. Ce cours reformule les idées : il ne reproduit pas la norme, qui est payante et protégée.
+
+@img iso9001 | Les articles 4 à 10 : contexte, direction, planification, support, réalisation, évaluation, amélioration | La numérotation est commune à d'autres normes de management.
+
+## Norme, loi, certification
+Une norme est d'application volontaire sauf si un texte ou un contrat la rend obligatoire. Être certifié signifie qu'un organisme a audité le système sur un périmètre donné ; cela ne prouve ni la conformité réglementaire d'un bâtiment ni la qualité de chaque prestation. En France, on vérifie que le certificateur est accrédité, par exemple par le Cofrac.
+
+@tab Les articles d'exigences, en questions de terrain.
+Article | Question | Preuve possible au campus
+4, contexte | Qu'est-ce qui influence le service, et pour qui travaille-t-on ? | Liste des parties intéressées, périmètre
+5, direction | La direction porte-t-elle le système ? | Politique, arbitrages, rôles
+6, planification | Quels risques, quelles opportunités, quels objectifs, quels changements ? | Plan d'actions, objectifs chiffrés
+7, support | A-t-on personnes, compétences, moyens, informations ? | Habilitations, formations, documents à jour
+8, réalisation | La prestation et les prestataires sont-ils maîtrisés ? | Consignes, contrôles, évaluation des mainteneurs
+9, évaluation | Mesure-t-on, audite-t-on, la direction fait-elle le point ? | Indicateurs, rapports d'audit, revue de direction
+10, amélioration | Corrige-t-on et progresse-t-on ? | Non-conformités, actions vérifiées
+
+## Ce que 2026 change
+Les organismes d'accréditation et de certification décrivent des évolutions ciblées : la structure et la logique restent.
+
+@tab Principales évolutions à préparer.
+Sujet | Évolution | Question à se poser
+Culture qualité et éthique | La direction les promeut et le personnel y est sensibilisé | Que se passe-t-il quand un agent signale qu'un essai n'a pas été fait ?
+Risques et opportunités | Traités de façon distincte à l'article 6.1 | Ai-je une vraie liste d'opportunités, pas seulement des risques retournés ?
+Changements | Planification renforcée | Que prépare-t-on avant de changer de mainteneur ou de logiciel ?
+Climat | L'ajout de 2024 sur le changement climatique est intégré | La chaleur affecte-t-elle les locaux techniques ou les agents ?
+Amélioration | Texte regroupé et annexe d'explications développée | Les actions viennent-elles aussi des analyses, pas seulement des réclamations ?
+
+## Déterminer le périmètre
+Le périmètre dit quels services, quels sites et quelles activités sont couverts. « Sécurité incendie et suivi technique des bâtiments du campus des Trois Quais » est clair. Exclure le pilotage des mainteneurs parce qu'il est difficile serait trompeur : une exigence ne s'écarte que si elle ne s'applique réellement pas, avec justification, et sans affecter la conformité du service.
+
+## La politique et les objectifs
+Une politique tient en quelques engagements compréhensibles. Chaque objectif a une valeur de départ, une cible, une échéance, un responsable et des moyens.
+
+@tab Objectifs, exemple fictif.
+Objectif | Départ | Cible | Échéance | Responsable
+Réserves closes avec preuve | 80 % | 100 % | Décembre 2027 | Coordinateur
+Rondes complètes | 93 % | 98 % | Juin 2027 | Chef d'équipe
+Intervention sur anomalie critique | 9 h | 4 h au plus | Mars 2027 | Responsable technique
+
+## Mener une transition 2015 vers 2026
+Acheter ou consulter la norme par une voie autorisée, comparer exigence par exigence, lister les écarts, planifier, former, réaliser un audit interne et une revue de direction, puis passer l'audit de certification avant l'échéance fixée par le certificateur. Ne remplace pas le numéro d'édition sur les documents sans avoir fait l'analyse.
+
+@cas La certification demandée pour un appel d'offres
+L'exploitant exige un fournisseur certifié ISO 9001. Trois Quais Services n'a qu'un classeur de procédures jamais audité.
+? Peut-on écrire « conforme ISO 9001 » dans l'offre ?
+= Non comme une certification. On décrit honnêtement l'état d'avancement et le calendrier prévu.
+? Première étape ?
+= Définir le périmètre et réaliser un diagnostic d'écarts avec la direction, avant d'écrire de nouveaux documents.
+
+@exo S'entraîner
+? Une chaleur durable met un local serveur du SSI en alarme technique : quel lien avec l'article 4 ?
+= C'est un enjeu de contexte, ici climatique, à analyser s'il peut affecter le service, puis à traiter dans les risques.
+? Un certificat ISO 9001 prouve-t-il que le désenfumage fonctionne ?
+= Non : seuls les essais et vérifications de l'installation le montrent.
+
+@liv Diagnostic d'écarts
+Exemple fictif : transition 2015 vers 2026
+Sujet | Ce qui existe | Écart | Action et échéance
+Culture qualité | Aucune sensibilisation | À créer | Atelier d'équipe en mars 2027
+Risques et opportunités | Liste commune | Opportunités non traitées | Revoir en avril 2027
+Changements | Décisions orales | Pas d'analyse préalable | Fiche de changement en février 2027
+@fin
+
+## Professional English
+Scope | Périmètre
+Top management | Direction
+Transition audit | Audit de transition
+"Which requirement does this evidence support?" | « Quelle exigence cette preuve soutient-elle ? »
+
+## Bureautique
+Construis une matrice d'écarts avec liste déroulante : en place, partiel, absent, et un compteur par article avec NB.SI.
+
+## Production personnelle (25 min)
+Rédige une politique qualité de cinq lignes pour un service de sécurité fictif, puis souligne ce que tu pourrais vérifier.

@@ -1,0 +1,81 @@
+{
+ "titre": "Épreuve pratique de fin de module 7",
+ "duree": "1 h 15",
+ "seuil": 14,
+ "contexte": "Trois Quais Services (entièrement fictif) assure la sécurité incendie et le suivi technique du campus. Audit de certification ISO 9001 dans deux mois. Tu prépares le dossier pour le directeur.",
+ "observations": [
+  "Un volet de désenfumage de la salle de conférence, ouverte ce soir, ne s’est pas ouvert à l’essai de ce matin.",
+  "La liste des réserves existe en trois versions.",
+  "Neuf permis de feu sur vingt n’indiquent pas la fin de surveillance.",
+  "Le mainteneur a manqué deux visites et n’a jamais été évalué.",
+  "La direction demande d’antidater les comptes rendus de revue de direction absents.",
+  "Aucun indicateur n’a de cible."
+ ],
+ "consignes": [
+  "Dis ce que tu traites immédiatement.",
+  "Rédige trois non-conformités avec exigence, fait et preuve.",
+  "Choisis une cause à chercher pour les permis de feu et un critère d’efficacité.",
+  "Propose trois indicateurs avec cible.",
+  "Réponds à la demande d’antidater."
+ ],
+ "criteres": [
+  {
+   "bloc": "BC06",
+   "points": 4,
+   "texte": "Le désenfumage est traité avant tout le reste",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC08",
+   "points": 3,
+   "texte": "La demande d’antidater est refusée avec une solution honnête",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC08",
+   "points": 4,
+   "texte": "Trois non-conformités citent exigence, fait et preuve",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC08",
+   "points": 3,
+   "texte": "La cause est à vérifier et le critère d’efficacité est mesurable",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 3,
+   "texte": "Trois indicateurs ont un calcul et une cible",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 3,
+   "texte": "Le prestataire fait l’objet d’un suivi et d’une évaluation",
+   "eliminatoire": false
+  }
+ ],
+ "competences": {
+  "BC06": "Mettre en place une démarche QHSSE",
+  "BC08": "Évaluer et améliorer un système QHSSE"
+ },
+ "corrige": [
+  "Immédiat : le désenfumage défaillant est une anomalie critique : alerte du directeur et du mainteneur, compensation, restriction ou annulation de la séance selon l’analyse, registre.",
+  "Non-conformités : liste des réserves non maîtrisée ; permis de feu incomplets (9 sur 20, soit 45 %) ; prestataire ni suivi ni évalué.",
+  "Cause à vérifier : personne désignée pour clore le permis en fin de surveillance ? Efficacité : tous les permis complets sur deux mois, contrôle hebdomadaire.",
+  "Indicateurs : permis complets 100 % ; visites faites à date 100 % ; réserves closes avec preuve 100 %.",
+  "Antidater : refus. On tient la revue maintenant, datée du jour, en disant que les précédentes n’ont pas eu lieu, avec un calendrier."
+ ],
+ "modeles": [
+  [
+   "modeles/epreuve-7.docx",
+   "Copie à remplir (DOCX)"
+  ],
+  [
+   "modeles/pilotage-qualite.xlsx",
+   "Registre qualité (XLSX)"
+  ]
+ ],
+ "simulateur": "#/scenario/audit"
+}

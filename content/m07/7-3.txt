@@ -1,0 +1,87 @@
+Un processus transforme des éléments d'entrée en résultats. Le décrire sert à voir où les informations se perdent : entre le poste et le mainteneur, entre le rapport et la réserve, entre la commission et le budget.
+
+@img processus | Entrées, activités, sorties, contrôle et preuve | Chaque processus a un pilote et au moins un indicateur.
+
+## Cartographier sans dessiner trop
+@tab Trois familles de processus au campus.
+Famille | Exemples | Question
+Pilotage | Objectifs, risques, revue de direction | Qui décide ?
+Réalisation | Rondes, alerte, permis de feu, suivi des réserves | Que reçoit le client ?
+Support | Formation, achats, documents, informatique | De quoi dépend la réalisation ?
+
+## La fiche processus
+@tab Exemple : traiter une réserve de vérification (fictif).
+Rubrique | Contenu
+Pilote | Coordinateur sécurité incendie
+Entrée | Rapport de vérification ou prescription
+Étapes | Enregistrer, qualifier, compenser, commander, réparer, essayer, clore
+Sortie | Réserve close avec preuve
+Interfaces | Poste, mainteneur, achats, direction
+Risques | Rapport non lu, devis bloqué, clôture sans essai
+Indicateur | Part des réserves critiques compensées le jour même
+Enregistrements | Registre, bon d'intervention, procès-verbal d'essai
+
+Ajoute un logigramme avec les décisions : la réserve est-elle critique ? Le devis dépasse-t-il le seuil de signature ? L'essai est-il réussi ?
+
+## Documents et enregistrements
+La norme parle d'informations documentées. Deux usages diffèrent : la consigne dit comment faire et peut changer de version ; l'enregistrement dit ce qui s'est passé et ne se réécrit pas. Une erreur dans un registre se corrige par une mention datée et signée qui laisse l'ancienne lisible.
+
+@tab Maîtrise documentaire minimale.
+Point | Règle simple
+Identification | Titre, référence, version, date, auteur, approbateur
+Accès | La bonne version au bon endroit, y compris la nuit et sans réseau
+Modification | Motif, ce qui change, qui est informé
+Obsolètes | Retirées des postes, archivées à part
+Conservation | Durée selon les textes, le contrat et le besoin de preuve
+Protection | Droits d'accès, sauvegarde testée, données personnelles limitées
+
+Le registre de sécurité d'un ERP relève de ses propres règles (article R143-44) : le système qualité s'en sert, il ne le remplace pas.
+
+## Maîtriser les prestataires
+Le mainteneur est un prestataire externe : on le choisit sur des critères, on lui communique les exigences, on contrôle ce qu'il livre et on réévalue. Noter seulement le prix n'est pas maîtriser.
+
+@tab Grille d'évaluation annuelle, pondération fictive.
+Critère | Poids | Note sur 5 | Points
+Respect des dates de visite | 30 % | 3 | 0,90
+Délai sur anomalie critique | 30 % | 2 | 0,60
+Qualité des rapports | 25 % | 4 | 1,00
+Communication | 15 % | 4 | 0,60
+
+Note pondérée : 0,90 + 0,60 + 1,00 + 0,60 = 3,10 sur 5. La moyenne ne doit pas masquer un critère de sécurité à 2 : fixe un minimum par critère.
+
+## Changer sans perdre le fil
+Avant de remplacer un logiciel de main courante ou un mainteneur : objectif, risques, responsable, essais, formation, reprise des données, retour en arrière possible, date de vérification après changement.
+
+@cas Deux consignes au poste
+La nuit, l'équipe trouve une consigne d'alarme version 3 au mur et une version 5 dans le partage informatique, avec des numéros d'astreinte différents.
+? Que fais-tu immédiatement ?
+= Vérifier le bon numéro auprès d'une source sûre, mettre la version approuvée à disposition, retirer l'autre et noter le fait.
+? Et ensuite ?
+= Chercher pourquoi la diffusion a échoué : liste des emplacements, responsable du retrait, contrôle périodique.
+
+@exo S'entraîner
+? Une feuille de ronde remplie est-elle un document à réviser ?
+= C'est un enregistrement : on ne la révise pas, on corrige une erreur par une mention tracée.
+? Notes 5, 5, 5, 1 avec les poids du tableau, la note 1 portant sur le délai critique : résultat ?
+= 1,50 + 0,30 + 1,25 + 0,75 = 3,80 sur 5, mais le minimum de sécurité n'est pas tenu : plan d'action exigé.
+
+@liv Fiche processus
+Exemple fictif : accueillir une entreprise extérieure
+Rubrique | Contenu | Preuve
+Entrée | Demande d'intervention | Bon de commande
+Activités | Inspection commune, plan de prévention si requis, permis de feu | Documents signés
+Sortie | Travaux réceptionnés, protections remises en service | Compte rendu et essai
+Indicateur | Interventions avec dossier complet avant démarrage | Sondage mensuel
+@fin
+
+## Professional English
+Process owner | Pilote de processus
+Document control | Maîtrise documentaire
+Outsourced service | Service externalisé
+"Is this the current approved version?" | « Est-ce la version approuvée en vigueur ? »
+
+## Bureautique
+Crée un modèle de document avec en-tête (référence, version, date), puis un tableau de suivi des versions. Vérifie que la mise à jour du numéro de version ne casse pas la mise en page.
+
+## Production personnelle (25 min)
+Dessine sur papier le processus de la levée de doute, avec deux points de décision et l'enregistrement produit.

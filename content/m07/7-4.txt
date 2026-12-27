@@ -1,0 +1,87 @@
+Une non-conformité est la non-satisfaction d'une exigence. La traiter ne consiste pas à trouver un coupable ni à remplir un formulaire : on protège d'abord, on comprend ensuite, on vérifie enfin que cela ne revient pas.
+
+@img nc | Détecter, contenir, chercher la cause, agir, vérifier l'efficacité | Une fiche ne se ferme que lorsque l'efficacité est constatée.
+
+## Trois mots différents
+@tab Ne pas confondre.
+Terme | But | Exemple fictif
+Correction | Éliminer le défaut constaté | Refermer la porte coupe-feu calée
+Action corrective | Éliminer la cause pour éviter le retour | Installer une retenue asservie après analyse et avis compétent
+Action face à un risque | Agir avant que le problème survienne | Revoir toutes les portes des zones de livraison
+
+La sécurité passe avant la fiche : une anomalie critique se compense immédiatement.
+
+## Décrire un écart
+Écris l'exigence, le constat et la preuve. « Équipe négligente » n'est pas un constat. « Le 3 mars à 2 h 10, la porte P12 était maintenue ouverte par un carton ; la consigne C-04 exige sa fermeture ; photo et main courante » en est un.
+
+## Chercher la cause
+Les cinq pourquoi conviennent aux enchaînements simples. Le diagramme causes-effet aide à regarder matériel, méthode, organisation, milieu et compétences. Arrête-toi à une cause sur laquelle l'organisation peut agir, et vérifie chaque lien par un fait.
+
+@tab Cinq pourquoi, exemple fictif.
+Question | Réponse vérifiée
+Pourquoi la porte est-elle calée ? | Les livreurs passent avec les deux mains prises
+Pourquoi passent-ils par là ? | Le quai habituel est fermé la nuit
+Pourquoi est-il fermé ? | L'horaire du contrat n'a pas été mis à jour
+Pourquoi ? | Aucun examen des changements d'horaires avec la sécurité
+Cause à traiter | Les changements d'exploitation ne passent pas par une analyse
+
+## Le coût de la non-qualité
+On distingue les coûts de prévention et d'évaluation, choisis, et les coûts des défaillances internes et externes, subis. Les montants servent à arbitrer ; ils ne décident jamais seuls d'une mesure de sécurité.
+
+@tab Une année fictive, en euros.
+Catégorie | Exemple | Montant
+Prévention | Formation, préparation des interventions | 4 000
+Évaluation | Contrôles internes, audits | 3 000
+Défaillance interne | Reprises, ressaisies, seconde visite | 7 500
+Défaillance externe | Pénalité du contrat, salle non louée | 9 500
+
+Coût de la non-qualité (les deux défaillances) : 7 500 + 9 500 = 17 000. Coût total d'obtention de la qualité : 4 000 + 3 000 + 17 000 = 24 000. Sur un chiffre d'affaires fictif de 400 000, la non-qualité représente 4,25 %.
+
+## Prioriser avec un Pareto
+@tab Quarante écarts d'une année fictive.
+Famille | Nombre | Part | Cumul
+Traçabilité incomplète | 18 | 45 % | 45 %
+Retard de prestataire | 10 | 25 % | 70 %
+Portes coupe-feu calées | 6 | 15 % | 85 %
+Consigne obsolète | 4 | 10 % | 95 %
+Autres | 2 | 5 % | 100 %
+
+La fréquence n'est pas la gravité : un seul désenfumage hors service passe avant dix oublis de signature.
+
+## Vérifier l'efficacité
+Fixe dès l'ouverture le critère, la date et le vérificateur. « Aucune porte calée lors de douze rondes aléatoires sur deux mois » se vérifie. « Sensibilisation faite » prouve une action, pas un résultat.
+
+@cas Le même dérangement revient
+La zone de la réserve est passée en dérangement quatre fois en deux mois. Chaque fois, la fiche a été close après réarmement.
+? Que manque-t-il ?
+= La cause et la vérification d'efficacité : réarmer est une correction. Demander au mainteneur un diagnostic, et garder les mesures tant que la protection n'est pas assurée.
+? Quel critère de clôture ?
+= Réparation identifiée, essai réussi et aucune récidive sur une période définie à l'avance.
+
+@exo S'entraîner
+? Défaillances internes 6 200, externes 2 800, chiffre d'affaires 300 000 : part de la non-qualité ?
+= (6 200 + 2 800) ÷ 300 000 × 100 = 3 %.
+? « Rappel fait à l'agent » suffit-il comme action corrective ?
+= Rarement : vérifier d'abord si la consigne, le matériel, la charge ou la formation expliquent l'écart.
+
+@liv Fiche de non-conformité
+Exemple fictif : porte coupe-feu P12
+Étape | Contenu | Responsable et date
+Constat | Porte calée, consigne C-04, photo | Agent de ronde, 3 mars
+Correction | Porte refermée, quai surveillé | Chef d'équipe, 3 mars
+Cause | Changement d'horaire non analysé | Coordinateur, 10 mars
+Action corrective | Analyse des changements avec la sécurité | Directeur, 31 mars
+Efficacité | 12 rondes sur 2 mois sans porte calée | Coordinateur, 31 mai
+@fin
+
+## Professional English
+Nonconformity | Non-conformité
+Root cause | Cause profonde
+Effectiveness check | Vérification d'efficacité
+"What prevents this from happening again?" | « Qu'est-ce qui empêche que cela se reproduise ? »
+
+## Bureautique
+Tableau croisé dynamique : écarts par famille et par mois, puis un graphique de Pareto trié par ordre décroissant.
+
+## Production personnelle (25 min)
+Rédige un constat, sa correction, deux causes possibles à vérifier et un critère d'efficacité, sur une situation inventée.

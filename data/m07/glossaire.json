@@ -1,0 +1,66 @@
+[
+ {
+  "terme": "SMQ",
+  "definition": "Système de management de la qualité."
+ },
+ {
+  "terme": "Exigence",
+  "definition": "Besoin ou attente formulé, implicite ou obligatoire."
+ },
+ {
+  "terme": "Processus",
+  "definition": "Activités liées qui transforment des entrées en résultats."
+ },
+ {
+  "terme": "Pilote de processus",
+  "definition": "Personne qui suit le processus, ses interfaces et ses indicateurs."
+ },
+ {
+  "terme": "Information documentée",
+  "definition": "Document à tenir à jour ou enregistrement à conserver."
+ },
+ {
+  "terme": "Non-conformité",
+  "definition": "Non-satisfaction d’une exigence."
+ },
+ {
+  "terme": "Correction",
+  "definition": "Action qui élimine le défaut constaté."
+ },
+ {
+  "terme": "Action corrective",
+  "definition": "Action sur la cause pour éviter le retour."
+ },
+ {
+  "terme": "Coût de la non-qualité",
+  "definition": "Coût des défaillances internes et externes."
+ },
+ {
+  "terme": "Pareto",
+  "definition": "Classement décroissant des familles avec cumul."
+ },
+ {
+  "terme": "Audit",
+  "definition": "Examen méthodique de preuves au regard de critères."
+ },
+ {
+  "terme": "Revue de direction",
+  "definition": "Examen périodique du système par la direction, suivi de décisions."
+ },
+ {
+  "terme": "Certification",
+  "definition": "Attestation par un tiers, sur un périmètre, après audit."
+ },
+ {
+  "terme": "Accréditation",
+  "definition": "Reconnaissance de la compétence d’un organisme, en France par le Cofrac."
+ },
+ {
+  "terme": "QSE",
+  "definition": "Qualité, sécurité, environnement."
+ },
+ {
+  "terme": "Périmètre",
+  "definition": "Sites, services et activités couverts par le système."
+ }
+]

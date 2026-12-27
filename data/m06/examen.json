@@ -156,7 +156,7 @@
   "cours": "6-2"
  },
  {
-  "q": "Fréquence minimale des essais et exercices dans un lieu de travail soumis à la consigne ?",
+  "q": "Établissement de plus de cinquante personnes, soumis à la consigne (R4227-37) : fréquence minimale des essais et exercices ?",
   "options": [
    "Tous les deux ans",
    "Tous les six mois",
@@ -164,7 +164,7 @@
    "Une seule fois à l’ouverture"
   ],
   "bonne": 1,
-  "explication": "Article R4227-39.",
+  "explication": "Articles R4227-34, R4227-37 et R4227-39 : l’obligation vise ces établissements.",
   "cours": "6-2"
  },
  {
