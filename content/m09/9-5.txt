@@ -8,7 +8,7 @@ L'ISO 26000 donne des lignes directrices autour de sept questions centrales : go
 En droit français, la société est gérée dans son intérêt social en prenant en considération les enjeux sociaux et environnementaux de son activité (article 1833 du Code civil).
 
 ## La durabilité en Europe
-La directive CSRD organise un rapport de durabilité. La directive (UE) 2026/470, dite Omnibus I, a relevé les seuils : plus de 1 000 salariés et plus de 450 millions d'euros de chiffre d'affaires net, les deux ensemble. Vérifie la transposition française et le calendrier qui concernent l'entreprise. Les autres peuvent publier volontairement, par exemple avec le référentiel VSME, et reçoivent souvent des demandes de leurs grands clients.
+La directive CSRD organise un rapport de durabilité. La directive (UE) 2026/470, dite Omnibus I, a relevé les seuils : plus de 1 000 salariés et plus de 450 millions d'euros de chiffre d'affaires net, les deux ensemble. Pour un groupe, l'entreprise mère apprécie ces seuils sur une base consolidée ; une filiale peut être dispensée de son propre rapport si elle est incluse, aux conditions prévues, dans le rapport consolidé. Les groupes de pays tiers ont des seuils distincts : plus de 450 millions d'euros de chiffre d'affaires dans l'Union, avec une filiale ou une succursale de plus de 200 millions, à partir de l'exercice 2028. Vérifie la transposition française et le calendrier qui concernent l'entreprise. Les autres peuvent publier volontairement, par exemple avec le référentiel VSME, et reçoivent souvent des demandes de leurs grands clients.
 
 ## Climat
 Les émissions se comptent en équivalent CO2, en distinguant les émissions directes (gazole, fuites de fluides), indirectes liées à l'énergie achetée, et les autres émissions indirectes (achats, déplacements, déchets). Calcul : donnée d'activité × facteur d'émission, avec la source et l'année du facteur. Exemple avec un facteur fictif de 3 kg par litre : 400 litres de gazole donnent 1 200 kg.
@@ -20,7 +20,12 @@ Atténuer, c'est réduire les émissions ; s'adapter, c'est se préparer aux eff
 Affirmation floue | Version prouvable
 Bâtiment vert | Consommation de 115 kWh par m² en 2026, méthode jointe
 Zéro déchet | 65 % valorisés sur 18 tonnes, bordereaux à l'appui
-Neutre en carbone | Périmètre, réductions réelles et compensation séparés
+Neutre en carbone | À retirer si elle repose sur la compensation ; publier les émissions et les réductions mesurées
+
+## La neutralité carbone, sujet à haut risque
+En France, à la date de consultation, l'article L229-68 du Code de l'environnement interdit d'écrire dans une publicité qu'un produit ou un service est neutre en carbone sans rendre public : le bilan des émissions directes et indirectes, la démarche pour les éviter puis les réduire avec une trajectoire chiffrée, et les modalités de compensation des émissions restantes.
+
+La directive (UE) 2024/825 va plus loin : elle interdit d'affirmer, sur la base d'une compensation, qu'un produit a un impact neutre, réduit ou positif sur le climat. Elle devait s'appliquer à partir du 27 septembre 2026 ; la loi française de transposition n'était pas adoptée à la date de consultation. Les règles sur les pratiques commerciales trompeuses s'appliquent déjà. Règle de prudence : aucune allégation de neutralité fondée sur des crédits, avis juridique avant publication, et état de la transposition revérifié le jour de la décision.
 
 ## Le social compte aussi
 Conditions de travail des prestataires, horaires de nuit, formation, achats responsables. Une action environnementale qui fait peser un risque sur les agents n'est pas une réussite.
@@ -31,7 +36,7 @@ Une protection incendie fiable évite des destructions, des fumées et des eaux 
 @cas La brochure du campus
 Le service communication veut écrire « campus neutre en carbone » grâce à l'achat de crédits.
 ? Que demandes-tu ?
-= Le périmètre, les émissions mesurées, les réductions réalisées, la nature des crédits et le droit de formuler cette allégation.
+= Le périmètre, les émissions mesurées, les réductions réalisées et la nature des crédits. Et je signale qu'une neutralité fondée sur la compensation est visée par l'interdiction européenne et encadrée par L229-68.
 ? Que proposes-tu à la place ?
 = Une phrase précise et datée sur les réductions mesurées, sans mot absolu.
 

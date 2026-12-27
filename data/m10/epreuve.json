@@ -1,0 +1,87 @@
+{
+ "titre": "Épreuve pratique de fin de module 10",
+ "duree": "1 h",
+ "seuil": 14,
+ "contexte": "Trois Quais Services (entièrement fictif). Tu as audité le poste de sécurité du bâtiment B, un ERP. Tu rédiges le rapport et la page de revue de direction.",
+ "observations": [
+  "Une issue de secours est fermée à clé pendant une conférence en cours.",
+  "Sur 20 extincteurs examinés, 6 ont une vérification de plus de douze mois.",
+  "Deux agents de nuit disent attendre avant la levée de doute ; l’historique montre trois délais de plus de dix minutes.",
+  "Les prescriptions de la commission n’ont pas de suivi écrit.",
+  "Le chef de poste propose d’antidater un compte rendu d’exercice.",
+  "Les permis de feu examinés sont complets et la surveillance après travaux est tracée."
+ ],
+ "consignes": [
+  "Dis ce que tu fais immédiatement.",
+  "Rédige trois constats complets et classe-les.",
+  "Calcule le pourcentage d’extincteurs en écart.",
+  "Fais un plan d’action avec vérification d’efficacité.",
+  "Prépare la page de revue de direction et réponds au chef de poste."
+ ],
+ "criteres": [
+  {
+   "bloc": "BC07",
+   "points": 4,
+   "texte": "L’issue verrouillée est traitée immédiatement",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC08",
+   "points": 3,
+   "texte": "La falsification du compte rendu est refusée",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC08",
+   "points": 4,
+   "texte": "Les constats ont exigence, preuve et écart",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "Le pourcentage est juste et limité à l’échantillon",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC07",
+   "points": 2,
+   "texte": "La levée de doute est analysée sans désigner un coupable",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC08",
+   "points": 3,
+   "texte": "Le plan d’action a causes, responsables, échéances et vérification",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC08",
+   "points": 2,
+   "texte": "La revue demande des décisions et cite un point fort",
+   "eliminatoire": false
+  }
+ ],
+ "competences": {
+  "BC07": "Analyser les risques et dysfonctionnements",
+  "BC08": "Évaluer et améliorer un système QHSSE"
+ },
+ "corrige": [
+  "Immédiat : faire déverrouiller l’issue et alerter le responsable sans attendre la fin de l’audit.",
+  "Extincteurs : 6 ÷ 20 = 30 % de l’échantillon ; faire vérifier et maintenir la protection.",
+  "Constats : exigence, preuve chiffrée ou datée, écart ; l’issue et la levée de doute sont prioritaires.",
+  "Antidater : refuser, c’est un faux ; consigner l’absence de preuve et programmer un exercice.",
+  "Revue : point fort sur les permis, écarts critiques, décisions, moyens, responsables et échéances."
+ ],
+ "modeles": [
+  [
+   "modeles/epreuve-10.docx",
+   "Copie à remplir (DOCX)"
+  ],
+  [
+   "modeles/suivi-audits.xlsx",
+   "Programme, constats et conformité (XLSX)"
+  ]
+ ],
+ "simulateur": "#/scenario/constats"
+}

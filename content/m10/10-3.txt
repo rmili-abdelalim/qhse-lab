@@ -1,0 +1,66 @@
+La même question posée à la même personne peut ouvrir une conversation ou la fermer. L'entretien d'audit n'est pas un interrogatoire : on cherche comment le travail se fait vraiment, pour le comparer aux critères.
+
+@img entretien | Accueillir, questionner, écouter, faire montrer, reformuler | La preuve se recoupe.
+
+## La réunion d'ouverture
+En quelques minutes : se présenter, rappeler l'objectif et le périmètre, annoncer l'horaire, expliquer comment les constats seront présentés, préciser la confidentialité et ce qui se passe en cas de danger immédiat. On demande les contraintes du jour.
+
+## Des questions qui font parler
+@tab Transformer une question fermée.
+Question fermée | Question ouverte
+Vous connaissez la consigne ? | Que faites-vous quand la centrale signale un dérangement à 3 heures ?
+Le registre est à jour ? | Montrez-moi comment vous enregistrez une vérification.
+La formation est faite ? | Comment savez-vous qu'un recyclage arrive à échéance ?
+
+La question fermée garde son utilité pour confirmer un fait précis, à la fin.
+
+## Recouper : dire, montrer, écrire
+Une déclaration est un début. On la recoupe avec une observation (faire montrer) et un enregistrement. Si les trois concordent, la preuve est solide. S'ils divergent, on ne conclut pas trop vite : on cherche pourquoi. La procédure peut être dépassée, l'outil inadapté, la consigne inconnue de l'équipe de nuit.
+
+## Écouter et noter
+Laisser des silences, reformuler (« si je comprends bien… »), ne pas souffler la réponse. Noter des faits : date, lieu, document, numéro, phrase utile. Éviter les adjectifs. Les notes restent confidentielles et ne visent pas une personne : on écrit la fonction, pas le prénom, sauf nécessité justifiée.
+
+## Les situations difficiles
+La personne est tendue : rappeler que l'on audite le système, pas l'individu. Elle accuse un collègue : revenir aux faits. Le responsable répond à sa place : remercier et demander à entendre aussi l'agent. On manque de temps : réduire l'échantillon et l'écrire. Une preuve est refusée : noter la demande et la réponse, sans forcer.
+
+## Le danger immédiat
+Si l'auditeur voit une situation dangereuse — issue verrouillée pendant la présence du public, détection isolée sans compensation, travail par point chaud sans surveillance — il n'attend pas le rapport. Il alerte la personne responsable tout de suite, selon la procédure du site, et le note.
+
+## La nuit et la distance
+Les agents de nuit sont souvent absents des audits. On programme un créneau de nuit, court, compatible avec la surveillance : la continuité du poste reste prioritaire. À distance, on vérifie que la personne peut parler librement et que les documents montrés sont bien ceux en vigueur.
+
+## La réunion de clôture
+On présente les constats provisoires avec leurs preuves, les points forts, les désaccords et les suites : délais du rapport et des réponses. Aucune surprise ne devrait apparaître ensuite dans le rapport.
+
+@cas « Ici, on a toujours fait comme ça »
+Un agent explique qu'il acquitte l'alarme puis attend avant d'aller voir, contrairement à la consigne.
+? Comment réagis-tu ?
+= Sans juger : je demande dans quels cas, depuis quand, pourquoi, puis je regarde l'historique de la centrale. Une alarme non levée est signalée sans attendre au responsable.
+? Est-ce uniquement une faute de l'agent ?
+= Pas forcément : effectif seul, alarmes répétées ou consigne contradictoire sont à examiner.
+
+@exo S'entraîner
+? « Vous faites bien les rondes ? » : reformule.
+= « Comment se déroule une ronde, et où son passage est-il enregistré ? »
+? Une déclaration seule suffit-elle ?
+= Rarement ; on la recoupe quand l'enjeu le demande.
+
+@liv Grille de notes d'entretien
+Exemple fictif : poste de sécurité
+Question | Déclaration | Preuve vue
+Dérangement de nuit | Appel du mainteneur | Main courante du 12 mars, ticket
+Recyclage des agents | Suivi par le chef d'équipe | Tableau sans alerte d'échéance
+Clés des locaux | Armoire au poste | Deux clés manquantes au registre
+@fin
+
+## Professional English
+Opening meeting | Réunion d'ouverture
+Open question | Question ouverte
+Closing meeting | Réunion de clôture
+"Can you walk me through what you do when the alarm sounds?" | « Pouvez-vous me décrire ce que vous faites quand l'alarme sonne ? »
+
+## Bureautique
+Prépare une grille à trois colonnes (déclaration, observation, enregistrement) imprimable en paysage.
+
+## Production personnelle (25 min)
+Écris six questions ouvertes pour un agent de sécurité fictif et, pour chacune, la preuve qui la recoupe.

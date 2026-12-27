@@ -1,0 +1,184 @@
+[
+ {
+  "id": "entretien",
+  "titre": "Entretien au poste de sécurité",
+  "contexte": "Bâtiment B, campus fictif. Tu audites le poste.",
+  "etapes": [
+   {
+    "heure": "18 h 55",
+    "situation": "L’agent demande pourquoi on le contrôle.",
+    "choix": [
+     {
+      "texte": "Expliquer que l’on audite l’organisation, et dire ce que deviennent les notes",
+      "points": 2,
+      "retour": "La confiance permet de décrire le travail réel."
+     },
+     {
+      "texte": "Répondre qu’il n’a pas à le savoir",
+      "points": 0,
+      "retour": "L’échange se ferme."
+     },
+     {
+      "texte": "Promettre que rien ne sera écrit",
+      "points": 0,
+      "retour": "Promesse impossible à tenir."
+     }
+    ]
+   },
+   {
+    "heure": "19 h 05",
+    "situation": "Une alarme technique sonne pendant l’entretien.",
+    "choix": [
+     {
+      "texte": "Interrompre l’entretien et laisser l’agent traiter l’alarme",
+      "points": 2,
+      "retour": "La surveillance prime."
+     },
+     {
+      "texte": "Lui demander de finir la question",
+      "points": 0,
+      "retour": "L’audit crée un risque."
+     },
+     {
+      "texte": "Acquitter soi-même à la centrale",
+      "points": 0,
+      "retour": "L’auditeur ne manœuvre pas."
+     }
+    ]
+   },
+   {
+    "heure": "19 h 20",
+    "situation": "L’agent dit attendre parfois avant la levée de doute.",
+    "choix": [
+     {
+      "texte": "Demander dans quels cas et recouper avec l’historique, en alertant le responsable",
+      "points": 2,
+      "retour": "Fait à vérifier et risque réel."
+     },
+     {
+      "texte": "Le réprimander",
+      "points": 0,
+      "retour": "Il ne dira plus rien."
+     },
+     {
+      "texte": "Ne pas le noter pour le protéger",
+      "points": 0,
+      "retour": "Le danger reste."
+     }
+    ]
+   },
+   {
+    "heure": "19 h 40",
+    "situation": "Le responsable veut répondre à la place de l’agent.",
+    "choix": [
+     {
+      "texte": "Le remercier et demander à entendre aussi l’agent",
+      "points": 2,
+      "retour": "Les deux points de vue comptent."
+     },
+     {
+      "texte": "Ne plus interroger l’agent",
+      "points": 0,
+      "retour": "Preuve de terrain perdue."
+     },
+     {
+      "texte": "Mettre fin à l’audit",
+      "points": 1,
+      "retour": "Disproportionné à ce stade."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "constats",
+  "titre": "Du fait au constat",
+  "contexte": "Restitution de l’audit, campus fictif.",
+  "etapes": [
+   {
+    "heure": "Étape 1",
+    "situation": "Une porte coupe-feu est calée ouverte devant toi.",
+    "choix": [
+     {
+      "texte": "Faire retirer la cale, puis écrire le constat et chercher la cause",
+      "points": 2,
+      "retour": "Correction puis action corrective."
+     },
+     {
+      "texte": "L’écrire seulement dans le rapport",
+      "points": 0,
+      "retour": "Le risque reste."
+     },
+     {
+      "texte": "Retirer la cale sans rien noter",
+      "points": 1,
+      "retour": "Corrigé, mais la cause revient."
+     }
+    ]
+   },
+   {
+    "heure": "Étape 2",
+    "situation": "Deux permis de feu manquent sur douze.",
+    "choix": [
+     {
+      "texte": "Écrire l’exigence, les dates, le nombre sur l’échantillon et l’écart",
+      "points": 2,
+      "retour": "Constat vérifiable."
+     },
+     {
+      "texte": "Écrire « permis mal gérés »",
+      "points": 0,
+      "retour": "Invérifiable."
+     },
+     {
+      "texte": "Étendre à tous les permis du site",
+      "points": 0,
+      "retour": "Au-delà de la preuve."
+     }
+    ]
+   },
+   {
+    "heure": "Étape 3",
+    "situation": "Le responsable conteste le constat avec un permis retrouvé.",
+    "choix": [
+     {
+      "texte": "Examiner la preuve et corriger le constat s’il y a lieu",
+      "points": 2,
+      "retour": "La preuve décide."
+     },
+     {
+      "texte": "Refuser tout changement",
+      "points": 0,
+      "retour": "Constat peut-être faux."
+     },
+     {
+      "texte": "Supprimer le constat sans lire",
+      "points": 0,
+      "retour": "L’audit perd sa valeur."
+     }
+    ]
+   },
+   {
+    "heure": "J + 60",
+    "situation": "L’action est déclarée faite.",
+    "choix": [
+     {
+      "texte": "Vérifier sur pièces et sur place que l’écart n’est pas revenu",
+      "points": 2,
+      "retour": "Efficacité prouvée."
+     },
+     {
+      "texte": "Solder sur simple courriel",
+      "points": 0,
+      "retour": "Aucune preuve."
+     },
+     {
+      "texte": "Solder à l’échéance automatiquement",
+      "points": 0,
+      "retour": "La date ne prouve rien."
+     }
+    ]
+   }
+  ]
+ }
+]

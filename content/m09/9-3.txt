@@ -15,7 +15,7 @@ Huiles, filtres, chiffons souillés | Dangereux, pas avec les ordures
 Détecteurs ioniques anciens | Source radioactive : entreprise habilitée seulement
 
 ## Tri, registre et bordereaux
-Les entreprises trient à la source plusieurs flux (papier et carton, métal, plastique, verre, bois, textile, fraction minérale, plâtre) et les biodéchets, selon les règles en vigueur. Les déchets dangereux se suivent avec un bordereau électronique sur Trackdéchets. Un registre chronologique des déchets est tenu ; vérifie ce que la plateforme couvre déjà et ce qui reste à consigner.
+Les entreprises trient à la source plusieurs flux (papier et carton, métal, plastique, verre, bois, textile, fraction minérale, plâtre) et les biodéchets, selon les règles en vigueur. Pour les déchets dangereux et les déchets contenant des polluants organiques persistants, celui qui les produit et les remet à un tiers émet un bordereau électronique sur Trackdéchets (article R541-45), quelle que soit la quantité remise à un collecteur professionnel. Principales exceptions : les ménages ; les personnes admises à déposer en déchèterie ou qui remettent leurs déchets à une collecte dédiée ; la remise à un producteur ou à un éco-organisme avec système de collecte agréé, qui émet alors le bordereau ; les transferts transfrontaliers notifiés. Vérifie ta situation avant de conclure à une exception. Un registre chronologique des déchets est tenu ; vérifie ce que la plateforme couvre déjà et ce qui reste à consigner.
 
 ## Eau
 Relève les compteurs, compare la nuit et le jour : un débit nocturne sans occupant signale une fuite possible. Les essais de sprinkleurs et de robinets d'incendie armés consomment de l'eau : on la mesure, on ne supprime jamais l'essai pour économiser.

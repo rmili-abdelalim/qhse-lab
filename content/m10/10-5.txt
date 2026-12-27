@@ -1,0 +1,62 @@
+Être certifié ne veut pas dire être conforme partout. La conformité se vérifie obligation par obligation, et la direction doit ensuite décider : c'est le rôle de l'évaluation de la conformité et de la revue de direction.
+
+@img amelioration | Obligations, évaluation, décisions, actions, nouvelle évaluation | La boucle ne se ferme que par des décisions.
+
+## Évaluer la conformité
+On part d'un registre des obligations : texte, exigence, application au site, responsable, preuve, date de la dernière évaluation, résultat. Trois résultats honnêtes suffisent : conforme, non conforme, non évalué. « Conforme » sans preuve datée est une opinion. Une veille réglementaire met le registre à jour quand un texte change.
+
+## En ERP et en IGH
+@tab Exemples de preuves à rassembler ; la liste exacte dépend du classement du bâtiment.
+Sujet | Preuve
+Registre de sécurité | Vérifications, exercices, travaux, consignes, personnel chargé du service incendie (article R143-44 du CCH)
+Vérifications techniques | Rapports, observations et preuves de leur levée
+Commission de sécurité | Procès-verbal, avis, prescriptions et suites données
+Service de sécurité incendie | Qualifications, recyclages, effectif présent selon le planning
+IGH | Contrôles prévus par le règlement IGH et leur suivi
+
+Le registre de sécurité rassemble des enregistrements ; il ne prouve pas à lui seul que les observations sont levées. Un avis favorable de la commission ne transfère pas la responsabilité de l'exploitant.
+
+## La revue de direction
+La direction examine à intervalles planifiés si le système reste adapté, suffisant et efficace. Elle regarde notamment les actions des revues précédentes, les changements, les résultats (objectifs, indicateurs, audits, conformité, accidents), les retours des parties intéressées, les risques et les ressources. Elle en tire des décisions : priorités, moyens, changements, responsables. Une réunion qui ne décide rien est une présentation, pas une revue. Vérifie les rubriques exactes dans la norme de chaque système, car elles diffèrent.
+
+## Préparer la revue en une page
+Cinq blocs : ce qui a été décidé la dernière fois ; ce qui a changé ; les résultats avec leur tendance ; les écarts critiques ouverts ; les décisions demandées avec leur coût et leur échéance. La direction doit pouvoir répondre oui, non ou « complétez ».
+
+## L'amélioration continue
+La boucle planifier, faire, vérifier, agir s'applique à l'audit lui-même : le programme est-il réalisé, les constats utiles, les actions efficaces ? Trois indicateurs simples : part des audits réalisés, part des actions soldées à l'échéance, part des actions efficaces à la vérification. Chacun a une définition, un dénominateur et une période.
+
+## Ne pas maquiller
+Retirer les retards du calcul, fermer en masse avant la revue ou antidater une preuve détruit la confiance et peut engager des responsabilités. Un chiffre mauvais mais expliqué vaut mieux qu'un tableau tout vert.
+
+@cas La revue en vert
+Le tableau présenté affiche 100 % d'actions soldées. Trois actions en retard ont été « replanifiées » la veille.
+? Que signales-tu ?
+= Le changement d'échéance, les échéances d'origine et les trois actions toujours ouvertes.
+? Quelle règle proposer ?
+= Conserver l'échéance initiale, tracer tout report avec motif et décideur, et mesurer le respect de l'échéance initiale.
+
+@exo S'entraîner
+? 18 actions soldées à l'échéance sur 24 ?
+= 18 ÷ 24 = 75 %.
+? 9 audits réalisés sur 12 ?
+= 9 ÷ 12 = 75 %.
+
+@liv Relevé de décisions de revue de direction
+Exemple fictif : campus
+Sujet | Décision | Responsable et échéance
+Désenfumage | Budget de remplacement de deux volets | Services généraux, avril
+Suivi des recyclages | Alerte à 3 mois dans le tableur | Chef de service, février
+Audit de nuit | Un passage par semestre | Coordinateur QHSE, juin
+@fin
+
+## Professional English
+Compliance evaluation | Évaluation de la conformité
+Management review | Revue de direction
+Continual improvement | Amélioration continue
+"Which decision do you need from top management?" | « Quelle décision attendez-vous de la direction ? »
+
+## Bureautique
+Fais une synthèse d'une page avec des formules de comptage par résultat et par état.
+
+## Production personnelle (25 min)
+Prépare une page de revue de direction fictive avec trois indicateurs définis et deux décisions à prendre.

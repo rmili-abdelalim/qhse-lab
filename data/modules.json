@@ -136,7 +136,8 @@
    "Constats, rapport et suivi",
    "Conformité et revue de direction"
   ],
-  "disponible": false
+  "disponible": true,
+  "resume": "Auditer un site tertiaire avec l’ISO 19011:2026 : programme, entretiens, constats, conformité ERP et revue de direction."
  },
  {
   "n": 11,

@@ -1,0 +1,67 @@
+Un audit se gagne avant d'entrer dans le local. Sans préparation, on visite, on bavarde et on repart avec des impressions. Avec une préparation, chaque question sert un objectif et chaque preuve se rattache à un critère.
+
+@img preparation | Objectifs, critères, documents, plan, liste de questions | Une heure de préparation évite une matinée perdue.
+
+## Objectifs, périmètre, critères
+L'objectif dit pourquoi on audite : vérifier la maîtrise d'un processus, préparer une visite, suivre des actions. Le périmètre dit où et quoi : bâtiment B, poste de sécurité, équipes de jour et de nuit, logiciel de suivi. Les critères disent par rapport à quoi : procédures, contrat, registre, textes applicables. Sans ces trois éléments écrits, le résultat sera contesté.
+
+## La revue des documents
+Avant la visite, on lit ce que l'organisme dit faire : procédure, organigramme, rapports de vérification, registre de sécurité, comptes rendus d'exercices, actions ouvertes, accidents et presque accidents. On note les contradictions et les trous : ce sont les premières questions.
+
+@tab Du document à la question, exemple fictif.
+Document lu | Ce qu'on remarque | Question à poser
+Rapport de vérification du désenfumage | Deux observations de mars | Comment ont-elles été levées ?
+Plan de formation | Aucun recyclage prévu pour un agent | Qui suit les dates d'échéance ?
+Main courante | Alarmes répétées la nuit | Quelle analyse a été faite ?
+
+## Le plan d'audit
+Le plan tient sur une page : objectif, périmètre, critères, auditeurs, horaires, personnes rencontrées, lieux, méthodes, contraintes de sécurité et de confidentialité. Il est envoyé à l'audité avant la visite. Un audit inopiné peut être décidé, mais il reste cadré et autorisé.
+
+## Échantillonner
+On ne lit pas tout. On choisit un échantillon et on dit comment : par exemple douze permis de feu sur quarante-huit, répartis sur l'année, dont les travaux de nuit. Un échantillon choisi par l'audité ne prouve rien. Une conclusion sur un échantillon garde sa limite : « sur les douze permis examinés », et non « tous les permis ».
+
+## La liste de questions
+La liste guide sans enfermer. Pour chaque point : le critère, la preuve attendue, la personne, le lieu. On garde de la place pour l'imprévu.
+
+## La sécurité de l'auditeur et du site
+L'auditeur respecte les consignes du lieu : accueil, équipements de protection, zones réservées, habilitations, coactivité. Il ne manœuvre pas un équipement de sécurité et ne met jamais une détection hors service pour « voir ». Un essai, s'il est nécessaire, est demandé à la personne habilitée, prévu au plan et compensé.
+
+## Préparer la distance
+Pour un audit à distance, on vérifie avant : connexion, droits d'accès en lecture, format des preuves, respect de la vie privée, solution de repli. On ne demande pas de filmer une personne sans l'informer, et les images de vidéoprotection ne sont pas un matériel d'audit libre d'accès.
+
+## L'IA pour préparer
+Une IA peut proposer une liste de questions ou résumer une procédure fictive. L'auditeur vérifie chaque question contre le critère réel. On ne lui confie ni plans de sécurité, ni codes d'accès, ni données nominatives d'un site réel.
+
+@cas La liste copiée
+Un auditeur arrive avec une liste trouvée en ligne, écrite pour un atelier industriel, pour auditer le poste de sécurité d'un immeuble de bureaux.
+? Quel est le problème ?
+= Les critères ne sont pas ceux de l'audité : des questions inutiles et des oublis majeurs, comme la main courante ou les consignes d'alarme.
+? Comment corriger ?
+= Repartir de l'objectif et du périmètre, relire les documents du site, puis écrire les questions critère par critère.
+
+@exo S'entraîner
+? 12 permis examinés sur 48 : quel pourcentage ?
+= 12 ÷ 48 = 25 %.
+? L'audité te propose de choisir lui-même les permis ?
+= Tu choisis l'échantillon selon ta méthode, et tu peux ajouter ceux qu'il signale.
+
+@liv Plan d'audit d'une page
+Exemple fictif : poste de sécurité, bâtiment B
+Horaire | Activité | Personnes et preuves
+18 h 30 | Réunion d'ouverture | Responsable du poste, chef d'équipe
+19 h 00 | Relève et consignes | Main courante, consignes d'alarme
+21 h 00 | Ronde accompagnée | Points de contrôle, levées de doute
+22 h 00 | Synthèse | Constats provisoires, questions ouvertes
+@fin
+
+## Professional English
+Audit plan | Plan d'audit
+Scope | Périmètre
+Sample | Échantillon
+"Could you show me the latest inspection report?" | « Pouvez-vous me montrer le dernier rapport de vérification ? »
+
+## Bureautique
+Fais une liste de questions en tableau avec une colonne « preuve attendue » et une case « vu ».
+
+## Production personnelle (25 min)
+Écris l'objectif, le périmètre, trois critères et huit questions pour auditer les permis de feu d'un site inventé.

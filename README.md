@@ -43,6 +43,11 @@ Créer `data/m02/` sur le modèle de `data/m01/`, puis adapter le chargement dan
 
 Créé par Abdelalim Rmili — tous droits réservés
 
+## Version 1.16
+
+Module 9 corrigé après audit : PFAS (1 mg/L, échéances, dérogations), seuils de l’annexe II et équipements scellés, BACS, calculs Excel sur valeurs exactes et obligations non renseignées, neutralité carbone, transition ISO 14001 (31 octobre 2027), Trackdéchets, CSRD consolidée, liens directs.
+Module 10 « Audit, conformité et amélioration continue » : 5 cours, 3 TP, atelier Python, 40 questions, fiches, glossaire, épreuve, 2 scénarios, suivi-audits.xlsx.
+
 ## Version 1.15
 
 - Module 9 : environnement, ISO 14001:2026 et RSE (5 cours, 3 TP, atelier Python, 2 scénarios, épreuve, registre XLSX).

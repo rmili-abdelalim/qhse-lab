@@ -125,7 +125,7 @@
   "options": [
    "2,5 tonnes",
    "251 tonnes",
-   "25,1 tonnes équivalent CO2",
+   "25,056 tonnes équivalent CO2",
    "12 tonnes"
   ],
   "bonne": 2,
@@ -138,7 +138,7 @@
    "Tous les 3 mois",
    "Jamais",
    "Tous les 5 ans",
-   "Contrôle tous les 12 mois en principe"
+   "Contrôle au moins tous les 12 mois"
   ],
   "bonne": 3,
   "explication": "De 5 à moins de 50 tonnes."

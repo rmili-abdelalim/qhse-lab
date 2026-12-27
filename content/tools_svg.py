@@ -164,3 +164,8 @@ etapes('iso14001', ['Contexte', 'Aspects et impacts', 'Objectifs et actions', 'M
 etapes('cycledevie', ['Acheter', 'Transporter', 'Installer et exploiter', 'Maintenir', 'Déposer et traiter'], 'Regarder avant et après le site', fleches=True)
 etapes('dechets', ['Éviter', 'Réemployer', 'Recycler', 'Valoriser', 'Éliminer'], 'L’ordre de priorité des déchets')
 colonnes('rse', 'Trois choses différentes', [('ISO 14001', 'Exigences d’un système, avec certificat'), ('ISO 26000', 'Lignes directrices RSE, sans certification'), ('CSRD', 'Obligation de rapport pour les très grandes entreprises')], 'Ne pas les confondre')
+etapes('audit', ['Programmer', 'Préparer', 'Recueillir les preuves', 'Constater', 'Suivre'], 'Puis on ajuste le programme')
+etapes('preparation', ['Objectif', 'Périmètre et critères', 'Documents', 'Plan d’audit', 'Liste de questions'], 'Avant d’entrer dans le local')
+etapes('entretien', ['Accueillir', 'Questionner', 'Écouter', 'Faire montrer', 'Reformuler'], 'Dire, montrer, écrire')
+etapes('constat', ['Exigence', 'Preuve', 'Écart', 'Risque', 'Suite à donner'], 'Un constat se vérifie')
+etapes('amelioration', ['Obligations', 'Évaluation', 'Décisions', 'Actions', 'Nouvelle évaluation'], 'La boucle recommence')

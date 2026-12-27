@@ -335,18 +335,76 @@ d.add_heading('4. Plan d’action', 1); tableau(d, ['Action', 'Responsable', 'É
 d.add_heading('5. Ventilation et brochure', 1); d.add_paragraph(); d.add_paragraph()
 d.save(OUT / 'epreuve-9.docx')
 w9 = Workbook(); a = w9.active; a.title = 'Aspects'
-feuille(a, ['Activité', 'Aspect', 'Impact', 'Condition', 'Gravité (1-4)', 'Fréquence (1-4)', 'Maîtrise (1-3)', 'Note', 'Obligation mal maîtrisée', 'Significatif'], [30, 30, 26, 14, 14, 16, 16, 10, 24, 16])
+feuille(a, ['Activité', 'Aspect', 'Impact', 'Condition', 'Gravité (1-4)', 'Fréquence (1-4)', 'Maîtrise (1-3)', 'Note', 'Obligation liée', 'Obligation maîtrisée ?', 'Significatif', 'Alerte'], [30, 30, 26, 14, 14, 16, 16, 10, 32, 24, 14, 38])
 for r in range(2, 62):
     a[f'H{r}'] = f'=IF(COUNT(E{r}:G{r})<3,"",E{r}*F{r}*G{r})'
-    a[f'J{r}'] = f'=IF(B{r}="","",IF(I{r}="Oui","Oui",IF(H{r}="","À coter",IF(H{r}>=$B$64,"Oui","Non"))))'
+    a[f'K{r}'] = f'=IF(B{r}="","",IF(J{r}="Non","Oui",IF(H{r}="","À coter",IF(H{r}>=$B$64,"Oui","Non"))))'
+    a[f'L{r}'] = f'=IF(B{r}="","",IF(TRIM(I{r})="","Obligation non renseignée",IF(J{r}="","Maîtrise de l’obligation non évaluée","")))'
 a['A63'] = MENTION; a['A64'] = 'Seuil de la note (convention à fixer)'; a['B64'] = 18
-liste_choix(a, 'D2:D61', '"Normale,Anormale,Urgence"'); liste_choix(a, 'I2:I61', '"Oui,Non"'); positif(a, 'E2:F61', 1, 4); positif(a, 'G2:G61', 1, 3); positif(a, 'B64', 1, 48)
-verrouiller(a, 61, 'HJ'); a['B64'].protection = Protection(locked=False)
+a['A65'] = 'Sans obligation après vérification : écrire « Aucune identifiée » et choisir « Sans objet ».'
+liste_choix(a, 'D2:D61', '"Normale,Anormale,Urgence"'); liste_choix(a, 'J2:J61', '"Oui,Non,Sans objet"'); positif(a, 'E2:F61', 1, 4); positif(a, 'G2:G61', 1, 3); positif(a, 'B64', 1, 48)
+verrouiller(a, 61, 'HKL'); a['B64'].protection = Protection(locked=False); rouge(a, 'L2:L61', 'L2<>""')
 g = w9.create_sheet('Fluides')
-feuille(g, ['Équipement', 'Charge (kg)', 'Potentiel (PRP)', 'Tonnes éq. CO2', 'Contrôle sans détection (gaz annexe I)'], [26, 16, 18, 18, 44], 20)
+feuille(g, ['Équipement', 'Famille de gaz', 'Charge (kg)', 'Potentiel (PRP, annexe I)', 'Tonnes éq. CO2', 'Scellé et étiqueté ?', 'Bâtiment résidentiel ?', 'Détection de fuites ?', 'Contrôle d’étanchéité'], [26, 22, 14, 24, 18, 20, 24, 22, 40], 20)
 for r in range(2, 22):
-    g[f'D{r}'] = f'=IF(COUNT(B{r}:C{r})<2,"",ROUND(B{r}*C{r}/1000,1))'
-    g[f'E{r}'] = f'=IF(D{r}="","",IF(D{r}>=500,"Tous les 3 mois",IF(D{r}>=50,"Tous les 6 mois",IF(D{r}>=5,"Tous les 12 mois","Sous le seuil de 5 t"))))'
-libre(g, 'A2:C21'); positif(g, 'B2:C21', 0, 100000); proteger(g)
-g['A23'] = 'Gaz de l’annexe I du règlement (UE) 2024/573 ; équipements hermétiques et autres gaz : relire le texte.'
+    g[f'E{r}'] = f'=IF(OR(B{r}<>"Annexe I",COUNT(C{r}:D{r})<2),"",C{r}*D{r}/1000)'
+    g[f'E{r}'].number_format = '0.000'
+    # Palier 0 = sous le seuil ; les comparaisons portent sur les valeurs exactes.
+    pal = f'IF(B{r}="Annexe I",IF(E{r}>=500,3,IF(E{r}>=50,2,IF(E{r}>=5,1,0))),IF(C{r}>=100,3,IF(C{r}>=10,2,IF(C{r}>=1,1,0))))'
+    disp = f'AND(F{r}="Oui",OR(AND(B{r}="Annexe I",N(E{r})<10),AND(B{r}="Annexe II section 1",C{r}<2),AND(G{r}="Oui",C{r}<3)))'
+    g[f'I{r}'] = (f'=IF(COUNTA(A{r}:D{r})=0,"",IF(OR(B{r}="",NOT(ISNUMBER(C{r})),AND(B{r}="Annexe I",NOT(ISNUMBER(D{r})))),"À compléter",'
+                  f'IF({disp},"Dispensé (hermétique étiqueté)",IF({pal}=0,"Sous le seuil",IF(F{r}="","À compléter : scellé ?",IF(H{r}="","À compléter : détection ?",'
+                  f'"Tous les "&IF(H{r}="Oui",CHOOSE({pal},24,12,6),CHOOSE({pal},12,6,3))&" mois"))))))')
+liste_choix(g, 'B2:B21', '"Annexe I,Annexe II section 1"'); [liste_choix(g, p, '"Oui,Non"') for p in ('F2:F21', 'G2:G21', 'H2:H21')]
+libre(g, 'A2:D21'); libre(g, 'F2:H21'); positif(g, 'C2:D21', 0, 100000); proteger(g)
+g['A23'] = 'Règlement (UE) 2024/573, article 5. Vérifier la famille du gaz sur la fiche du fluide ; gaz dans des mousses et cas particuliers : relire le texte.'
 w9.save(OUT / 'suivi-environnement.xlsx')
+
+# Module 10 : copie de l'épreuve et suivi des audits.
+e10 = json.loads((ROOT / 'data/m10/epreuve.json').read_text())
+d = document(e10['titre'], True)
+d.add_paragraph(f"Nom ou pseudonyme :        Date :        Durée : {e10['duree']}"); d.add_paragraph(e10['contexte'])
+for o in e10['observations']: d.add_paragraph(o, style='List Number 2')
+d.add_heading('1. Tout de suite', 1); tableau(d, ['Action', 'Personne alertée', 'Trace'], [['', '', '']] * 3)
+d.add_heading('2. Constats', 1); tableau(d, ['Exigence', 'Preuve', 'Écart', 'Classe'], [[''] * 4] * 4)
+d.add_heading('3. Calcul', 1); tableau(d, ['Calcul', 'Résultat', 'Limite de la conclusion'], [['', '', '']])
+d.add_heading('4. Plan d’action', 1); tableau(d, ['Cause', 'Action', 'Responsable', 'Échéance', 'Vérification'], [[''] * 5] * 5)
+d.add_heading('5. Revue de direction et réponse au chef de poste', 1); d.add_paragraph(); d.add_paragraph()
+d.save(OUT / 'epreuve-10.docx')
+wa = Workbook(); a = wa.active; a.title = 'Programme'
+feuille(a, ['Processus', 'Criticité (1-4)', 'Résultat précédent (1-3)', 'Changement (1-3)', 'Score', 'Intervalle (mois)', 'Dernier audit', 'Prochain audit', 'Alerte'], [34, 18, 26, 20, 10, 20, 18, 18, 22], 30)
+for r in range(2, 32):
+    a[f'E{r}'] = f'=IF(COUNT(B{r}:D{r})<3,"",B{r}*(C{r}+D{r}))'
+    a[f'F{r}'] = f'=IF(E{r}="","",IF(E{r}>=16,6,IF(E{r}>=8,12,24)))'
+    a[f'H{r}'] = f'=IF(OR(F{r}="",NOT(ISNUMBER(G{r}))),"",EDATE(G{r},F{r}))'
+    a[f'I{r}'] = f'=IF(A{r}="","",IF(E{r}="","À coter",IF(H{r}="","À programmer",IF(H{r}<TODAY(),"En retard",""))))'
+    for k in 'GH': a[f'{k}{r}'].number_format = 'dd/mm/yyyy'
+positif(a, 'B2:B31', 1, 4); positif(a, 'C2:D31', 1, 3); dates(a, 'G2:G31'); verrouiller(a, 31, 'EFHI'); rouge(a, 'I2:I31', 'I2<>""')
+a['A33'] = MENTION; a['A34'] = 'Convention pédagogique : à adapter. Elle ne modifie aucune périodicité réglementaire de vérification.'
+c = wa.create_sheet('Constats')
+feuille(c, ['N°', 'Classe', 'Exigence', 'Preuve', 'Cause', 'Action', 'Responsable', 'Échéance', 'Action faite le', 'Preuve d’efficacité', 'Efficacité vérifiée le', 'État'], [8, 18, 34, 34, 30, 30, 18, 14, 18, 30, 24, 26], 60)
+for r in range(2, 62):
+    nc = f'AND(LEFT(B{r},3)="Non",TRIM(E{r})="")'
+    c[f'L{r}'] = (f'=IF(COUNTA(B{r}:D{r})=0,"",IF(B{r}="","Classe manquante",IF(OR(TRIM(C{r})="",TRIM(D{r})=""),"Constat incomplet",IF(B{r}="Point fort","Sans action",'
+                  f'IF({nc},"Cause manquante",IF(TRIM(F{r})="","Action manquante",IF(I{r}="",IF(NOT(ISNUMBER(H{r})),"À planifier",IF(H{r}<TODAY(),"En retard","Ouvert")),'
+                  f'IF(OR(NOT(ISNUMBER(I{r})),N(I{r})>TODAY()),"Date invalide",IF(K{r}="","Efficacité à vérifier",IF(OR(NOT(ISNUMBER(K{r})),N(K{r})>TODAY(),N(K{r})<N(I{r})),"Date invalide",'
+                  f'IF(TRIM(J{r})="","Preuve manquante","Soldé")))))))))))')
+    for k in 'HIK': c[f'{k}{r}'].number_format = 'dd/mm/yyyy'
+liste_choix(c, 'B2:B61', '"Non-conformité majeure,Non-conformité mineure,Observation,Point fort"'); [dates(c, p) for p in ('H2:H61', 'I2:I61', 'K2:K61')]; verrouiller(c, 61, 'L'); rouge(c, 'L2:L61', 'AND(L2<>"",L2<>"Soldé",L2<>"Ouvert",L2<>"Sans action")')
+o = wa.create_sheet('Conformité')
+feuille(o, ['Obligation', 'Référence', 'Preuve', 'Responsable', 'Évaluée le', 'Résultat', 'Alerte'], [38, 26, 34, 18, 16, 18, 30], 40)
+for r in range(2, 42):
+    o[f'G{r}'] = (f'=IF(A{r}="","",IF(F{r}="","Résultat manquant",IF(N(E{r})>TODAY(),"Date future",IF(F{r}="Non évalué","À évaluer",'
+                  f'IF(OR(TRIM(C{r})="",NOT(ISNUMBER(E{r}))),"Preuve datée manquante",IF(F{r}="Non conforme","Action à suivre",""))))))')
+    o[f'E{r}'].number_format = 'dd/mm/yyyy'
+liste_choix(o, 'F2:F41', '"Conforme,Non conforme,Non évalué"'); dates(o, 'E2:E41'); verrouiller(o, 41, 'G'); rouge(o, 'G2:G41', 'G2<>""')
+sy = wa.create_sheet('Synthèse')
+feuille(sy, ['Mesure', 'Nombre'], [36, 14], 1)
+for i, (nom, formule) in enumerate([
+    ('Constats en retard', '=COUNTIF(Constats!L2:L61,"En retard")'), ('Constats soldés', '=COUNTIF(Constats!L2:L61,"Soldé")'),
+    ('Causes manquantes', '=COUNTIF(Constats!L2:L61,"Cause manquante")'), ('Efficacité à vérifier', '=COUNTIF(Constats!L2:L61,"Efficacité à vérifier")'),
+    ('Obligations conformes avec preuve', '=COUNTIFS(Conformité!F2:F41,"Conforme",Conformité!G2:G41,"")'), ('Obligations non conformes', '=COUNTIF(Conformité!F2:F41,"Non conforme")'),
+    ('Obligations non évaluées', '=COUNTIF(Conformité!F2:F41,"Non évalué")'), ('Audits en retard', '=COUNTIF(Programme!I2:I31,"En retard")')], 2):
+    sy[f'A{i}'] = nom; sy[f'B{i}'] = formule
+proteger(sy)
+wa.save(OUT / 'suivi-audits.xlsx')

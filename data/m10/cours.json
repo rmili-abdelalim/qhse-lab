@@ -1,0 +1,1261 @@
+[
+ {
+  "id": "10-1",
+  "titre": "ISO 19011:2026 et programme d'audit",
+  "objectifs": [
+   "Distinguer critère, preuve, constat et conclusion",
+   "Distinguer audit, vérification et visite de commission",
+   "Appliquer les principes",
+   "Bâtir un programme selon les risques"
+  ],
+  "retenir": [
+   "Un audit compare des preuves à des critères.",
+   "L’audit ne remplace ni les vérifications ni la commission.",
+   "On n’audite pas son propre travail.",
+   "La fréquence suit les risques, les changements et les résultats."
+  ],
+  "refs": "i19",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "ISO 19011:2026, lignes directrices pour l’audit (fiche ISO)",
+    "url": "https://www.iso.org/standard/19011",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Un audit n'est ni une chasse aux fautes ni une visite de courtoisie. C'est un examen méthodique, fondé sur des preuves, qui compare ce qui se passe réellement à des critères connus à l'avance. L'ISO 19011:2026, publiée le 27 mai 2026, donne des lignes directrices pour auditer les systèmes de management ; elle remplace l'édition 2018. Ce cours reformule les idées sans reproduire la norme, payante et protégée."
+   },
+   {
+    "t": "img",
+    "src": "img/audit.svg",
+    "alt": "Programmer, préparer, recueillir les preuves, constater, suivre",
+    "legende": "L'audit est un cycle, pas une journée."
+   },
+   {
+    "t": "h",
+    "x": "Quatre mots à ne pas confondre"
+   },
+   {
+    "t": "p",
+    "x": "Les critères d'audit sont les références : exigence d'une norme, obligation réglementaire, procédure interne, contrat. La preuve d'audit est une information vérifiable : un enregistrement, une observation, une déclaration recoupée. Le constat est le résultat de la comparaison entre preuve et critère. La conclusion est le jugement d'ensemble, une fois tous les constats examinés."
+   },
+   {
+    "t": "h",
+    "x": "Qui audite qui"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Audit",
+     "Qui",
+     "Exemple"
+    ],
+    "lignes": [
+     [
+      "Première partie (interne)",
+      "L'organisme, ou pour son compte",
+      "Le service QHSE audite le poste de sécurité"
+     ],
+     [
+      "Seconde partie",
+      "Un client ou son représentant",
+      "Le propriétaire audite le prestataire de sécurité"
+     ],
+     [
+      "Tierce partie",
+      "Un organisme indépendant",
+      "Audit de certification ISO 45001"
+     ]
+    ],
+    "legende": "Trois familles d'audits."
+   },
+   {
+    "t": "h",
+    "x": "Ne pas tout appeler « audit »"
+   },
+   {
+    "t": "p",
+    "x": "Dans un ERP ou un IGH, plusieurs contrôles coexistent et ne se remplacent pas. La vérification réglementaire porte sur une installation et aboutit à un rapport, par un organisme agréé ou un technicien compétent selon le texte. La visite de la commission de sécurité est un contrôle de l'autorité administrative. La maintenance remet ou maintient en état. L'audit, lui, regarde si l'organisation maîtrise le tout : les vérifications sont-elles planifiées, faites, lues, et leurs observations levées ?"
+   },
+   {
+    "t": "h",
+    "x": "Les principes"
+   },
+   {
+    "t": "p",
+    "x": "L'ISO 19011 repose sur sept principes : intégrité, présentation impartiale, conscience professionnelle, confidentialité, indépendance, approche fondée sur la preuve et approche par les risques. En pratique, un chef d'équipe n'audite pas la main courante qu'il remplit lui-même : quelqu'un d'autre le fait, ou l'on écrit la limite d'indépendance et comment on la compense."
+   },
+   {
+    "t": "h",
+    "x": "Ce que 2026 renforce"
+   },
+   {
+    "t": "p",
+    "x": "La nouvelle édition développe surtout l'audit à distance : réunions en visioconférence, documents partagés, visite guidée par caméra, lieux virtuels comme un logiciel de gestion de maintenance. Le programme précise les méthodes retenues : sur site, à distance ou mixte. Une porte coupe-feu qui ne se ferme pas seule se vérifie mal sur une photo : la méthode suit le risque."
+   },
+   {
+    "t": "h",
+    "x": "Le programme d'audit"
+   },
+   {
+    "t": "p",
+    "x": "Le programme organise plusieurs audits sur une période. Il fixe des objectifs, un périmètre, des méthodes, des ressources, des compétences et un calendrier. La fréquence n'est pas la même partout : elle suit l'importance du processus, les risques, les changements et les résultats précédents. La direction l'approuve et il est revu quand la situation change : travaux, nouveau prestataire, accident, avis défavorable."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Processus",
+     "Calcul",
+     "Fréquence proposée"
+    ],
+    "lignes": [
+     [
+      "Maintenance du SSI",
+      "4 × (3 + 2) = 20",
+      "Tous les 6 mois"
+     ],
+     [
+      "Permis de feu",
+      "4 × (2 + 2) = 16",
+      "Tous les 6 mois"
+     ],
+     [
+      "Accueil des prestataires",
+      "3 × (2 + 1) = 9",
+      "Tous les 12 mois"
+     ],
+     [
+      "Gestion des archives",
+      "1 × (1 + 1) = 2",
+      "Tous les 24 mois"
+     ]
+    ],
+    "legende": "Convention pédagogique fictive : score = criticité (1 à 4) × (résultat précédent 1 à 3 + changement 1 à 3)."
+   },
+   {
+    "t": "p",
+    "x": "La convention retient six mois à partir de 16, douze mois de 8 à 15, vingt-quatre mois en dessous. Ce n'est ni une règle de la norme ni une obligation : chaque organisme écrit ses critères. Elle ne modifie jamais une périodicité réglementaire de vérification."
+   },
+   {
+    "t": "cas",
+    "titre": "L'audit toujours reporté",
+    "x": "Le programme du campus fictif prévoit un audit du poste de sécurité chaque novembre ; il a été reporté deux fois.",
+    "qr": [
+     [
+      "Quel est le constat sur le programme ?",
+      "Le programme n'est pas réalisé et aucun arbitrage n'est tracé : on ne sait plus si le poste est maîtrisé."
+     ],
+     [
+      "Que proposes-tu ?",
+      "Une date validée par la direction, un auditeur indépendant du poste, un passage de nuit inclus et un suivi trimestriel du programme."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "La commission de sécurité est-elle un audit interne ?",
+      "Non ; c'est un contrôle de l'autorité, qui ne remplace pas l'audit."
+     ],
+     [
+      "Criticité 3, résultat précédent 3, changement 3 ?",
+      "3 × (3 + 3) = 18 : six mois selon la convention."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Programme d'audit annuel",
+    "champs": [
+     "Exemple fictif : campus des Trois Quais"
+    ],
+    "tete": [
+     "Audit",
+     "Période et méthode",
+     "Auditeur et critères"
+    ],
+    "lignes": [
+     [
+      "Maintenance SSI",
+      "Mars et septembre, sur site",
+      "Coordinateur QHSE ; contrats, registre, procédure"
+     ],
+     [
+      "Permis de feu",
+      "Avril et octobre, mixte",
+      "Chargé de prévention ; procédure, permis archivés"
+     ],
+     [
+      "Prestataire de sécurité",
+      "Juin, sur site de nuit",
+      "Responsable des services généraux ; contrat"
+     ]
+    ],
+    "fichier": "modeles/livrable-10-1.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Audit programme | Programme d'audit"
+   },
+   {
+    "t": "p",
+    "x": "Audit criteria | Critères d'audit"
+   },
+   {
+    "t": "p",
+    "x": "Audit evidence | Preuve d'audit"
+   },
+   {
+    "t": "p",
+    "x": "\"We will audit this process twice a year.\" | « Nous auditerons ce processus deux fois par an. »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Dans un tableur, calcule le score puis la fréquence avec une formule conditionnelle ; ajoute la date du prochain audit avec la fonction qui décale de plusieurs mois."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "p",
+    "x": "Choisis quatre processus d'un site inventé, cote-les et justifie le calendrier en cinq lignes."
+   }
+  ]
+ },
+ {
+  "id": "10-2",
+  "titre": "Préparer un audit",
+  "objectifs": [
+   "Fixer objectif, périmètre et critères",
+   "Exploiter les documents",
+   "Échantillonner honnêtement",
+   "Écrire un plan d’une page"
+  ],
+  "retenir": [
+   "Pas de critère, pas de constat.",
+   "L’auditeur choisit son échantillon.",
+   "L’auditeur ne manœuvre pas les équipements de sécurité.",
+   "Aucune donnée sensible dans une IA."
+  ],
+  "refs": "i19",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "ISO 19011:2026, lignes directrices pour l’audit (fiche ISO)",
+    "url": "https://www.iso.org/standard/19011",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Un audit se gagne avant d'entrer dans le local. Sans préparation, on visite, on bavarde et on repart avec des impressions. Avec une préparation, chaque question sert un objectif et chaque preuve se rattache à un critère."
+   },
+   {
+    "t": "img",
+    "src": "img/preparation.svg",
+    "alt": "Objectifs, critères, documents, plan, liste de questions",
+    "legende": "Une heure de préparation évite une matinée perdue."
+   },
+   {
+    "t": "h",
+    "x": "Objectifs, périmètre, critères"
+   },
+   {
+    "t": "p",
+    "x": "L'objectif dit pourquoi on audite : vérifier la maîtrise d'un processus, préparer une visite, suivre des actions. Le périmètre dit où et quoi : bâtiment B, poste de sécurité, équipes de jour et de nuit, logiciel de suivi. Les critères disent par rapport à quoi : procédures, contrat, registre, textes applicables. Sans ces trois éléments écrits, le résultat sera contesté."
+   },
+   {
+    "t": "h",
+    "x": "La revue des documents"
+   },
+   {
+    "t": "p",
+    "x": "Avant la visite, on lit ce que l'organisme dit faire : procédure, organigramme, rapports de vérification, registre de sécurité, comptes rendus d'exercices, actions ouvertes, accidents et presque accidents. On note les contradictions et les trous : ce sont les premières questions."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Document lu",
+     "Ce qu'on remarque",
+     "Question à poser"
+    ],
+    "lignes": [
+     [
+      "Rapport de vérification du désenfumage",
+      "Deux observations de mars",
+      "Comment ont-elles été levées ?"
+     ],
+     [
+      "Plan de formation",
+      "Aucun recyclage prévu pour un agent",
+      "Qui suit les dates d'échéance ?"
+     ],
+     [
+      "Main courante",
+      "Alarmes répétées la nuit",
+      "Quelle analyse a été faite ?"
+     ]
+    ],
+    "legende": "Du document à la question, exemple fictif."
+   },
+   {
+    "t": "h",
+    "x": "Le plan d'audit"
+   },
+   {
+    "t": "p",
+    "x": "Le plan tient sur une page : objectif, périmètre, critères, auditeurs, horaires, personnes rencontrées, lieux, méthodes, contraintes de sécurité et de confidentialité. Il est envoyé à l'audité avant la visite. Un audit inopiné peut être décidé, mais il reste cadré et autorisé."
+   },
+   {
+    "t": "h",
+    "x": "Échantillonner"
+   },
+   {
+    "t": "p",
+    "x": "On ne lit pas tout. On choisit un échantillon et on dit comment : par exemple douze permis de feu sur quarante-huit, répartis sur l'année, dont les travaux de nuit. Un échantillon choisi par l'audité ne prouve rien. Une conclusion sur un échantillon garde sa limite : « sur les douze permis examinés », et non « tous les permis »."
+   },
+   {
+    "t": "h",
+    "x": "La liste de questions"
+   },
+   {
+    "t": "p",
+    "x": "La liste guide sans enfermer. Pour chaque point : le critère, la preuve attendue, la personne, le lieu. On garde de la place pour l'imprévu."
+   },
+   {
+    "t": "h",
+    "x": "La sécurité de l'auditeur et du site"
+   },
+   {
+    "t": "p",
+    "x": "L'auditeur respecte les consignes du lieu : accueil, équipements de protection, zones réservées, habilitations, coactivité. Il ne manœuvre pas un équipement de sécurité et ne met jamais une détection hors service pour « voir ». Un essai, s'il est nécessaire, est demandé à la personne habilitée, prévu au plan et compensé."
+   },
+   {
+    "t": "h",
+    "x": "Préparer la distance"
+   },
+   {
+    "t": "p",
+    "x": "Pour un audit à distance, on vérifie avant : connexion, droits d'accès en lecture, format des preuves, respect de la vie privée, solution de repli. On ne demande pas de filmer une personne sans l'informer, et les images de vidéoprotection ne sont pas un matériel d'audit libre d'accès."
+   },
+   {
+    "t": "h",
+    "x": "L'IA pour préparer"
+   },
+   {
+    "t": "p",
+    "x": "Une IA peut proposer une liste de questions ou résumer une procédure fictive. L'auditeur vérifie chaque question contre le critère réel. On ne lui confie ni plans de sécurité, ni codes d'accès, ni données nominatives d'un site réel."
+   },
+   {
+    "t": "cas",
+    "titre": "La liste copiée",
+    "x": "Un auditeur arrive avec une liste trouvée en ligne, écrite pour un atelier industriel, pour auditer le poste de sécurité d'un immeuble de bureaux.",
+    "qr": [
+     [
+      "Quel est le problème ?",
+      "Les critères ne sont pas ceux de l'audité : des questions inutiles et des oublis majeurs, comme la main courante ou les consignes d'alarme."
+     ],
+     [
+      "Comment corriger ?",
+      "Repartir de l'objectif et du périmètre, relire les documents du site, puis écrire les questions critère par critère."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "12 permis examinés sur 48 : quel pourcentage ?",
+      "12 ÷ 48 = 25 %."
+     ],
+     [
+      "L'audité te propose de choisir lui-même les permis ?",
+      "Tu choisis l'échantillon selon ta méthode, et tu peux ajouter ceux qu'il signale."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Plan d'audit d'une page",
+    "champs": [
+     "Exemple fictif : poste de sécurité, bâtiment B"
+    ],
+    "tete": [
+     "Horaire",
+     "Activité",
+     "Personnes et preuves"
+    ],
+    "lignes": [
+     [
+      "18 h 30",
+      "Réunion d'ouverture",
+      "Responsable du poste, chef d'équipe"
+     ],
+     [
+      "19 h 00",
+      "Relève et consignes",
+      "Main courante, consignes d'alarme"
+     ],
+     [
+      "21 h 00",
+      "Ronde accompagnée",
+      "Points de contrôle, levées de doute"
+     ],
+     [
+      "22 h 00",
+      "Synthèse",
+      "Constats provisoires, questions ouvertes"
+     ]
+    ],
+    "fichier": "modeles/livrable-10-2.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Audit plan | Plan d'audit"
+   },
+   {
+    "t": "p",
+    "x": "Scope | Périmètre"
+   },
+   {
+    "t": "p",
+    "x": "Sample | Échantillon"
+   },
+   {
+    "t": "p",
+    "x": "\"Could you show me the latest inspection report?\" | « Pouvez-vous me montrer le dernier rapport de vérification ? »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Fais une liste de questions en tableau avec une colonne « preuve attendue » et une case « vu »."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "p",
+    "x": "Écris l'objectif, le périmètre, trois critères et huit questions pour auditer les permis de feu d'un site inventé."
+   }
+  ]
+ },
+ {
+  "id": "10-3",
+  "titre": "Conduire un entretien",
+  "objectifs": [
+   "Ouvrir et clore une réunion",
+   "Poser des questions ouvertes",
+   "Recouper les preuves",
+   "Réagir à un danger immédiat"
+  ],
+  "retenir": [
+   "Dire, montrer, écrire.",
+   "On audite le système, pas la personne.",
+   "Un danger immédiat est signalé tout de suite.",
+   "La nuit fait partie du périmètre."
+  ],
+  "refs": "i19",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "ISO 19011:2026, lignes directrices pour l’audit (fiche ISO)",
+    "url": "https://www.iso.org/standard/19011",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "La même question posée à la même personne peut ouvrir une conversation ou la fermer. L'entretien d'audit n'est pas un interrogatoire : on cherche comment le travail se fait vraiment, pour le comparer aux critères."
+   },
+   {
+    "t": "img",
+    "src": "img/entretien.svg",
+    "alt": "Accueillir, questionner, écouter, faire montrer, reformuler",
+    "legende": "La preuve se recoupe."
+   },
+   {
+    "t": "h",
+    "x": "La réunion d'ouverture"
+   },
+   {
+    "t": "p",
+    "x": "En quelques minutes : se présenter, rappeler l'objectif et le périmètre, annoncer l'horaire, expliquer comment les constats seront présentés, préciser la confidentialité et ce qui se passe en cas de danger immédiat. On demande les contraintes du jour."
+   },
+   {
+    "t": "h",
+    "x": "Des questions qui font parler"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Question fermée",
+     "Question ouverte"
+    ],
+    "lignes": [
+     [
+      "Vous connaissez la consigne ?",
+      "Que faites-vous quand la centrale signale un dérangement à 3 heures ?"
+     ],
+     [
+      "Le registre est à jour ?",
+      "Montrez-moi comment vous enregistrez une vérification."
+     ],
+     [
+      "La formation est faite ?",
+      "Comment savez-vous qu'un recyclage arrive à échéance ?"
+     ]
+    ],
+    "legende": "Transformer une question fermée."
+   },
+   {
+    "t": "p",
+    "x": "La question fermée garde son utilité pour confirmer un fait précis, à la fin."
+   },
+   {
+    "t": "h",
+    "x": "Recouper : dire, montrer, écrire"
+   },
+   {
+    "t": "p",
+    "x": "Une déclaration est un début. On la recoupe avec une observation (faire montrer) et un enregistrement. Si les trois concordent, la preuve est solide. S'ils divergent, on ne conclut pas trop vite : on cherche pourquoi. La procédure peut être dépassée, l'outil inadapté, la consigne inconnue de l'équipe de nuit."
+   },
+   {
+    "t": "h",
+    "x": "Écouter et noter"
+   },
+   {
+    "t": "p",
+    "x": "Laisser des silences, reformuler (« si je comprends bien… »), ne pas souffler la réponse. Noter des faits : date, lieu, document, numéro, phrase utile. Éviter les adjectifs. Les notes restent confidentielles et ne visent pas une personne : on écrit la fonction, pas le prénom, sauf nécessité justifiée."
+   },
+   {
+    "t": "h",
+    "x": "Les situations difficiles"
+   },
+   {
+    "t": "p",
+    "x": "La personne est tendue : rappeler que l'on audite le système, pas l'individu. Elle accuse un collègue : revenir aux faits. Le responsable répond à sa place : remercier et demander à entendre aussi l'agent. On manque de temps : réduire l'échantillon et l'écrire. Une preuve est refusée : noter la demande et la réponse, sans forcer."
+   },
+   {
+    "t": "h",
+    "x": "Le danger immédiat"
+   },
+   {
+    "t": "p",
+    "x": "Si l'auditeur voit une situation dangereuse — issue verrouillée pendant la présence du public, détection isolée sans compensation, travail par point chaud sans surveillance — il n'attend pas le rapport. Il alerte la personne responsable tout de suite, selon la procédure du site, et le note."
+   },
+   {
+    "t": "h",
+    "x": "La nuit et la distance"
+   },
+   {
+    "t": "p",
+    "x": "Les agents de nuit sont souvent absents des audits. On programme un créneau de nuit, court, compatible avec la surveillance : la continuité du poste reste prioritaire. À distance, on vérifie que la personne peut parler librement et que les documents montrés sont bien ceux en vigueur."
+   },
+   {
+    "t": "h",
+    "x": "La réunion de clôture"
+   },
+   {
+    "t": "p",
+    "x": "On présente les constats provisoires avec leurs preuves, les points forts, les désaccords et les suites : délais du rapport et des réponses. Aucune surprise ne devrait apparaître ensuite dans le rapport."
+   },
+   {
+    "t": "cas",
+    "titre": "« Ici, on a toujours fait comme ça »",
+    "x": "Un agent explique qu'il acquitte l'alarme puis attend avant d'aller voir, contrairement à la consigne.",
+    "qr": [
+     [
+      "Comment réagis-tu ?",
+      "Sans juger : je demande dans quels cas, depuis quand, pourquoi, puis je regarde l'historique de la centrale. Une alarme non levée est signalée sans attendre au responsable."
+     ],
+     [
+      "Est-ce uniquement une faute de l'agent ?",
+      "Pas forcément : effectif seul, alarmes répétées ou consigne contradictoire sont à examiner."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "« Vous faites bien les rondes ? » : reformule.",
+      "« Comment se déroule une ronde, et où son passage est-il enregistré ? »"
+     ],
+     [
+      "Une déclaration seule suffit-elle ?",
+      "Rarement ; on la recoupe quand l'enjeu le demande."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Grille de notes d'entretien",
+    "champs": [
+     "Exemple fictif : poste de sécurité"
+    ],
+    "tete": [
+     "Question",
+     "Déclaration",
+     "Preuve vue"
+    ],
+    "lignes": [
+     [
+      "Dérangement de nuit",
+      "Appel du mainteneur",
+      "Main courante du 12 mars, ticket"
+     ],
+     [
+      "Recyclage des agents",
+      "Suivi par le chef d'équipe",
+      "Tableau sans alerte d'échéance"
+     ],
+     [
+      "Clés des locaux",
+      "Armoire au poste",
+      "Deux clés manquantes au registre"
+     ]
+    ],
+    "fichier": "modeles/livrable-10-3.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Opening meeting | Réunion d'ouverture"
+   },
+   {
+    "t": "p",
+    "x": "Open question | Question ouverte"
+   },
+   {
+    "t": "p",
+    "x": "Closing meeting | Réunion de clôture"
+   },
+   {
+    "t": "p",
+    "x": "\"Can you walk me through what you do when the alarm sounds?\" | « Pouvez-vous me décrire ce que vous faites quand l'alarme sonne ? »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Prépare une grille à trois colonnes (déclaration, observation, enregistrement) imprimable en paysage."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "p",
+    "x": "Écris six questions ouvertes pour un agent de sécurité fictif et, pour chacune, la preuve qui la recoupe."
+   }
+  ]
+ },
+ {
+  "id": "10-4",
+  "titre": "Constats, rapport et suivi",
+  "objectifs": [
+   "Rédiger un constat vérifiable",
+   "Classer les constats",
+   "Distinguer correction et action corrective",
+   "Vérifier l’efficacité"
+  ],
+  "retenir": [
+   "Exigence, preuve, écart, risque.",
+   "Correction : le problème ; action corrective : la cause.",
+   "Faite ne veut pas dire efficace.",
+   "La clôture est décidée par une personne."
+  ],
+  "refs": "i19 i9",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "ISO 19011:2026, lignes directrices pour l’audit (fiche ISO)",
+    "url": "https://www.iso.org/standard/19011",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "ISO 9001:2026, fiche officielle ISO",
+    "url": "https://www.iso.org/standard/9001",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Un bon constat se comprend sans que l'auditeur soit là pour l'expliquer. Un mauvais constat (« sécurité insuffisante ») ne dit ni quoi, ni où, ni pourquoi, et personne ne peut le traiter."
+   },
+   {
+    "t": "img",
+    "src": "img/constat.svg",
+    "alt": "Exigence, preuve, écart, risque, suite à donner",
+    "legende": "Un constat se vérifie."
+   },
+   {
+    "t": "h",
+    "x": "La forme d'un constat"
+   },
+   {
+    "t": "p",
+    "x": "Écris quatre éléments : l'exigence (quel critère, quelle référence), la preuve (quoi, où, quand, combien), l'écart (en quoi la preuve ne répond pas à l'exigence) et, si utile, le risque. Exemple : la procédure demande un permis avant tout travail par point chaud ; sur douze interventions examinées, deux n'en ont pas (3 et 17 mars, local technique) ; le risque d'incendie n'a pas été évalué pour ces travaux."
+   },
+   {
+    "t": "h",
+    "x": "Classer"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Classe",
+     "Idée",
+     "Exemple"
+    ],
+    "lignes": [
+     [
+      "Non-conformité majeure",
+      "Exigence absente ou défaillante au point de menacer le résultat",
+      "Aucun permis de feu depuis six mois"
+     ],
+     [
+      "Non-conformité mineure",
+      "Écart ponctuel, système en place",
+      "Un permis non signé à la clôture"
+     ],
+     [
+      "Observation ou piste de progrès",
+      "Pas d'écart prouvé, mais fragilité",
+      "Permis classés dans deux endroits"
+     ],
+     [
+      "Point fort",
+      "Pratique efficace à garder",
+      "Tournée de surveillance après travaux tracée"
+     ]
+    ],
+    "legende": "Convention souvent utilisée ; l'organisme ou le certificateur fixe ses définitions."
+   },
+   {
+    "t": "p",
+    "x": "Le classement ne mesure pas la dangerosité à lui seul : un écart « mineur » pour le système peut exiger une action immédiate sur le terrain."
+   },
+   {
+    "t": "h",
+    "x": "Correction et action corrective"
+   },
+   {
+    "t": "p",
+    "x": "La correction traite le problème constaté : refermer la porte, retrouver le permis, remettre la détection. L'action corrective traite la cause pour que cela ne se reproduise pas. La cause se cherche avec les faits : les cinq « pourquoi » ou un diagramme cause-effet aident, sans désigner un coupable par réflexe."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Étape",
+     "Porte coupe-feu maintenue ouverte par une cale"
+    ],
+    "lignes": [
+     [
+      "Correction",
+      "Retirer la cale, vérifier la fermeture"
+     ],
+     [
+      "Cause",
+      "Passage fréquent de chariots, pas de retenue asservie"
+     ],
+     [
+      "Action corrective",
+      "Étudier une ventouse asservie à la détection, informer l'équipe"
+     ],
+     [
+      "Vérification d'efficacité",
+      "Trois rondes à des heures différentes après un mois"
+     ]
+    ],
+    "legende": "Exemple fictif."
+   },
+   {
+    "t": "h",
+    "x": "Le rapport"
+   },
+   {
+    "t": "p",
+    "x": "Le rapport donne objectif, périmètre, critères, dates, auditeurs, méthodes, limites, constats, points forts, conclusion et destinataires. Il est daté, relu et diffusé aux seules personnes concernées : il peut décrire des vulnérabilités."
+   },
+   {
+    "t": "h",
+    "x": "Le suivi"
+   },
+   {
+    "t": "p",
+    "x": "Chaque non-conformité a un responsable, une échéance, une cause, une action et une preuve. Une action n'est pas efficace parce qu'elle est faite : on vérifie plus tard que l'écart n'est pas revenu. On ne ferme pas sans preuve, et l'on ne modifie pas un ancien constat : on ajoute la suite, datée."
+   },
+   {
+    "t": "h",
+    "x": "Automatiser sans déléguer le jugement"
+   },
+   {
+    "t": "p",
+    "x": "Un tableur ou un script peut repérer les retards, les constats sans preuve et les clôtures sans vérification d'efficacité, puis préparer une synthèse. Une IA peut reformuler un brouillon fictif. Ni l'un ni l'autre ne décide de la classe d'un constat ou de sa clôture : une personne nommée le fait."
+   },
+   {
+    "t": "cas",
+    "titre": "Le constat vague",
+    "x": "Un rapport écrit : « Les extincteurs ne sont pas bien suivis. »",
+    "qr": [
+     [
+      "Que manque-t-il ?",
+      "L'exigence, les preuves (lesquels, où, quelle date) et l'écart précis."
+     ],
+     [
+      "Réécris avec des faits fictifs.",
+      "La vérification annuelle est exigée ; au bâtiment B, 6 extincteurs sur 20 examinés portent une date de plus de douze mois."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "6 sur 20 : quel pourcentage ?",
+      "30 %."
+     ],
+     [
+      "Tenir la porte coupe-feu avec un extincteur à la place de la cale : acceptable ?",
+      "Non : la porte reste bloquée ouverte et l'extincteur est détourné de son usage."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Fiche de constat et d'action",
+    "champs": [
+     "Exemple fictif : permis de feu"
+    ],
+    "tete": [
+     "Rubrique",
+     "Contenu",
+     "Preuve"
+    ],
+    "lignes": [
+     [
+      "Exigence",
+      "Permis avant tout point chaud",
+      "Procédure interne, version en vigueur"
+     ],
+     [
+      "Écart",
+      "2 interventions sur 12 sans permis",
+      "Planning et registre des permis"
+     ],
+     [
+      "Cause",
+      "Intervention urgente hors horaires non prévue",
+      "Entretien, main courante"
+     ],
+     [
+      "Action",
+      "Permis d'urgence avec astreinte",
+      "Procédure révisée, essai"
+     ]
+    ],
+    "fichier": "modeles/livrable-10-4.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Finding | Constat"
+   },
+   {
+    "t": "p",
+    "x": "Nonconformity | Non-conformité"
+   },
+   {
+    "t": "p",
+    "x": "Corrective action | Action corrective"
+   },
+   {
+    "t": "p",
+    "x": "\"The action is closed only when its effectiveness is verified.\" | « L'action n'est soldée qu'après vérification de son efficacité. »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Crée un suivi avec une colonne d'état calculée : sans cause, sans preuve, en retard, à vérifier, soldé."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "p",
+    "x": "Rédige deux constats complets à partir de faits inventés, puis leur correction et leur action corrective."
+   }
+  ]
+ },
+ {
+  "id": "10-5",
+  "titre": "Conformité et revue de direction",
+  "objectifs": [
+   "Tenir un registre d’obligations",
+   "Rassembler les preuves en ERP et IGH",
+   "Préparer une revue",
+   "Mesurer sans maquiller"
+  ],
+  "retenir": [
+   "Conforme, non conforme ou non évalué.",
+   "Le registre de sécurité ne prouve pas la levée des observations.",
+   "Une revue produit des décisions.",
+   "On garde l’échéance initiale."
+  ],
+  "refs": "i9 r143-44 visites r146-3 gh5 ms73",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "ISO 9001:2026, fiche officielle ISO",
+    "url": "https://www.iso.org/standard/9001",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Légifrance, Code de la construction, article R143-44 (registre de sécurité)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043819037",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Légifrance, Code de la construction, visites des ERP",
+    "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000043819015",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Légifrance, Code de la construction, article R146-3 (IGH)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043819081",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Légifrance, arrêté du 30 décembre 2011, article GH 5 (vérifications en IGH)",
+    "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052234026",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Légifrance, arrêté du 25 juin 1980, article MS 73 (vérifications)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020317755",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Être certifié ne veut pas dire être conforme partout. La conformité se vérifie obligation par obligation, et la direction doit ensuite décider : c'est le rôle de l'évaluation de la conformité et de la revue de direction."
+   },
+   {
+    "t": "img",
+    "src": "img/amelioration.svg",
+    "alt": "Obligations, évaluation, décisions, actions, nouvelle évaluation",
+    "legende": "La boucle ne se ferme que par des décisions."
+   },
+   {
+    "t": "h",
+    "x": "Évaluer la conformité"
+   },
+   {
+    "t": "p",
+    "x": "On part d'un registre des obligations : texte, exigence, application au site, responsable, preuve, date de la dernière évaluation, résultat. Trois résultats honnêtes suffisent : conforme, non conforme, non évalué. « Conforme » sans preuve datée est une opinion. Une veille réglementaire met le registre à jour quand un texte change."
+   },
+   {
+    "t": "h",
+    "x": "En ERP et en IGH"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Sujet",
+     "Preuve"
+    ],
+    "lignes": [
+     [
+      "Registre de sécurité",
+      "Vérifications, exercices, travaux, consignes, personnel chargé du service incendie (article R143-44 du CCH)"
+     ],
+     [
+      "Vérifications techniques",
+      "Rapports, observations et preuves de leur levée"
+     ],
+     [
+      "Commission de sécurité",
+      "Procès-verbal, avis, prescriptions et suites données"
+     ],
+     [
+      "Service de sécurité incendie",
+      "Qualifications, recyclages, effectif présent selon le planning"
+     ],
+     [
+      "IGH",
+      "Contrôles prévus par le règlement IGH et leur suivi"
+     ]
+    ],
+    "legende": "Exemples de preuves à rassembler ; la liste exacte dépend du classement du bâtiment."
+   },
+   {
+    "t": "p",
+    "x": "Le registre de sécurité rassemble des enregistrements ; il ne prouve pas à lui seul que les observations sont levées. Un avis favorable de la commission ne transfère pas la responsabilité de l'exploitant."
+   },
+   {
+    "t": "h",
+    "x": "La revue de direction"
+   },
+   {
+    "t": "p",
+    "x": "La direction examine à intervalles planifiés si le système reste adapté, suffisant et efficace. Elle regarde notamment les actions des revues précédentes, les changements, les résultats (objectifs, indicateurs, audits, conformité, accidents), les retours des parties intéressées, les risques et les ressources. Elle en tire des décisions : priorités, moyens, changements, responsables. Une réunion qui ne décide rien est une présentation, pas une revue. Vérifie les rubriques exactes dans la norme de chaque système, car elles diffèrent."
+   },
+   {
+    "t": "h",
+    "x": "Préparer la revue en une page"
+   },
+   {
+    "t": "p",
+    "x": "Cinq blocs : ce qui a été décidé la dernière fois ; ce qui a changé ; les résultats avec leur tendance ; les écarts critiques ouverts ; les décisions demandées avec leur coût et leur échéance. La direction doit pouvoir répondre oui, non ou « complétez »."
+   },
+   {
+    "t": "h",
+    "x": "L'amélioration continue"
+   },
+   {
+    "t": "p",
+    "x": "La boucle planifier, faire, vérifier, agir s'applique à l'audit lui-même : le programme est-il réalisé, les constats utiles, les actions efficaces ? Trois indicateurs simples : part des audits réalisés, part des actions soldées à l'échéance, part des actions efficaces à la vérification. Chacun a une définition, un dénominateur et une période."
+   },
+   {
+    "t": "h",
+    "x": "Ne pas maquiller"
+   },
+   {
+    "t": "p",
+    "x": "Retirer les retards du calcul, fermer en masse avant la revue ou antidater une preuve détruit la confiance et peut engager des responsabilités. Un chiffre mauvais mais expliqué vaut mieux qu'un tableau tout vert."
+   },
+   {
+    "t": "cas",
+    "titre": "La revue en vert",
+    "x": "Le tableau présenté affiche 100 % d'actions soldées. Trois actions en retard ont été « replanifiées » la veille.",
+    "qr": [
+     [
+      "Que signales-tu ?",
+      "Le changement d'échéance, les échéances d'origine et les trois actions toujours ouvertes."
+     ],
+     [
+      "Quelle règle proposer ?",
+      "Conserver l'échéance initiale, tracer tout report avec motif et décideur, et mesurer le respect de l'échéance initiale."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "18 actions soldées à l'échéance sur 24 ?",
+      "18 ÷ 24 = 75 %."
+     ],
+     [
+      "9 audits réalisés sur 12 ?",
+      "9 ÷ 12 = 75 %."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Relevé de décisions de revue de direction",
+    "champs": [
+     "Exemple fictif : campus"
+    ],
+    "tete": [
+     "Sujet",
+     "Décision",
+     "Responsable et échéance"
+    ],
+    "lignes": [
+     [
+      "Désenfumage",
+      "Budget de remplacement de deux volets",
+      "Services généraux, avril"
+     ],
+     [
+      "Suivi des recyclages",
+      "Alerte à 3 mois dans le tableur",
+      "Chef de service, février"
+     ],
+     [
+      "Audit de nuit",
+      "Un passage par semestre",
+      "Coordinateur QHSE, juin"
+     ]
+    ],
+    "fichier": "modeles/livrable-10-5.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Compliance evaluation | Évaluation de la conformité"
+   },
+   {
+    "t": "p",
+    "x": "Management review | Revue de direction"
+   },
+   {
+    "t": "p",
+    "x": "Continual improvement | Amélioration continue"
+   },
+   {
+    "t": "p",
+    "x": "\"Which decision do you need from top management?\" | « Quelle décision attendez-vous de la direction ? »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Fais une synthèse d'une page avec des formules de comptage par résultat et par état."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "p",
+    "x": "Prépare une page de revue de direction fictive avec trois indicateurs définis et deux décisions à prendre."
+   }
+  ]
+ }
+]

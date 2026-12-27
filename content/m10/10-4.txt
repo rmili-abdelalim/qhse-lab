@@ -1,0 +1,69 @@
+Un bon constat se comprend sans que l'auditeur soit là pour l'expliquer. Un mauvais constat (« sécurité insuffisante ») ne dit ni quoi, ni où, ni pourquoi, et personne ne peut le traiter.
+
+@img constat | Exigence, preuve, écart, risque, suite à donner | Un constat se vérifie.
+
+## La forme d'un constat
+Écris quatre éléments : l'exigence (quel critère, quelle référence), la preuve (quoi, où, quand, combien), l'écart (en quoi la preuve ne répond pas à l'exigence) et, si utile, le risque. Exemple : la procédure demande un permis avant tout travail par point chaud ; sur douze interventions examinées, deux n'en ont pas (3 et 17 mars, local technique) ; le risque d'incendie n'a pas été évalué pour ces travaux.
+
+## Classer
+@tab Convention souvent utilisée ; l'organisme ou le certificateur fixe ses définitions.
+Classe | Idée | Exemple
+Non-conformité majeure | Exigence absente ou défaillante au point de menacer le résultat | Aucun permis de feu depuis six mois
+Non-conformité mineure | Écart ponctuel, système en place | Un permis non signé à la clôture
+Observation ou piste de progrès | Pas d'écart prouvé, mais fragilité | Permis classés dans deux endroits
+Point fort | Pratique efficace à garder | Tournée de surveillance après travaux tracée
+
+Le classement ne mesure pas la dangerosité à lui seul : un écart « mineur » pour le système peut exiger une action immédiate sur le terrain.
+
+## Correction et action corrective
+La correction traite le problème constaté : refermer la porte, retrouver le permis, remettre la détection. L'action corrective traite la cause pour que cela ne se reproduise pas. La cause se cherche avec les faits : les cinq « pourquoi » ou un diagramme cause-effet aident, sans désigner un coupable par réflexe.
+
+@tab Exemple fictif.
+Étape | Porte coupe-feu maintenue ouverte par une cale
+Correction | Retirer la cale, vérifier la fermeture
+Cause | Passage fréquent de chariots, pas de retenue asservie
+Action corrective | Étudier une ventouse asservie à la détection, informer l'équipe
+Vérification d'efficacité | Trois rondes à des heures différentes après un mois
+
+## Le rapport
+Le rapport donne objectif, périmètre, critères, dates, auditeurs, méthodes, limites, constats, points forts, conclusion et destinataires. Il est daté, relu et diffusé aux seules personnes concernées : il peut décrire des vulnérabilités.
+
+## Le suivi
+Chaque non-conformité a un responsable, une échéance, une cause, une action et une preuve. Une action n'est pas efficace parce qu'elle est faite : on vérifie plus tard que l'écart n'est pas revenu. On ne ferme pas sans preuve, et l'on ne modifie pas un ancien constat : on ajoute la suite, datée.
+
+## Automatiser sans déléguer le jugement
+Un tableur ou un script peut repérer les retards, les constats sans preuve et les clôtures sans vérification d'efficacité, puis préparer une synthèse. Une IA peut reformuler un brouillon fictif. Ni l'un ni l'autre ne décide de la classe d'un constat ou de sa clôture : une personne nommée le fait.
+
+@cas Le constat vague
+Un rapport écrit : « Les extincteurs ne sont pas bien suivis. »
+? Que manque-t-il ?
+= L'exigence, les preuves (lesquels, où, quelle date) et l'écart précis.
+? Réécris avec des faits fictifs.
+= La vérification annuelle est exigée ; au bâtiment B, 6 extincteurs sur 20 examinés portent une date de plus de douze mois.
+
+@exo S'entraîner
+? 6 sur 20 : quel pourcentage ?
+= 30 %.
+? Tenir la porte coupe-feu avec un extincteur à la place de la cale : acceptable ?
+= Non : la porte reste bloquée ouverte et l'extincteur est détourné de son usage.
+
+@liv Fiche de constat et d'action
+Exemple fictif : permis de feu
+Rubrique | Contenu | Preuve
+Exigence | Permis avant tout point chaud | Procédure interne, version en vigueur
+Écart | 2 interventions sur 12 sans permis | Planning et registre des permis
+Cause | Intervention urgente hors horaires non prévue | Entretien, main courante
+Action | Permis d'urgence avec astreinte | Procédure révisée, essai
+@fin
+
+## Professional English
+Finding | Constat
+Nonconformity | Non-conformité
+Corrective action | Action corrective
+"The action is closed only when its effectiveness is verified." | « L'action n'est soldée qu'après vérification de son efficacité. »
+
+## Bureautique
+Crée un suivi avec une colonne d'état calculée : sans cause, sans preuve, en retard, à vérifier, soldé.
+
+## Production personnelle (25 min)
+Rédige deux constats complets à partir de faits inventés, puis leur correction et leur action corrective.

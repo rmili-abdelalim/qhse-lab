@@ -1,0 +1,482 @@
+[
+ {
+  "cours": "10-1",
+  "q": "Que compare un audit ?",
+  "options": [
+   "Des preuves à des critères",
+   "Des opinions entre elles",
+   "Deux budgets",
+   "Des agents entre eux"
+  ],
+  "bonne": 0,
+  "explication": "Base de la démarche."
+ },
+ {
+  "cours": "10-1",
+  "q": "Audit d’un prestataire par son client ?",
+  "options": [
+   "Première partie",
+   "Audit de seconde partie",
+   "Tierce partie",
+   "Visite de commission"
+  ],
+  "bonne": 1,
+  "explication": "Le client a un intérêt dans l’organisme audité."
+ },
+ {
+  "cours": "10-1",
+  "q": "La commission de sécurité est ?",
+  "options": [
+   "Un audit interne",
+   "Une maintenance",
+   "Un contrôle de l’autorité",
+   "Une certification ISO"
+  ],
+  "bonne": 2,
+  "explication": "Elle ne remplace pas l’audit."
+ },
+ {
+  "cours": "10-1",
+  "q": "Date de publication d’ISO 19011:2026 ?",
+  "options": [
+   "15 avril 2026",
+   "16 septembre 2026",
+   "2018",
+   "27 mai 2026"
+  ],
+  "bonne": 3,
+  "explication": "Elle remplace l’édition 2018."
+ },
+ {
+  "cours": "10-1",
+  "q": "Évolution surtout développée en 2026 ?",
+  "options": [
+   "L’audit à distance",
+   "La paie",
+   "Le classement des ERP",
+   "La suppression des preuves"
+  ],
+  "bonne": 0,
+  "explication": "Méthodes à distance et lieux virtuels."
+ },
+ {
+  "cours": "10-1",
+  "q": "Un chef audite sa propre main courante ?",
+  "options": [
+   "Idéal",
+   "Problème d’indépendance à traiter",
+   "Obligatoire",
+   "Sans importance"
+  ],
+  "bonne": 1,
+  "explication": "Principe d’indépendance."
+ },
+ {
+  "cours": "10-1",
+  "q": "Criticité 4 × (3 + 2) ?",
+  "options": [
+   "9",
+   "14",
+   "20",
+   "24"
+  ],
+  "bonne": 2,
+  "explication": "Convention du cours."
+ },
+ {
+  "cours": "10-1",
+  "q": "La convention change une périodicité réglementaire ?",
+  "options": [
+   "Toujours",
+   "Si la direction signe",
+   "Après un bon audit",
+   "Jamais"
+  ],
+  "bonne": 3,
+  "explication": "La réglementation s’impose."
+ },
+ {
+  "cours": "10-2",
+  "q": "Trois éléments à écrire avant tout ?",
+  "options": [
+   "Objectif, périmètre, critères",
+   "Note, sanction, budget",
+   "Nom, âge, grade",
+   "Photo, badge, clé"
+  ],
+  "bonne": 0,
+  "explication": "Sinon le résultat est contesté."
+ },
+ {
+  "cours": "10-2",
+  "q": "Pourquoi relire les documents ?",
+  "options": [
+   "Éviter la visite",
+   "Préparer des questions sur les trous et contradictions",
+   "Signer le registre",
+   "Noter les agents"
+  ],
+  "bonne": 1,
+  "explication": "Revue documentaire."
+ },
+ {
+  "cours": "10-2",
+  "q": "Qui choisit l’échantillon ?",
+  "options": [
+   "L’audité seul",
+   "Le hasard sans trace",
+   "L’auditeur, avec une méthode",
+   "Le mainteneur"
+  ],
+  "bonne": 2,
+  "explication": "Sinon il ne prouve rien."
+ },
+ {
+  "cours": "10-2",
+  "q": "12 permis sur 48 ?",
+  "options": [
+   "12 %",
+   "40 %",
+   "4 %",
+   "25 %"
+  ],
+  "bonne": 3,
+  "explication": "12 ÷ 48."
+ },
+ {
+  "cours": "10-2",
+  "q": "Conclusion sur 12 permis examinés ?",
+  "options": [
+   "Elle précise qu’elle porte sur cet échantillon",
+   "Elle vaut pour tous",
+   "Elle est secrète",
+   "Elle est nulle"
+  ],
+  "bonne": 0,
+  "explication": "Limite de l’échantillonnage."
+ },
+ {
+  "cours": "10-2",
+  "q": "Essai nécessaire sur le SSI ?",
+  "options": [
+   "Fait par l’auditeur",
+   "Demandé à la personne habilitée, prévu et compensé",
+   "Fait sans prévenir",
+   "Remplacé par une supposition"
+  ],
+  "bonne": 1,
+  "explication": "La sécurité prime."
+ },
+ {
+  "cours": "10-2",
+  "q": "Avant un audit à distance ?",
+  "options": [
+   "Rien",
+   "Envoyer les codes d’accès à une IA",
+   "Tester accès, confidentialité et solution de repli",
+   "Filmer sans prévenir"
+  ],
+  "bonne": 2,
+  "explication": "Préparation technique et respect des personnes."
+ },
+ {
+  "cours": "10-2",
+  "q": "IA et préparation ?",
+  "options": [
+   "Elle décide des constats",
+   "Elle reçoit les plans du site",
+   "Elle signe le rapport",
+   "Elle propose, l’auditeur vérifie contre les critères"
+  ],
+  "bonne": 3,
+  "explication": "Aucune donnée sensible."
+ },
+ {
+  "cours": "10-3",
+  "q": "Question ouverte ?",
+  "options": [
+   "Que faites-vous lors d’un dérangement de nuit ?",
+   "La consigne est connue ?",
+   "C’est bon ?",
+   "Oui ou non ?"
+  ],
+  "bonne": 0,
+  "explication": "Elle fait décrire le travail réel."
+ },
+ {
+  "cours": "10-3",
+  "q": "Recouper signifie ?",
+  "options": [
+   "Répéter la question",
+   "Comparer déclaration, observation et enregistrement",
+   "Croire le chef",
+   "Noter un avis"
+  ],
+  "bonne": 1,
+  "explication": "La preuve se construit."
+ },
+ {
+  "cours": "10-3",
+  "q": "Les trois sources divergent ?",
+  "options": [
+   "Accuser l’agent",
+   "Ignorer",
+   "Chercher pourquoi avant de conclure",
+   "Choisir au hasard"
+  ],
+  "bonne": 2,
+  "explication": "La cause peut être organisationnelle."
+ },
+ {
+  "cours": "10-3",
+  "q": "Issue verrouillée avec du public ?",
+  "options": [
+   "Attendre le rapport",
+   "Noter sans rien dire",
+   "Terminer l’entretien d’abord",
+   "Alerter immédiatement le responsable"
+  ],
+  "bonne": 3,
+  "explication": "Danger immédiat."
+ },
+ {
+  "cours": "10-3",
+  "q": "Comment écrire dans les notes ?",
+  "options": [
+   "Des faits, sans désigner inutilement une personne",
+   "Des jugements",
+   "Des surnoms",
+   "Des rumeurs"
+  ],
+  "bonne": 0,
+  "explication": "Confidentialité."
+ },
+ {
+  "cours": "10-3",
+  "q": "Le chef répond à la place de l’agent ?",
+  "options": [
+   "Arrêter l’audit",
+   "Remercier et demander à entendre aussi l’agent",
+   "Noter un refus",
+   "Exclure le chef du site"
+  ],
+  "bonne": 1,
+  "explication": "Sans conflit."
+ },
+ {
+  "cours": "10-3",
+  "q": "La réunion de clôture présente ?",
+  "options": [
+   "Des sanctions",
+   "Un devis",
+   "Constats provisoires, preuves, points forts et suites",
+   "Rien avant le rapport"
+  ],
+  "bonne": 2,
+  "explication": "Pas de surprise ensuite."
+ },
+ {
+  "cours": "10-3",
+  "q": "Pourquoi un créneau de nuit ?",
+  "options": [
+   "Pour surprendre",
+   "Pour noter la fatigue",
+   "Parce que c’est toujours obligatoire",
+   "Le travail de nuit fait partie du périmètre réel"
+  ],
+  "bonne": 3,
+  "explication": "Sans rompre la surveillance."
+ },
+ {
+  "cours": "10-4",
+  "q": "Éléments d’un constat ?",
+  "options": [
+   "Exigence, preuve, écart",
+   "Avis, humeur, note",
+   "Nom, sanction",
+   "Coût seul"
+  ],
+  "bonne": 0,
+  "explication": "Il doit être vérifiable."
+ },
+ {
+  "cours": "10-4",
+  "q": "Retirer la cale d’une porte coupe-feu ?",
+  "options": [
+   "Une action corrective",
+   "Une correction",
+   "Une revue",
+   "Un point fort"
+  ],
+  "bonne": 1,
+  "explication": "Elle traite le problème, pas la cause."
+ },
+ {
+  "cours": "10-4",
+  "q": "L’action corrective vise ?",
+  "options": [
+   "Le seul symptôme",
+   "La sanction",
+   "La cause, pour éviter la répétition",
+   "Le classement du rapport"
+  ],
+  "bonne": 2,
+  "explication": "Définition."
+ },
+ {
+  "cours": "10-4",
+  "q": "2 écarts sur 12 ?",
+  "options": [
+   "2 %",
+   "24 %",
+   "83 %",
+   "Environ 17 %"
+  ],
+  "bonne": 3,
+  "explication": "2 ÷ 12."
+ },
+ {
+  "cours": "10-4",
+  "q": "Qui fixe les définitions majeure et mineure ?",
+  "options": [
+   "L’organisme ou le certificateur selon l’audit",
+   "L’audité seul après coup",
+   "Personne",
+   "Le mainteneur"
+  ],
+  "bonne": 0,
+  "explication": "Elles sont annoncées à l’avance."
+ },
+ {
+  "cours": "10-4",
+  "q": "Action réalisée : est-elle soldée ?",
+  "options": [
+   "Toujours",
+   "Après vérification de son efficacité",
+   "Dès la commande",
+   "Dès le courriel"
+  ],
+  "bonne": 1,
+  "explication": "Faite n’est pas efficace."
+ },
+ {
+  "cours": "10-4",
+  "q": "Corriger un ancien constat ?",
+  "options": [
+   "L’effacer",
+   "L’antidater",
+   "Ajouter une suite datée sans réécrire",
+   "Le remplacer"
+  ],
+  "bonne": 2,
+  "explication": "Traçabilité."
+ },
+ {
+  "cours": "10-4",
+  "q": "Un script peut-il clore une non-conformité ?",
+  "options": [
+   "Oui, à l’échéance",
+   "Oui, si l’IA est d’accord",
+   "Oui, automatiquement",
+   "Non, une personne nommée décide"
+  ],
+  "bonne": 3,
+  "explication": "L’outil alerte seulement."
+ },
+ {
+  "cours": "10-5",
+  "q": "Résultats honnêtes d’une évaluation ?",
+  "options": [
+   "Conforme, non conforme, non évalué",
+   "Vert ou vert",
+   "Plutôt conforme",
+   "Certifié donc conforme"
+  ],
+  "bonne": 0,
+  "explication": "Sans preuve, pas de conforme."
+ },
+ {
+  "cours": "10-5",
+  "q": "Certificat ISO et conformité réglementaire ?",
+  "options": [
+   "C’est identique",
+   "Le certificat ne prouve pas la conformité de tout",
+   "Il remplace la commission",
+   "Il dispense des vérifications"
+  ],
+  "bonne": 1,
+  "explication": "Objets différents."
+ },
+ {
+  "cours": "10-5",
+  "q": "Article du CCH sur le registre de sécurité ?",
+  "options": [
+   "L4121-1",
+   "R4624-31",
+   "R143-44",
+   "L541-2"
+  ],
+  "bonne": 2,
+  "explication": "Registre des ERP."
+ },
+ {
+  "cours": "10-5",
+  "q": "Avis favorable de la commission ?",
+  "options": [
+   "Plus de responsabilité",
+   "Plus de vérifications",
+   "Plus d’audit",
+   "L’exploitant reste responsable"
+  ],
+  "bonne": 3,
+  "explication": "La responsabilité demeure."
+ },
+ {
+  "cours": "10-5",
+  "q": "Une revue de direction doit produire ?",
+  "options": [
+   "Des décisions et des responsables",
+   "Un diaporama seul",
+   "Des photos",
+   "Une liste de présence seulement"
+  ],
+  "bonne": 0,
+  "explication": "Sinon ce n’est pas une revue."
+ },
+ {
+  "cours": "10-5",
+  "q": "18 actions à l’échéance sur 24 ?",
+  "options": [
+   "18 %",
+   "75 %",
+   "133 %",
+   "25 %"
+  ],
+  "bonne": 1,
+  "explication": "18 ÷ 24."
+ },
+ {
+  "cours": "10-5",
+  "q": "Action en retard replanifiée ?",
+  "options": [
+   "Effacer l’ancienne date",
+   "La compter à l’heure sans le dire",
+   "Garder l’échéance initiale et tracer le report",
+   "La supprimer"
+  ],
+  "bonne": 2,
+  "explication": "Indicateur honnête."
+ },
+ {
+  "cours": "10-5",
+  "q": "PDCA ?",
+  "options": [
+   "Payer, dire, classer, archiver",
+   "Prévenir, détecter, couper, appeler",
+   "Prévoir, déléguer, contrôler, accuser",
+   "Planifier, faire, vérifier, agir"
+  ],
+  "bonne": 3,
+  "explication": "Boucle d’amélioration."
+ }
+]

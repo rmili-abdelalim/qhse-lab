@@ -1,0 +1,213 @@
+[
+ {
+  "id": "m10tp1",
+  "titre": "TP 1 : programme d’audit d’un site tertiaire",
+  "duree": "1 h",
+  "livrable": "Un programme sur douze mois",
+  "contexte": "Campus fictif : bâtiment B classé ERP, travaux au printemps, nouveau mainteneur SSI, avis de commission avec deux prescriptions, équipe de nuit jamais auditée.",
+  "consignes": [
+   "Choisis six processus.",
+   "Cote-les avec la convention du cours 10-1.",
+   "Fixe dates, méthodes et auditeurs indépendants.",
+   "Écris ce qui ferait réviser le programme."
+  ],
+  "corrige": [
+   "SSI avec nouveau mainteneur et prescriptions : priorité haute, six mois.",
+   "Permis de feu pendant les travaux : audit au printemps, sur site.",
+   "Au moins un passage de nuit.",
+   "Révision après accident, avis défavorable, travaux ou changement de prestataire."
+  ],
+  "grille": [
+   "La cotation est écrite",
+   "Les auditeurs ne s’auditent pas",
+   "La nuit est couverte",
+   "Les périodicités réglementaires restent inchangées"
+  ],
+  "tableaux": [
+   {
+    "legende": "Extrait corrigé",
+    "tete": [
+     "Processus",
+     "Score et fréquence"
+    ],
+    "lignes": [
+     [
+      "Maintenance SSI",
+      "4 × (3 + 3) = 24, 6 mois"
+     ],
+     [
+      "Permis de feu",
+      "4 × (2 + 3) = 20, 6 mois"
+     ],
+     [
+      "Formation",
+      "3 × (2 + 1) = 9, 12 mois"
+     ]
+    ]
+   }
+  ],
+  "fichier": [
+   "modeles/suivi-audits.xlsx",
+   "Programme, constats et conformité (XLSX)"
+  ]
+ },
+ {
+  "id": "m10tp2",
+  "titre": "TP 2 : entretien au poste de sécurité",
+  "duree": "1 h",
+  "livrable": "Une grille d’entretien remplie",
+  "contexte": "Fictif. 19 h, début de vacation. La consigne demande une levée de doute immédiate. L’agent est seul et un responsable insiste pour répondre à sa place.",
+  "consignes": [
+   "Joue le scénario d’entretien.",
+   "Écris cinq questions ouvertes.",
+   "Indique la preuve qui recoupe chacune.",
+   "Rédige les notes sans nom de personne."
+  ],
+  "corrige": [
+   "Ouvrir en rappelant que l’on audite le système.",
+   "Exemple : « Que faites-vous quand une alarme arrive alors que vous êtes seul ? »",
+   "Recouper avec l’historique de la centrale et la main courante.",
+   "La surveillance du poste passe avant l’entretien."
+  ],
+  "grille": [
+   "Les questions sont ouvertes",
+   "Chaque réponse a une preuve",
+   "La continuité du poste est préservée",
+   "Les notes restent factuelles"
+  ],
+  "tableaux": [
+   {
+    "legende": "Recoupements",
+    "tete": [
+     "Question",
+     "Preuve"
+    ],
+    "lignes": [
+     [
+      "Levée de doute ?",
+      "Historique horodaté de la centrale"
+     ],
+     [
+      "Relève ?",
+      "Main courante signée"
+     ],
+     [
+      "Recyclages ?",
+      "Attestations et dates"
+     ]
+    ]
+   }
+  ],
+  "simulateur": "#/scenario/entretien",
+  "libelle": "Lancer le scénario d’entretien",
+  "fichier": [
+   "modeles/suivi-audits.xlsx",
+   "Programme, constats et conformité (XLSX)"
+  ]
+ },
+ {
+  "id": "m10tp3",
+  "titre": "TP 3 : rédiger et classer les constats",
+  "duree": "1 h",
+  "livrable": "Trois constats et un plan d’action",
+  "contexte": "Fictif. Sur 12 permis de feu, 2 manquent. Une porte coupe-feu est calée ouverte. Le tableau des recyclages ne signale pas les échéances.",
+  "consignes": [
+   "Joue le scénario des constats.",
+   "Rédige les trois constats : exigence, preuve, écart.",
+   "Propose un classement justifié.",
+   "Sépare correction et action corrective."
+  ],
+  "corrige": [
+   "Permis : 2 sur 12, soit 17 % ; classement à justifier selon la convention et la gravité des travaux.",
+   "Porte : correction immédiate, puis cause (passage de chariots) et solution asservie étudiée.",
+   "Recyclages : sans écart prouvé, c’est une fragilité ; vérifier les dates de chaque agent avant de conclure."
+  ],
+  "grille": [
+   "Chaque constat cite son critère",
+   "La preuve est datée ou chiffrée",
+   "La porte est traitée tout de suite",
+   "La cause est distinguée du symptôme"
+  ],
+  "tableaux": [
+   {
+    "legende": "Extrait corrigé",
+    "tete": [
+     "Constat",
+     "Suite"
+    ],
+    "lignes": [
+     [
+      "2 permis absents sur 12",
+      "Permis d’urgence et contrôle mensuel"
+     ],
+     [
+      "Porte calée",
+      "Retrait immédiat, étude d’une ventouse"
+     ],
+     [
+      "Recyclages",
+      "Contrôle des dates et alerte"
+     ]
+    ]
+   }
+  ],
+  "simulateur": "#/scenario/constats",
+  "libelle": "Lancer le scénario des constats",
+  "fichier": [
+   "modeles/suivi-audits.xlsx",
+   "Programme, constats et conformité (XLSX)"
+  ]
+ },
+ {
+  "id": "m10tp4",
+  "titre": "Atelier Python : suivre les constats d’audit",
+  "duree": "1 h 30",
+  "livrable": "Un script exécuté, complété et un fichier de synthèse",
+  "contexte": "Six constats entièrement fictifs sont écrits dans le script, avec une date de référence fixe pour que tout le monde obtienne le même résultat. Télécharge-le puis lance : python3 suivi_constats.py",
+  "consignes": [
+   "Exécute le script et lis les alertes.",
+   "Explique pourquoi un constat clos sans vérification reste en alerte.",
+   "Ajoute une alerte pour une non-conformité majeure ouverte.",
+   "Ouvre le fichier synthese_constats.csv dans un tableur."
+  ],
+  "corrige": [
+   "Le script signale cause manquante, retard, preuve absente et efficacité non vérifiée.",
+   "L’action faite ne prouve pas que l’écart a disparu.",
+   "Ajout : if c[\"classe\"] == \"NC majeure\" and etat != \"Soldé\": alertes.append(\"NC majeure ouverte\").",
+   "Le CSV ne contient que des données fictives."
+  ],
+  "grille": [
+   "Le script tourne sans erreur",
+   "Les quatre types d’alerte sont compris",
+   "La modification est commentée",
+   "Aucune clôture n’est automatique"
+  ],
+  "tableaux": [
+   {
+    "legende": "Résultats attendus",
+    "tete": [
+     "Mesure",
+     "Valeur"
+    ],
+    "lignes": [
+     [
+      "Constats",
+      "6"
+     ],
+     [
+      "Soldés",
+      "1"
+     ],
+     [
+      "En retard",
+      "2"
+     ]
+    ]
+   }
+  ],
+  "fichier": [
+   "modeles/suivi_constats.py",
+   "Script Python"
+  ]
+ }
+]

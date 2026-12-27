@@ -267,10 +267,10 @@
   "retenir": [
    "ICPE : relever rubriques et seuils avant de conclure.",
    "Charge × potentiel ÷ 1 000.",
-   "Extincteurs avec PFAS : inventaire et remplacement avant 2030.",
+   "PFAS : seuil de 1 mg/L ; extincteurs portatifs utilisables au plus tard le 31 décembre 2030.",
    "OPERAT : déclaration au plus tard le 30 septembre."
   ],
-  "refs": "env fgas pfas operat",
+  "refs": "env l511-1 fgas pfas operat bacs",
   "duree": "2 h 30",
   "temps": [
    [
@@ -297,6 +297,11 @@
     "date": "consulté le 27/12/2026"
    },
    {
+    "titre": "Code de l’environnement, article L511-1 (installations classées)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043978078",
+    "date": "consulté le 27/12/2026"
+   },
+   {
     "titre": "Règlement (UE) 2024/573 sur les gaz à effet de serre fluorés",
     "url": "https://eur-lex.europa.eu/eli/reg/2024/573/oj",
     "date": "consulté le 27/12/2026"
@@ -309,6 +314,11 @@
    {
     "titre": "ADEME, plateforme OPERAT (Éco Énergie Tertiaire)",
     "url": "https://operat.ademe.fr/",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Code de la construction, article R175-2 (décret BACS)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053216492",
     "date": "consulté le 27/12/2026"
    }
   ],
@@ -371,11 +381,45 @@
    },
    {
     "t": "p",
-    "x": "Le contrôle d'étanchéité périodique dépend de la quantité en tonnes équivalent CO2 : charge en kilogrammes × potentiel de réchauffement ÷ 1 000. Pour les gaz de l'annexe I, le seuil d'entrée est de 5 tonnes, avec en principe un contrôle tous les douze mois, six mois à partir de 50 tonnes et trois mois à partir de 500 tonnes ; une détection de fuites adaptée allonge l'intervalle. D'autres gaz ont des seuils en kilogrammes et certains équipements hermétiques des règles particulières."
+    "x": "Le règlement (UE) 2024/573 (article 5) a deux familles de seuils. Gaz de l'annexe I (les HFC, par exemple) : on raisonne en tonnes équivalent CO2 = charge en kilogrammes × potentiel de réchauffement ÷ 1 000, à partir de 5 tonnes. Gaz de l'annexe II, section 1 (certains HFO, par exemple) : on raisonne en kilogrammes, à partir de 1 kg. On compare la valeur exacte au seuil, sans arrondir avant."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Annexe I",
+     "Annexe II, section 1",
+     "Sans détection de fuites",
+     "Avec détection de fuites"
+    ],
+    "lignes": [
+     [
+      "5 à moins de 50 t",
+      "1 à moins de 10 kg",
+      "12 mois",
+      "24 mois"
+     ],
+     [
+      "50 à moins de 500 t",
+      "10 à moins de 100 kg",
+      "6 mois",
+      "12 mois"
+     ],
+     [
+      "500 t ou plus",
+      "100 kg ou plus",
+      "3 mois",
+      "6 mois"
+     ]
+    ],
+    "legende": "Intervalle maximal entre deux contrôles d'étanchéité."
    },
    {
     "t": "p",
-    "x": "Exemple : 12 kg d'un fluide de potentiel 2 088 font 25,1 tonnes équivalent CO2 : contrôle annuel en principe, par un opérateur attesté, avec fiche d'intervention conservée."
+    "x": "Exception : un équipement étiqueté « hermétiquement scellé » est dispensé s'il contient moins de 10 t équivalent CO2 de gaz de l'annexe I, ou moins de 2 kg de gaz de l'annexe II, section 1. Dans un bâtiment résidentiel, la limite est de moins de 3 kg de gaz fluorés. Sans étiquette, pas de dispense. À partir de 500 t ou de 100 kg, certains équipements fixes doivent avoir un système de détection."
+   },
+   {
+    "t": "p",
+    "x": "Exemple : 12 kg d'un fluide de potentiel 2 088 font 25,056 tonnes équivalent CO2 : contrôle annuel sans détection, par un opérateur attesté, avec fiche d'intervention conservée."
    },
    {
     "t": "h",
@@ -383,7 +427,56 @@
    },
    {
     "t": "p",
-    "x": "Le règlement (UE) 2025/1988 restreint les PFAS dans les mousses, par étapes et avec des dérogations : mise sur le marché des extincteurs portatifs concernés à partir d'octobre 2026, extincteurs à mousse résistante à l'alcool en 2027, usage des extincteurs concernés au plus tard jusqu'au 31 décembre 2030. Inventorie tes appareils avec la fiche du fabricant, planifie le remplacement, ne vide jamais un extincteur à l'égout et ne retire pas un appareil sans solution de remplacement en place."
+    "x": "Le règlement (UE) 2025/1988 vise les mousses qui atteignent 1 mg/L pour la somme de tous les PFAS. Interdiction générale de mise sur le marché et d'utilisation : 23 octobre 2030. Des dérogations avancent ou repoussent cette date selon l'usage."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Usage",
+     "Mise sur le marché jusqu'au",
+     "Utilisation jusqu'au"
+    ],
+    "lignes": [
+     [
+      "Extincteurs portatifs",
+      "23 octobre 2026",
+      "31 décembre 2030"
+     ],
+     [
+      "Extincteurs portatifs, mousse résistante aux alcools",
+      "23 avril 2027",
+      "31 décembre 2030"
+     ],
+     [
+      "Formation et essais (hors essais fonctionnels avec rejets contenus)",
+      "23 octobre 2030",
+      "23 avril 2027"
+     ],
+     [
+      "Services d'incendie publics et privés",
+      "23 octobre 2030",
+      "23 avril 2027"
+     ],
+     [
+      "Établissements Seveso, pétrole et gaz en mer, navires (conditions)",
+      "23 octobre 2035",
+      "23 octobre 2035"
+     ],
+     [
+      "Autres usages",
+      "23 octobre 2030",
+      "23 octobre 2030"
+     ]
+    ],
+    "legende": "Échéances à 1 mg/L ou plus, pour la somme des PFAS."
+   },
+   {
+    "t": "p",
+    "x": "L'aviation civile n'a pas la dérogation de 2035. Celle des navires civils vise les mousses déjà à bord avant le 23 octobre 2025. Les services d'incendie intervenant sur des feux industriels de sites Seveso ont un régime à part : relis le texte."
+   },
+   {
+    "t": "p",
+    "x": "Depuis le 23 octobre 2026, l'utilisateur d'une telle mousse doit la réserver aux feux de classe B, réduire les émissions et l'exposition, collecter à part les stocks et déchets (eaux comprises) pour un traitement qui détruit les PFAS, étiqueter stocks et déchets, et tenir un plan de gestion du site, revu chaque année et conservé au moins quinze ans. Ne vide jamais un extincteur à l'égout et ne retire pas un appareil sans solution de remplacement en place."
    },
    {
     "t": "h",
@@ -391,7 +484,11 @@
    },
    {
     "t": "p",
-    "x": "Le dispositif Éco Énergie Tertiaire vise les activités tertiaires d'au moins 1 000 m² : réduire la consommation d'énergie finale de 40 % en 2030, 50 % en 2040 et 60 % en 2050 par rapport à une année de référence, ou atteindre un seuil fixé, et déclarer chaque année sur la plateforme OPERAT au plus tard le 30 septembre. Le décret BACS impose un système d'automatisation au-delà de 290 kW de puissance de chauffage ou de climatisation, puis au-delà de 70 kW pour les bâtiments existants au 1er janvier 2030, avec des exceptions."
+    "x": "Le dispositif Éco Énergie Tertiaire vise les activités tertiaires d'au moins 1 000 m² : réduire la consommation d'énergie finale de 40 % en 2030, 50 % en 2040 et 60 % en 2050 par rapport à une année de référence, ou atteindre un seuil fixé, et déclarer chaque année sur la plateforme OPERAT au plus tard le 30 septembre."
+   },
+   {
+    "t": "p",
+    "x": "Le décret BACS (article R175-2 du Code de la construction) vise les bâtiments tertiaires selon la puissance nominale utile du chauffage ou de la climatisation. Bâtiments existants au-delà de 290 kW : obligation depuis le 1er janvier 2025. Au-delà de 70 kW : lors du renouvellement du système, et au plus tard le 1er janvier 2030. Les bâtiments neufs sont visés selon la date du permis de construire (après le 8 avril 2024 pour le seuil de 70 kW). Dispense possible si le propriétaire produit une étude montrant que l'installation n'est pas réalisable avec un temps de retour sur investissement inférieur à dix ans. L'obligation pèse sur le propriétaire du système."
    },
    {
     "t": "h",
@@ -423,7 +520,11 @@
     "qr": [
      [
       "3 kg d'un fluide de potentiel 2 088 ?",
-      "3 × 2 088 ÷ 1 000 = 6,3 tonnes équivalent CO2 : au-dessus du seuil de 5 tonnes pour un gaz de l'annexe I."
+      "3 × 2 088 ÷ 1 000 = 6,264 tonnes équivalent CO2 : au-dessus du seuil de 5 tonnes pour un gaz de l'annexe I."
+     ],
+     [
+      "Un système non étiqueté hermétique contient 1,5 kg d'un gaz de l'annexe II, section 1 ?",
+      "Au-dessus de 1 kg : contrôle au moins tous les douze mois, ou vingt-quatre avec détection."
      ],
      [
       "Un objectif de −40 % sur 800 MWh de référence ?",
@@ -450,7 +551,7 @@
      ],
      [
       "Calcul",
-      "25,1 tonnes équivalent CO2",
+      "25,056 tonnes équivalent CO2",
       "Note de calcul"
      ],
      [
@@ -519,7 +620,7 @@
    "Une donnée manquante n’est pas un zéro.",
    "Aucune économie ne touche aux équipements de sécurité."
   ],
-  "refs": "env td sp",
+  "refs": "l541-2 r541-45 td sp",
   "duree": "2 h 30",
   "temps": [
    [
@@ -541,8 +642,13 @@
   ],
   "references": [
    {
-    "titre": "Code de l’environnement (Légifrance) : L511-1, L541-1, L541-2",
-    "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074220/",
+    "titre": "Code de l’environnement, article L541-2 (responsabilité du producteur)",
+    "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000023268608",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Code de l’environnement, article R541-45 (bordereaux, Trackdéchets)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044266524",
     "date": "consulté le 27/12/2026"
    },
    {
@@ -615,7 +721,7 @@
    },
    {
     "t": "p",
-    "x": "Les entreprises trient à la source plusieurs flux (papier et carton, métal, plastique, verre, bois, textile, fraction minérale, plâtre) et les biodéchets, selon les règles en vigueur. Les déchets dangereux se suivent avec un bordereau électronique sur Trackdéchets. Un registre chronologique des déchets est tenu ; vérifie ce que la plateforme couvre déjà et ce qui reste à consigner."
+    "x": "Les entreprises trient à la source plusieurs flux (papier et carton, métal, plastique, verre, bois, textile, fraction minérale, plâtre) et les biodéchets, selon les règles en vigueur. Pour les déchets dangereux et les déchets contenant des polluants organiques persistants, celui qui les produit et les remet à un tiers émet un bordereau électronique sur Trackdéchets (article R541-45), quelle que soit la quantité remise à un collecteur professionnel. Principales exceptions : les ménages ; les personnes admises à déposer en déchèterie ou qui remettent leurs déchets à une collecte dédiée ; la remise à un producteur ou à un éco-organisme avec système de collecte agréé, qui émet alors le bordereau ; les transferts transfrontaliers notifiés. Vérifie ta situation avant de conclure à une exception. Un registre chronologique des déchets est tenu ; vérifie ce que la plateforme couvre déjà et ce qui reste à consigner."
    },
    {
     "t": "h",
@@ -789,11 +895,11 @@
   ],
   "retenir": [
    "Publiée le 15 avril 2026.",
-   "Certificats 2015 : fin au 30 avril 2029.",
+   "Nouvelles certifications 2015 jusqu’au 31 octobre 2027 ; certificats 2015 jusqu’au 30 avril 2029.",
    "Contexte environnemental élargi et changements planifiés.",
    "Un certificat ne prouve pas la conformité de chaque installation."
   ],
-  "refs": "iso isochg aci afnor",
+  "refs": "iso isochg aci ukas afnor",
   "duree": "2 h 30",
   "temps": [
    [
@@ -830,6 +936,11 @@
     "date": "consulté le 27/12/2026"
    },
    {
+    "titre": "UKAS, calendrier de transition ISO 14001:2026 (31 octobre 2027)",
+    "url": "https://www.ukas.com/resources/technical-bulletins/ems-iso-14001-2026-transition/",
+    "date": "consulté le 27/12/2026"
+   },
+   {
     "titre": "AFNOR Certification, transition ISO 14001 vers 2026",
     "url": "https://certification.afnor.org/environnement/faq-transition-iso-14001-vers-la-version-2026",
     "date": "consulté le 27/12/2026"
@@ -860,6 +971,10 @@
      [
       "Publication",
       "15 avril 2026"
+     ],
+     [
+      "Dernières nouvelles certifications accréditées selon 2015",
+      "31 octobre 2027"
      ],
      [
       "Fin de validité des certificats 2015",
@@ -1066,7 +1181,7 @@
    "CSRD : plus de 1 000 salariés et 450 M€.",
    "Toute affirmation a une preuve, une date, un périmètre."
   ],
-  "refs": "iso26000 civil csrd",
+  "refs": "iso26000 civil csrd l229-68 empco alleg",
   "duree": "2 h 30",
   "temps": [
    [
@@ -1093,13 +1208,28 @@
     "date": "consulté le 27/12/2026"
    },
    {
-    "titre": "Code civil (Légifrance), article 1833",
-    "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721/",
+    "titre": "Code civil, article 1833",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038589931",
     "date": "consulté le 27/12/2026"
    },
    {
     "titre": "Directive (UE) 2026/470, dite Omnibus I",
     "url": "https://eur-lex.europa.eu/eli/dir/2026/470/oj",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Code de l’environnement, article L229-68 (neutralité carbone)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043960256",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Directive (UE) 2024/825",
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/825/oj",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Ministère de la Transition écologique, allégations environnementales et directive (UE) 2024/825",
+    "url": "https://www.ecologie.gouv.fr/politiques-publiques/renforcement-lencadrement-allegations-environnementales-effets-directive",
     "date": "consulté le 27/12/2026"
    }
   ],
@@ -1132,7 +1262,7 @@
    },
    {
     "t": "p",
-    "x": "La directive CSRD organise un rapport de durabilité. La directive (UE) 2026/470, dite Omnibus I, a relevé les seuils : plus de 1 000 salariés et plus de 450 millions d'euros de chiffre d'affaires net, les deux ensemble. Vérifie la transposition française et le calendrier qui concernent l'entreprise. Les autres peuvent publier volontairement, par exemple avec le référentiel VSME, et reçoivent souvent des demandes de leurs grands clients."
+    "x": "La directive CSRD organise un rapport de durabilité. La directive (UE) 2026/470, dite Omnibus I, a relevé les seuils : plus de 1 000 salariés et plus de 450 millions d'euros de chiffre d'affaires net, les deux ensemble. Pour un groupe, l'entreprise mère apprécie ces seuils sur une base consolidée ; une filiale peut être dispensée de son propre rapport si elle est incluse, aux conditions prévues, dans le rapport consolidé. Les groupes de pays tiers ont des seuils distincts : plus de 450 millions d'euros de chiffre d'affaires dans l'Union, avec une filiale ou une succursale de plus de 200 millions, à partir de l'exercice 2028. Vérifie la transposition française et le calendrier qui concernent l'entreprise. Les autres peuvent publier volontairement, par exemple avec le référentiel VSME, et reçoivent souvent des demandes de leurs grands clients."
    },
    {
     "t": "h",
@@ -1167,10 +1297,22 @@
      ],
      [
       "Neutre en carbone",
-      "Périmètre, réductions réelles et compensation séparés"
+      "À retirer si elle repose sur la compensation ; publier les émissions et les réductions mesurées"
      ]
     ],
     "legende": "Rendre une affirmation vérifiable."
+   },
+   {
+    "t": "h",
+    "x": "La neutralité carbone, sujet à haut risque"
+   },
+   {
+    "t": "p",
+    "x": "En France, à la date de consultation, l'article L229-68 du Code de l'environnement interdit d'écrire dans une publicité qu'un produit ou un service est neutre en carbone sans rendre public : le bilan des émissions directes et indirectes, la démarche pour les éviter puis les réduire avec une trajectoire chiffrée, et les modalités de compensation des émissions restantes."
+   },
+   {
+    "t": "p",
+    "x": "La directive (UE) 2024/825 va plus loin : elle interdit d'affirmer, sur la base d'une compensation, qu'un produit a un impact neutre, réduit ou positif sur le climat. Elle devait s'appliquer à partir du 27 septembre 2026 ; la loi française de transposition n'était pas adoptée à la date de consultation. Les règles sur les pratiques commerciales trompeuses s'appliquent déjà. Règle de prudence : aucune allégation de neutralité fondée sur des crédits, avis juridique avant publication, et état de la transposition revérifié le jour de la décision."
    },
    {
     "t": "h",
@@ -1195,7 +1337,7 @@
     "qr": [
      [
       "Que demandes-tu ?",
-      "Le périmètre, les émissions mesurées, les réductions réalisées, la nature des crédits et le droit de formuler cette allégation."
+      "Le périmètre, les émissions mesurées, les réductions réalisées et la nature des crédits. Et je signale qu'une neutralité fondée sur la compensation est visée par l'interdiction européenne et encadrée par L229-68."
      ],
      [
       "Que proposes-tu à la place ?",

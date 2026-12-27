@@ -1,0 +1,67 @@
+Un audit n'est ni une chasse aux fautes ni une visite de courtoisie. C'est un examen méthodique, fondé sur des preuves, qui compare ce qui se passe réellement à des critères connus à l'avance. L'ISO 19011:2026, publiée le 27 mai 2026, donne des lignes directrices pour auditer les systèmes de management ; elle remplace l'édition 2018. Ce cours reformule les idées sans reproduire la norme, payante et protégée.
+
+@img audit | Programmer, préparer, recueillir les preuves, constater, suivre | L'audit est un cycle, pas une journée.
+
+## Quatre mots à ne pas confondre
+Les critères d'audit sont les références : exigence d'une norme, obligation réglementaire, procédure interne, contrat. La preuve d'audit est une information vérifiable : un enregistrement, une observation, une déclaration recoupée. Le constat est le résultat de la comparaison entre preuve et critère. La conclusion est le jugement d'ensemble, une fois tous les constats examinés.
+
+## Qui audite qui
+@tab Trois familles d'audits.
+Audit | Qui | Exemple
+Première partie (interne) | L'organisme, ou pour son compte | Le service QHSE audite le poste de sécurité
+Seconde partie | Un client ou son représentant | Le propriétaire audite le prestataire de sécurité
+Tierce partie | Un organisme indépendant | Audit de certification ISO 45001
+
+## Ne pas tout appeler « audit »
+Dans un ERP ou un IGH, plusieurs contrôles coexistent et ne se remplacent pas. La vérification réglementaire porte sur une installation et aboutit à un rapport, par un organisme agréé ou un technicien compétent selon le texte. La visite de la commission de sécurité est un contrôle de l'autorité administrative. La maintenance remet ou maintient en état. L'audit, lui, regarde si l'organisation maîtrise le tout : les vérifications sont-elles planifiées, faites, lues, et leurs observations levées ?
+
+## Les principes
+L'ISO 19011 repose sur sept principes : intégrité, présentation impartiale, conscience professionnelle, confidentialité, indépendance, approche fondée sur la preuve et approche par les risques. En pratique, un chef d'équipe n'audite pas la main courante qu'il remplit lui-même : quelqu'un d'autre le fait, ou l'on écrit la limite d'indépendance et comment on la compense.
+
+## Ce que 2026 renforce
+La nouvelle édition développe surtout l'audit à distance : réunions en visioconférence, documents partagés, visite guidée par caméra, lieux virtuels comme un logiciel de gestion de maintenance. Le programme précise les méthodes retenues : sur site, à distance ou mixte. Une porte coupe-feu qui ne se ferme pas seule se vérifie mal sur une photo : la méthode suit le risque.
+
+## Le programme d'audit
+Le programme organise plusieurs audits sur une période. Il fixe des objectifs, un périmètre, des méthodes, des ressources, des compétences et un calendrier. La fréquence n'est pas la même partout : elle suit l'importance du processus, les risques, les changements et les résultats précédents. La direction l'approuve et il est revu quand la situation change : travaux, nouveau prestataire, accident, avis défavorable.
+
+@tab Convention pédagogique fictive : score = criticité (1 à 4) × (résultat précédent 1 à 3 + changement 1 à 3).
+Processus | Calcul | Fréquence proposée
+Maintenance du SSI | 4 × (3 + 2) = 20 | Tous les 6 mois
+Permis de feu | 4 × (2 + 2) = 16 | Tous les 6 mois
+Accueil des prestataires | 3 × (2 + 1) = 9 | Tous les 12 mois
+Gestion des archives | 1 × (1 + 1) = 2 | Tous les 24 mois
+
+La convention retient six mois à partir de 16, douze mois de 8 à 15, vingt-quatre mois en dessous. Ce n'est ni une règle de la norme ni une obligation : chaque organisme écrit ses critères. Elle ne modifie jamais une périodicité réglementaire de vérification.
+
+@cas L'audit toujours reporté
+Le programme du campus fictif prévoit un audit du poste de sécurité chaque novembre ; il a été reporté deux fois.
+? Quel est le constat sur le programme ?
+= Le programme n'est pas réalisé et aucun arbitrage n'est tracé : on ne sait plus si le poste est maîtrisé.
+? Que proposes-tu ?
+= Une date validée par la direction, un auditeur indépendant du poste, un passage de nuit inclus et un suivi trimestriel du programme.
+
+@exo S'entraîner
+? La commission de sécurité est-elle un audit interne ?
+= Non ; c'est un contrôle de l'autorité, qui ne remplace pas l'audit.
+? Criticité 3, résultat précédent 3, changement 3 ?
+= 3 × (3 + 3) = 18 : six mois selon la convention.
+
+@liv Programme d'audit annuel
+Exemple fictif : campus des Trois Quais
+Audit | Période et méthode | Auditeur et critères
+Maintenance SSI | Mars et septembre, sur site | Coordinateur QHSE ; contrats, registre, procédure
+Permis de feu | Avril et octobre, mixte | Chargé de prévention ; procédure, permis archivés
+Prestataire de sécurité | Juin, sur site de nuit | Responsable des services généraux ; contrat
+@fin
+
+## Professional English
+Audit programme | Programme d'audit
+Audit criteria | Critères d'audit
+Audit evidence | Preuve d'audit
+"We will audit this process twice a year." | « Nous auditerons ce processus deux fois par an. »
+
+## Bureautique
+Dans un tableur, calcule le score puis la fréquence avec une formule conditionnelle ; ajoute la date du prochain audit avec la fonction qui décale de plusieurs mois.
+
+## Production personnelle (25 min)
+Choisis quatre processus d'un site inventé, cote-les et justifie le calendrier en cinq lignes.

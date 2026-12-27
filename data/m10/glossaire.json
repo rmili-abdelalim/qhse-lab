@@ -1,0 +1,46 @@
+[
+ {
+  "terme": "Audit",
+  "definition": "Processus méthodique et indépendant qui évalue des preuves par rapport à des critères."
+ },
+ {
+  "terme": "Critère d’audit",
+  "definition": "Référence à laquelle la preuve est comparée."
+ },
+ {
+  "terme": "Preuve d’audit",
+  "definition": "Information vérifiable utile au regard des critères."
+ },
+ {
+  "terme": "Constat",
+  "definition": "Résultat de la comparaison entre preuves et critères."
+ },
+ {
+  "terme": "Programme d’audit",
+  "definition": "Ensemble d’audits organisés sur une période, avec des objectifs."
+ },
+ {
+  "terme": "Plan d’audit",
+  "definition": "Déroulé d’un audit donné."
+ },
+ {
+  "terme": "Correction",
+  "definition": "Action qui élimine l’écart constaté."
+ },
+ {
+  "terme": "Action corrective",
+  "definition": "Action sur la cause pour éviter la répétition."
+ },
+ {
+  "terme": "Efficacité",
+  "definition": "Résultat obtenu par rapport à ce qui était attendu."
+ },
+ {
+  "terme": "Revue de direction",
+  "definition": "Examen planifié du système par la direction, qui décide."
+ },
+ {
+  "terme": "IGH",
+  "definition": "Immeuble de grande hauteur."
+ }
+]

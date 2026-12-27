@@ -1,0 +1,122 @@
+[
+ {
+  "cours": "10-1",
+  "titre": "ISO 19011:2026 et programme d'audit",
+  "points": [
+   "Un audit compare des preuves à des critères.",
+   "L’audit ne remplace ni les vérifications ni la commission.",
+   "On n’audite pas son propre travail.",
+   "La fréquence suit les risques, les changements et les résultats."
+  ],
+  "questions": [
+   [
+    "Critère ?",
+    "La référence comparée."
+   ],
+   [
+    "Trois parties ?",
+    "Interne, client, organisme indépendant."
+   ],
+   [
+    "Commission ?",
+    "Contrôle de l’autorité, pas un audit."
+   ]
+  ]
+ },
+ {
+  "cours": "10-2",
+  "titre": "Préparer un audit",
+  "points": [
+   "Pas de critère, pas de constat.",
+   "L’auditeur choisit son échantillon.",
+   "L’auditeur ne manœuvre pas les équipements de sécurité.",
+   "Aucune donnée sensible dans une IA."
+  ],
+  "questions": [
+   [
+    "Avant tout ?",
+    "Objectif, périmètre, critères."
+   ],
+   [
+    "Échantillon ?",
+    "Choisi par l’auditeur."
+   ],
+   [
+    "Essai SSI ?",
+    "Personne habilitée, compensation."
+   ]
+  ]
+ },
+ {
+  "cours": "10-3",
+  "titre": "Conduire un entretien",
+  "points": [
+   "Dire, montrer, écrire.",
+   "On audite le système, pas la personne.",
+   "Un danger immédiat est signalé tout de suite.",
+   "La nuit fait partie du périmètre."
+  ],
+  "questions": [
+   [
+    "Recouper ?",
+    "Dire, montrer, écrire."
+   ],
+   [
+    "Danger immédiat ?",
+    "Alerte sans attendre."
+   ],
+   [
+    "Clôture ?",
+    "Aucune surprise ensuite."
+   ]
+  ]
+ },
+ {
+  "cours": "10-4",
+  "titre": "Constats, rapport et suivi",
+  "points": [
+   "Exigence, preuve, écart, risque.",
+   "Correction : le problème ; action corrective : la cause.",
+   "Faite ne veut pas dire efficace.",
+   "La clôture est décidée par une personne."
+  ],
+  "questions": [
+   [
+    "Constat ?",
+    "Exigence, preuve, écart."
+   ],
+   [
+    "Correction ?",
+    "Traite le problème."
+   ],
+   [
+    "Corrective ?",
+    "Traite la cause."
+   ]
+  ]
+ },
+ {
+  "cours": "10-5",
+  "titre": "Conformité et revue de direction",
+  "points": [
+   "Conforme, non conforme ou non évalué.",
+   "Le registre de sécurité ne prouve pas la levée des observations.",
+   "Une revue produit des décisions.",
+   "On garde l’échéance initiale."
+  ],
+  "questions": [
+   [
+    "Trois résultats ?",
+    "Conforme, non conforme, non évalué."
+   ],
+   [
+    "Registre ERP ?",
+    "R143-44."
+   ],
+   [
+    "Revue ?",
+    "Des décisions."
+   ]
+  ]
+ }
+]
