@@ -18,7 +18,7 @@ Entrée | Rapport de vérification ou prescription
 Sortie | Réserve close avec preuve
 Interfaces | Poste, mainteneur, achats, direction
 Risques | Rapport non lu, devis bloqué, clôture sans essai
-Indicateur | Part des réserves critiques compensées le jour même
+Indicateur | Part des réserves critiques avec mesures immédiates tracées
 Enregistrements | Registre, bon d'intervention, procès-verbal d'essai
 
 Ajoute un logigramme avec les décisions : la réserve est-elle critique ? Le devis dépasse-t-il le seuil de signature ? L'essai est-il réussi ?

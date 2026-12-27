@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1111" viewBox="0 0 720 1111" role="img" aria-labelledby="titre description">
+<title id="titre">ISO 9001 : sept rubriques</title><desc id="description">4 · Contexte → 5 · Direction → 6 · Planification → 7 · Support → 8 · Réalisation → 9 · Évaluation → 10 · Amélioration. Les résultats nourrissent une nouvelle planification.</desc>
+<rect width="720" height="1111" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">ISO 9001 : sept rubriques</text>
+<rect x="24" y="103" width="602" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="325.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">4 · Contexte</text>
+<path d="M325.0 181 L325.0 210" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 195.0 L325.0 210 L334.0 195.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="212" width="602" height="75" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="325.0" y="260.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">5 · Direction</text>
+<path d="M325.0 290 L325.0 319" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 304.0 L325.0 319 L334.0 304.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="321" width="602" height="75" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="325.0" y="369.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">6 · Planification</text>
+<path d="M325.0 399 L325.0 428" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 413.0 L325.0 428 L334.0 413.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="430" width="602" height="75" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="325.0" y="478.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">7 · Support</text>
+<path d="M325.0 508 L325.0 537" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 522.0 L325.0 537 L334.0 522.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="539" width="602" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="325.0" y="587.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">8 · Réalisation</text>
+<path d="M325.0 617 L325.0 646" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 631.0 L325.0 646 L334.0 631.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="648" width="602" height="75" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="325.0" y="696.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">9 · Évaluation</text>
+<path d="M325.0 726 L325.0 755" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 740.0 L325.0 755 L334.0 740.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="757" width="602" height="75" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="325.0" y="805.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">10 · Amélioration</text>
+<path d="M626 794 H681 V141 H648" fill="none" stroke="#75D1EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M648 141 L626 141" fill="none" stroke="#75D1EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M641.0 132.0 L626 141 L641.0 150.0" fill="none" stroke="#75D1EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="866" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="914.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Les résultats nourrissent une</text>
+<text x="360.0" y="955.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">nouvelle planification.</text>
+<text x="360" y="1030" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Repères pédagogiques, pas le texte de</text>
+<text x="360" y="1071" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">la norme.</text>
+</g></svg>

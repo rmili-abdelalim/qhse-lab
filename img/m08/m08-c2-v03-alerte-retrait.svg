@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1011" viewBox="0 0 720 1011" role="img" aria-labelledby="titre description">
+<title id="titre">Alerte et droit de retrait</title><desc id="description">Motif raisonnable de danger grave et imminent pour la vie ou santé ; alerte immédiate employeur ; retrait possible, sans créer un autre danger grave et imminent pour autrui ; aucune sanction ni retenue dans les conditions légales.</desc>
+<rect width="720" height="1011" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Alerte et droit de retrait</text>
+<rect x="24" y="103" width="672" height="157" rx="22" fill="#17344B"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">Motif raisonnable de danger grave</text>
+<text x="360.0" y="192.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">et imminent pour ma vie ou ma</text>
+<text x="360.0" y="233.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">santé ?</text>
+<path d="M360 260 V288 H185 V318 M360 288 H535 V318" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="318" width="322" height="312" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="328" width="302" height="60" rx="14" fill="#FFF0E1"/>
+<text x="46" y="361" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Oui</text>
+<text x="46" y="420" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Alerter</text>
+<text x="46" y="461" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">immédiatement</text>
+<text x="46" y="502" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">l’employeur.</text>
+<text x="46" y="543" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Retrait possible.</text>
+<rect x="374" y="318" width="322" height="312" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="384" y="328" width="302" height="60" rx="14" fill="#E5F4F8"/>
+<text x="396" y="361" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Non / incertain</text>
+<text x="396" y="420" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Signaler le</text>
+<text x="396" y="461" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">risque ou la</text>
+<text x="396" y="502" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">défectuosité et</text>
+<text x="396" y="543" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">demander des</text>
+<text x="396" y="584" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">mesures.</text>
+<rect x="24" y="652" width="672" height="271" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="662" width="652" height="60" rx="14" fill="#E5F3EA"/>
+<text x="46" y="695" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Retrait : conditions</text>
+<text x="46" y="754" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Ne pas créer pour autrui un nouveau</text>
+<text x="46" y="795" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">danger grave et imminent. Aucune</text>
+<text x="46" y="836" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">sanction ni retenue de salaire si motif</text>
+<text x="46" y="877" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">raisonnable.</text>
+<text x="360" y="971" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">L4131-1, L4131-3 et L4132-1</text>
+</g></svg>

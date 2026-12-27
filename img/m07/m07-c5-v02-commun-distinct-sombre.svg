@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1329" viewBox="0 0 720 1329" role="img" aria-labelledby="titre description">
+<title id="titre">En commun et distinct</title><desc id="description">Maîtrise documentaire → Évaluation des risques professionnels et document unique ; Compétences et formation → Aspects et impacts sur l’environnement ; Audit interne et revue de direction → Exigences des clients sur la prestation ; Non-conformités et actions → Participation et consultation des travailleurs ; Veille réglementaire → Textes applicables à chaque domaine. Aucune certification ne remplace le DUERP, les vérifications réglementaires ni le CSE lorsqu’il est requis.</desc>
+<rect width="720" height="1329" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">En commun et distinct</text>
+<rect x="24" y="103" width="322" height="75" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="185.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">En commun</text>
+<rect x="374" y="103" width="322" height="75" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="535.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Distinct</text>
+<rect x="24" y="196" width="322" height="198" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="185.0" y="285.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Maîtrise</text>
+<text x="185.0" y="326.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">documentaire</text>
+<rect x="374" y="196" width="322" height="198" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="535.0" y="244.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Évaluation des</text>
+<text x="535.0" y="285.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">risques</text>
+<text x="535.0" y="326.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">professionnels et</text>
+<text x="535.0" y="367.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">document unique</text>
+<path d="M348 295.0 L372 295.0" fill="none" stroke="#B9CAD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357.0 304.0 L372 295.0 L357.0 286.0" fill="none" stroke="#B9CAD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="409" width="322" height="157" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="185.0" y="478.2" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Compétences et</text>
+<text x="185.0" y="519.2" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">formation</text>
+<rect x="374" y="409" width="322" height="157" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="535.0" y="457.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Aspects et</text>
+<text x="535.0" y="498.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">impacts sur</text>
+<text x="535.0" y="539.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">l’environnement</text>
+<path d="M348 487.5 L372 487.5" fill="none" stroke="#B9CAD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357.0 496.5 L372 487.5 L357.0 478.5" fill="none" stroke="#B9CAD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="581" width="322" height="157" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="185.0" y="629.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Audit interne et</text>
+<text x="185.0" y="670.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">revue de</text>
+<text x="185.0" y="711.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">direction</text>
+<rect x="374" y="581" width="322" height="157" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="535.0" y="629.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Exigences des</text>
+<text x="535.0" y="670.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">clients sur la</text>
+<text x="535.0" y="711.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">prestation</text>
+<path d="M348 659.5 L372 659.5" fill="none" stroke="#B9CAD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357.0 668.5 L372 659.5 L357.0 650.5" fill="none" stroke="#B9CAD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="753" width="322" height="157" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="185.0" y="822.2" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Non-conformités</text>
+<text x="185.0" y="863.2" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">et actions</text>
+<rect x="374" y="753" width="322" height="157" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="535.0" y="801.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Participation et</text>
+<text x="535.0" y="842.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">consultation des</text>
+<text x="535.0" y="883.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">travailleurs</text>
+<path d="M348 831.5 L372 831.5" fill="none" stroke="#B9CAD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357.0 840.5 L372 831.5 L357.0 822.5" fill="none" stroke="#B9CAD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="925" width="322" height="157" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="185.0" y="994.2" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Veille</text>
+<text x="185.0" y="1035.2" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">réglementaire</text>
+<rect x="374" y="925" width="322" height="157" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="535.0" y="973.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Textes</text>
+<text x="535.0" y="1014.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">applicables à</text>
+<text x="535.0" y="1055.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">chaque domaine</text>
+<path d="M348 1003.5 L372 1003.5" fill="none" stroke="#B9CAD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357.0 1012.5 L372 1003.5 L357.0 994.5" fill="none" stroke="#B9CAD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="1103" width="672" height="198" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="1151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Aucune certification ne remplace</text>
+<text x="360.0" y="1192.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">le DUERP, les vérifications</text>
+<text x="360.0" y="1233.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">réglementaires ni le CSE lorsqu’il</text>
+<text x="360.0" y="1274.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">est requis.</text>
+</g></svg>

@@ -830,7 +830,7 @@
      ],
      [
       "Indicateur",
-      "Part des réserves critiques compensées le jour même"
+      "Part des réserves critiques avec mesures immédiates tracées"
      ],
      [
       "Enregistrements",
@@ -1186,6 +1186,10 @@
      ]
     ],
     "legende": "Cinq pourquoi, exemple fictif."
+   },
+   {
+    "t": "p",
+    "x": "La recherche est itérative : le nombre de questions n’est pas fixé à cinq, et chaque cause se vérifie avant d’agir."
    },
    {
     "t": "h",
@@ -1645,7 +1649,7 @@
       "98 %"
      ],
      [
-      "Anomalies critiques compensées le jour même",
+      "Anomalies critiques : mesures immédiates tracées",
       "Sécurité",
       "100 %",
       "100 %"
@@ -1730,6 +1734,10 @@
      ]
     ],
     "fichier": "modeles/livrable-7-5.docx"
+   },
+   {
+    "t": "p",
+    "x": "Pour une anomalie critique, les mesures adaptées sont prises sans délai, avec une restriction d’exploitation si la protection ne peut pas être assurée, et leur mise en œuvre est prouvée. Ces mesures ne remplacent pas la réparation définitive."
    },
    {
     "t": "h",

@@ -1017,5 +1017,346 @@
     }
    ]
   }
+ },
+ "7-1": {
+  "tete": {
+   "l": "img/m07/m07-c1-v01-quatre-notions.svg",
+   "d": "img/m07/m07-c1-v01-quatre-notions-sombre.svg",
+   "w": 720,
+   "h": 948,
+   "alt": "Quatre notions. Conformité : L'exigence est-elle respectée ? Essai hebdomadaire du SSI fait et noté ; Satisfaction : Comment le client perçoit-il le service ? Délai de réponse jugé trop long ; Performance : Atteint-on l'objectif visé ? 95 % des rondes à l'heure ; Efficience : Avec quels moyens ? Même résultat avec moins de ressaisies",
+   "legende": "Quatre questions différentes sur une même prestation."
+  },
+  "sections": {
+   "Rendre une exigence vérifiable": [
+    {
+     "l": "img/m07/m07-c1-v02-exigence-verifiable.svg",
+     "d": "img/m07/m07-c1-v02-exigence-verifiable-sombre.svg",
+     "w": 720,
+     "h": 1139,
+     "alt": "Rendre une exigence vérifiable. Avant : Intervenir rapidement. ; Après · qui et quoi : Agent désigné : intervenir après alerte au poste. ; Quand : Moins de dix minutes après l’alerte, jour comme nuit. ; Preuve : Heure et action tracées en main courante.. Exemple fictif de délai contractuel, non réglementaire.",
+     "legende": "Exemple fictif : un délai de contrat, pas une règle légale."
+    }
+   ],
+   "Un calcul utile : le taux de conformité": [
+    {
+     "l": "img/m07/m07-c1-v03-taux-couverture.svg",
+     "d": "img/m07/m07-c1-v03-taux-couverture-sombre.svg",
+     "w": 720,
+     "h": 721,
+     "alt": "Conformité et couverture. 56 rondes prévues, 48 réalisées, 45 complètes : conformité des rondes réalisées 93,75 %, couverture 85,7 %.",
+     "legende": "Toujours lire le taux avec la couverture."
+    }
+   ]
+  }
+ },
+ "7-2": {
+  "tete": {
+   "l": "img/m07/m07-c2-v01-articles-4-10.svg",
+   "d": "img/m07/m07-c2-v01-articles-4-10-sombre.svg",
+   "w": 720,
+   "h": 1111,
+   "alt": "ISO 9001 : sept rubriques. 4 · Contexte → 5 · Direction → 6 · Planification → 7 · Support → 8 · Réalisation → 9 · Évaluation → 10 · Amélioration. Les résultats nourrissent une nouvelle planification.",
+   "legende": "Repère pédagogique, sans le texte de la norme."
+  },
+  "sections": {
+   "Mener une transition 2015 vers 2026": [
+    {
+     "l": "img/m07/m07-c2-v02-transition-2026.svg",
+     "d": "img/m07/m07-c2-v02-transition-2026-sombre.svg",
+     "w": 720,
+     "h": 1155,
+     "alt": "Transition ISO 9001. 16 septembre 2026 : Publication de la nouvelle édition. ; Préparer la transition : Comparer, lister les écarts, planifier, former. ; Vérifier le système : Audit interne, revue de direction, audit de transition. ; 30 septembre 2029 : Fin de transition des organisations déjà certifiées 2015.. Audit et échéances à convenir avec le certificateur.",
+     "legende": "Calendrier des audits à confirmer avec le certificateur."
+    }
+   ],
+   "La certification, précisément": [
+    {
+     "l": "img/m07/m07-c2-v03-portee-certificat.svg",
+     "d": "img/m07/m07-c2-v03-portee-certificat-sombre.svg",
+     "w": 720,
+     "h": 743,
+     "alt": "Ce que prouve un certificat. Atteste : Conformité d’un système de management audité par un tiers, sur son périmètre et ses sites. ; N’atteste pas : Qu’un équipement particulier fonctionne, ni la conformité réglementaire de chaque installation.. Un certificat ne remplace jamais un essai technique.",
+     "legende": "Un certificat ne remplace pas un essai technique."
+    }
+   ]
+  }
+ },
+ "7-3": {
+  "tete": {
+   "l": "img/m07/m07-c3-v01-cartographie.svg",
+   "d": "img/m07/m07-c3-v01-cartographie-sombre.svg",
+   "w": 720,
+   "h": 825,
+   "alt": "Cartographie des processus. Pilotage : Objectifs, risques, revue de direction. ; Réalisation : Rondes, alerte, permis de feu, suivi des réserves. ; Support : Formation, achats, documents, informatique.. La réalisation s’appuie sur le pilotage et le support.",
+   "legende": "Une carte courte, reliée au travail réel."
+  },
+  "sections": {
+   "Documents et enregistrements": [
+    {
+     "l": "img/m07/m07-c3-v02-consigne-enregistrement.svg",
+     "d": "img/m07/m07-c3-v02-consigne-enregistrement-sombre.svg",
+     "w": 720,
+     "h": 661,
+     "alt": "Consigne ou enregistrement ?. Consigne : Dit comment faire. Version en vigueur maîtrisée. ; Enregistrement : Dit ce qui s’est passé. Correction traçable, datée et signée ; pas de réécriture silencieuse.. La preuve reste identifiable.",
+     "legende": "La consigne dit comment faire, l’enregistrement dit ce qui s’est passé."
+    },
+    {
+     "l": "img/m07/m07-c3-v03-poste-nuit-800.webp",
+     "d": "img/m07/m07-c3-v03-poste-nuit-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Agent de nuit consultant un classeur au poste de sécurité, autres documents rangés séparément.",
+     "g": "img/m07/m07-c3-v03-poste-nuit-1600.webp",
+     "legende": "La bonne version du document doit être accessible à toute heure."
+    }
+   ]
+  }
+ },
+ "7-4": {
+  "tete": {
+   "l": "img/m07/m07-c4-v01-traiter-ecart.svg",
+   "d": "img/m07/m07-c4-v01-traiter-ecart-sombre.svg",
+   "w": 720,
+   "h": 860,
+   "alt": "Protéger, comprendre, vérifier. Protéger · correction immédiate → Décrire · exigence, fait, preuve → Rechercher la cause → Action corrective → Vérifier l’efficacité → Clore avec preuve. La sécurité passe avant la fiche.",
+   "legende": "La sécurité passe avant la fiche."
+  },
+  "sections": {
+   "Chercher la cause": [
+    {
+     "l": "img/m07/m07-c4-v02-cinq-pourquoi.svg",
+     "d": "img/m07/m07-c4-v02-cinq-pourquoi-sombre.svg",
+     "w": 720,
+     "h": 1360,
+     "alt": "Cinq pourquoi : chercher les causes. Pourquoi la porte est-elle calée ? : Les livreurs passent avec les deux mains prises ; Pourquoi passent-ils par là ? : Le quai habituel est fermé la nuit ; Pourquoi est-il fermé ? : L'horaire du contrat n'a pas été mis à jour ; Pourquoi ? : Aucun examen des changements d'horaires avec la sécurité ; Cause à traiter : Les changements d'exploitation ne passent pas par une analyse. Exemple fictif : rechercher des causes vérifiées, pas des fautes.",
+     "legende": "Méthode itérative : le nombre de questions n’est pas fixé, chaque cause se vérifie."
+    }
+   ],
+   "Le coût de la non-qualité": [
+    {
+     "l": "img/m07/m07-c4-v03-cout-qualite.svg",
+     "d": "img/m07/m07-c4-v03-cout-qualite-sombre.svg",
+     "w": 720,
+     "h": 742,
+     "alt": "Coût de la non-qualité. Prévention 4 000 €, évaluation 3 000 €, défaillance interne 7 500 €, externe 9 500 €. Non-qualité 17 000 €, total 24 000 €.",
+     "legende": "Montants fictifs."
+    }
+   ],
+   "Prioriser avec un Pareto": [
+    {
+     "l": "img/m07/m07-c4-v04-pareto.svg",
+     "d": "img/m07/m07-c4-v04-pareto-sombre.svg",
+     "w": 720,
+     "h": 1168,
+     "alt": "Pareto des écarts. 40 écarts : 18 traçabilité, 10 retard prestataire, 6 portes calées, 4 consigne obsolète, 2 autres ; cumul 45, 70, 85, 95, 100 %.",
+     "legende": "La fréquence ne fixe pas à elle seule la priorité de sécurité."
+    }
+   ]
+  }
+ },
+ "7-5": {
+  "tete": {
+   "l": "img/m07/m07-c5-v01-trois-regards.svg",
+   "d": "img/m07/m07-c5-v01-trois-regards-sombre.svg",
+   "w": 720,
+   "h": 815,
+   "alt": "Une intervention, trois regards. Qualité : travail conforme ? Santé et sécurité : qui est exposé ? Environnement : quels rejets et déchets ?",
+   "legende": "Une même intervention, trois questions."
+  },
+  "sections": {
+   "Mettre en commun, garder distinct": [
+    {
+     "l": "img/m07/m07-c5-v02-commun-distinct.svg",
+     "d": "img/m07/m07-c5-v02-commun-distinct-sombre.svg",
+     "w": 720,
+     "h": 1329,
+     "alt": "En commun et distinct. Maîtrise documentaire → Évaluation des risques professionnels et document unique ; Compétences et formation → Aspects et impacts sur l’environnement ; Audit interne et revue de direction → Exigences des clients sur la prestation ; Non-conformités et actions → Participation et consultation des travailleurs ; Veille réglementaire → Textes applicables à chaque domaine. Aucune certification ne remplace le DUERP, les vérifications réglementaires ni le CSE lorsqu’il est requis.",
+     "legende": "On mutualise la méthode, pas les obligations."
+    }
+   ],
+   "Construire un tableau de bord court": [
+    {
+     "l": "img/m07/m07-c5-v03-tableau-de-bord.svg",
+     "d": "img/m07/m07-c5-v03-tableau-de-bord-sombre.svg",
+     "w": 720,
+     "h": 1189,
+     "alt": "Tableau de bord court. Valeurs et cibles fictives : réserves 85/100 ; rondes 96/98 ; anomalies critiques 100/100 ; actions prévention 70/90 ; extincteurs 90/100 ; déchets 100/100.",
+     "legende": "Valeurs et cibles fictives."
+    }
+   ]
+  }
+ },
+ "8-1": {
+  "tete": {
+   "l": "img/m08/m08-c1-v01-edition-en-vigueur.svg",
+   "d": "img/m08/m08-c1-v01-edition-en-vigueur-sombre.svg",
+   "w": 720,
+   "h": 1032,
+   "alt": "ISO 45001 : quelle édition ?. 2018 : Édition publiée en vigueur. ; 2024 : Amendement 1 en vigueur. ; 2026 : ISO/DIS 45001 : projet, non applicable comme édition finale. ; 2027 (prévision) : Nouvelle édition attendue au premier semestre, sans garantie.. Situation au 27 décembre 2026.",
+   "legende": "Situation au 27 décembre 2026."
+  },
+  "sections": {
+   "La norme et la loi": [
+    {
+     "l": "img/m08/m08-c1-v02-norme-et-loi.svg",
+     "d": "img/m08/m08-c1-v02-norme-et-loi-sombre.svg",
+     "w": 720,
+     "h": 702,
+     "alt": "La norme et la loi. Norme ISO 45001 : Certification volontaire ; système de management SST. ; Loi : Obligations de prévention, évaluation des risques et document unique : L4121-1 à L4121-3.. La certification ne remplace aucune obligation légale.",
+     "legende": "La certification ne remplace aucune obligation légale."
+    }
+   ],
+   "Périmètre": [
+    {
+     "l": "img/m08/m08-c1-v03-ronde-nuit-800.webp",
+     "d": "img/m08/m08-c1-v03-ronde-nuit-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Agent muni d’une lampe et d’une radio en ronde de nuit dans un local technique.",
+     "g": "img/m08/m08-c1-v03-ronde-nuit-1600.webp",
+     "legende": "La prévention inclut la nuit ; vérifier les moyens d’alerte et de secours."
+    }
+   ]
+  }
+ },
+ "8-2": {
+  "tete": {
+   "l": "img/m08/m08-c2-v01-consulter-participer.svg",
+   "d": "img/m08/m08-c2-v01-consulter-participer-sombre.svg",
+   "w": 720,
+   "h": 683,
+   "alt": "Consulter et participer. Informer → Consulter avant de décider → Associer à l’analyse et au choix des mesures → Répondre avec une date. Y compris les travailleurs de nuit.",
+   "legende": "La nuit compte aussi."
+  },
+  "sections": {
+   "Le rôle de la direction": [
+    {
+     "l": "img/m08/m08-c2-v02-preuve-imitation.svg",
+     "d": "img/m08/m08-c2-v02-preuve-imitation-sombre.svg",
+     "w": 720,
+     "h": 1075,
+     "alt": "Preuve ou imitation ?. Une affiche de politique → Budget et échéance décidés sur une réserve ; Une visite annoncée en journée → Visite de terrain de nuit avec suites écrites ; « Faites attention » → Travaux arrêtés quand un risque grave apparaît ; Boîte à idées jamais ouverte → Signalement suivi d'une réponse datée. Exemples fictifs · chercher la preuve.",
+     "legende": "Chercher la preuve, pas l’affichage."
+    }
+   ],
+   "Droit d'alerte et de retrait": [
+    {
+     "l": "img/m08/m08-c2-v03-alerte-retrait.svg",
+     "d": "img/m08/m08-c2-v03-alerte-retrait-sombre.svg",
+     "w": 720,
+     "h": 1011,
+     "alt": "Alerte et droit de retrait. Motif raisonnable de danger grave et imminent pour la vie ou santé ; alerte immédiate employeur ; retrait possible, sans créer un autre danger grave et imminent pour autrui ; aucune sanction ni retenue dans les conditions légales.",
+     "legende": "Alerter tout de suite, sans mettre autrui en danger."
+    }
+   ]
+  }
+ },
+ "8-3": {
+  "tete": {
+   "l": "img/m08/m08-c3-v01-hierarchie-mesures.svg",
+   "d": "img/m08/m08-c3-v01-hierarchie-mesures-sombre.svg",
+   "w": 720,
+   "h": 934,
+   "alt": "Les mesures dans l’ordre. Éliminer → Substituer → Moyens techniques et organisation → Mesures administratives, dont formation → Équipements de protection individuelle. Le Code du travail fixe neuf principes généraux de prévention.",
+   "legende": "L’équipement individuel vient en dernier."
+  },
+  "sections": {
+   "Le document unique": [
+    {
+     "l": "img/m08/m08-c3-v02-danger-document.svg",
+     "d": "img/m08/m08-c3-v02-danger-document-sombre.svg",
+     "w": 720,
+     "h": 1223,
+     "alt": "Du danger au DUERP. Observer : Travail réel, y compris horaires de nuit. ; Identifier : Danger et personnes exposées. ; Évaluer : Risques et maîtrise existante. ; Transcrire : Document unique d’évaluation des risques professionnels. ; Mettre à jour : Annuellement dès 11 salariés ; tout effectif : aménagement important ou information nouvelle intéressant un risque.",
+     "legende": "Partir du travail réel."
+    }
+   ],
+   "Coter et comparer sans s'illusionner": [
+    {
+     "l": "img/m08/m08-c3-v03-cotation.svg",
+     "d": "img/m08/m08-c3-v03-cotation-sombre.svg",
+     "w": 720,
+     "h": 1145,
+     "alt": "Cotation : gravité × fréquence. Grille pédagogique de 1 à 4 par axe, produits 1 à 16. Relamping : gravité 4, fréquence 2 = 8.",
+     "legende": "Grille pédagogique : la cotation aide à discuter, elle ne décide pas seule."
+    }
+   ]
+  }
+ },
+ "8-4": {
+  "tete": {
+   "l": "img/m08/m08-c4-v01-plan-prevention.svg",
+   "d": "img/m08/m08-c4-v01-plan-prevention-sombre.svg",
+   "w": 720,
+   "h": 1382,
+   "alt": "Plan de prévention. Inspection commune et analyse, plan arrêté si interférences. Écrit obligatoire si 400 h au moins sur période ≤12 mois ou travaux dangereux listés ; y compris sous-traitants, même si seuil atteint en cours d’exécution.",
+   "legende": "Deux questions : faut-il un plan, et doit-il être écrit ?"
+  },
+  "sections": {
+   "Achats et intervenants extérieurs": [
+    {
+     "l": "img/m08/m08-c4-v04-inspection-commune-800.webp",
+     "d": "img/m08/m08-c4-v04-inspection-commune-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Deux responsables casqués examinent le local technique et les accès avant intervention.",
+     "g": "img/m08/m08-c4-v04-inspection-commune-1600.webp",
+     "legende": "Inspection commune préalable : observer les interférences et convenir des mesures avant les travaux."
+    }
+   ],
+   "Plan de prévention : deux questions différentes": [
+    {
+     "l": "img/m08/m08-c4-v02-suivi-intervention.svg",
+     "d": "img/m08/m08-c4-v02-suivi-intervention-sombre.svg",
+     "w": 720,
+     "h": 1130,
+     "alt": "Suivre une intervention. Avant : Compétences, habilitations, risques réciproques, consignes, secours Preuve : Dossier, inspection commune, plan si requis ; Pendant : Conditions réelles, permis, protections maintenues, changements Preuve : Permis, visites, main courante ; Après : Lieu rendu sûr, protections remises en service, réserves Preuve : Essai, réception, clôture. Les protections sont remises en service et vérifiées avant clôture.",
+     "legende": "Rien n’est clos sans remise en service vérifiée."
+    }
+   ],
+   "Travail isolé de nuit des entreprises extérieures": [
+    {
+     "l": "img/m08/m08-c4-v03-travail-isole.svg",
+     "d": "img/m08/m08-c4-v03-travail-isole-sombre.svg",
+     "w": 720,
+     "h": 1541,
+     "alt": "Travail isolé de nuit. Isolement : Qui voit ou entend l'intervenant ? Preuve : Binôme ou moyen retenu au plan ; Alerte : L'appareil fonctionne-t-il à cet endroit précis, même sans mouvement ou parole ? Preuve : Essai sur place ; Délai : Combien de temps pour atteindre la victime ? Preuve : Temps mesuré, accès et clés ; Secours : Qui appelle, qui guide, qui ouvre ? Preuve : Rôles nommés ; Panne : Que fait-on si le moyen d'alerte tombe en panne ? Preuve : Arrêt de l'intervention. Le chef de l’entreprise extérieure organise un secours à bref délai.",
+     "legende": "Le secours doit être réellement possible à bref délai."
+    }
+   ]
+  }
+ },
+ "8-5": {
+  "tete": {
+   "l": "img/m08/m08-c5-v01-arbre-causes.svg",
+   "d": "img/m08/m08-c5-v01-arbre-causes-sombre.svg",
+   "w": 720,
+   "h": 1204,
+   "alt": "Arbre des causes : entorse. Entorse causée par chute escalier B ; chute liée au câble au sol ET à la marche peu visible ; câble = alimentation provisoire ET passage non protégé ; marche = deux luminaires éteints ; luminaires = défaut signalé depuis douze jours ET intervention non programmée.",
+   "legende": "Exemple fictif : des faits reliés, pas des fautes."
+  },
+  "sections": {
+   "Les délais de déclaration": [
+    {
+     "l": "img/m08/m08-c5-v02-delais-declaration.svg",
+     "d": "img/m08/m08-c5-v02-delais-declaration-sombre.svg",
+     "w": 720,
+     "h": 1148,
+     "alt": "Déclaration d’accident. Victime → employeur : Le jour même, au plus tard 24 h, sauf motif légal. ; Employeur → CPAM : Dans les 48 h (dimanches et jours fériés exclus). ; Accident mortel → inspection du travail : Employeur : immédiatement, au plus tard 12 h après décès ; si connaissance prouvée après ces 12 h, délai depuis cette connaissance.. Ne pas attendre : les secours et la prise en charge restent prioritaires.",
+     "legende": "Les secours d’abord, puis les déclarations."
+    }
+   ],
+   "Recueillir des faits": [
+    {
+     "l": "img/m08/m08-c5-v03-fait-jugement.svg",
+     "d": "img/m08/m08-c5-v03-fait-jugement-sombre.svg",
+     "w": 720,
+     "h": 579,
+     "alt": "Un fait ou un jugement ?. Jugement : « Il était imprudent ». ; Fait observable : « Il portait le carton à deux mains ».. Rechercher des faits recoupés et les circonstances.",
+     "legende": "Noter ce qu’on a vu, recoupé."
+    }
+   ]
+  }
  }
 }

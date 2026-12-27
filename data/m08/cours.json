@@ -114,7 +114,7 @@
      ],
      [
       "Nouvelle édition",
-      "Attendue en 2027, date non garantie",
+      "Prévue au premier semestre 2027, sans garantie",
       "Transition à préparer quand elle sera publiée et ses modalités connues"
      ]
     ],
@@ -1022,6 +1022,10 @@
    {
     "t": "p",
     "x": "Une intervention courte peut donc exiger un plan sans que l'écrit soit imposé. L'écrire reste une bonne pratique : on peut prouver ce qui a été décidé."
+   },
+   {
+    "t": "p",
+    "x": "Les 400 heures comptent aussi celles des entreprises sous-traitantes. Si l’on découvre en cours d’exécution que le seuil sera atteint, le plan est alors établi par écrit (article R4512-7)."
    },
    {
     "t": "h",

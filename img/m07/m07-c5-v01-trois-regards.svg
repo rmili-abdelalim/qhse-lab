@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="815" viewBox="0 0 720 815" role="img" aria-labelledby="titre description">
+<title id="titre">Une intervention, trois regards</title><desc id="description">Qualité : travail conforme ? Santé et sécurité : qui est exposé ? Environnement : quels rejets et déchets ?</desc>
+<rect width="720" height="815" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Une intervention, trois</text>
+<text x="360" y="96" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">regards</text>
+<rect x="24" y="148" width="672" height="75" rx="22" fill="#17344B"/>
+<text x="360.0" y="196.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">Intervention sur le SSI</text>
+<path d="M45 298 H78" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="45" cy="298" r="7" fill="#006886"/>
+<rect x="78" y="253" width="618" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="88" y="263" width="598" height="60" rx="14" fill="#E5F4F8"/>
+<text x="100" y="296" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Qualité</text>
+<text x="100" y="355" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Travail conforme ?</text>
+<path d="M45 461 H78" fill="none" stroke="#A34E14" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="45" cy="461" r="7" fill="#A34E14"/>
+<rect x="78" y="416" width="618" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="88" y="426" width="598" height="60" rx="14" fill="#FFF0E1"/>
+<text x="100" y="459" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Santé et sécurité</text>
+<text x="100" y="518" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Qui est exposé ?</text>
+<path d="M45 624 H78" fill="none" stroke="#206B4B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="45" cy="624" r="7" fill="#206B4B"/>
+<rect x="78" y="579" width="618" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="88" y="589" width="598" height="60" rx="14" fill="#E5F3EA"/>
+<text x="100" y="622" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Environnement</text>
+<text x="100" y="681" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Quels rejets, quels déchets ?</text>
+<path d="M45 228 V624" fill="none" stroke="#465B6C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="775" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Trois angles à vérifier ensemble</text>
+</g></svg>

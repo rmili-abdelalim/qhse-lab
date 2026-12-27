@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1148" viewBox="0 0 720 1148" role="img" aria-labelledby="titre description">
+<title id="titre">Déclaration d’accident</title><desc id="description">Victime → employeur : Le jour même, au plus tard 24 h, sauf motif légal. ; Employeur → CPAM : Dans les 48 h (dimanches et jours fériés exclus). ; Accident mortel → inspection du travail : Employeur : immédiatement, au plus tard 12 h après décès ; si connaissance prouvée après ces 12 h, délai depuis cette connaissance.. Ne pas attendre : les secours et la prise en charge restent prioritaires.</desc>
+<rect width="720" height="1148" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Déclaration d’accident</text>
+<circle cx="45" cy="148" r="10" fill="#75D1EC"/>
+<path d="M55 148 H77" fill="none" stroke="#75D1EC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="78" y="103" width="618" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="88" y="113" width="598" height="60" rx="14" fill="#173D4D"/>
+<text x="100" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Victime → employeur</text>
+<text x="100" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Le jour même, au plus tard 24 h,</text>
+<text x="100" y="246" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">sauf motif légal.</text>
+<circle cx="45" cy="359" r="10" fill="#C3ABFA"/>
+<path d="M55 359 H77" fill="none" stroke="#C3ABFA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="78" y="314" width="618" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="88" y="324" width="598" height="60" rx="14" fill="#352B50"/>
+<text x="100" y="357" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Employeur → CPAM</text>
+<text x="100" y="416" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Dans les 48 h (dimanches et jours</text>
+<text x="100" y="457" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">fériés exclus).</text>
+<circle cx="45" cy="570" r="10" fill="#FFC083"/>
+<path d="M55 570 H77" fill="none" stroke="#FFC083" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="78" y="525" width="618" height="311" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="88" y="535" width="598" height="100" rx="14" fill="#4B3427"/>
+<text x="100" y="568" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Accident mortel → inspection</text>
+<text x="100" y="608" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">du travail</text>
+<text x="100" y="667" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Employeur : immédiatement, au</text>
+<text x="100" y="708" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">plus tard 12 h après décès ; si</text>
+<text x="100" y="749" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">connaissance prouvée après ces 12</text>
+<text x="100" y="790" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">h, délai depuis cette connaissance.</text>
+<path d="M45 148 V570" fill="none" stroke="#B9CAD9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="862" width="672" height="157" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="910.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Ne pas attendre : les secours et la</text>
+<text x="360.0" y="951.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">prise en charge restent</text>
+<text x="360.0" y="992.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">prioritaires.</text>
+<text x="360" y="1067" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">R441-2, R441-3 CSS ; R4121-5 Code du</text>
+<text x="360" y="1108" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">travail</text>
+</g></svg>

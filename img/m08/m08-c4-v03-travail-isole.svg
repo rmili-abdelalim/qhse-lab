@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1541" viewBox="0 0 720 1541" role="img" aria-labelledby="titre description">
+<title id="titre">Travail isolé de nuit</title><desc id="description">Isolement : Qui voit ou entend l'intervenant ?
+Preuve : Binôme ou moyen retenu au plan ; Alerte : L'appareil fonctionne-t-il à cet endroit précis, même sans mouvement ou parole ?
+Preuve : Essai sur place ; Délai : Combien de temps pour atteindre la victime ?
+Preuve : Temps mesuré, accès et clés ; Secours : Qui appelle, qui guide, qui ouvre ?
+Preuve : Rôles nommés ; Panne : Que fait-on si le moyen d'alerte tombe en panne ?
+Preuve : Arrêt de l'intervention. Le chef de l’entreprise extérieure organise un secours à bref délai.</desc>
+<rect width="720" height="1541" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Travail isolé de nuit</text>
+<rect x="24" y="103" width="672" height="230" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#E5F4F8"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Isolement</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Qui voit ou entend l'intervenant ?</text>
+<text x="46" y="246" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Preuve : Binôme ou moyen retenu au</text>
+<text x="46" y="287" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">plan</text>
+<rect x="24" y="349" width="672" height="271" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="359" width="652" height="60" rx="14" fill="#F2EBFA"/>
+<text x="46" y="392" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Alerte</text>
+<text x="46" y="451" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">L'appareil fonctionne-t-il à cet endroit</text>
+<text x="46" y="492" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">précis, même sans mouvement ou</text>
+<text x="46" y="533" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">parole ?</text>
+<text x="46" y="574" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Preuve : Essai sur place</text>
+<rect x="24" y="636" width="672" height="230" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="646" width="652" height="60" rx="14" fill="#FFF0E1"/>
+<text x="46" y="679" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Délai</text>
+<text x="46" y="738" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Combien de temps pour atteindre la</text>
+<text x="46" y="779" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">victime ?</text>
+<text x="46" y="820" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Preuve : Temps mesuré, accès et clés</text>
+<rect x="24" y="882" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="892" width="652" height="60" rx="14" fill="#E5F3EA"/>
+<text x="46" y="925" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Secours</text>
+<text x="46" y="984" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Qui appelle, qui guide, qui ouvre ?</text>
+<text x="46" y="1025" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Preuve : Rôles nommés</text>
+<rect x="24" y="1087" width="672" height="230" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="1097" width="652" height="60" rx="14" fill="#E5F4F8"/>
+<text x="46" y="1130" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Panne</text>
+<text x="46" y="1189" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Que fait-on si le moyen d'alerte tombe</text>
+<text x="46" y="1230" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">en panne ?</text>
+<text x="46" y="1271" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Preuve : Arrêt de l'intervention</text>
+<rect x="24" y="1337" width="672" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="1385.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Le chef de l’entreprise extérieure</text>
+<text x="360.0" y="1426.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">organise un secours à bref délai.</text>
+<text x="360" y="1501" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">R4512-13 · exemple fictif</text>
+</g></svg>

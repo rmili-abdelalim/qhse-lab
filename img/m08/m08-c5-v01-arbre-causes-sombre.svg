@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1204" viewBox="0 0 720 1204" role="img" aria-labelledby="titre description">
+<title id="titre">Arbre des causes : entorse</title><desc id="description">Entorse causée par chute escalier B ; chute liée au câble au sol ET à la marche peu visible ; câble = alimentation provisoire ET passage non protégé ; marche = deux luminaires éteints ; luminaires = défaut signalé depuis douze jours ET intervention non programmée.</desc>
+<rect width="720" height="1204" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Arbre des causes : entorse</text>
+<rect x="24" y="103" width="672" height="75" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Entorse</text>
+<path d="M360 179 L360 208" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 193.0 L360 208 L369.0 193.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="210" width="672" height="75" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="258.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Chute dans l’escalier B</text>
+<path d="M360 286 L360 315" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 300.0 L360 315 L369.0 300.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="270" y="317" width="180" height="78" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="367.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">ET</text>
+<path d="M360 395 V407 H185 V417 M360 407 H535 V417" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="417" width="322" height="116" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="185.0" y="465.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Pied sur un</text>
+<text x="185.0" y="506.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">câble</text>
+<rect x="374" y="417" width="322" height="116" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="535.0" y="465.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Marche peu</text>
+<text x="535.0" y="506.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">visible</text>
+<path d="M185 535 L185 563" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M176.0 548.0 L185 563 L194.0 548.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M535 535 L535 563" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M526.0 548.0 L535 563 L544.0 548.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="565" width="322" height="198" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="185.0" y="613.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Alimentation</text>
+<text x="185.0" y="654.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">provisoire ET</text>
+<text x="185.0" y="695.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">passage non</text>
+<text x="185.0" y="736.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">protégé</text>
+<rect x="374" y="565" width="322" height="198" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="535.0" y="634.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Deux</text>
+<text x="535.0" y="675.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">luminaires</text>
+<text x="535.0" y="716.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">éteints</text>
+<path d="M535 765 L535 793" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M526.0 778.0 L535 793 L544.0 778.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="374" y="795" width="322" height="239" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="535.0" y="843.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Défaut signalé</text>
+<text x="535.0" y="884.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">il y a 12 jours</text>
+<text x="535.0" y="925.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">ET pas</text>
+<text x="535.0" y="966.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">d’intervention</text>
+<text x="535.0" y="1007.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">programmée</text>
+<text x="360" y="1082" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Exemple fictif · lire de l’effet vers les</text>
+<text x="360" y="1123" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">faits nécessaires. Agir sur chaque</text>
+<text x="360" y="1164" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">branche.</text>
+</g></svg>

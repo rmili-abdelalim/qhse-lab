@@ -25,6 +25,8 @@ Pourquoi est-il fermé ? | L'horaire du contrat n'a pas été mis à jour
 Pourquoi ? | Aucun examen des changements d'horaires avec la sécurité
 Cause à traiter | Les changements d'exploitation ne passent pas par une analyse
 
+La recherche est itérative : le nombre de questions n’est pas fixé à cinq, et chaque cause se vérifie avant d’agir.
+
 ## Le coût de la non-qualité
 On distingue les coûts de prévention et d'évaluation, choisis, et les coûts des défaillances internes et externes, subis. Les montants servent à arbitrer ; ils ne décident jamais seuls d'une mesure de sécurité.
 

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="683" viewBox="0 0 720 683" role="img" aria-labelledby="titre description">
+<title id="titre">Consulter et participer</title><desc id="description">Informer → Consulter avant de décider → Associer à l’analyse et au choix des mesures → Répondre avec une date. Y compris les travailleurs de nuit.</desc>
+<rect width="720" height="683" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Consulter et participer</text>
+<rect x="24" y="103" width="602" height="75" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="325.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Informer</text>
+<path d="M325.0 181 L325.0 210" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 195.0 L325.0 210 L334.0 195.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="212" width="602" height="75" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="325.0" y="260.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Consulter avant de décider</text>
+<path d="M325.0 290 L325.0 319" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 304.0 L325.0 319 L334.0 304.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="321" width="602" height="116" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="325.0" y="369.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Associer à l’analyse et au</text>
+<text x="325.0" y="410.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">choix des mesures</text>
+<path d="M325.0 440 L325.0 469" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 454.0 L325.0 469 L334.0 454.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="471" width="602" height="75" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="325.0" y="519.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Répondre avec une date</text>
+<path d="M626 508 H681 V141 H648" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M648 141 L626 141" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M641.0 132.0 L626 141 L641.0 150.0" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="580" width="672" height="75" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="628.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Y compris les travailleurs de nuit.</text>
+</g></svg>

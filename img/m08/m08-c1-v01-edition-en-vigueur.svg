@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1032" viewBox="0 0 720 1032" role="img" aria-labelledby="titre description">
+<title id="titre">ISO 45001 : quelle édition ?</title><desc id="description">2018 : Édition publiée en vigueur. ; 2024 : Amendement 1 en vigueur. ; 2026 : ISO/DIS 45001 : projet, non applicable comme édition finale. ; 2027 (prévision) : Nouvelle édition attendue au premier semestre, sans garantie.. Situation au 27 décembre 2026.</desc>
+<rect width="720" height="1032" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">ISO 45001 : quelle édition ?</text>
+<circle cx="45" cy="148" r="10" fill="#006886"/>
+<path d="M55 148 H77" fill="none" stroke="#006886" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="78" y="103" width="618" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="88" y="113" width="598" height="60" rx="14" fill="#E5F4F8"/>
+<text x="100" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">2018</text>
+<text x="100" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Édition publiée en vigueur.</text>
+<circle cx="45" cy="318" r="10" fill="#6C48A2"/>
+<path d="M55 318 H77" fill="none" stroke="#6C48A2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="78" y="273" width="618" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="88" y="283" width="598" height="60" rx="14" fill="#F2EBFA"/>
+<text x="100" y="316" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">2024</text>
+<text x="100" y="375" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Amendement 1 en vigueur.</text>
+<circle cx="45" cy="488" r="10" fill="#A34E14"/>
+<path d="M55 488 H77" fill="none" stroke="#A34E14" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="78" y="443" width="618" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="88" y="453" width="598" height="60" rx="14" fill="#FFF0E1"/>
+<text x="100" y="486" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">2026</text>
+<text x="100" y="545" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">ISO/DIS 45001 : projet, non</text>
+<text x="100" y="586" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">applicable comme édition finale.</text>
+<circle cx="45" cy="699" r="10" fill="#206B4B"/>
+<path d="M55 699 H77" fill="none" stroke="#206B4B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="78" y="654" width="618" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="88" y="664" width="598" height="60" rx="14" fill="#E5F3EA"/>
+<text x="100" y="697" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">2027 (prévision)</text>
+<text x="100" y="756" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Nouvelle édition attendue au</text>
+<text x="100" y="797" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">premier semestre, sans garantie.</text>
+<path d="M45 148 V699" fill="none" stroke="#465B6C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="869" width="672" height="75" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="917.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Situation au 27 décembre 2026.</text>
+<text x="360" y="992" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">ISO, fiche du projet ISO/DIS 45001</text>
+</g></svg>

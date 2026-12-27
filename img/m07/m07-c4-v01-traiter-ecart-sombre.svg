@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 720 860" role="img" aria-labelledby="titre description">
+<title id="titre">Protéger, comprendre, vérifier</title><desc id="description">Protéger · correction immédiate → Décrire · exigence, fait, preuve → Rechercher la cause → Action corrective → Vérifier l’efficacité → Clore avec preuve. La sécurité passe avant la fiche.</desc>
+<rect width="720" height="860" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Protéger, comprendre, vérifier</text>
+<rect x="24" y="103" width="672" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Protéger · correction immédiate</text>
+<path d="M360.0 181 L360.0 210" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 195.0 L360.0 210 L369.0 195.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="212" width="672" height="75" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="260.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Décrire · exigence, fait, preuve</text>
+<path d="M360.0 290 L360.0 319" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 304.0 L360.0 319 L369.0 304.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="321" width="672" height="75" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="369.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Rechercher la cause</text>
+<path d="M360.0 399 L360.0 428" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 413.0 L360.0 428 L369.0 413.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="430" width="672" height="75" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="478.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Action corrective</text>
+<path d="M360.0 508 L360.0 537" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 522.0 L360.0 537 L369.0 522.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="539" width="672" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="587.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Vérifier l’efficacité</text>
+<path d="M360.0 617 L360.0 646" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 631.0 L360.0 646 L369.0 631.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="648" width="672" height="75" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="696.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Clore avec preuve</text>
+<rect x="24" y="757" width="672" height="75" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="805.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">La sécurité passe avant la fiche.</text>
+</g></svg>

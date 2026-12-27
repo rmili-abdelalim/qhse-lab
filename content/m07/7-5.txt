@@ -47,7 +47,7 @@ La direction examine à intervalles prévus les suites des revues précédentes,
 Indicateur | Domaine | Valeur | Cible
 Réserves closes avec preuve | Qualité | 85 % | 100 %
 Couverture des rondes | Qualité | 96 % | 98 %
-Anomalies critiques compensées le jour même | Sécurité | 100 % | 100 %
+Anomalies critiques : mesures immédiates tracées | Sécurité | 100 % | 100 %
 Actions du programme de prévention à l'heure | Sécurité | 70 % | 90 %
 Extincteurs réformés avec preuve de filière | Environnement | 90 % | 100 %
 Déchets techniques avec justificatif exigé | Environnement | 100 % | 100 %
@@ -72,6 +72,8 @@ Suivi des réserves | T1, ISO 9001 et procédure interne | Responsable RH formé
 Permis de feu | T2, consignes et plan de prévention | Coordinateur d'un autre site
 Déchets techniques | T3, procédure et registre | Acheteur formé
 @fin
+
+Pour une anomalie critique, les mesures adaptées sont prises sans délai, avec une restriction d’exploitation si la protection ne peut pas être assurée, et leur mise en œuvre est prouvée. Ces mesures ne remplacent pas la réparation définitive.
 
 ## Professional English
 Integrated management system | Système de management intégré

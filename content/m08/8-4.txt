@@ -16,6 +16,8 @@ Doit-il être écrit ? | Oui si l'opération atteint au moins 400 heures sur dou
 
 Une intervention courte peut donc exiger un plan sans que l'écrit soit imposé. L'écrire reste une bonne pratique : on peut prouver ce qui a été décidé.
 
+Les 400 heures comptent aussi celles des entreprises sous-traitantes. Si l’on découvre en cours d’exécution que le seuil sera atteint, le plan est alors établi par écrit (article R4512-7).
+
 ## Travail isolé de nuit des entreprises extérieures
 Quand l'opération est réalisée de nuit, dans un lieu isolé ou pendant que l'activité de l'entreprise utilisatrice est interrompue, le chef de l'entreprise extérieure concernée prend les mesures nécessaires pour qu'aucun travailleur ne travaille isolément en un point où il ne pourrait être secouru à bref délai (article R4512-13). Le poste de sécurité ne remplace pas cette obligation, même s'il peut faire partie de l'organisation convenue.
 

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="934" viewBox="0 0 720 934" role="img" aria-labelledby="titre description">
+<title id="titre">Les mesures dans l’ordre</title><desc id="description">Éliminer → Substituer → Moyens techniques et organisation → Mesures administratives, dont formation → Équipements de protection individuelle. Le Code du travail fixe neuf principes généraux de prévention.</desc>
+<rect width="720" height="934" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Les mesures dans l’ordre</text>
+<rect x="24" y="103" width="672" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Éliminer</text>
+<path d="M360.0 181 L360.0 210" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 195.0 L360.0 210 L369.0 195.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="212" width="672" height="75" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="260.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Substituer</text>
+<path d="M360.0 290 L360.0 319" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 304.0 L360.0 319 L369.0 304.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="321" width="672" height="75" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="369.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Moyens techniques et organisation</text>
+<path d="M360.0 399 L360.0 428" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 413.0 L360.0 428 L369.0 413.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="430" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="478.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Mesures administratives, dont</text>
+<text x="360.0" y="519.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">formation</text>
+<path d="M360.0 549 L360.0 578" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 563.0 L360.0 578 L369.0 563.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="580" width="672" height="116" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="628.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Équipements de protection</text>
+<text x="360.0" y="669.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">individuelle</text>
+<rect x="24" y="730" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="778.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Le Code du travail fixe neuf</text>
+<text x="360.0" y="819.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">principes généraux de prévention.</text>
+<text x="360" y="894" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">L4121-2</text>
+</g></svg>

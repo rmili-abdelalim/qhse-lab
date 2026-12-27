@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1145" viewBox="0 0 720 1145" role="img" aria-labelledby="titre description">
+<title id="titre">Cotation : gravité × fréquence</title><desc id="description">Grille pédagogique de 1 à 4 par axe, produits 1 à 16. Relamping : gravité 4, fréquence 2 = 8.</desc>
+<rect width="720" height="1145" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Cotation : gravité × fréquence</text>
+<text x="360" y="133" font-size="34" font-weight="700" text-anchor="middle" fill="#EDF4FA">Gravité →</text>
+<text x="220.0" y="194" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">1</text>
+<text x="352.0" y="194" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">2</text>
+<text x="484.0" y="194" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">3</text>
+<text x="616.0" y="194" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">4</text>
+<text x="86" y="276" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">4</text>
+<rect x="154" y="211" width="126" height="99" rx="8" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="217.0" y="276" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">4</text>
+<rect x="286" y="211" width="126" height="99" rx="8" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="349.0" y="276" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">8</text>
+<rect x="418" y="211" width="126" height="99" rx="8" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="481.0" y="276" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">12</text>
+<rect x="550" y="211" width="126" height="99" rx="8" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="613.0" y="276" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">16</text>
+<text x="86" y="381" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">3</text>
+<rect x="154" y="316" width="126" height="99" rx="8" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="217.0" y="381" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">3</text>
+<rect x="286" y="316" width="126" height="99" rx="8" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="349.0" y="381" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">6</text>
+<rect x="418" y="316" width="126" height="99" rx="8" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="481.0" y="381" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">9</text>
+<rect x="550" y="316" width="126" height="99" rx="8" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="613.0" y="381" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">12</text>
+<text x="86" y="486" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">2</text>
+<rect x="154" y="421" width="126" height="99" rx="8" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="217.0" y="486" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">2</text>
+<rect x="286" y="421" width="126" height="99" rx="8" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="349.0" y="486" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">4</text>
+<rect x="418" y="421" width="126" height="99" rx="8" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="481.0" y="486" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">6</text>
+<rect x="550" y="421" width="126" height="99" rx="8" fill="#4B3427" stroke="#FFC083" stroke-width="5"/>
+<text x="613.0" y="486" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">8</text>
+<text x="86" y="591" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">1</text>
+<rect x="154" y="526" width="126" height="99" rx="8" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="217.0" y="591" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">1</text>
+<rect x="286" y="526" width="126" height="99" rx="8" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="349.0" y="591" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">2</text>
+<rect x="418" y="526" width="126" height="99" rx="8" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="481.0" y="591" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">3</text>
+<rect x="550" y="526" width="126" height="99" rx="8" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="613.0" y="591" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">4</text>
+<text x="24" y="670" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">↑ Fréquence</text>
+<rect x="24" y="693" width="672" height="116" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="741.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Relamping : 4 × 2 = 8 (case</text>
+<text x="360.0" y="782.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">encadrée)</text>
+<rect x="24" y="827" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="837" width="652" height="60" rx="14" fill="#1D433A"/>
+<text x="46" y="870" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">Réévaluer après une action réelle</text>
+<text x="46" y="929" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Exemple : matériel adapté depuis le</text>
+<text x="46" y="970" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">sol. Un rappel seul ne suffit pas.</text>
+<text x="360" y="1064" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Convention pédagogique · aucun seuil</text>
+<text x="360" y="1105" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">réglementaire</text>
+</g></svg>

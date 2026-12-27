@@ -11,7 +11,7 @@ Texte | Statut | Ce qu'on en fait
 ISO 45001:2018 | En vigueur | Base des exigences et de la certification
 Amendement 1:2024 | En vigueur | Intègre le changement climatique à l'analyse du contexte et des parties intéressées
 ISO/DIS 45001 | Projet, vote clos en septembre 2026 | Veille seulement : le texte peut changer
-Nouvelle édition | Attendue en 2027, date non garantie | Transition à préparer quand elle sera publiée et ses modalités connues
+Nouvelle édition | Prévue au premier semestre 2027, sans garantie | Transition à préparer quand elle sera publiée et ses modalités connues
 
 Les thèmes annoncés pour la révision (diversité des travailleurs, santé psychique, nouvelles formes de travail, maîtrise des intervenants) sont des pistes. N'écris pas « exigé par l'ISO 45001 » à leur sujet. Plusieurs peuvent déjà relever d'obligations légales françaises, qui s'appliquent indépendamment de la norme.
 

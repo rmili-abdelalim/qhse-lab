@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1168" viewBox="0 0 720 1168" role="img" aria-labelledby="titre description">
+<title id="titre">Pareto des écarts</title><desc id="description">40 écarts : 18 traçabilité, 10 retard prestataire, 6 portes calées, 4 consigne obsolète, 2 autres ; cumul 45, 70, 85, 95, 100 %.</desc>
+<rect width="720" height="1168" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Pareto des écarts</text>
+<text x="24" y="133" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Nombre · part · cumul</text>
+<rect x="24" y="158" width="672" height="142" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="46" y="200" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Traçabilité incomplète</text>
+<rect x="46" y="217" width="350" height="34" rx="7" fill="#173D4D" stroke="#34495B" stroke-width="2"/>
+<rect x="46" y="217" width="350.0" height="34" rx="7" fill="#75D1EC"/>
+<text x="46" y="284" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">18 · 45%</text>
+<text x="674" y="284" font-size="32" font-weight="700" text-anchor="end" fill="#C3ABFA">Cumul 45 %</text>
+<rect x="24" y="311" width="672" height="142" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="46" y="353" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Retard prestataire</text>
+<rect x="46" y="370" width="350" height="34" rx="7" fill="#173D4D" stroke="#34495B" stroke-width="2"/>
+<rect x="46" y="370" width="194.44444444444446" height="34" rx="7" fill="#75D1EC"/>
+<text x="46" y="437" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">10 · 25%</text>
+<text x="674" y="437" font-size="32" font-weight="700" text-anchor="end" fill="#C3ABFA">Cumul 70 %</text>
+<rect x="24" y="464" width="672" height="142" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="46" y="506" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Portes coupe-feu calées</text>
+<rect x="46" y="523" width="350" height="34" rx="7" fill="#173D4D" stroke="#34495B" stroke-width="2"/>
+<rect x="46" y="523" width="116.66666666666667" height="34" rx="7" fill="#75D1EC"/>
+<text x="46" y="590" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">6 · 15%</text>
+<text x="674" y="590" font-size="32" font-weight="700" text-anchor="end" fill="#C3ABFA">Cumul 85 %</text>
+<rect x="24" y="617" width="672" height="142" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="46" y="659" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Consigne obsolète</text>
+<rect x="46" y="676" width="350" height="34" rx="7" fill="#173D4D" stroke="#34495B" stroke-width="2"/>
+<rect x="46" y="676" width="77.77777777777777" height="34" rx="7" fill="#75D1EC"/>
+<text x="46" y="743" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">4 · 10%</text>
+<text x="674" y="743" font-size="32" font-weight="700" text-anchor="end" fill="#C3ABFA">Cumul 95 %</text>
+<rect x="24" y="770" width="672" height="142" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="46" y="812" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Autres</text>
+<rect x="46" y="829" width="350" height="34" rx="7" fill="#173D4D" stroke="#34495B" stroke-width="2"/>
+<rect x="46" y="829" width="38.888888888888886" height="34" rx="7" fill="#75D1EC"/>
+<text x="46" y="896" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">2 · 5%</text>
+<text x="674" y="896" font-size="32" font-weight="700" text-anchor="end" fill="#C3ABFA">Cumul 100 %</text>
+<rect x="24" y="923" width="672" height="116" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="971.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Fréquence ≠ gravité : traiter les</text>
+<text x="360.0" y="1012.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">dangers critiques en priorité.</text>
+<text x="360" y="1087" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Exemple fictif · 40 écarts · échelle des</text>
+<text x="360" y="1128" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">barres : 0 à 18</text>
+</g></svg>

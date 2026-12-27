@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1139" viewBox="0 0 720 1139" role="img" aria-labelledby="titre description">
+<title id="titre">Rendre une exigence vérifiable</title><desc id="description">Avant : Intervenir rapidement. ; Après · qui et quoi : Agent désigné : intervenir après alerte au poste. ; Quand : Moins de dix minutes après l’alerte, jour comme nuit. ; Preuve : Heure et action tracées en main courante.. Exemple fictif de délai contractuel, non réglementaire.</desc>
+<rect width="720" height="1139" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Rendre une exigence</text>
+<text x="360" y="96" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">vérifiable</text>
+<rect x="24" y="148" width="672" height="148" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="158" width="652" height="60" rx="14" fill="#4B3427"/>
+<text x="46" y="191" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Avant</text>
+<text x="46" y="250" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Intervenir rapidement.</text>
+<path d="M360 299 L360 326" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 311.0 L360 326 L369.0 311.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="328" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="338" width="652" height="60" rx="14" fill="#173D4D"/>
+<text x="46" y="371" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Après · qui et quoi</text>
+<text x="46" y="430" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Agent désigné : intervenir après alerte</text>
+<text x="46" y="471" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">au poste.</text>
+<path d="M360 520 L360 547" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 532.0 L360 547 L369.0 532.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="549" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="559" width="652" height="60" rx="14" fill="#352B50"/>
+<text x="46" y="592" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Quand</text>
+<text x="46" y="651" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Moins de dix minutes après l’alerte,</text>
+<text x="46" y="692" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">jour comme nuit.</text>
+<path d="M360 741 L360 768" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 753.0 L360 768 L369.0 753.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="770" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="780" width="652" height="60" rx="14" fill="#1D433A"/>
+<text x="46" y="813" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">Preuve</text>
+<text x="46" y="872" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Heure et action tracées en main</text>
+<text x="46" y="913" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">courante.</text>
+<rect x="24" y="995" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="1043.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Exemple fictif de délai contractuel,</text>
+<text x="360.0" y="1084.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">non réglementaire.</text>
+</g></svg>

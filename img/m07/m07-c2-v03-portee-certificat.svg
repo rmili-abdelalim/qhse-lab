@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="743" viewBox="0 0 720 743" role="img" aria-labelledby="titre description">
+<title id="titre">Ce que prouve un certificat</title><desc id="description">Atteste : Conformité d’un système de management audité par un tiers, sur son périmètre et ses sites. ; N’atteste pas : Qu’un équipement particulier fonctionne, ni la conformité réglementaire de chaque installation.. Un certificat ne remplace jamais un essai technique.</desc>
+<rect width="720" height="743" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Ce que prouve un certificat</text>
+<rect x="24" y="103" width="672" height="230" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#E5F3EA"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Atteste</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Conformité d’un système de</text>
+<text x="46" y="246" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">management audité par un tiers, sur</text>
+<text x="46" y="287" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">son périmètre et ses sites.</text>
+<rect x="24" y="349" width="672" height="230" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="359" width="652" height="60" rx="14" fill="#FFF0E1"/>
+<text x="46" y="392" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">N’atteste pas</text>
+<text x="46" y="451" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Qu’un équipement particulier</text>
+<text x="46" y="492" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">fonctionne, ni la conformité</text>
+<text x="46" y="533" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">réglementaire de chaque installation.</text>
+<rect x="24" y="599" width="672" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="647.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Un certificat ne remplace jamais</text>
+<text x="360.0" y="688.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">un essai technique.</text>
+</g></svg>

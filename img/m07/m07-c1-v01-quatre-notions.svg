@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="948" viewBox="0 0 720 948" role="img" aria-labelledby="titre description">
+<title id="titre">Quatre notions</title><desc id="description">Conformité : L'exigence est-elle respectée ?
+Essai hebdomadaire du SSI fait et noté ; Satisfaction : Comment le client perçoit-il le service ?
+Délai de réponse jugé trop long ; Performance : Atteint-on l'objectif visé ?
+95 % des rondes à l'heure ; Efficience : Avec quels moyens ?
+Même résultat avec moins de ressaisies</desc>
+<rect width="720" height="948" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Quatre notions</text>
+<rect x="24" y="103" width="322" height="394" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="302" height="60" rx="14" fill="#E5F4F8"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Conformité</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">L'exigence</text>
+<text x="46" y="246" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">est-elle</text>
+<text x="46" y="287" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">respectée ?</text>
+<text x="46" y="328" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Essai</text>
+<text x="46" y="369" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">hebdomadaire</text>
+<text x="46" y="410" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">du SSI fait et</text>
+<text x="46" y="451" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">noté</text>
+<rect x="374" y="103" width="322" height="394" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="384" y="113" width="302" height="60" rx="14" fill="#F2EBFA"/>
+<text x="396" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Satisfaction</text>
+<text x="396" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Comment le</text>
+<text x="396" y="246" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">client perçoit-il le</text>
+<text x="396" y="287" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">service ?</text>
+<text x="396" y="328" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Délai de réponse</text>
+<text x="396" y="369" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">jugé trop long</text>
+<rect x="24" y="515" width="322" height="312" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="525" width="302" height="60" rx="14" fill="#FFF0E1"/>
+<text x="46" y="558" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Performance</text>
+<text x="46" y="617" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Atteint-on</text>
+<text x="46" y="658" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">l'objectif visé ?</text>
+<text x="46" y="699" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">95 % des rondes</text>
+<text x="46" y="740" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">à l'heure</text>
+<rect x="374" y="515" width="322" height="312" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="384" y="525" width="302" height="60" rx="14" fill="#E5F3EA"/>
+<text x="396" y="558" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Efficience</text>
+<text x="396" y="617" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Avec quels</text>
+<text x="396" y="658" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">moyens ?</text>
+<text x="396" y="699" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Même résultat</text>
+<text x="396" y="740" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">avec moins de</text>
+<text x="396" y="781" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">ressaisies</text>
+<rect x="24" y="845" width="672" height="75" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="893.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Exemples fictifs</text>
+</g></svg>

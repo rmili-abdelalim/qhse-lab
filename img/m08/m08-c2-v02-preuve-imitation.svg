@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1075" viewBox="0 0 720 1075" role="img" aria-labelledby="titre description">
+<title id="titre">Preuve ou imitation ?</title><desc id="description">Une affiche de politique → Budget et échéance décidés sur une réserve ; Une visite annoncée en journée → Visite de terrain de nuit avec suites écrites ; « Faites attention » → Travaux arrêtés quand un risque grave apparaît ; Boîte à idées jamais ouverte → Signalement suivi d'une réponse datée. Exemples fictifs · chercher la preuve.</desc>
+<rect width="720" height="1075" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Preuve ou imitation ?</text>
+<rect x="24" y="103" width="322" height="75" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="185.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Imitation</text>
+<rect x="374" y="103" width="322" height="75" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="535.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Preuve</text>
+<rect x="24" y="196" width="322" height="198" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="185.0" y="285.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Une affiche de</text>
+<text x="185.0" y="326.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">politique</text>
+<rect x="374" y="196" width="322" height="198" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="535.0" y="244.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Budget et</text>
+<text x="535.0" y="285.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">échéance</text>
+<text x="535.0" y="326.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">décidés sur une</text>
+<text x="535.0" y="367.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">réserve</text>
+<path d="M348 295.0 L372 295.0" fill="none" stroke="#465B6C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357.0 304.0 L372 295.0 L357.0 286.0" fill="none" stroke="#465B6C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="409" width="322" height="157" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="185.0" y="457.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Une visite</text>
+<text x="185.0" y="498.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">annoncée en</text>
+<text x="185.0" y="539.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">journée</text>
+<rect x="374" y="409" width="322" height="157" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="535.0" y="457.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Visite de terrain</text>
+<text x="535.0" y="498.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">de nuit avec</text>
+<text x="535.0" y="539.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">suites écrites</text>
+<path d="M348 487.5 L372 487.5" fill="none" stroke="#465B6C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357.0 496.5 L372 487.5 L357.0 478.5" fill="none" stroke="#465B6C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="581" width="322" height="157" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="185.0" y="650.2" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">« Faites</text>
+<text x="185.0" y="691.2" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">attention »</text>
+<rect x="374" y="581" width="322" height="157" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="535.0" y="629.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Travaux arrêtés</text>
+<text x="535.0" y="670.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">quand un risque</text>
+<text x="535.0" y="711.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">grave apparaît</text>
+<path d="M348 659.5 L372 659.5" fill="none" stroke="#465B6C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357.0 668.5 L372 659.5 L357.0 650.5" fill="none" stroke="#465B6C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="753" width="322" height="157" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="185.0" y="822.2" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Boîte à idées</text>
+<text x="185.0" y="863.2" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">jamais ouverte</text>
+<rect x="374" y="753" width="322" height="157" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="535.0" y="801.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Signalement suivi</text>
+<text x="535.0" y="842.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">d'une réponse</text>
+<text x="535.0" y="883.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">datée</text>
+<path d="M348 831.5 L372 831.5" fill="none" stroke="#465B6C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357.0 840.5 L372 831.5 L357.0 822.5" fill="none" stroke="#465B6C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="931" width="672" height="116" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="360.0" y="979.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Exemples fictifs · chercher la</text>
+<text x="360.0" y="1020.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">preuve.</text>
+</g></svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1189" viewBox="0 0 720 1189" role="img" aria-labelledby="titre description">
+<title id="titre">Tableau de bord court</title><desc id="description">Valeurs et cibles fictives : réserves 85/100 ; rondes 96/98 ; anomalies critiques 100/100 ; actions prévention 70/90 ; extincteurs 90/100 ; déchets 100/100.</desc>
+<rect width="720" height="1189" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Tableau de bord court</text>
+<rect x="24" y="103" width="672" height="135" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="46" y="143" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Réserves closes avec preuve</text>
+<rect x="46" y="157" width="624" height="35" rx="6" fill="#173D4D" stroke="#34495B" stroke-width="2"/>
+<rect x="46" y="157" width="530.4" height="35" rx="6" fill="#75D1EC"/>
+<path d="M670.0 152 V198" fill="none" stroke="#EDF4FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="227" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">85 %</text>
+<text x="674" y="227" font-size="32" font-weight="700" text-anchor="end" fill="#B9CAD9">Cible 100 %</text>
+<rect x="24" y="259" width="672" height="135" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="46" y="299" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Couverture des rondes</text>
+<rect x="46" y="313" width="624" height="35" rx="6" fill="#173D4D" stroke="#34495B" stroke-width="2"/>
+<rect x="46" y="313" width="599.04" height="35" rx="6" fill="#75D1EC"/>
+<path d="M657.52 308 V354" fill="none" stroke="#EDF4FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="383" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">96 %</text>
+<text x="674" y="383" font-size="32" font-weight="700" text-anchor="end" fill="#B9CAD9">Cible 98 %</text>
+<rect x="24" y="415" width="672" height="176" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="46" y="455" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Anomalies critiques : mesures</text>
+<text x="46" y="496" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">immédiates tracées</text>
+<rect x="46" y="510" width="624" height="35" rx="6" fill="#4B3427" stroke="#34495B" stroke-width="2"/>
+<rect x="46" y="510" width="624.0" height="35" rx="6" fill="#FFC083"/>
+<path d="M670.0 505 V551" fill="none" stroke="#EDF4FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="580" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">100 %</text>
+<text x="674" y="580" font-size="32" font-weight="700" text-anchor="end" fill="#B9CAD9">Cible 100 %</text>
+<rect x="24" y="612" width="672" height="135" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="46" y="652" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Actions prévention à l’heure</text>
+<rect x="46" y="666" width="624" height="35" rx="6" fill="#4B3427" stroke="#34495B" stroke-width="2"/>
+<rect x="46" y="666" width="436.8" height="35" rx="6" fill="#FFC083"/>
+<path d="M607.6 661 V707" fill="none" stroke="#EDF4FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="736" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">70 %</text>
+<text x="674" y="736" font-size="32" font-weight="700" text-anchor="end" fill="#B9CAD9">Cible 90 %</text>
+<rect x="24" y="768" width="672" height="135" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="46" y="808" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">Extincteurs : preuve de filière</text>
+<rect x="46" y="822" width="624" height="35" rx="6" fill="#1D433A" stroke="#34495B" stroke-width="2"/>
+<rect x="46" y="822" width="561.6" height="35" rx="6" fill="#88DBAE"/>
+<path d="M670.0 817 V863" fill="none" stroke="#EDF4FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="892" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">90 %</text>
+<text x="674" y="892" font-size="32" font-weight="700" text-anchor="end" fill="#B9CAD9">Cible 100 %</text>
+<rect x="24" y="924" width="672" height="135" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="46" y="964" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">Déchets : justificatif exigé</text>
+<rect x="46" y="978" width="624" height="35" rx="6" fill="#1D433A" stroke="#34495B" stroke-width="2"/>
+<rect x="46" y="978" width="624.0" height="35" rx="6" fill="#88DBAE"/>
+<path d="M670.0 973 V1019" fill="none" stroke="#EDF4FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="1048" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">100 %</text>
+<text x="674" y="1048" font-size="32" font-weight="700" text-anchor="end" fill="#B9CAD9">Cible 100 %</text>
+<text x="360" y="1108" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Exemple fictif · barre = résultat ; repère</text>
+<text x="360" y="1149" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">= cible</text>
+</g></svg>

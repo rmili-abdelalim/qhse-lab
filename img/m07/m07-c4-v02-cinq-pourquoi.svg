@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1360" viewBox="0 0 720 1360" role="img" aria-labelledby="titre description">
+<title id="titre">Cinq pourquoi : chercher les causes</title><desc id="description">Pourquoi la porte est-elle calée ? : Les livreurs passent avec les deux mains prises ; Pourquoi passent-ils par là ? : Le quai habituel est fermé la nuit ; Pourquoi est-il fermé ? : L'horaire du contrat n'a pas été mis à jour ; Pourquoi ? : Aucun examen des changements d'horaires avec la sécurité ; Cause à traiter : Les changements d'exploitation ne passent pas par une analyse. Exemple fictif : rechercher des causes vérifiées, pas des fautes.</desc>
+<rect width="720" height="1360" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Cinq pourquoi : chercher les</text>
+<text x="360" y="96" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">causes</text>
+<rect x="24" y="148" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="158" width="652" height="60" rx="14" fill="#E5F4F8"/>
+<text x="46" y="191" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Pourquoi la porte est-elle calée ?</text>
+<text x="46" y="250" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Les livreurs passent avec les deux</text>
+<text x="46" y="291" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">mains prises</text>
+<path d="M360 340 L360 367" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 352.0 L360 367 L369.0 352.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="369" width="672" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="379" width="652" height="60" rx="14" fill="#F2EBFA"/>
+<text x="46" y="412" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Pourquoi passent-ils par là ?</text>
+<text x="46" y="471" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Le quai habituel est fermé la nuit</text>
+<path d="M360 520 L360 547" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 532.0 L360 547 L369.0 532.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="549" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="559" width="652" height="60" rx="14" fill="#FFF0E1"/>
+<text x="46" y="592" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Pourquoi est-il fermé ?</text>
+<text x="46" y="651" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">L'horaire du contrat n'a pas été mis à</text>
+<text x="46" y="692" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">jour</text>
+<path d="M360 741 L360 768" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 753.0 L360 768 L369.0 753.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="770" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="780" width="652" height="60" rx="14" fill="#E5F3EA"/>
+<text x="46" y="813" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Pourquoi ?</text>
+<text x="46" y="872" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Aucun examen des changements</text>
+<text x="46" y="913" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">d'horaires avec la sécurité</text>
+<path d="M360 962 L360 989" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 974.0 L360 989 L369.0 974.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="991" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="1001" width="652" height="60" rx="14" fill="#E5F4F8"/>
+<text x="46" y="1034" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Cause à traiter</text>
+<text x="46" y="1093" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Les changements d'exploitation ne</text>
+<text x="46" y="1134" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">passent pas par une analyse</text>
+<rect x="24" y="1216" width="672" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="1264.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Exemple fictif : rechercher des</text>
+<text x="360.0" y="1305.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">causes vérifiées, pas des fautes.</text>
+</g></svg>

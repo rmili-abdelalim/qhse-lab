@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="702" viewBox="0 0 720 702" role="img" aria-labelledby="titre description">
+<title id="titre">La norme et la loi</title><desc id="description">Norme ISO 45001 : Certification volontaire ; système de management SST. ; Loi : Obligations de prévention, évaluation des risques et document unique : L4121-1 à L4121-3.. La certification ne remplace aucune obligation légale.</desc>
+<rect width="720" height="702" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">La norme et la loi</text>
+<rect x="24" y="103" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#173D4D"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Norme ISO 45001</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Certification volontaire ; système de</text>
+<text x="46" y="246" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">management SST.</text>
+<rect x="24" y="308" width="672" height="230" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="318" width="652" height="60" rx="14" fill="#4B3427"/>
+<text x="46" y="351" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Loi</text>
+<text x="46" y="410" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Obligations de prévention, évaluation</text>
+<text x="46" y="451" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">des risques et document unique :</text>
+<text x="46" y="492" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">L4121-1 à L4121-3.</text>
+<rect x="24" y="558" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="606.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">La certification ne remplace</text>
+<text x="360.0" y="647.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">aucune obligation légale.</text>
+</g></svg>
