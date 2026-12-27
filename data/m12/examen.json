@@ -51,7 +51,7 @@
   "cours": "12-1",
   "q": "Violation présentant un risque : notification à la CNIL ?",
   "options": [
-   "Dans les 72 heures après en avoir eu connaissance",
+   "Sans tarder, si possible sous 72 heures après en avoir eu connaissance",
    "Dans l’année",
    "Jamais",
    "Après la sanction"

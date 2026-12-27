@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="663" viewBox="0 0 720 663" role="img" aria-labelledby="titre description">
+<title id="titre">Certifié ≠ conforme partout</title><desc id="description">Certification : Le système de management, dans le périmètre certifié. ; Conformité : Vérifiée obligation par obligation, avec preuve datée.. Un certificat ne prouve pas la conformité de chaque installation.</desc>
+<rect width="720" height="663" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Certifié ≠ conforme partout</text>
+<rect x="24" y="103" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#173D4D"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Certification</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Le système de management, dans le</text>
+<text x="46" y="246" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">périmètre certifié.</text>
+<rect x="24" y="308" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="318" width="652" height="60" rx="14" fill="#352B50"/>
+<text x="46" y="351" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Conformité</text>
+<text x="46" y="410" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Vérifiée obligation par obligation, avec</text>
+<text x="46" y="451" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">preuve datée.</text>
+<rect x="24" y="519" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="567.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Un certificat ne prouve pas la</text>
+<text x="360.0" y="608.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">conformité de chaque installation.</text>
+</g></svg>

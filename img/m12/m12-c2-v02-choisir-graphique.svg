@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1175" viewBox="0 0 720 1175" role="img" aria-labelledby="titre description">
+<title id="titre">Quel graphique ?</title><desc id="description">Évolution : courbe ou colonnes ; comparaison : barres ; parts : barres cumulées. Valeurs dessinées fictives, axes des colonnes à zéro.</desc>
+<rect width="720" height="1175" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Quel graphique ?</text>
+<rect x="24" y="103" width="672" height="218" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<text x="46" y="145" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Évolution : courbe</text>
+<text x="46" y="195" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">Suivre dans le temps</text>
+<path d="M56 289 H660 M56 289 V225" fill="none" stroke="#465B6C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M56 269 L220 249 L380 271 L540 231 L660 247" fill="none" stroke="#006886" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="335" width="672" height="218" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<text x="46" y="377" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Évolution : colonnes</text>
+<text x="46" y="427" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">Comparer les périodes</text>
+<path d="M56 521 H660" fill="none" stroke="#465B6C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="90" y="496" width="75" height="25" rx="3" fill="#6C48A2"/>
+<rect x="235" y="473" width="75" height="48" rx="3" fill="#6C48A2"/>
+<rect x="380" y="486" width="75" height="35" rx="3" fill="#6C48A2"/>
+<rect x="525" y="461" width="75" height="60" rx="3" fill="#6C48A2"/>
+<rect x="24" y="567" width="672" height="218" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<text x="46" y="609" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Comparaison : barres</text>
+<text x="46" y="659" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">Comparer les catégories</text>
+<rect x="56" y="690" width="240" height="15" rx="3" fill="#A34E14"/>
+<rect x="56" y="711" width="450" height="15" rx="3" fill="#A34E14"/>
+<rect x="56" y="732" width="360" height="15" rx="3" fill="#A34E14"/>
+<rect x="24" y="799" width="672" height="218" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<text x="46" y="841" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Parts : barres cumulées</text>
+<text x="46" y="891" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">Voir la composition du total</text>
+<rect x="56" y="943" width="180" height="36" rx="0" fill="#006886"/>
+<rect x="236" y="943" width="250" height="36" rx="0" fill="#6C48A2"/>
+<rect x="486" y="943" width="174" height="36" rx="0" fill="#A34E14"/>
+<rect x="24" y="1031" width="672" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="1079.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Période, unité, source · Axe des</text>
+<text x="360.0" y="1120.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">colonnes à zéro. Schémas fictifs.</text>
+</g></svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="575" viewBox="0 0 720 575" role="img" aria-labelledby="titre description">
+<title id="titre">Petits nombres</title><desc id="description">1 accident puis 2 accidents, évolution +100 %, sans preuve d’une tendance.</desc>
+<rect width="720" height="575" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Petits nombres</text>
+<rect x="24" y="103" width="672" height="145" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="46" y="145" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Période 1</text>
+<rect x="46" y="169" width="250.0" height="42" rx="8" fill="#75D1EC"/>
+<text x="674" y="205" font-size="38" font-weight="700" text-anchor="end" fill="#EDF4FA">1</text>
+<rect x="24" y="265" width="672" height="145" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="46" y="307" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Période 2</text>
+<rect x="46" y="331" width="500.0" height="42" rx="8" fill="#75D1EC"/>
+<text x="674" y="367" font-size="38" font-weight="700" text-anchor="end" fill="#EDF4FA">2</text>
+<rect x="24" y="431" width="672" height="116" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="479.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">+100 % ne démontre pas à lui seul</text>
+<text x="360.0" y="520.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">une tendance.</text>
+</g></svg>

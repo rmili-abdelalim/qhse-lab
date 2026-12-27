@@ -1,4 +1,4 @@
-Un audit n'est ni une chasse aux fautes ni une visite de courtoisie. C'est un examen méthodique, fondé sur des preuves, qui compare ce qui se passe réellement à des critères connus à l'avance. L'ISO 19011:2026, publiée le 27 mai 2026, donne des lignes directrices pour auditer les systèmes de management ; elle remplace l'édition 2018. Ce cours reformule les idées sans reproduire la norme, payante et protégée.
+Un audit n'est ni une chasse aux fautes ni une visite de courtoisie. C'est un examen méthodique, fondé sur des preuves, qui compare ce qui se passe réellement à des critères connus à l'avance. L'ISO 19011:2026, publiée en mai 2026, donne des lignes directrices pour auditer les systèmes de management ; elle remplace l'édition 2018. Ce cours reformule les idées sans reproduire la norme, payante et protégée.
 
 @img audit | Programmer, préparer, recueillir les preuves, constater, suivre | L'audit est un cycle, pas une journée.
 

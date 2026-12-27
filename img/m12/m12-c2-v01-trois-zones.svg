@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="916" viewBox="0 0 720 916" role="img" aria-labelledby="titre description">
+<title id="titre">Saisie, calcul, synthèse</title><desc id="description">Saisie : Une ligne par fait ; colonnes nommées, typées et contrôlées. ; Calcul : Contrôler les lignes et calculer sur les données retenues. ; Synthèse : Afficher les indicateurs et le nombre de refus.. Les formules ne se saisissent pas à la main.</desc>
+<rect width="720" height="916" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Saisie, calcul, synthèse</text>
+<rect x="24" y="103" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#E5F4F8"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Saisie</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Une ligne par fait ; colonnes</text>
+<text x="46" y="246" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">nommées, typées et contrôlées.</text>
+<path d="M360 295 L360 322" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 307.0 L360 322 L369.0 307.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="324" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="334" width="652" height="60" rx="14" fill="#F2EBFA"/>
+<text x="46" y="367" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Calcul</text>
+<text x="46" y="426" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Contrôler les lignes et calculer sur les</text>
+<text x="46" y="467" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">données retenues.</text>
+<path d="M360 516 L360 543" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 528.0 L360 543 L369.0 528.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="545" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="555" width="652" height="60" rx="14" fill="#FFF0E1"/>
+<text x="46" y="588" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Synthèse</text>
+<text x="46" y="647" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Afficher les indicateurs et le nombre</text>
+<text x="46" y="688" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">de refus.</text>
+<rect x="24" y="772" width="672" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="820.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Les formules ne se saisissent pas</text>
+<text x="360.0" y="861.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">à la main.</text>
+</g></svg>

@@ -28,6 +28,8 @@ def lire_date(texte, aujourd_hui):
     return jour if jour <= aujourd_hui else None
 @fin
 
+Dans l’atelier du module, la catégorie contrôlée est le bâtiment (A, B ou C), pas le type d’événement. Le script contrôle aussi le délai : un nombre entre 0 et 1 440 minutes, s’il est renseigné.
+
 ## Compter et résumer
 `collections.Counter` compte les catégories ; `statistics.median` donne la médiane. Une liste vide n'a pas de médiane : prévois le cas au lieu de laisser le script s'arrêter.
 
@@ -55,7 +57,7 @@ for batiment, nombre in sorted(par_batiment.items()):
 En tête du script : ce qu'il lit, ce qu'il écrit, la commande pour le lancer et ses limites. Six mois plus tard, c'est ce qui permet à un collègue de s'en servir sans toi.
 
 ## Exporter sans piège
-Une cellule de texte qui commence par =, +, - ou @ peut être exécutée comme une formule à l'ouverture dans un tableur. On neutralise ces valeurs avant d'écrire le CSV.
+Une cellule de texte qui commence par =, +, - ou @ peut être exécutée comme une formule à l'ouverture dans un tableur. On neutralise ces valeurs avant d'écrire le CSV ; le script de l'atelier ajoute une apostrophe et traite aussi la tabulation et le retour chariot. Ce n'est pas une protection universelle : teste l'ouverture dans le tableur prévu.
 
 @cas Le total qui ne tombe pas juste
 Fictif. Le script annonce 58 alarmes, le registre papier en compte 60.

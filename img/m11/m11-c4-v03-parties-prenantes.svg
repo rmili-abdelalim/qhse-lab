@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="972" viewBox="0 0 720 972" role="img" aria-labelledby="titre description">
+<title id="titre">Influence et intérêt</title><desc id="description">Exemple fictif : influence forte/intérêt fort direction et CSE ; influence forte/intérêt plus faible commission de sécurité selon le cas ; influence plus faible/intérêt fort équipe et occupants ; influence et intérêt plus faibles prestataire occasionnel. Les positions dépendent du projet.</desc>
+<rect width="720" height="972" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Influence et intérêt</text>
+<text x="360" y="131" font-size="34" font-weight="700" text-anchor="middle" fill="#172F43">Influence ↑</text>
+<rect x="24" y="153" width="322" height="270" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="163" width="302" height="100" rx="14" fill="#E5F4F8"/>
+<text x="46" y="196" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Forte / intérêt</text>
+<text x="46" y="236" font-size="32" font-weight="700" text-anchor="start" fill="#006886">moindre</text>
+<text x="46" y="295" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Commission de</text>
+<text x="46" y="336" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">sécurité selon le</text>
+<text x="46" y="377" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">cas</text>
+<rect x="374" y="153" width="322" height="270" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="384" y="163" width="302" height="100" rx="14" fill="#F2EBFA"/>
+<text x="396" y="196" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Forte / intérêt</text>
+<text x="396" y="236" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">fort</text>
+<text x="396" y="295" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Direction, CSE</text>
+<rect x="24" y="443" width="322" height="269" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="453" width="302" height="140" rx="14" fill="#FFF0E1"/>
+<text x="46" y="486" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Moindre /</text>
+<text x="46" y="526" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">intérêt</text>
+<text x="46" y="566" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">moindre</text>
+<text x="46" y="625" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Prestataire</text>
+<text x="46" y="666" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">occasionnel</text>
+<rect x="374" y="443" width="322" height="269" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="384" y="453" width="302" height="100" rx="14" fill="#E5F3EA"/>
+<text x="396" y="486" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Moindre /</text>
+<text x="396" y="526" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">intérêt fort</text>
+<text x="396" y="585" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Équipe et</text>
+<text x="396" y="626" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">occupants</text>
+<text x="360" y="752" font-size="34" font-weight="700" text-anchor="middle" fill="#172F43">Intérêt →</text>
+<rect x="24" y="787" width="672" height="157" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="360.0" y="835.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Exemple à ajuster pour chaque</text>
+<text x="360.0" y="876.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">projet ; obligations de</text>
+<text x="360.0" y="917.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">consultation inchangées.</text>
+</g></svg>

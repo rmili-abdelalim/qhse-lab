@@ -44,7 +44,7 @@
   "blocs": [
    {
     "t": "p",
-    "x": "Un audit n'est ni une chasse aux fautes ni une visite de courtoisie. C'est un examen méthodique, fondé sur des preuves, qui compare ce qui se passe réellement à des critères connus à l'avance. L'ISO 19011:2026, publiée le 27 mai 2026, donne des lignes directrices pour auditer les systèmes de management ; elle remplace l'édition 2018. Ce cours reformule les idées sans reproduire la norme, payante et protégée."
+    "x": "Un audit n'est ni une chasse aux fautes ni une visite de courtoisie. C'est un examen méthodique, fondé sur des preuves, qui compare ce qui se passe réellement à des critères connus à l'avance. L'ISO 19011:2026, publiée en mai 2026, donne des lignes directrices pour auditer les systèmes de management ; elle remplace l'édition 2018. Ce cours reformule les idées sans reproduire la norme, payante et protégée."
    },
    {
     "t": "img",
@@ -856,6 +856,10 @@
     "x": "Le classement ne mesure pas la dangerosité à lui seul : un écart « mineur » pour le système peut exiger une action immédiate sur le terrain."
    },
    {
+    "t": "p",
+    "x": "Une non-conformité « mineure » ne dispense jamais de traiter tout de suite un danger immédiat."
+   },
+   {
     "t": "h",
     "x": "Correction et action corrective"
    },
@@ -1170,11 +1174,11 @@
      ],
      [
       "Complément en ERP",
-      "Travaux, personnel du service de sécurité, consignes, contrôles, dates des exercices (R143-44)"
+      "Travaux, personnel du service de sécurité, consignes, contrôles, dates des exercices incendie (R143-44)"
      ],
      [
       "Solutions d'effet équivalent",
-      "Dossier et attestations annexés au registre (R141-11), s'il y en a"
+      "Dossier, attestations et modifications touchant les objectifs de sécurité incendie, au registre (R141-11), s'il y en a"
      ],
      [
       "Vérifications techniques",

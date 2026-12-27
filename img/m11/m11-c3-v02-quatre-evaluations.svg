@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="991" viewBox="0 0 720 991" role="img" aria-labelledby="titre description">
+<title id="titre">Évaluer à quatre niveaux</title><desc id="description">Réaction : La séance a-t-elle été jugée utile ? ; Acquis : Test avant et après, ou geste observé. ; Transfert : Le geste est-il appliqué après un mois ? ; Résultat : L’indicateur visé a-t-il bougé, sans oublier les autres causes ?. Une bonne note de satisfaction ne prouve pas un apprentissage.</desc>
+<rect width="720" height="991" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Évaluer à quatre niveaux</text>
+<rect x="24" y="103" width="672" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#E5F4F8"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Réaction</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">La séance a-t-elle été jugée utile ?</text>
+<rect x="24" y="267" width="672" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="277" width="652" height="60" rx="14" fill="#F2EBFA"/>
+<text x="46" y="310" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Acquis</text>
+<text x="46" y="369" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Test avant et après, ou geste observé.</text>
+<rect x="24" y="431" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="441" width="652" height="60" rx="14" fill="#FFF0E1"/>
+<text x="46" y="474" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Transfert</text>
+<text x="46" y="533" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Le geste est-il appliqué après un mois</text>
+<text x="46" y="574" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">?</text>
+<rect x="24" y="636" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="646" width="652" height="60" rx="14" fill="#E5F3EA"/>
+<text x="46" y="679" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Résultat</text>
+<text x="46" y="738" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">L’indicateur visé a-t-il bougé, sans</text>
+<text x="46" y="779" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">oublier les autres causes ?</text>
+<rect x="24" y="847" width="672" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="895.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Une bonne note de satisfaction ne</text>
+<text x="360.0" y="936.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">prouve pas un apprentissage.</text>
+</g></svg>

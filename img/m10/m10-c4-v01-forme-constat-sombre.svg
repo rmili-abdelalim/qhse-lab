@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1155" viewBox="0 0 720 1155" role="img" aria-labelledby="titre description">
+<title id="titre">Quatre éléments d’un constat</title><desc id="description">Exigence : La procédure exige un permis avant tout travail par point chaud. ; Preuve : 12 interventions examinées ; permis absents les 3 et 17 mars, local technique. ; Écart : Deux interventions sur douze sans permis. ; Risque (si utile) : Le risque d’incendie n’a pas été évalué pour ces travaux.. Exemple fictif. La classe d’un constat suit la convention de l’organisme, pas sa seule gravité.</desc>
+<rect width="720" height="1155" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Quatre éléments d’un constat</text>
+<rect x="24" y="103" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#173D4D"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Exigence</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">La procédure exige un permis avant</text>
+<text x="46" y="246" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">tout travail par point chaud.</text>
+<rect x="24" y="308" width="672" height="230" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="318" width="652" height="60" rx="14" fill="#352B50"/>
+<text x="46" y="351" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Preuve</text>
+<text x="46" y="410" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">12 interventions examinées ; permis</text>
+<text x="46" y="451" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">absents les 3 et 17 mars, local</text>
+<text x="46" y="492" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">technique.</text>
+<rect x="24" y="554" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="564" width="652" height="60" rx="14" fill="#4B3427"/>
+<text x="46" y="597" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Écart</text>
+<text x="46" y="656" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Deux interventions sur douze sans</text>
+<text x="46" y="697" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">permis.</text>
+<rect x="24" y="759" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="769" width="652" height="60" rx="14" fill="#1D433A"/>
+<text x="46" y="802" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">Risque (si utile)</text>
+<text x="46" y="861" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Le risque d’incendie n’a pas été</text>
+<text x="46" y="902" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">évalué pour ces travaux.</text>
+<rect x="24" y="970" width="672" height="157" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="1018.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Exemple fictif. La classe d’un</text>
+<text x="360.0" y="1059.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">constat suit la convention de</text>
+<text x="360.0" y="1100.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">l’organisme, pas sa seule gravité.</text>
+</g></svg>

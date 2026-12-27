@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1196" viewBox="0 0 720 1196" role="img" aria-labelledby="titre description">
+<title id="titre">Trois niveaux d’usage</title><desc id="description">Possible : Reformuler une consigne fictive, proposer des questions de quiz
+Condition : Relecture ; Encadré : Résumer une procédure interne, aider un script
+Condition : Outil autorisé par l'employeur, sans données sensibles ; Interdit : Décider d'une mise hors service, noter un agent, coller une main courante nominative
+Condition : Aucune exception sans décision formelle. Règle interne fictive, distincte du règlement IA. Aucune décision interne ne lève une interdiction légale.</desc>
+<rect width="720" height="1196" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Trois niveaux d’usage</text>
+<rect x="24" y="103" width="672" height="230" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#E5F4F8"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Possible</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Reformuler une consigne fictive,</text>
+<text x="46" y="246" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">proposer des questions de quiz</text>
+<text x="46" y="287" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Condition : Relecture</text>
+<rect x="24" y="349" width="672" height="271" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="359" width="652" height="60" rx="14" fill="#F2EBFA"/>
+<text x="46" y="392" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Encadré</text>
+<text x="46" y="451" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Résumer une procédure interne, aider</text>
+<text x="46" y="492" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">un script</text>
+<text x="46" y="533" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Condition : Outil autorisé par</text>
+<text x="46" y="574" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">l'employeur, sans données sensibles</text>
+<rect x="24" y="636" width="672" height="312" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="646" width="652" height="60" rx="14" fill="#FFF0E1"/>
+<text x="46" y="679" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Interdit</text>
+<text x="46" y="738" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Décider d'une mise hors service, noter</text>
+<text x="46" y="779" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">un agent, coller une main courante</text>
+<text x="46" y="820" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">nominative</text>
+<text x="46" y="861" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Condition : Aucune exception sans</text>
+<text x="46" y="902" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">décision formelle</text>
+<rect x="24" y="970" width="672" height="198" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="1018.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Règle interne fictive, distincte du</text>
+<text x="360.0" y="1059.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">règlement IA. Aucune décision</text>
+<text x="360.0" y="1100.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">interne ne lève une interdiction</text>
+<text x="360.0" y="1141.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">légale.</text>
+</g></svg>

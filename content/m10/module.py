@@ -67,7 +67,7 @@ lot('10-1', [
  ('Que compare un audit ?', 'Des preuves à des critères', ['Des opinions entre elles', 'Deux budgets', 'Des agents entre eux'], 'Base de la démarche.'),
  ('Audit d’un prestataire par son client ?', 'Audit de seconde partie', ['Première partie', 'Tierce partie', 'Visite de commission'], 'Le client a un intérêt dans l’organisme audité.'),
  ('La commission de sécurité est ?', 'Un contrôle de l’autorité', ['Un audit interne', 'Une maintenance', 'Une certification ISO'], 'Elle ne remplace pas l’audit.'),
- ('Date de publication d’ISO 19011:2026 ?', '27 mai 2026', ['15 avril 2026', '16 septembre 2026', '2018'], 'Elle remplace l’édition 2018.'),
+ ('Date de publication d’ISO 19011:2026 ?', 'Mai 2026', ['15 avril 2026', '16 septembre 2026', '2018'], 'Elle remplace l’édition 2018.'),
  ('Évolution surtout développée en 2026 ?', 'L’audit à distance', ['La paie', 'Le classement des ERP', 'La suppression des preuves'], 'Méthodes à distance et lieux virtuels.'),
  ('Un chef audite sa propre main courante ?', 'Problème d’indépendance à traiter', ['Idéal', 'Obligatoire', 'Sans importance'], 'Principe d’indépendance.'),
  ('Criticité 4 × (3 + 2) ?', '20', ['9', '14', '24'], 'Convention du cours.'),

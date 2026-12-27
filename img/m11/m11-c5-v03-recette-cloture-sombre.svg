@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="841" viewBox="0 0 720 841" role="img" aria-labelledby="titre description">
+<title id="titre">Réceptionner et clore</title><desc id="description">Vérifier chaque critère de réception ; Lister les réserves avec leur échéance ; Récupérer les documents ; Mettre à jour le registre et les consignes ; Former ; Tirer les leçons. « Installé » ne veut pas dire « réceptionné ».</desc>
+<rect width="720" height="841" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Réceptionner et clore</text>
+<rect x="24" y="103" width="672" height="73" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="43" y="126" width="28" height="28" rx="5" fill="#173D4D" stroke="#75D1EC" stroke-width="3"/>
+<text x="91" y="146" font-size="32" font-weight="400" text-anchor="start" fill="#EDF4FA">Vérifier chaque critère de réception</text>
+<rect x="24" y="189" width="672" height="110" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="43" y="212" width="28" height="28" rx="5" fill="#352B50" stroke="#C3ABFA" stroke-width="3"/>
+<text x="91" y="232" font-size="32" font-weight="400" text-anchor="start" fill="#EDF4FA">Lister les réserves avec leur</text>
+<text x="91" y="273" font-size="32" font-weight="400" text-anchor="start" fill="#EDF4FA">échéance</text>
+<rect x="24" y="312" width="672" height="73" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="43" y="335" width="28" height="28" rx="5" fill="#4B3427" stroke="#FFC083" stroke-width="3"/>
+<text x="91" y="355" font-size="32" font-weight="400" text-anchor="start" fill="#EDF4FA">Récupérer les documents</text>
+<rect x="24" y="398" width="672" height="110" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="43" y="421" width="28" height="28" rx="5" fill="#1D433A" stroke="#88DBAE" stroke-width="3"/>
+<text x="91" y="441" font-size="32" font-weight="400" text-anchor="start" fill="#EDF4FA">Mettre à jour le registre et les</text>
+<text x="91" y="482" font-size="32" font-weight="400" text-anchor="start" fill="#EDF4FA">consignes</text>
+<rect x="24" y="521" width="672" height="73" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="43" y="544" width="28" height="28" rx="5" fill="#173D4D" stroke="#75D1EC" stroke-width="3"/>
+<text x="91" y="564" font-size="32" font-weight="400" text-anchor="start" fill="#EDF4FA">Former</text>
+<rect x="24" y="607" width="672" height="73" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="43" y="630" width="28" height="28" rx="5" fill="#352B50" stroke="#C3ABFA" stroke-width="3"/>
+<text x="91" y="650" font-size="32" font-weight="400" text-anchor="start" fill="#EDF4FA">Tirer les leçons</text>
+<rect x="24" y="697" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="745.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">« Installé » ne veut pas dire «</text>
+<text x="360.0" y="786.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">réceptionné ».</text>
+</g></svg>

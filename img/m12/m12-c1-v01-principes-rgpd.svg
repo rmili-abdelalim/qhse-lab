@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1625" viewBox="0 0 720 1625" role="img" aria-labelledby="titre description">
+<title id="titre">Six principes du RGPD</title><desc id="description">Finalité : Pourquoi ce fichier ?
+Exemple : Suivre les recyclages ; Minimisation : Ai-je besoin de ce champ ?
+Exemple : Date d'échéance, pas le dossier médical ; Exactitude : Qui corrige une erreur ?
+Exemple : Chef d'équipe, avec trace ; Durée limitée : Quand supprime-t-on ?
+Exemple : Règle écrite et appliquée ; Sécurité : Qui peut lire et modifier ?
+Exemple : Accès nominatif ; Licéité, loyauté et transparence : La personne est-elle informée ?
+Exemple : Notice remise à l'agent. Base légale (art. 6) et responsabilité démontrable (art. 5 §2).</desc>
+<rect width="720" height="1625" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Six principes du RGPD</text>
+<rect x="24" y="103" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#E5F4F8"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Finalité</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Pourquoi ce fichier ?</text>
+<text x="46" y="246" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Exemple : Suivre les recyclages</text>
+<rect x="24" y="308" width="672" height="230" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="318" width="652" height="60" rx="14" fill="#F2EBFA"/>
+<text x="46" y="351" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Minimisation</text>
+<text x="46" y="410" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Ai-je besoin de ce champ ?</text>
+<text x="46" y="451" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Exemple : Date d'échéance, pas le</text>
+<text x="46" y="492" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">dossier médical</text>
+<rect x="24" y="554" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="564" width="652" height="60" rx="14" fill="#FFF0E1"/>
+<text x="46" y="597" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Exactitude</text>
+<text x="46" y="656" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Qui corrige une erreur ?</text>
+<text x="46" y="697" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Exemple : Chef d'équipe, avec trace</text>
+<rect x="24" y="759" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="769" width="652" height="60" rx="14" fill="#E5F3EA"/>
+<text x="46" y="802" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Durée limitée</text>
+<text x="46" y="861" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Quand supprime-t-on ?</text>
+<text x="46" y="902" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Exemple : Règle écrite et appliquée</text>
+<rect x="24" y="964" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="974" width="652" height="60" rx="14" fill="#E5F4F8"/>
+<text x="46" y="1007" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Sécurité</text>
+<text x="46" y="1066" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Qui peut lire et modifier ?</text>
+<text x="46" y="1107" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Exemple : Accès nominatif</text>
+<rect x="24" y="1169" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="1179" width="652" height="60" rx="14" fill="#F2EBFA"/>
+<text x="46" y="1212" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Licéité, loyauté et transparence</text>
+<text x="46" y="1271" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">La personne est-elle informée ?</text>
+<text x="46" y="1312" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Exemple : Notice remise à l'agent</text>
+<rect x="24" y="1380" width="672" height="157" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="1428.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Base légale (art. 6) et</text>
+<text x="360.0" y="1469.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">responsabilité démontrable (art. 5</text>
+<text x="360.0" y="1510.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">§2).</text>
+<text x="360" y="1585" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">RGPD, article 5</text>
+</g></svg>

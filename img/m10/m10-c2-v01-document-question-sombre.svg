@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="934" viewBox="0 0 720 934" role="img" aria-labelledby="titre description">
+<title id="titre">Du document à la question</title><desc id="description">Rapport de vérification du désenfumage : Remarque : Deux observations de mars
+Question : Comment ont-elles été levées ? ; Plan de formation : Remarque : Aucun recyclage prévu pour un agent
+Question : Qui suit les dates d'échéance ? ; Main courante : Remarque : Alarmes répétées la nuit
+Question : Quelle analyse a été faite ?</desc>
+<rect width="720" height="934" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Du document à la question</text>
+<rect x="24" y="103" width="672" height="311" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="100" rx="14" fill="#173D4D"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Rapport de vérification du</text>
+<text x="46" y="186" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">désenfumage</text>
+<text x="46" y="245" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Remarque : Deux observations de</text>
+<text x="46" y="286" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">mars</text>
+<text x="46" y="327" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Question : Comment ont-elles été</text>
+<text x="46" y="368" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">levées ?</text>
+<rect x="24" y="430" width="672" height="271" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="440" width="652" height="60" rx="14" fill="#352B50"/>
+<text x="46" y="473" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Plan de formation</text>
+<text x="46" y="532" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Remarque : Aucun recyclage prévu</text>
+<text x="46" y="573" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">pour un agent</text>
+<text x="46" y="614" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Question : Qui suit les dates</text>
+<text x="46" y="655" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">d'échéance ?</text>
+<rect x="24" y="717" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="727" width="652" height="60" rx="14" fill="#4B3427"/>
+<text x="46" y="760" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Main courante</text>
+<text x="46" y="819" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Remarque : Alarmes répétées la nuit</text>
+<text x="46" y="860" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Question : Quelle analyse a été faite ?</text>
+</g></svg>

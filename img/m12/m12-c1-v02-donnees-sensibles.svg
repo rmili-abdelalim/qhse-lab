@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="805" viewBox="0 0 720 805" role="img" aria-labelledby="titre description">
+<title id="titre">Données de santé : vigilance</title><desc id="description">À noter si nécessaire : Faits utiles à l’intervention ; statut d’aptitude si autorisé. Accès limité. ; À éviter : Diagnostic, raison médicale de l’inaptitude, diffusion large.. Données de santé : catégorie particulière. Base légale et exception de l’article 9 nécessaires.</desc>
+<rect width="720" height="805" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Données de santé : vigilance</text>
+<rect x="24" y="103" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#E5F4F8"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">À noter si nécessaire</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Faits utiles à l’intervention ; statut</text>
+<text x="46" y="246" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">d’aptitude si autorisé. Accès limité.</text>
+<rect x="24" y="308" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="318" width="652" height="60" rx="14" fill="#F2EBFA"/>
+<text x="46" y="351" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">À éviter</text>
+<text x="46" y="410" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Diagnostic, raison médicale de</text>
+<text x="46" y="451" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">l’inaptitude, diffusion large.</text>
+<rect x="24" y="519" width="672" height="198" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="567.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Données de santé : catégorie</text>
+<text x="360.0" y="608.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">particulière. Base légale et</text>
+<text x="360.0" y="649.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">exception de l’article 9</text>
+<text x="360.0" y="690.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">nécessaires.</text>
+<text x="360" y="765" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">RGPD, articles 6 et 9</text>
+</g></svg>

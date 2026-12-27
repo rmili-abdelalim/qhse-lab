@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1196" viewBox="0 0 720 1196" role="img" aria-labelledby="titre description">
+<title id="titre">Pareto des 60 alarmes</title><desc id="description">Poussière de travaux : 24, cumul 40 % ; Vapeur de cuisine : 15, cumul 65 % ; Détecteur encrassé : 9, cumul 80 % ; Erreur d'un prestataire : 6, cumul 90 % ; Malveillance : 3, cumul 95 % ; Cause inconnue : 3, cumul 100 %. Fréquence et gravité distinctes.</desc>
+<rect width="720" height="1196" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Pareto des 60 alarmes</text>
+<text x="24" y="133" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Nombre · part cumulée</text>
+<rect x="24" y="158" width="672" height="126" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<text x="46" y="200" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Poussière de travaux</text>
+<rect x="46" y="214" width="360.0" height="33" rx="7" fill="#006886"/>
+<text x="674" y="242" font-size="32" font-weight="700" text-anchor="end" fill="#6C48A2">24  ·  40 %</text>
+<rect x="24" y="296" width="672" height="126" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<text x="46" y="338" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Vapeur de cuisine</text>
+<rect x="46" y="352" width="225.0" height="33" rx="7" fill="#006886"/>
+<text x="674" y="380" font-size="32" font-weight="700" text-anchor="end" fill="#6C48A2">15  ·  65 %</text>
+<rect x="24" y="434" width="672" height="126" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<text x="46" y="476" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Détecteur encrassé</text>
+<rect x="46" y="490" width="135.0" height="33" rx="7" fill="#006886"/>
+<text x="674" y="518" font-size="32" font-weight="700" text-anchor="end" fill="#6C48A2">9  ·  80 %</text>
+<rect x="24" y="572" width="672" height="126" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<text x="46" y="614" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Erreur d'un prestataire</text>
+<rect x="46" y="628" width="90.0" height="33" rx="7" fill="#006886"/>
+<text x="674" y="656" font-size="32" font-weight="700" text-anchor="end" fill="#6C48A2">6  ·  90 %</text>
+<rect x="24" y="710" width="672" height="126" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<text x="46" y="752" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Malveillance</text>
+<rect x="46" y="766" width="45.0" height="33" rx="7" fill="#006886"/>
+<text x="674" y="794" font-size="32" font-weight="700" text-anchor="end" fill="#6C48A2">3  ·  95 %</text>
+<rect x="24" y="848" width="672" height="126" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<text x="46" y="890" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Cause inconnue</text>
+<rect x="46" y="904" width="45.0" height="33" rx="7" fill="#006886"/>
+<text x="674" y="932" font-size="32" font-weight="700" text-anchor="end" fill="#6C48A2">3  ·  100 %</text>
+<rect x="24" y="992" width="672" height="116" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="360.0" y="1040.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Fréquence ≠ gravité : traiter les</text>
+<text x="360.0" y="1081.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">dangers critiques sans délai.</text>
+<text x="360" y="1156" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Cas fictif · 6 mois · barres de 0 à 24</text>
+</g></svg>

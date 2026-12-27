@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="959" viewBox="0 0 720 959" role="img" aria-labelledby="titre description">
+<title id="titre">Trois familles d’audits</title><desc id="description">Qui audite qui ?. Première partie (interne) : L'organisme, ou pour son compte
+Exemple : Le service QHSE audite le poste de sécurité ; Seconde partie : Un client ou son représentant
+Exemple : Le propriétaire audite le prestataire de sécurité ; Tierce partie : Un organisme indépendant
+Exemple : Audit de certification ISO 45001</desc>
+<rect width="720" height="959" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Trois familles d’audits</text>
+<rect x="24" y="103" width="672" height="75" rx="22" fill="#DCECF8"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#142D42">Qui audite qui ?</text>
+<path d="M43 320.0 H80" fill="none" stroke="#75D1EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="43" cy="320.0" r="6" fill="#75D1EC"/>
+<rect x="80" y="205" width="616" height="230" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="90" y="215" width="596" height="60" rx="14" fill="#173D4D"/>
+<text x="102" y="248" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Première partie (interne)</text>
+<text x="102" y="307" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">L'organisme, ou pour son compte</text>
+<text x="102" y="348" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Exemple : Le service QHSE audite</text>
+<text x="102" y="389" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">le poste de sécurité</text>
+<path d="M43 568.0 H80" fill="none" stroke="#C3ABFA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="43" cy="568.0" r="6" fill="#C3ABFA"/>
+<rect x="80" y="453" width="616" height="230" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="90" y="463" width="596" height="60" rx="14" fill="#352B50"/>
+<text x="102" y="496" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Seconde partie</text>
+<text x="102" y="555" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Un client ou son représentant</text>
+<text x="102" y="596" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Exemple : Le propriétaire audite le</text>
+<text x="102" y="637" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">prestataire de sécurité</text>
+<path d="M43 816.0 H80" fill="none" stroke="#FFC083" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="43" cy="816.0" r="6" fill="#FFC083"/>
+<rect x="80" y="701" width="616" height="230" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="90" y="711" width="596" height="60" rx="14" fill="#4B3427"/>
+<text x="102" y="744" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Tierce partie</text>
+<text x="102" y="803" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Un organisme indépendant</text>
+<text x="102" y="844" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Exemple : Audit de certification ISO</text>
+<text x="102" y="885" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">45001</text>
+<path d="M360 178 V192 H43 V816.0" fill="none" stroke="#B9CAD9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

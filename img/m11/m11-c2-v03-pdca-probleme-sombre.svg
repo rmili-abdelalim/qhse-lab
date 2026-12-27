@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="765" viewBox="0 0 720 765" role="img" aria-labelledby="titre description">
+<title id="titre">PDCA : vérifier les effets</title><desc id="description">Planifier · action et résultat attendu ; Faire · essayer ; Vérifier · même indicateur ; Agir · généraliser ou corriger. Les causes restent des hypothèses tant qu’elles ne sont pas prouvées.</desc>
+<rect width="720" height="765" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">PDCA : vérifier les effets</text>
+<rect x="24" y="103" width="602" height="116" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="325.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Planifier · action et résultat</text>
+<text x="325.0" y="192.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">attendu</text>
+<path d="M325.0 222 L325.0 251" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 236.0 L325.0 251 L334.0 236.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="253" width="602" height="75" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="325.0" y="301.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Faire · essayer</text>
+<path d="M325.0 331 L325.0 360" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 345.0 L325.0 360 L334.0 345.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="362" width="602" height="75" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="325.0" y="410.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Vérifier · même indicateur</text>
+<path d="M325.0 440 L325.0 469" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 454.0 L325.0 469 L334.0 454.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="471" width="602" height="75" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="325.0" y="519.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Agir · généraliser ou corriger</text>
+<path d="M626 508 H681 V141 H648" fill="none" stroke="#75D1EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M648 141 L626 141" fill="none" stroke="#75D1EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M641.0 132.0 L626 141 L641.0 150.0" fill="none" stroke="#75D1EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="580" width="672" height="157" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="628.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Les causes restent des hypothèses</text>
+<text x="360.0" y="669.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">tant qu’elles ne sont pas</text>
+<text x="360.0" y="710.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">prouvées.</text>
+</g></svg>

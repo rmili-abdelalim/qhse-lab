@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="585" viewBox="0 0 720 585" role="img" aria-labelledby="titre description">
+<title id="titre">Revue de direction : 5 blocs</title><desc id="description">Ce qui a été décidé la dernière fois ; Ce qui a changé ; Les résultats avec leur tendance ; Les écarts critiques ouverts ; Les décisions demandées avec leur coût et leur échéance</desc>
+<rect width="720" height="585" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Revue de direction : 5 blocs</text>
+<rect x="24" y="103" width="672" height="73" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="43" y="126" width="28" height="28" rx="5" fill="#E5F4F8" stroke="#006886" stroke-width="3"/>
+<text x="91" y="146" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">Ce qui a été décidé la dernière fois</text>
+<rect x="24" y="189" width="672" height="73" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="43" y="212" width="28" height="28" rx="5" fill="#F2EBFA" stroke="#6C48A2" stroke-width="3"/>
+<text x="91" y="232" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">Ce qui a changé</text>
+<rect x="24" y="275" width="672" height="73" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="43" y="298" width="28" height="28" rx="5" fill="#FFF0E1" stroke="#A34E14" stroke-width="3"/>
+<text x="91" y="318" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">Les résultats avec leur tendance</text>
+<rect x="24" y="361" width="672" height="73" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="43" y="384" width="28" height="28" rx="5" fill="#E5F3EA" stroke="#206B4B" stroke-width="3"/>
+<text x="91" y="404" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">Les écarts critiques ouverts</text>
+<rect x="24" y="447" width="672" height="110" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="43" y="470" width="28" height="28" rx="5" fill="#E5F4F8" stroke="#006886" stroke-width="3"/>
+<text x="91" y="490" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">Les décisions demandées avec leur</text>
+<text x="91" y="531" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">coût et leur échéance</text>
+</g></svg>

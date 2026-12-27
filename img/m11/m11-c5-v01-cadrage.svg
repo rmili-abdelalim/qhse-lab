@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720" role="img" aria-labelledby="titre description">
+<title id="titre">La fiche de cadrage</title><desc id="description">Problème, objectif mesurable ; Périmètre et hors périmètre ; Résultat livré ; Budget, échéance ; Décideur, chef de projet ; Parties prenantes ; Contraintes et critères de réception</desc>
+<rect width="720" height="720" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">La fiche de cadrage</text>
+<rect x="24" y="103" width="672" height="73" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="43" y="126" width="28" height="28" rx="5" fill="#E5F4F8" stroke="#006886" stroke-width="3"/>
+<text x="91" y="146" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">Problème, objectif mesurable</text>
+<rect x="24" y="189" width="672" height="73" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="43" y="212" width="28" height="28" rx="5" fill="#F2EBFA" stroke="#6C48A2" stroke-width="3"/>
+<text x="91" y="232" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">Périmètre et hors périmètre</text>
+<rect x="24" y="275" width="672" height="73" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="43" y="298" width="28" height="28" rx="5" fill="#FFF0E1" stroke="#A34E14" stroke-width="3"/>
+<text x="91" y="318" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">Résultat livré</text>
+<rect x="24" y="361" width="672" height="73" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="43" y="384" width="28" height="28" rx="5" fill="#E5F3EA" stroke="#206B4B" stroke-width="3"/>
+<text x="91" y="404" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">Budget, échéance</text>
+<rect x="24" y="447" width="672" height="73" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="43" y="470" width="28" height="28" rx="5" fill="#E5F4F8" stroke="#006886" stroke-width="3"/>
+<text x="91" y="490" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">Décideur, chef de projet</text>
+<rect x="24" y="533" width="672" height="73" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="43" y="556" width="28" height="28" rx="5" fill="#F2EBFA" stroke="#6C48A2" stroke-width="3"/>
+<text x="91" y="576" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">Parties prenantes</text>
+<rect x="24" y="619" width="672" height="73" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="43" y="642" width="28" height="28" rx="5" fill="#FFF0E1" stroke="#A34E14" stroke-width="3"/>
+<text x="91" y="662" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">Contraintes et critères de réception</text>
+</g></svg>

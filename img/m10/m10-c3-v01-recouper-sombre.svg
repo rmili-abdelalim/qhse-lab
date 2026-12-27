@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="654" viewBox="0 0 720 654" role="img" aria-labelledby="titre description">
+<title id="titre">Dire, montrer, écrire</title><desc id="description">Déclaration (dire), observation (montrer), enregistrement (écrire) se recoupent. Si divergence, rechercher pourquoi.</desc>
+<rect width="720" height="654" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Dire, montrer, écrire</text>
+<rect x="180" y="103" width="360" height="116" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Déclaration</text>
+<text x="360.0" y="192.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Dire</text>
+<path d="M360 219 L195 369 M360 219 L525 369 M195 424 H525" fill="none" stroke="#75D1EC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="369" width="322" height="116" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="185.0" y="417.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Observation</text>
+<text x="185.0" y="458.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Montrer</text>
+<rect x="374" y="369" width="322" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="535.0" y="417.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Enregistrement</text>
+<text x="535.0" y="458.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Écrire</text>
+<rect x="211" y="264" width="298" height="75" rx="22" fill="#DCECF8"/>
+<text x="360.0" y="312.7" font-size="32" font-weight="700" text-anchor="middle" fill="#142D42">Recouper</text>
+<rect x="24" y="510" width="672" height="116" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="558.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Si les éléments divergent,</text>
+<text x="360.0" y="599.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">chercher pourquoi.</text>
+</g></svg>

@@ -123,7 +123,7 @@
       "Accès nominatif"
      ],
      [
-      "Loyauté et transparence",
+      "Licéité, loyauté et transparence",
       "La personne est-elle informée ?",
       "Notice remise à l'agent"
      ]
@@ -133,6 +133,10 @@
    {
     "t": "p",
     "x": "Il faut aussi une base légale : obligation légale, contrat, intérêt légitime… Le consentement d'un salarié est rarement libre face à son employeur."
+   },
+   {
+    "t": "p",
+    "x": "Le responsable de traitement doit aussi pouvoir démontrer qu’il respecte ces principes : c’est la responsabilité (article 5, paragraphe 2)."
    },
    {
     "t": "h",
@@ -196,7 +200,7 @@
    },
    {
     "t": "p",
-    "x": "Fichier envoyé au mauvais destinataire, clé USB perdue, accès non autorisé : on prévient immédiatement le responsable désigné. Le responsable de traitement notifie la CNIL dans les 72 heures après en avoir pris connaissance quand la violation présente un risque pour les personnes (article 33). Ne cherche pas à réparer seul en silence."
+    "x": "Fichier envoyé au mauvais destinataire, clé USB perdue, accès non autorisé : on prévient immédiatement le responsable désigné. Quand la violation présente un risque pour les droits et libertés des personnes, le responsable de traitement notifie la CNIL sans tarder, si possible dans les 72 heures après en avoir pris connaissance, et explique tout retard (article 33). Les 72 heures ne sont pas un délai d’attente. Si le risque est élevé, les personnes sont informées sans délai indu, sauf exceptions (article 34). Toute violation est consignée. Ne cherche pas à réparer seul en silence."
    },
    {
     "t": "cas",
@@ -627,6 +631,10 @@
     "x": "from datetime import date\n\ndef lire_date(texte, aujourd_hui):\n    try:\n        jour = date.fromisoformat(texte.strip())\n    except ValueError:\n        return None\n    return jour if jour <= aujourd_hui else None"
    },
    {
+    "t": "p",
+    "x": "Dans l’atelier du module, la catégorie contrôlée est le bâtiment (A, B ou C), pas le type d’événement. Le script contrôle aussi le délai : un nombre entre 0 et 1 440 minutes, s’il est renseigné."
+   },
+   {
     "t": "h",
     "x": "Compter et résumer"
    },
@@ -685,7 +693,7 @@
    },
    {
     "t": "p",
-    "x": "Une cellule de texte qui commence par =, +, - ou @ peut être exécutée comme une formule à l'ouverture dans un tableur. On neutralise ces valeurs avant d'écrire le CSV."
+    "x": "Une cellule de texte qui commence par =, +, - ou @ peut être exécutée comme une formule à l'ouverture dans un tableur. On neutralise ces valeurs avant d'écrire le CSV ; le script de l'atelier ajoute une apostrophe et traite aussi la tabulation et le retour chariot. Ce n'est pas une protection universelle : teste l'ouverture dans le tableur prévu."
    },
    {
     "t": "cas",
@@ -885,6 +893,10 @@
      ]
     ],
     "legende": "Règle interne proposée (exemple fictif, à adapter)."
+   },
+   {
+    "t": "p",
+    "x": "Ce classement est une règle interne, pas une classification légale. Une autorisation interne n’écarte aucune obligation : elle ne permet ni de piloter un système de sécurité incendie, ni de traiter des données personnelles hors des règles."
    },
    {
     "t": "h",
@@ -1166,7 +1178,7 @@
    },
    {
     "t": "p",
-    "x": "Prépare au moins : une échéance dépassée, une échéance à 30 jours exactement, une à 31 jours, une date vide, une date fausse, un équipement en double et un fichier absent. Écris le résultat attendu pour chacun avant de lancer. On rejoue ces essais après chaque modification."
+    "x": "Prépare au moins : une échéance dépassée, une échéance à 30 jours exactement, une à 31 jours, une date d'événement vide (ligne refusée), une échéance vide (ligne retenue, sans rappel), une date fausse (refus), un équipement en double et un fichier absent. Écris le résultat attendu pour chacun avant de lancer. On rejoue ces essais après chaque modification."
    },
    {
     "t": "h",

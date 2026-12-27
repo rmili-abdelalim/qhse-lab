@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="819" viewBox="0 0 720 819" role="img" aria-labelledby="titre description">
+<title id="titre">Informer, sensibiliser, former</title><desc id="description">Informer : faire savoir ; sensibiliser : faire prendre conscience ; former : faire acquérir un savoir-faire vérifiable.</desc>
+<rect width="720" height="819" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Informer, sensibiliser, former</text>
+<rect x="24" y="103" width="672" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#E5F4F8"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Informer</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Faire savoir</text>
+<rect x="48" y="265" width="648" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="58" y="275" width="628" height="60" rx="14" fill="#F2EBFA"/>
+<text x="70" y="308" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Sensibiliser</text>
+<text x="70" y="367" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Faire prendre conscience</text>
+<rect x="72" y="427" width="624" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="82" y="437" width="604" height="60" rx="14" fill="#FFF0E1"/>
+<text x="94" y="470" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Former</text>
+<text x="94" y="529" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Faire acquérir un savoir-faire</text>
+<text x="94" y="570" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">vérifiable</text>
+<rect x="24" y="634" width="672" height="157" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="682.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Le geste observé ne suffit pas</text>
+<text x="360.0" y="723.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">toujours à confirmer une</text>
+<text x="360.0" y="764.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">compétence.</text>
+</g></svg>

@@ -9,8 +9,8 @@ On part d'un registre des obligations : texte, exigence, application au site, re
 @tab Exemples de preuves à rassembler ; la liste exacte dépend du classement du bâtiment.
 Sujet | Preuve
 Registre de sécurité incendie | Vérifications, mesures de correction des écarts, consignes (article R141-10 du CCH)
-Complément en ERP | Travaux, personnel du service de sécurité, consignes, contrôles, dates des exercices (R143-44)
-Solutions d'effet équivalent | Dossier et attestations annexés au registre (R141-11), s'il y en a
+Complément en ERP | Travaux, personnel du service de sécurité, consignes, contrôles, dates des exercices incendie (R143-44)
+Solutions d'effet équivalent | Dossier, attestations et modifications touchant les objectifs de sécurité incendie, au registre (R141-11), s'il y en a
 Vérifications techniques | Rapports, observations et preuves de leur levée
 Commission de sécurité | Procès-verbal, avis, prescriptions et suites données
 Service de sécurité incendie | Qualifications, recyclages, effectif présent selon le planning

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1028" viewBox="0 0 720 1028" role="img" aria-labelledby="titre description">
+<title id="titre">Des questions ouvertes</title><desc id="description">Vous connaissez la consigne ? : Que faites-vous quand la centrale signale un dérangement à 3 heures ? ; Le registre est à jour ? : Montrez-moi comment vous enregistrez une vérification. ; La formation est faite ? : Comment savez-vous qu'un recyclage arrive à échéance ?. La question fermée confirme un fait précis.</desc>
+<rect width="720" height="1028" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Des questions ouvertes</text>
+<rect x="24" y="103" width="322" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="185.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Fermée</text>
+<rect x="374" y="103" width="322" height="75" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="535.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Ouverte</text>
+<rect x="24" y="196" width="322" height="239" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="185.0" y="306.2" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Vous connaissez</text>
+<text x="185.0" y="347.2" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">la consigne ?</text>
+<rect x="374" y="196" width="322" height="239" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="535.0" y="244.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Que faites-vous</text>
+<text x="535.0" y="285.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">quand la centrale</text>
+<text x="535.0" y="326.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">signale un</text>
+<text x="535.0" y="367.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">dérangement à 3</text>
+<text x="535.0" y="408.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">heures ?</text>
+<path d="M347 315.5 L373 315.5" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M358.0 324.5 L373 315.5 L358.0 306.5" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="451" width="322" height="198" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="185.0" y="540.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Le registre est à</text>
+<text x="185.0" y="581.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">jour ?</text>
+<rect x="374" y="451" width="322" height="198" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="535.0" y="499.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Montrez-moi</text>
+<text x="535.0" y="540.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">comment vous</text>
+<text x="535.0" y="581.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">enregistrez une</text>
+<text x="535.0" y="622.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">vérification.</text>
+<path d="M347 550.0 L373 550.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M358.0 559.0 L373 550.0 L358.0 541.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="665" width="322" height="198" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="185.0" y="754.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">La formation est</text>
+<text x="185.0" y="795.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">faite ?</text>
+<rect x="374" y="665" width="322" height="198" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="535.0" y="713.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Comment</text>
+<text x="535.0" y="754.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">savez-vous qu'un</text>
+<text x="535.0" y="795.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">recyclage arrive</text>
+<text x="535.0" y="836.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">à échéance ?</text>
+<path d="M347 764.0 L373 764.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M358.0 773.0 L373 764.0 L358.0 755.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="884" width="672" height="116" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="932.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">La question fermée confirme un</text>
+<text x="360.0" y="973.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">fait précis.</text>
+</g></svg>

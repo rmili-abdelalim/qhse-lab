@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="851" viewBox="0 0 720 851" role="img" aria-labelledby="titre description">
+<title id="titre">Améliorer le programme d’audit</title><desc id="description">Planifier · programme, objectifs, critères ; Faire · réaliser les audits ; Vérifier · constats utiles, actions efficaces ; Agir · ajuster le programme et suivre les actions. Mesurer sur une période et avec un dénominateur défini.</desc>
+<rect width="720" height="851" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Améliorer le programme</text>
+<text x="360" y="96" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">d’audit</text>
+<rect x="24" y="148" width="602" height="116" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="325.0" y="196.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Planifier · programme,</text>
+<text x="325.0" y="237.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">objectifs, critères</text>
+<path d="M325.0 267 L325.0 296" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 281.0 L325.0 296 L334.0 281.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="298" width="602" height="75" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="325.0" y="346.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Faire · réaliser les audits</text>
+<path d="M325.0 376 L325.0 405" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 390.0 L325.0 405 L334.0 390.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="407" width="602" height="116" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="325.0" y="455.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Vérifier · constats utiles,</text>
+<text x="325.0" y="496.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">actions efficaces</text>
+<path d="M325.0 526 L325.0 555" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 540.0 L325.0 555 L334.0 540.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="557" width="602" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="325.0" y="605.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Agir · ajuster le programme et</text>
+<text x="325.0" y="646.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">suivre les actions</text>
+<path d="M626 635 H681 V186 H648" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M648 186 L626 186" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M641.0 177.0 L626 186 L641.0 195.0" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="707" width="672" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="755.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Mesurer sur une période et avec</text>
+<text x="360.0" y="796.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">un dénominateur défini.</text>
+</g></svg>

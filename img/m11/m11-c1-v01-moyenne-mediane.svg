@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="809" viewBox="0 0 720 809" role="img" aria-labelledby="titre description">
+<title id="titre">Moyenne et médiane</title><desc id="description">Neuf délais en minutes : 3, 4, 4, 5, 5, 6, 7, 8, 30. Somme 72, moyenne 8, médiane 5, étendue 27.</desc>
+<rect width="720" height="809" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Moyenne et médiane</text>
+<rect x="24" y="103" width="672" height="300" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<path d="M60 308 H660" fill="none" stroke="#465B6C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 300 V316" fill="none" stroke="#465B6C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="351" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">0</text>
+<path d="M160 300 V316" fill="none" stroke="#465B6C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="160" y="351" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">5</text>
+<path d="M260 300 V316" fill="none" stroke="#465B6C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="260" y="351" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">10</text>
+<path d="M360 300 V316" fill="none" stroke="#465B6C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="351" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">15</text>
+<path d="M460 300 V316" fill="none" stroke="#465B6C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="460" y="351" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">20</text>
+<path d="M560 300 V316" fill="none" stroke="#465B6C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="351" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">25</text>
+<path d="M660 300 V316" fill="none" stroke="#465B6C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="660" y="351" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">30</text>
+<circle cx="120" cy="270" r="10" fill="#006886" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="140" cy="270" r="10" fill="#006886" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="140" cy="240" r="10" fill="#006886" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="160" cy="270" r="10" fill="#006886" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="160" cy="240" r="10" fill="#006886" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="180" cy="270" r="10" fill="#006886" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="200" cy="270" r="10" fill="#006886" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="220" cy="270" r="10" fill="#006886" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="660" cy="270" r="10" fill="#A34E14" stroke="#FFFFFF" stroke-width="2"/>
+<text x="660" y="146" font-size="32" font-weight="700" text-anchor="end" fill="#172F43">Minutes</text>
+<path d="M160 190 V300" fill="none" stroke="#206B4B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7"/>
+<path d="M220 190 V300" fill="none" stroke="#6C48A2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7"/>
+<rect x="24" y="423" width="322" height="220" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="433" width="302" height="60" rx="14" fill="#E5F3EA"/>
+<text x="46" y="466" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Médiane : 5</text>
+<text x="46" y="525" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">5e valeur</text>
+<text x="46" y="566" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">classée</text>
+<rect x="374" y="423" width="322" height="220" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="384" y="433" width="302" height="60" rx="14" fill="#F2EBFA"/>
+<text x="396" y="466" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Moyenne : 8</text>
+<text x="396" y="525" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">72 ÷ 9 = 8</text>
+<rect x="24" y="665" width="672" height="116" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="360.0" y="713.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">30 min tire la moyenne vers le</text>
+<text x="360.0" y="754.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">haut. Étendue : 27 min.</text>
+</g></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="765" viewBox="0 0 720 765" role="img" aria-labelledby="titre description">
+<title id="titre">Vérifier avant d’utiliser</title><desc id="description">Ouvrir la source officielle ; Contrôler la référence, la date et la version ; Refaire les calculs, confronter au terrain ; Une personne compétente décide. Tracer ce qui a été vérifié et par qui.</desc>
+<rect width="720" height="765" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Vérifier avant d’utiliser</text>
+<rect x="24" y="103" width="672" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Ouvrir la source officielle</text>
+<path d="M360.0 181 L360.0 210" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 195.0 L360.0 210 L369.0 195.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="212" width="672" height="116" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="260.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Contrôler la référence, la date et</text>
+<text x="360.0" y="301.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">la version</text>
+<path d="M360.0 331 L360.0 360" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 345.0 L360.0 360 L369.0 345.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="362" width="672" height="116" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="410.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Refaire les calculs, confronter au</text>
+<text x="360.0" y="451.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">terrain</text>
+<path d="M360.0 481 L360.0 510" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 495.0 L360.0 510 L369.0 495.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="512" width="672" height="75" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="560.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Une personne compétente décide</text>
+<rect x="24" y="621" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="669.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Tracer ce qui a été vérifié et par</text>
+<text x="360.0" y="710.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">qui.</text>
+</g></svg>

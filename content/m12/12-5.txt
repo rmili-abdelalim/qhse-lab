@@ -25,7 +25,7 @@ Relancer le traitement ne doit pas doubler les alertes. On identifie chaque aler
 La mise hors service d'une détection, l'acquittement d'une alarme, la levée d'une observation, la clôture d'un constat, l'évaluation d'une personne. Le système de sécurité incendie n'est pas piloté par un script de bureau.
 
 ## Les cas d'essai
-Prépare au moins : une échéance dépassée, une échéance à 30 jours exactement, une à 31 jours, une date vide, une date fausse, un équipement en double et un fichier absent. Écris le résultat attendu pour chacun avant de lancer. On rejoue ces essais après chaque modification.
+Prépare au moins : une échéance dépassée, une échéance à 30 jours exactement, une à 31 jours, une date d'événement vide (ligne refusée), une échéance vide (ligne retenue, sans rappel), une date fausse (refus), un équipement en double et un fichier absent. Écris le résultat attendu pour chacun avant de lancer. On rejoue ces essais après chaque modification.
 
 ## Qui fait quoi
 Une personne est responsable de la règle, une autre sait la lancer et lire le journal en son absence, de jour comme de nuit. La consigne dit quoi faire quand l'alerte n'arrive pas et qui décide d'arrêter le traitement.

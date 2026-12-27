@@ -80,7 +80,7 @@ lot('12-1', [
  ('Minimisation ?', 'Ne garder que les données nécessaires à la finalité', ['Réduire la taille des fichiers', 'Tout garder au cas où', 'Masquer les titres'], 'Article 5.'),
  ('Les données de santé sont ?', 'Une catégorie particulière à protéger', ['Libres entre collègues', 'Publiques au travail', 'Hors RGPD'], 'Article 9.'),
  ('Un traitement à risque élevé demande avant tout lancement ?', 'Une analyse d’impact', ['Un logo', 'Un devis seulement', 'Rien'], 'Article 35.'),
- ('Violation présentant un risque : notification à la CNIL ?', 'Dans les 72 heures après en avoir eu connaissance', ['Dans l’année', 'Jamais', 'Après la sanction'], 'Article 33, par le responsable de traitement.'),
+ ('Violation présentant un risque : notification à la CNIL ?', 'Sans tarder, si possible sous 72 heures après en avoir eu connaissance', ['Dans l’année', 'Jamais', 'Après la sanction'], 'Article 33, par le responsable de traitement.'),
  ('Contrôler l’activité des agents par un nouvel outil ?', 'Informer les salariés et consulter le CSE avant', ['L’installer discrètement', 'Informer après six mois', 'Demander au prestataire seul'], 'L1222-4 et L2312-38.'),
  ('Le consentement d’un salarié à son employeur ?', 'Est rarement libre : chercher la bonne base légale', ['Règle tout', 'Est obligatoire pour la paie', 'Remplace l’information'], 'Déséquilibre de la relation.'),
  ('Le registre des traitements décrit notamment ?', 'Finalités, données, destinataires et durées', ['Les notes des agents', 'Les mots de passe', 'Les plans du bâtiment'], 'Article 30.'),
@@ -126,7 +126,7 @@ lot('12-5', [
  ('La règle change dans le texte officiel ?', 'On met à jour, teste et trace', ['Rien', 'On attend un an', 'On coupe le journal'], 'Veille.'),
 ])
 qr = [
- [['Donnée personnelle ?', 'Personne identifiée ou identifiable.'], ['Santé ?', 'Catégorie particulière.'], ['Violation ?', 'Alerter ; 72 h si risque pour la notification.']],
+ [['Donnée personnelle ?', 'Personne identifiée ou identifiable.'], ['Santé ?', 'Catégorie particulière.'], ['Violation ?', 'Alerter tout de suite, consigner ; si risque, notifier sans tarder, si possible sous 72 h.']],
  [['Trois zones ?', 'Saisie, calcul, synthèse.'], ['Ligne refusée ?', 'Visible et exclue.'], ['Base ?', 'Toujours dite.']],
  [['Contrôles ?', 'Identifiant, date, catégorie.'], ['Original ?', 'Jamais écrasé.'], ['Test ?', 'Résultat connu à l’avance.']],
  [['Source ?', 'Ouverte et datée.'], ['Données ?', 'Fictives hors outil autorisé.'], ['Décision ?', 'Humaine.']],

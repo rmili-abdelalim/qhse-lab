@@ -12,6 +12,8 @@ Possible | Reformuler une consigne fictive, proposer des questions de quiz | Rel
 Encadré | Résumer une procédure interne, aider un script | Outil autorisé par l'employeur, sans données sensibles
 Interdit | Décider d'une mise hors service, noter un agent, coller une main courante nominative | Aucune exception sans décision formelle
 
+Ce classement est une règle interne, pas une classification légale. Une autorisation interne n’écarte aucune obligation : elle ne permet ni de piloter un système de sécurité incendie, ni de traiter des données personnelles hors des règles.
+
 ## Vérifier
 Pour chaque affirmation qui compte : ouvrir la source officielle, contrôler la référence, la date et la version, refaire les calculs, confronter au terrain. Demande à l'outil ce qui est incertain, mais ne te contente pas de sa réponse.
 

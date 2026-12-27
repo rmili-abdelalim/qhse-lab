@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="595" viewBox="0 0 720 595" role="img" aria-labelledby="titre description">
+<title id="titre">Tester le classeur</title><desc id="description">Date impossible ; Nombre négatif ; Doublon ; Ligne à moitié vide. Comparer au comptage manuel. Noter la version et la date.</desc>
+<rect width="720" height="595" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Tester le classeur</text>
+<rect x="24" y="103" width="672" height="73" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="43" y="126" width="28" height="28" rx="5" fill="#173D4D" stroke="#75D1EC" stroke-width="3"/>
+<text x="91" y="146" font-size="32" font-weight="400" text-anchor="start" fill="#EDF4FA">Date impossible</text>
+<rect x="24" y="189" width="672" height="73" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="43" y="212" width="28" height="28" rx="5" fill="#352B50" stroke="#C3ABFA" stroke-width="3"/>
+<text x="91" y="232" font-size="32" font-weight="400" text-anchor="start" fill="#EDF4FA">Nombre négatif</text>
+<rect x="24" y="275" width="672" height="73" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="43" y="298" width="28" height="28" rx="5" fill="#4B3427" stroke="#FFC083" stroke-width="3"/>
+<text x="91" y="318" font-size="32" font-weight="400" text-anchor="start" fill="#EDF4FA">Doublon</text>
+<rect x="24" y="361" width="672" height="73" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="43" y="384" width="28" height="28" rx="5" fill="#1D433A" stroke="#88DBAE" stroke-width="3"/>
+<text x="91" y="404" font-size="32" font-weight="400" text-anchor="start" fill="#EDF4FA">Ligne à moitié vide</text>
+<rect x="24" y="451" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="499.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Comparer au comptage manuel.</text>
+<text x="360.0" y="540.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Noter la version et la date.</text>
+</g></svg>

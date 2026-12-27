@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="834" viewBox="0 0 720 834" role="img" aria-labelledby="titre description">
+<title id="titre">Lire, contrôler, écrire</title><desc id="description">Lire : Fichier source en lecture seule. ; Contrôler : Chaque ligne ; lister les refus et motifs. ; Écrire : Résultats dans d’autres fichiers, datés.. Ne jamais écraser l’export d’origine.</desc>
+<rect width="720" height="834" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Lire, contrôler, écrire</text>
+<rect x="24" y="103" width="672" height="148" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#173D4D"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Lire</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Fichier source en lecture seule.</text>
+<path d="M360 254 L360 281" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 266.0 L360 281 L369.0 266.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="283" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="293" width="652" height="60" rx="14" fill="#352B50"/>
+<text x="46" y="326" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Contrôler</text>
+<text x="46" y="385" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Chaque ligne ; lister les refus et</text>
+<text x="46" y="426" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">motifs.</text>
+<path d="M360 475 L360 502" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 487.0 L360 502 L369.0 487.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="504" width="672" height="148" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="514" width="652" height="60" rx="14" fill="#4B3427"/>
+<text x="46" y="547" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Écrire</text>
+<text x="46" y="606" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Résultats dans d’autres fichiers, datés.</text>
+<rect x="24" y="690" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="738.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Ne jamais écraser l’export</text>
+<text x="360.0" y="779.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">d’origine.</text>
+</g></svg>

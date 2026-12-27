@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1123" viewBox="0 0 720 1123" role="img" aria-labelledby="titre description">
+<title id="titre">Ishikawa : causes possibles</title><desc id="description">Méthodes : Protection des détecteurs non prévue au permis ; preuve : Permis et modes opératoires ; Matériel : Pas de capots disponibles ; preuve : Stock et commandes ; Main-d'œuvre : Entreprise non informée ; preuve : Plan de prévention, accueil ; Milieu : Ponçage près d'un détecteur ; preuve : Constat sur place</desc>
+<rect width="720" height="1123" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Ishikawa : causes possibles</text>
+<rect x="24" y="108" width="298" height="394" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="118" width="278" height="60" rx="14" fill="#173D4D"/>
+<text x="46" y="151" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Méthodes</text>
+<text x="46" y="210" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Protection des</text>
+<text x="46" y="251" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">détecteurs non</text>
+<text x="46" y="292" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">prévue au</text>
+<text x="46" y="333" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">permis</text>
+<text x="46" y="374" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Preuve : Permis</text>
+<text x="46" y="415" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">et modes</text>
+<text x="46" y="456" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">opératoires</text>
+<path d="M322 305.0 L360 345.0" fill="none" stroke="#75D1EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="398" y="108" width="298" height="394" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="408" y="118" width="278" height="60" rx="14" fill="#352B50"/>
+<text x="420" y="151" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Matériel</text>
+<text x="420" y="210" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Pas de capots</text>
+<text x="420" y="251" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">disponibles</text>
+<text x="420" y="292" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Preuve : Stock</text>
+<text x="420" y="333" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">et commandes</text>
+<path d="M398 305.0 L360 345.0" fill="none" stroke="#C3ABFA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="530" width="298" height="312" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="540" width="278" height="60" rx="14" fill="#4B3427"/>
+<text x="46" y="573" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Main-d'œuvre</text>
+<text x="46" y="632" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Entreprise non</text>
+<text x="46" y="673" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">informée</text>
+<text x="46" y="714" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Preuve : Plan</text>
+<text x="46" y="755" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">de prévention,</text>
+<text x="46" y="796" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">accueil</text>
+<path d="M322 686.0 L360 726.0" fill="none" stroke="#FFC083" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="398" y="530" width="298" height="312" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="408" y="540" width="278" height="60" rx="14" fill="#1D433A"/>
+<text x="420" y="573" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">Milieu</text>
+<text x="420" y="632" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Ponçage près</text>
+<text x="420" y="673" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">d'un détecteur</text>
+<text x="420" y="714" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Preuve :</text>
+<text x="420" y="755" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Constat sur</text>
+<text x="420" y="796" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">place</text>
+<path d="M398 686.0 L360 726.0" fill="none" stroke="#88DBAE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360 98 L360 882" fill="none" stroke="#B9CAD9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 867.0 L360 882 L369.0 867.0" fill="none" stroke="#B9CAD9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="882" width="672" height="75" rx="22" fill="#DCECF8"/>
+<text x="360.0" y="930.7" font-size="32" font-weight="700" text-anchor="middle" fill="#142D42">Effet : alarmes liées à la poussière</text>
+<rect x="24" y="979" width="672" height="116" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="1027.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Hypothèses à vérifier, pas causes</text>
+<text x="360.0" y="1068.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">démontrées.</text>
+</g></svg>

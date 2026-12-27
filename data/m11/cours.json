@@ -922,6 +922,10 @@
     "x": "Un danger immédiat se signale de vive voix au responsable, selon la consigne, avant tout courriel. L'écrit confirme : qui a été prévenu, à quelle heure, quelle mesure a été prise."
    },
    {
+    "t": "p",
+    "x": "Dans un message, une heure de point de suivi (par exemple 18 h) ne reporte jamais les mesures de protection : en cas de danger, on alerte et on protège immédiatement."
+   },
+   {
     "t": "h",
     "x": "Écouter les résistances"
    },

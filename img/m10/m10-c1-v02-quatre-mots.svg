@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1065" viewBox="0 0 720 1065" role="img" aria-labelledby="titre description">
+<title id="titre">Quatre mots à distinguer</title><desc id="description">Critères : Références : norme, obligation réglementaire, procédure interne, contrat. ; Preuves : Information vérifiable : enregistrement, observation, déclaration recoupée. ; Constats : Résultat de la comparaison entre preuve et critère. ; Conclusions : Jugement d’ensemble après examen des constats.</desc>
+<rect width="720" height="1065" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Quatre mots à distinguer</text>
+<rect x="24" y="103" width="672" height="230" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#E5F4F8"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Critères</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Références : norme, obligation</text>
+<text x="46" y="246" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">réglementaire, procédure interne,</text>
+<text x="46" y="287" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">contrat.</text>
+<path d="M360 336 L360 363" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 348.0 L360 363 L369.0 348.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="365" width="672" height="230" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="375" width="652" height="60" rx="14" fill="#F2EBFA"/>
+<text x="46" y="408" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Preuves</text>
+<text x="46" y="467" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Information vérifiable :</text>
+<text x="46" y="508" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">enregistrement, observation,</text>
+<text x="46" y="549" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">déclaration recoupée.</text>
+<path d="M360 598 L360 625" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 610.0 L360 625 L369.0 610.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="627" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="637" width="652" height="60" rx="14" fill="#FFF0E1"/>
+<text x="46" y="670" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Constats</text>
+<text x="46" y="729" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Résultat de la comparaison entre</text>
+<text x="46" y="770" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">preuve et critère.</text>
+<path d="M360 819 L360 846" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 831.0 L360 846 L369.0 831.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="848" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="858" width="652" height="60" rx="14" fill="#E5F3EA"/>
+<text x="46" y="891" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Conclusions</text>
+<text x="46" y="950" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Jugement d’ensemble après examen</text>
+<text x="46" y="991" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">des constats.</text>
+</g></svg>

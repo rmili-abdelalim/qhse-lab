@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1565" viewBox="0 0 720 1565" role="img" aria-labelledby="titre description">
+<title id="titre">Cas d’essai du rappel</title><desc id="description">Échéance dépassée : Alerte si non déjà signalée. ; J + 30 exactement : Alerte si non déjà signalée. ; J + 31 : Pas d’alerte pour l’instant. ; Date d’événement vide ou fausse : Refus : motif dans refus.csv. ; Échéance vide / fausse : Vide : pas de rappel ; illisible : refus. ; Équipement en double : Même équipement et même échéance : un rappel unique. Identifiants en double : toutes les occurrences refusées. ; Fichier absent : Échec signalé et journalisé ; contrôle manuel.. Écrire les résultats attendus avant de lancer, puis rejouer les essais.</desc>
+<rect width="720" height="1565" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Cas d’essai du rappel</text>
+<rect x="24" y="103" width="672" height="148" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#173D4D"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Échéance dépassée</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Alerte si non déjà signalée.</text>
+<rect x="24" y="267" width="672" height="148" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="277" width="652" height="60" rx="14" fill="#352B50"/>
+<text x="46" y="310" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">J + 30 exactement</text>
+<text x="46" y="369" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Alerte si non déjà signalée.</text>
+<rect x="24" y="431" width="672" height="148" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="441" width="652" height="60" rx="14" fill="#4B3427"/>
+<text x="46" y="474" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">J + 31</text>
+<text x="46" y="533" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Pas d’alerte pour l’instant.</text>
+<rect x="24" y="595" width="672" height="148" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="605" width="652" height="60" rx="14" fill="#1D433A"/>
+<text x="46" y="638" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">Date d’événement vide ou fausse</text>
+<text x="46" y="697" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Refus : motif dans refus.csv.</text>
+<rect x="24" y="759" width="672" height="148" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="769" width="652" height="60" rx="14" fill="#173D4D"/>
+<text x="46" y="802" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Échéance vide / fausse</text>
+<text x="46" y="861" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Vide : pas de rappel ; illisible : refus.</text>
+<rect x="24" y="923" width="672" height="271" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="933" width="652" height="60" rx="14" fill="#352B50"/>
+<text x="46" y="966" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Équipement en double</text>
+<text x="46" y="1025" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Même équipement et même échéance</text>
+<text x="46" y="1066" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">: un rappel unique. Identifiants en</text>
+<text x="46" y="1107" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">double : toutes les occurrences</text>
+<text x="46" y="1148" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">refusées.</text>
+<rect x="24" y="1210" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="1220" width="652" height="60" rx="14" fill="#4B3427"/>
+<text x="46" y="1253" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Fichier absent</text>
+<text x="46" y="1312" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Échec signalé et journalisé ; contrôle</text>
+<text x="46" y="1353" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">manuel.</text>
+<rect x="24" y="1421" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="1469.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Écrire les résultats attendus avant</text>
+<text x="360.0" y="1510.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">de lancer, puis rejouer les essais.</text>
+</g></svg>

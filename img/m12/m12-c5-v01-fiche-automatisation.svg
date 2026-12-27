@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1237" viewBox="0 0 720 1237" role="img" aria-labelledby="titre description">
+<title id="titre">Fiche d’une automatisation</title><desc id="description">Déclencheur : Chaque lundi à 7 h ; Entrée : Registre des vérifications exporté ; Règle : Échéance dans 30 jours ou dépassée ; Sortie : Liste pour le chef de service ; Échec : Message « fichier absent ou illisible » ; Responsable : Nom et suppléant. Exemple fictif : un rappel prépare, une personne décide.</desc>
+<rect width="720" height="1237" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Fiche d’une automatisation</text>
+<rect x="24" y="103" width="672" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#E5F4F8"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Déclencheur</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Chaque lundi à 7 h</text>
+<rect x="24" y="267" width="672" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="277" width="652" height="60" rx="14" fill="#F2EBFA"/>
+<text x="46" y="310" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Entrée</text>
+<text x="46" y="369" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Registre des vérifications exporté</text>
+<rect x="24" y="431" width="672" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="441" width="652" height="60" rx="14" fill="#FFF0E1"/>
+<text x="46" y="474" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Règle</text>
+<text x="46" y="533" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Échéance dans 30 jours ou dépassée</text>
+<rect x="24" y="595" width="672" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="605" width="652" height="60" rx="14" fill="#E5F3EA"/>
+<text x="46" y="638" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Sortie</text>
+<text x="46" y="697" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Liste pour le chef de service</text>
+<rect x="24" y="759" width="672" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="769" width="652" height="60" rx="14" fill="#E5F4F8"/>
+<text x="46" y="802" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Échec</text>
+<text x="46" y="861" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Message « fichier absent ou illisible »</text>
+<rect x="24" y="923" width="672" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="933" width="652" height="60" rx="14" fill="#F2EBFA"/>
+<text x="46" y="966" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Responsable</text>
+<text x="46" y="1025" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Nom et suppléant</text>
+<rect x="24" y="1093" width="672" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="1141.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Exemple fictif : un rappel prépare,</text>
+<text x="360.0" y="1182.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">une personne décide.</text>
+</g></svg>

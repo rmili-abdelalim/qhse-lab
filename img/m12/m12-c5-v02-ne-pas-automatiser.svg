@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="718" viewBox="0 0 720 718" role="img" aria-labelledby="titre description">
+<title id="titre">Ce qu’on n’automatise pas</title><desc id="description">La mise hors service d’une détection ; L’acquittement d’une alarme ; La levée d’une observation ; La clôture d’un constat ; L’évaluation d’une personne. Le SSI n’est pas piloté par un script de bureau.</desc>
+<rect width="720" height="718" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Ce qu’on n’automatise pas</text>
+<rect x="24" y="103" width="672" height="110" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="43" y="126" width="28" height="28" rx="5" fill="#E5F4F8" stroke="#006886" stroke-width="3"/>
+<text x="91" y="146" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">La mise hors service d’une</text>
+<text x="91" y="187" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">détection</text>
+<rect x="24" y="226" width="672" height="73" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="43" y="249" width="28" height="28" rx="5" fill="#F2EBFA" stroke="#6C48A2" stroke-width="3"/>
+<text x="91" y="269" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">L’acquittement d’une alarme</text>
+<rect x="24" y="312" width="672" height="73" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="43" y="335" width="28" height="28" rx="5" fill="#FFF0E1" stroke="#A34E14" stroke-width="3"/>
+<text x="91" y="355" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">La levée d’une observation</text>
+<rect x="24" y="398" width="672" height="73" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="43" y="421" width="28" height="28" rx="5" fill="#E5F3EA" stroke="#206B4B" stroke-width="3"/>
+<text x="91" y="441" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">La clôture d’un constat</text>
+<rect x="24" y="484" width="672" height="73" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="43" y="507" width="28" height="28" rx="5" fill="#E5F4F8" stroke="#006886" stroke-width="3"/>
+<text x="91" y="527" font-size="32" font-weight="400" text-anchor="start" fill="#172F43">L’évaluation d’une personne</text>
+<rect x="24" y="574" width="672" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="622.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Le SSI n’est pas piloté par un</text>
+<text x="360.0" y="663.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">script de bureau.</text>
+</g></svg>

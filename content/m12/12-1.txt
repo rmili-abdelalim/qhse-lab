@@ -13,9 +13,11 @@ Minimisation | Ai-je besoin de ce champ ? | Date d'échéance, pas le dossier m�
 Exactitude | Qui corrige une erreur ? | Chef d'équipe, avec trace
 Durée limitée | Quand supprime-t-on ? | Règle écrite et appliquée
 Sécurité | Qui peut lire et modifier ? | Accès nominatif
-Loyauté et transparence | La personne est-elle informée ? | Notice remise à l'agent
+Licéité, loyauté et transparence | La personne est-elle informée ? | Notice remise à l'agent
 
 Il faut aussi une base légale : obligation légale, contrat, intérêt légitime… Le consentement d'un salarié est rarement libre face à son employeur.
+
+Le responsable de traitement doit aussi pouvoir démontrer qu’il respecte ces principes : c’est la responsabilité (article 5, paragraphe 2).
 
 ## Données sensibles
 La santé est une catégorie particulière (article 9). Un service de sécurité voit passer des secours à personnes : note les faits utiles à l'intervention, pas un diagnostic, et limite l'accès. Une aptitude peut se suivre sans connaître la raison médicale.
@@ -40,7 +42,7 @@ Quand une société de sûreté ou un éditeur de logiciel traite les données p
 Un outil qui permet de contrôler l'activité des salariés ne s'installe pas en silence. Aucune information sur un salarié ne peut être collectée par un dispositif non porté à sa connaissance (article L1222-4), et le CSE est informé et consulté avant la décision (article L2312-38). Le contrôle doit rester proportionné.
 
 ## Violation de données
-Fichier envoyé au mauvais destinataire, clé USB perdue, accès non autorisé : on prévient immédiatement le responsable désigné. Le responsable de traitement notifie la CNIL dans les 72 heures après en avoir pris connaissance quand la violation présente un risque pour les personnes (article 33). Ne cherche pas à réparer seul en silence.
+Fichier envoyé au mauvais destinataire, clé USB perdue, accès non autorisé : on prévient immédiatement le responsable désigné. Quand la violation présente un risque pour les droits et libertés des personnes, le responsable de traitement notifie la CNIL sans tarder, si possible dans les 72 heures après en avoir pris connaissance, et explique tout retard (article 33). Les 72 heures ne sont pas un délai d’attente. Si le risque est élevé, les personnes sont informées sans délai indu, sauf exceptions (article 34). Toute violation est consignée. Ne cherche pas à réparer seul en silence.
 
 @cas La liste dans la messagerie
 Fictif. Un agent envoie au groupe de messagerie personnel de l'équipe la photo d'un tableau avec les noms, numéros et absences pour maladie.

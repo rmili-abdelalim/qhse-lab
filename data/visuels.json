@@ -1518,5 +1518,489 @@
     }
    ]
   }
+ },
+ "10-1": {
+  "tete": {
+   "l": "img/m10/m10-c1-v01-trois-audits.svg",
+   "d": "img/m10/m10-c1-v01-trois-audits-sombre.svg",
+   "w": 720,
+   "h": 959,
+   "alt": "Trois familles d’audits. Qui audite qui ?. Première partie (interne) : L'organisme, ou pour son compte Exemple : Le service QHSE audite le poste de sécurité ; Seconde partie : Un client ou son représentant Exemple : Le propriétaire audite le prestataire de sécurité ; Tierce partie : Un organisme indépendant Exemple : Audit de certification ISO 45001",
+   "legende": "Qui audite qui, et pour le compte de qui."
+  },
+  "sections": {
+   "Quatre mots à ne pas confondre": [
+    {
+     "l": "img/m10/m10-c1-v02-quatre-mots.svg",
+     "d": "img/m10/m10-c1-v02-quatre-mots-sombre.svg",
+     "w": 720,
+     "h": 1065,
+     "alt": "Quatre mots à distinguer. Critères : Références : norme, obligation réglementaire, procédure interne, contrat. ; Preuves : Information vérifiable : enregistrement, observation, déclaration recoupée. ; Constats : Résultat de la comparaison entre preuve et critère. ; Conclusions : Jugement d’ensemble après examen des constats.",
+     "legende": "Du critère à la conclusion."
+    }
+   ],
+   "Le programme d'audit": [
+    {
+     "l": "img/m10/m10-c1-v03-frequence-audits.svg",
+     "d": "img/m10/m10-c1-v03-frequence-audits-sombre.svg",
+     "w": 720,
+     "h": 1017,
+     "alt": "Fréquence des audits. Exemple : criticité 1 à 4 × (résultat précédent 1 à 3 + changement 1 à 3). Score ≥16 : 6 mois ; 8 à 15 : 12 mois ; <8 : 24 mois.",
+     "legende": "Convention fictive, pas une périodicité réglementaire."
+    }
+   ]
+  }
+ },
+ "10-2": {
+  "tete": {
+   "l": "img/m10/m10-c2-v01-document-question.svg",
+   "d": "img/m10/m10-c2-v01-document-question-sombre.svg",
+   "w": 720,
+   "h": 934,
+   "alt": "Du document à la question. Rapport de vérification du désenfumage : Remarque : Deux observations de mars Question : Comment ont-elles été levées ? ; Plan de formation : Remarque : Aucun recyclage prévu pour un agent Question : Qui suit les dates d'échéance ? ; Main courante : Remarque : Alarmes répétées la nuit Question : Quelle analyse a été faite ?",
+   "legende": "Lire avant, pour questionner juste."
+  },
+  "sections": {
+   "Le plan d'audit": [
+    {
+     "l": "img/m10/m10-c2-v02-plan-audit.svg",
+     "d": "img/m10/m10-c2-v02-plan-audit-sombre.svg",
+     "w": 720,
+     "h": 718,
+     "alt": "Le plan d’audit sur une page. Objectif, périmètre, critères ; Auditeurs, horaires ; Personnes rencontrées, lieux ; Méthodes ; Contraintes de sécurité et de confidentialité. Envoyé à l’audité avant la visite. Audit inopiné : cadré et autorisé.",
+     "legende": "Une page, envoyée avant la visite."
+    }
+   ],
+   "La revue des documents": [
+    {
+     "l": "img/m10/m10-c2-v03-preparation-audit-800.webp",
+     "d": "img/m10/m10-c2-v03-preparation-audit-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Auditrice à son bureau étudiant des classeurs et un plan fictif avant une visite.",
+     "g": "img/m10/m10-c2-v03-preparation-audit-1600.webp",
+     "legende": "Lire les documents avant la visite pour poser des questions liées aux critères."
+    }
+   ]
+  }
+ },
+ "10-3": {
+  "tete": {
+   "l": "img/m10/m10-c3-v01-recouper.svg",
+   "d": "img/m10/m10-c3-v01-recouper-sombre.svg",
+   "w": 720,
+   "h": 654,
+   "alt": "Dire, montrer, écrire. Déclaration (dire), observation (montrer), enregistrement (écrire) se recoupent. Si divergence, rechercher pourquoi.",
+   "legende": "Trois sources qui se vérifient."
+  },
+  "sections": {
+   "Des questions qui font parler": [
+    {
+     "l": "img/m10/m10-c3-v02-questions-ouvertes.svg",
+     "d": "img/m10/m10-c3-v02-questions-ouvertes-sombre.svg",
+     "w": 720,
+     "h": 1028,
+     "alt": "Des questions ouvertes. Vous connaissez la consigne ? : Que faites-vous quand la centrale signale un dérangement à 3 heures ? ; Le registre est à jour ? : Montrez-moi comment vous enregistrez une vérification. ; La formation est faite ? : Comment savez-vous qu'un recyclage arrive à échéance ?. La question fermée confirme un fait précis.",
+     "legende": "La question ouverte fait décrire le travail réel."
+    }
+   ],
+   "Écouter et noter": [
+    {
+     "l": "img/m10/m10-c3-v03-entretien-terrain-800.webp",
+     "d": "img/m10/m10-c3-v03-entretien-terrain-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Auditrice prenant des notes au poste de sécurité pendant un échange calme avec un agent.",
+     "g": "img/m10/m10-c3-v03-entretien-terrain-1600.webp",
+     "legende": "Écouter, reformuler et noter les faits ; recouper les preuves."
+    }
+   ]
+  }
+ },
+ "10-4": {
+  "tete": {
+   "l": "img/m10/m10-c4-v01-forme-constat.svg",
+   "d": "img/m10/m10-c4-v01-forme-constat-sombre.svg",
+   "w": 720,
+   "h": 1155,
+   "alt": "Quatre éléments d’un constat. Exigence : La procédure exige un permis avant tout travail par point chaud. ; Preuve : 12 interventions examinées ; permis absents les 3 et 17 mars, local technique. ; Écart : Deux interventions sur douze sans permis. ; Risque (si utile) : Le risque d’incendie n’a pas été évalué pour ces travaux.. Exemple fictif. La classe d’un constat suit la convention de l’organisme, pas sa seule gravité.",
+   "legende": "Exemple fictif, lisible sans l’auditeur."
+  },
+  "sections": {
+   "Correction et action corrective": [
+    {
+     "l": "img/m10/m10-c4-v02-porte-calee.svg",
+     "d": "img/m10/m10-c4-v02-porte-calee-sombre.svg",
+     "w": 720,
+     "h": 1141,
+     "alt": "Correction et action corrective. Correction : Retirer la cale, vérifier la fermeture ; Cause : Passage fréquent de chariots, pas de retenue asservie ; Action corrective : Étudier une ventouse asservie à la détection, informer l'équipe ; Vérification d'efficacité : Trois rondes à des heures différentes après un mois. Exemple fictif. Préserver la protection incendie.",
+     "legende": "Corriger n’est pas encore supprimer la cause."
+    }
+   ],
+   "Prêt à solder n'est pas soldé": [
+    {
+     "l": "img/m10/m10-c4-v03-etats-constat.svg",
+     "d": "img/m10/m10-c4-v03-etats-constat-sombre.svg",
+     "w": 720,
+     "h": 1401,
+     "alt": "Prêt à solder ≠ soldé. Sans cause : Cause absente ou non justifiée. ; Sans preuve : Action ou preuve absente. ; En retard : Échéance dépassée ; non soldé. ; À vérifier : Action faite ; efficacité non confirmée. ; Prêt à solder : Action faite, prouvée et efficacité vérifiée. ; Soldé : Validation nominative et datée, pas de date future ni antérieure au constat.. Le retard se compte séparément, quel que soit l’état non soldé. Conserver l’échéance initiale et l’historique des reports.",
+     "legende": "Le retard se compte à part."
+    }
+   ]
+  }
+ },
+ "10-5": {
+  "tete": {
+   "l": "img/m10/m10-c5-v01-certifie-conforme.svg",
+   "d": "img/m10/m10-c5-v01-certifie-conforme-sombre.svg",
+   "w": 720,
+   "h": 663,
+   "alt": "Certifié ≠ conforme partout. Certification : Le système de management, dans le périmètre certifié. ; Conformité : Vérifiée obligation par obligation, avec preuve datée.. Un certificat ne prouve pas la conformité de chaque installation.",
+   "legende": "La conformité se vérifie obligation par obligation."
+  },
+  "sections": {
+   "Préparer la revue en une page": [
+    {
+     "l": "img/m10/m10-c5-v02-revue-direction.svg",
+     "d": "img/m10/m10-c5-v02-revue-direction-sombre.svg",
+     "w": 720,
+     "h": 585,
+     "alt": "Revue de direction : 5 blocs. Ce qui a été décidé la dernière fois ; Ce qui a changé ; Les résultats avec leur tendance ; Les écarts critiques ouverts ; Les décisions demandées avec leur coût et leur échéance",
+     "legende": "La revue sert à décider."
+    }
+   ],
+   "L'amélioration continue": [
+    {
+     "l": "img/m10/m10-c5-v03-pdca-audit.svg",
+     "d": "img/m10/m10-c5-v03-pdca-audit-sombre.svg",
+     "w": 720,
+     "h": 851,
+     "alt": "Améliorer le programme d’audit. Planifier · programme, objectifs, critères ; Faire · réaliser les audits ; Vérifier · constats utiles, actions efficaces ; Agir · ajuster le programme et suivre les actions. Mesurer sur une période et avec un dénominateur défini.",
+     "legende": "Le programme d’audit s’améliore lui aussi."
+    }
+   ]
+  }
+ },
+ "11-1": {
+  "tete": {
+   "l": "img/m11/m11-c1-v01-moyenne-mediane.svg",
+   "d": "img/m11/m11-c1-v01-moyenne-mediane-sombre.svg",
+   "w": 720,
+   "h": 809,
+   "alt": "Moyenne et médiane. Neuf délais en minutes : 3, 4, 4, 5, 5, 6, 7, 8, 30. Somme 72, moyenne 8, médiane 5, étendue 27.",
+   "legende": "Une valeur extrême déplace la moyenne."
+  },
+  "sections": {
+   "La fiche d'un indicateur": [
+    {
+     "l": "img/m11/m11-c1-v02-fiche-indicateur.svg",
+     "d": "img/m11/m11-c1-v02-fiche-indicateur-sombre.svg",
+     "w": 720,
+     "h": 1196,
+     "alt": "Fiche d’un indicateur. Nom et question : Vérifications faites à échéance. Sont-elles faites à temps ? ; Numérateur et dénominateur : Faites à échéance ÷ échues sur le mois. ; Source et fréquence : Registre de suivi ; mensuel. ; Sens souhaité, seuil d’alerte : Amélioration ; seuil à fixer. ; Responsable : Chef de service.. Si la base vaut zéro ou manque : non calculable, jamais 0 % ni 100 %.",
+     "legende": "Sans base connue, pas de résultat."
+    }
+   ],
+   "Les petits nombres": [
+    {
+     "l": "img/m11/m11-c1-v03-petits-nombres.svg",
+     "d": "img/m11/m11-c1-v03-petits-nombres-sombre.svg",
+     "w": 720,
+     "h": 575,
+     "alt": "Petits nombres. 1 accident puis 2 accidents, évolution +100 %, sans preuve d’une tendance.",
+     "legende": "Peu de cas ne font pas une tendance."
+    }
+   ]
+  }
+ },
+ "11-2": {
+  "tete": {
+   "l": "img/m11/m11-c2-v01-pareto-alarmes.svg",
+   "d": "img/m11/m11-c2-v01-pareto-alarmes-sombre.svg",
+   "w": 720,
+   "h": 1196,
+   "alt": "Pareto des 60 alarmes. Poussière de travaux : 24, cumul 40 % ; Vapeur de cuisine : 15, cumul 65 % ; Détecteur encrassé : 9, cumul 80 % ; Erreur d'un prestataire : 6, cumul 90 % ; Malveillance : 3, cumul 95 % ; Cause inconnue : 3, cumul 100 %. Fréquence et gravité distinctes.",
+   "legende": "Exemple fictif : la fréquence ne dit pas la gravité."
+  },
+  "sections": {
+   "L'Ishikawa": [
+    {
+     "l": "img/m11/m11-c2-v02-ishikawa.svg",
+     "d": "img/m11/m11-c2-v02-ishikawa-sombre.svg",
+     "w": 720,
+     "h": 1123,
+     "alt": "Ishikawa : causes possibles. Méthodes : Protection des détecteurs non prévue au permis ; preuve : Permis et modes opératoires ; Matériel : Pas de capots disponibles ; preuve : Stock et commandes ; Main-d'œuvre : Entreprise non informée ; preuve : Plan de prévention, accueil ; Milieu : Ponçage près d'un détecteur ; preuve : Constat sur place",
+     "legende": "Chaque cause reste une hypothèse à prouver."
+    }
+   ],
+   "PDCA et vérification": [
+    {
+     "l": "img/m11/m11-c2-v03-pdca-probleme.svg",
+     "d": "img/m11/m11-c2-v03-pdca-probleme-sombre.svg",
+     "w": 720,
+     "h": 765,
+     "alt": "PDCA : vérifier les effets. Planifier · action et résultat attendu ; Faire · essayer ; Vérifier · même indicateur ; Agir · généraliser ou corriger. Les causes restent des hypothèses tant qu’elles ne sont pas prouvées.",
+     "legende": "Vérifier avec le même indicateur."
+    }
+   ]
+  }
+ },
+ "11-3": {
+  "tete": {
+   "l": "img/m11/m11-c3-v01-trois-niveaux.svg",
+   "d": "img/m11/m11-c3-v01-trois-niveaux-sombre.svg",
+   "w": 720,
+   "h": 819,
+   "alt": "Informer, sensibiliser, former. Informer : faire savoir ; sensibiliser : faire prendre conscience ; former : faire acquérir un savoir-faire vérifiable.",
+   "legende": "Seule la formation vise un savoir-faire vérifiable."
+  },
+  "sections": {
+   "Évaluer à quatre niveaux": [
+    {
+     "l": "img/m11/m11-c3-v02-quatre-evaluations.svg",
+     "d": "img/m11/m11-c3-v02-quatre-evaluations-sombre.svg",
+     "w": 720,
+     "h": 991,
+     "alt": "Évaluer à quatre niveaux. Réaction : La séance a-t-elle été jugée utile ? ; Acquis : Test avant et après, ou geste observé. ; Transfert : Le geste est-il appliqué après un mois ? ; Résultat : L’indicateur visé a-t-il bougé, sans oublier les autres causes ?. Une bonne note de satisfaction ne prouve pas un apprentissage.",
+     "legende": "La satisfaction ne prouve pas l’apprentissage."
+    }
+   ],
+   "Construire la séance": [
+    {
+     "l": "img/m11/m11-c3-v03-causerie-releve-800.webp",
+     "d": "img/m11/m11-c3-v03-causerie-releve-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Quatre agents de sécurité à la relève ; l’un montre un geste d’alerte sur un téléphone factice.",
+     "g": "img/m11/m11-c3-v03-causerie-releve-1600.webp",
+     "legende": "Une causerie pratique permet de mettre en situation le geste attendu."
+    }
+   ]
+  }
+ },
+ "11-4": {
+  "tete": {
+   "l": "img/m11/m11-c4-v01-message-quatre-lignes.svg",
+   "d": "img/m11/m11-c4-v01-message-quatre-lignes-sombre.svg",
+   "w": 720,
+   "h": 1073,
+   "alt": "Un message en quatre lignes. Fait : Deux volets de désenfumage ne s'ouvrent pas au niveau 4 ; Conséquence : Désenfumage de la zone non assuré ; Demande : Intervention du mainteneur et mesure compensatoire ; Échéance et suivi : Aujourd'hui ; point à 18 h. Danger immédiat : alerter et protéger d’abord, puis tracer. Le point à 18 h ne reporte pas les mesures.",
+   "legende": "Le point de suivi ne reporte pas les mesures."
+  },
+  "sections": {
+   "Adapter le message": [
+    {
+     "l": "img/m11/m11-c4-v02-adapter-message.svg",
+     "d": "img/m11/m11-c4-v02-adapter-message-sombre.svg",
+     "w": 720,
+     "h": 827,
+     "alt": "À chacun son message. Direction : Risque, coût, échéance et décision attendue. ; Équipe : Ce qui change, pourquoi, à partir de quand et comment faire. ; Prestataire : Exigence, preuve attendue et délai.. Même fait, trois messages sans contradiction.",
+     "legende": "Même fait, trois messages."
+    }
+   ],
+   "Les parties prenantes": [
+    {
+     "l": "img/m11/m11-c4-v03-parties-prenantes.svg",
+     "d": "img/m11/m11-c4-v03-parties-prenantes-sombre.svg",
+     "w": 720,
+     "h": 972,
+     "alt": "Influence et intérêt. Exemple fictif : influence forte/intérêt fort direction et CSE ; influence forte/intérêt plus faible commission de sécurité selon le cas ; influence plus faible/intérêt fort équipe et occupants ; influence et intérêt plus faibles prestataire occasionnel. Les positions dépendent du projet.",
+     "legende": "Placement possible, à refaire pour chaque projet."
+    }
+   ]
+  }
+ },
+ "11-5": {
+  "tete": {
+   "l": "img/m11/m11-c5-v01-cadrage.svg",
+   "d": "img/m11/m11-c5-v01-cadrage-sombre.svg",
+   "w": 720,
+   "h": 720,
+   "alt": "La fiche de cadrage. Problème, objectif mesurable ; Périmètre et hors périmètre ; Résultat livré ; Budget, échéance ; Décideur, chef de projet ; Parties prenantes ; Contraintes et critères de réception",
+   "legende": "Une page avant de démarrer."
+  },
+  "sections": {
+   "Le chemin critique": [
+    {
+     "l": "img/m11/m11-c5-v02-chemin-critique.svg",
+     "d": "img/m11/m11-c5-v02-chemin-critique-sombre.svg",
+     "w": 720,
+     "h": 1105,
+     "alt": "Chemin critique : 25 jours. A état des lieux 5 j ; B consultation du prestataire 10 j après A ; C formation 4 j après A ; D mise en place 8 j après B ; E recette 2 j après C et D. A-B-D-E = 25 j ; A-C-E = 11 j ; marge C = 14 j.",
+     "legende": "Un retard sur ce chemin retarde la fin."
+    }
+   ],
+   "Réceptionner et clore": [
+    {
+     "l": "img/m11/m11-c5-v03-recette-cloture.svg",
+     "d": "img/m11/m11-c5-v03-recette-cloture-sombre.svg",
+     "w": 720,
+     "h": 841,
+     "alt": "Réceptionner et clore. Vérifier chaque critère de réception ; Lister les réserves avec leur échéance ; Récupérer les documents ; Mettre à jour le registre et les consignes ; Former ; Tirer les leçons. « Installé » ne veut pas dire « réceptionné ».",
+     "legende": "Installé ne veut pas dire réceptionné."
+    }
+   ]
+  }
+ },
+ "12-1": {
+  "tete": {
+   "l": "img/m12/m12-c1-v01-principes-rgpd.svg",
+   "d": "img/m12/m12-c1-v01-principes-rgpd-sombre.svg",
+   "w": 720,
+   "h": 1625,
+   "alt": "Six principes du RGPD. Finalité : Pourquoi ce fichier ? Exemple : Suivre les recyclages ; Minimisation : Ai-je besoin de ce champ ? Exemple : Date d'échéance, pas le dossier médical ; Exactitude : Qui corrige une erreur ? Exemple : Chef d'équipe, avec trace ; Durée limitée : Quand supprime-t-on ? Exemple : Règle écrite et appliquée ; Sécurité : Qui peut lire et modifier ? Exemple : Accès nominatif ; Licéité, loyauté et transparence : La personne est-elle informée ? Exemple : Notice remise à l'agent. Base légale (art. 6) et responsabilité démontrable (art. 5 §2).",
+   "legende": "Six principes, et la preuve qu’on les respecte."
+  },
+  "sections": {
+   "Données sensibles": [
+    {
+     "l": "img/m12/m12-c1-v02-donnees-sensibles.svg",
+     "d": "img/m12/m12-c1-v02-donnees-sensibles-sombre.svg",
+     "w": 720,
+     "h": 805,
+     "alt": "Données de santé : vigilance. À noter si nécessaire : Faits utiles à l’intervention ; statut d’aptitude si autorisé. Accès limité. ; À éviter : Diagnostic, raison médicale de l’inaptitude, diffusion large.. Données de santé : catégorie particulière. Base légale et exception de l’article 9 nécessaires.",
+     "legende": "Noter le fait utile, pas le diagnostic."
+    }
+   ],
+   "Violation de données": [
+    {
+     "l": "img/m12/m12-c1-v03-violation-donnees.svg",
+     "d": "img/m12/m12-c1-v03-violation-donnees-sombre.svg",
+     "w": 720,
+     "h": 1320,
+     "alt": "Violation de données. Alerter immédiatement : Prévenir le responsable désigné. Ne pas traiter seul en silence. ; Évaluer et consigner : Le responsable du traitement analyse le risque et documente toute violation. ; Risque pour les personnes : Notifier la CNIL sans tarder, si possible sous 72 h après connaissance de la violation ; justifier tout retard. ; Risque élevé : Informer aussi les personnes concernées rapidement, sauf exceptions de l’article 34.. Le sous-traitant informe le responsable du traitement dans les meilleurs délais.",
+     "legende": "Alerter tout de suite ; 72 heures n’est pas un délai d’attente."
+    }
+   ]
+  }
+ },
+ "12-2": {
+  "tete": {
+   "l": "img/m12/m12-c2-v01-trois-zones.svg",
+   "d": "img/m12/m12-c2-v01-trois-zones-sombre.svg",
+   "w": 720,
+   "h": 916,
+   "alt": "Saisie, calcul, synthèse. Saisie : Une ligne par fait ; colonnes nommées, typées et contrôlées. ; Calcul : Contrôler les lignes et calculer sur les données retenues. ; Synthèse : Afficher les indicateurs et le nombre de refus.. Les formules ne se saisissent pas à la main.",
+   "legende": "Une ligne par fait."
+  },
+  "sections": {
+   "Choisir le graphique": [
+    {
+     "l": "img/m12/m12-c2-v02-choisir-graphique.svg",
+     "d": "img/m12/m12-c2-v02-choisir-graphique-sombre.svg",
+     "w": 720,
+     "h": 1175,
+     "alt": "Quel graphique ?. Évolution : courbe ou colonnes ; comparaison : barres ; parts : barres cumulées. Valeurs dessinées fictives, axes des colonnes à zéro.",
+     "legende": "Formes fictives, sans données réelles."
+    }
+   ],
+   "Tester le classeur": [
+    {
+     "l": "img/m12/m12-c2-v03-tester-classeur.svg",
+     "d": "img/m12/m12-c2-v03-tester-classeur-sombre.svg",
+     "w": 720,
+     "h": 595,
+     "alt": "Tester le classeur. Date impossible ; Nombre négatif ; Doublon ; Ligne à moitié vide. Comparer au comptage manuel. Noter la version et la date.",
+     "legende": "Essayer les erreurs avant de diffuser."
+    }
+   ]
+  }
+ },
+ "12-3": {
+  "tete": {
+   "l": "img/m12/m12-c3-v01-lire-controler-ecrire.svg",
+   "d": "img/m12/m12-c3-v01-lire-controler-ecrire-sombre.svg",
+   "w": 720,
+   "h": 834,
+   "alt": "Lire, contrôler, écrire. Lire : Fichier source en lecture seule. ; Contrôler : Chaque ligne ; lister les refus et motifs. ; Écrire : Résultats dans d’autres fichiers, datés.. Ne jamais écraser l’export d’origine.",
+   "legende": "L’original reste intact."
+  },
+  "sections": {
+   "Contrôler avant de calculer": [
+    {
+     "l": "img/m12/m12-c3-v02-controle-ligne.svg",
+     "d": "img/m12/m12-c3-v02-controle-ligne-sombre.svg",
+     "w": 720,
+     "h": 957,
+     "alt": "Ligne acceptée ou refusée. 1 · Identifiant : Présent et unique sur l’ensemble du fichier. ; 2 · Date : Lisible, valide et non future. ; 3 · Catégorie : Valeur connue ; autres contrôles métier selon le fichier.. Tous les contrôles valides : retenir. Sinon : refuser et tracer le motif. Toutes les occurrences d’un doublon sont refusées.",
+     "legende": "Un refus a toujours un motif."
+    }
+   ],
+   "Exporter sans piège": [
+    {
+     "l": "img/m12/m12-c3-v03-export-formule.svg",
+     "d": "img/m12/m12-c3-v03-export-formule-sombre.svg",
+     "w": 720,
+     "h": 704,
+     "alt": "Exporter sans piège. Avant : Texte commençant par =, +, - ou @ : risque d’interprétation comme formule. ; Après : Neutraliser ces valeurs texte avant d’écrire le CSV ; tester l’ouverture dans le tableur prévu.. Ne pas écraser le fichier source.",
+     "legende": "Protection à tester dans le tableur utilisé."
+    }
+   ]
+  }
+ },
+ "12-4": {
+  "tete": {
+   "l": "img/m12/m12-c4-v01-niveaux-usage.svg",
+   "d": "img/m12/m12-c4-v01-niveaux-usage-sombre.svg",
+   "w": 720,
+   "h": 1196,
+   "alt": "Trois niveaux d’usage. Possible : Reformuler une consigne fictive, proposer des questions de quiz Condition : Relecture ; Encadré : Résumer une procédure interne, aider un script Condition : Outil autorisé par l'employeur, sans données sensibles ; Interdit : Décider d'une mise hors service, noter un agent, coller une main courante nominative Condition : Aucune exception sans décision formelle. Règle interne fictive, distincte du règlement IA. Aucune décision interne ne lève une interdiction légale.",
+   "legende": "Règle interne fictive, pas une classification légale."
+  },
+  "sections": {
+   "Vérifier": [
+    {
+     "l": "img/m12/m12-c4-v02-verifier-reponse.svg",
+     "d": "img/m12/m12-c4-v02-verifier-reponse-sombre.svg",
+     "w": 720,
+     "h": 765,
+     "alt": "Vérifier avant d’utiliser. Ouvrir la source officielle ; Contrôler la référence, la date et la version ; Refaire les calculs, confronter au terrain ; Une personne compétente décide. Tracer ce qui a été vérifié et par qui.",
+     "legende": "La source, puis le terrain, puis la décision."
+    }
+   ],
+   "Garder la main": [
+    {
+     "l": "img/m12/m12-c4-v03-controle-humain-800.webp",
+     "d": "img/m12/m12-c4-v03-controle-humain-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Responsable examinant un document à côté de son ordinateur avant validation.",
+     "g": "img/m12/m12-c4-v03-controle-humain-1600.webp",
+     "legende": "Une personne compétente contrôle et décide, même si un outil a préparé le contenu."
+    }
+   ]
+  }
+ },
+ "12-5": {
+  "tete": {
+   "l": "img/m12/m12-c5-v01-fiche-automatisation.svg",
+   "d": "img/m12/m12-c5-v01-fiche-automatisation-sombre.svg",
+   "w": 720,
+   "h": 1237,
+   "alt": "Fiche d’une automatisation. Déclencheur : Chaque lundi à 7 h ; Entrée : Registre des vérifications exporté ; Règle : Échéance dans 30 jours ou dépassée ; Sortie : Liste pour le chef de service ; Échec : Message « fichier absent ou illisible » ; Responsable : Nom et suppléant. Exemple fictif : un rappel prépare, une personne décide.",
+   "legende": "Un rappel prépare, une personne décide."
+  },
+  "sections": {
+   "Ce qu'on n'automatise pas ici": [
+    {
+     "l": "img/m12/m12-c5-v02-ne-pas-automatiser.svg",
+     "d": "img/m12/m12-c5-v02-ne-pas-automatiser-sombre.svg",
+     "w": 720,
+     "h": 718,
+     "alt": "Ce qu’on n’automatise pas. La mise hors service d’une détection ; L’acquittement d’une alarme ; La levée d’une observation ; La clôture d’un constat ; L’évaluation d’une personne. Le SSI n’est pas piloté par un script de bureau.",
+     "legende": "Ces actes restent humains."
+    }
+   ],
+   "Les cas d'essai": [
+    {
+     "l": "img/m12/m12-c5-v03-cas-essai.svg",
+     "d": "img/m12/m12-c5-v03-cas-essai-sombre.svg",
+     "w": 720,
+     "h": 1565,
+     "alt": "Cas d’essai du rappel. Échéance dépassée : Alerte si non déjà signalée. ; J + 30 exactement : Alerte si non déjà signalée. ; J + 31 : Pas d’alerte pour l’instant. ; Date d’événement vide ou fausse : Refus : motif dans refus.csv. ; Échéance vide / fausse : Vide : pas de rappel ; illisible : refus. ; Équipement en double : Même équipement et même échéance : un rappel unique. Identifiants en double : toutes les occurrences refusées. ; Fichier absent : Échec signalé et journalisé ; contrôle manuel.. Écrire les résultats attendus avant de lancer, puis rejouer les essais.",
+     "legende": "Résultats attendus écrits avant le lancement."
+    }
+   ]
+  }
  }
 }

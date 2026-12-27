@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1073" viewBox="0 0 720 1073" role="img" aria-labelledby="titre description">
+<title id="titre">Un message en quatre lignes</title><desc id="description">Fait : Deux volets de désenfumage ne s'ouvrent pas au niveau 4 ; Conséquence : Désenfumage de la zone non assuré ; Demande : Intervention du mainteneur et mesure compensatoire ; Échéance et suivi : Aujourd'hui ; point à 18 h. Danger immédiat : alerter et protéger d’abord, puis tracer. Le point à 18 h ne reporte pas les mesures.</desc>
+<rect width="720" height="1073" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Un message en quatre lignes</text>
+<rect x="24" y="103" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#173D4D"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Fait</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Deux volets de désenfumage ne</text>
+<text x="46" y="246" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">s'ouvrent pas au niveau 4</text>
+<rect x="24" y="308" width="672" height="148" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="318" width="652" height="60" rx="14" fill="#352B50"/>
+<text x="46" y="351" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Conséquence</text>
+<text x="46" y="410" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Désenfumage de la zone non assuré</text>
+<rect x="24" y="472" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="482" width="652" height="60" rx="14" fill="#4B3427"/>
+<text x="46" y="515" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Demande</text>
+<text x="46" y="574" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Intervention du mainteneur et mesure</text>
+<text x="46" y="615" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">compensatoire</text>
+<rect x="24" y="677" width="672" height="148" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="687" width="652" height="60" rx="14" fill="#1D433A"/>
+<text x="46" y="720" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">Échéance et suivi</text>
+<text x="46" y="779" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Aujourd'hui ; point à 18 h</text>
+<rect x="24" y="847" width="672" height="198" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="895.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Danger immédiat : alerter et</text>
+<text x="360.0" y="936.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">protéger d’abord, puis tracer. Le</text>
+<text x="360.0" y="977.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">point à 18 h ne reporte pas les</text>
+<text x="360.0" y="1018.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">mesures.</text>
+</g></svg>

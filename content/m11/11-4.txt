@@ -15,6 +15,8 @@ Demande | Intervention du mainteneur et mesure compensatoire
 ## Alerter, puis rédiger
 Un danger immédiat se signale de vive voix au responsable, selon la consigne, avant tout courriel. L'écrit confirme : qui a été prévenu, à quelle heure, quelle mesure a été prise.
 
+Dans un message, une heure de point de suivi (par exemple 18 h) ne reporte jamais les mesures de protection : en cas de danger, on alerte et on protège immédiatement.
+
 ## Écouter les résistances
 « On a toujours fait comme ça » cache souvent une information : la nouvelle procédure ajoute dix minutes, le matériel est loin, l'agent est seul la nuit. On demande des faits, on corrige ce qui doit l'être et on dit ce qui ne se négocie pas, par exemple une exigence réglementaire.
 

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1401" viewBox="0 0 720 1401" role="img" aria-labelledby="titre description">
+<title id="titre">Prêt à solder ≠ soldé</title><desc id="description">Sans cause : Cause absente ou non justifiée. ; Sans preuve : Action ou preuve absente. ; En retard : Échéance dépassée ; non soldé. ; À vérifier : Action faite ; efficacité non confirmée. ; Prêt à solder : Action faite, prouvée et efficacité vérifiée. ; Soldé : Validation nominative et datée, pas de date future ni antérieure au constat.. Le retard se compte séparément, quel que soit l’état non soldé. Conserver l’échéance initiale et l’historique des reports.</desc>
+<rect width="720" height="1401" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Prêt à solder ≠ soldé</text>
+<rect x="24" y="103" width="672" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#E5F4F8"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Sans cause</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Cause absente ou non justifiée.</text>
+<rect x="24" y="267" width="672" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="277" width="652" height="60" rx="14" fill="#F2EBFA"/>
+<text x="46" y="310" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Sans preuve</text>
+<text x="46" y="369" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Action ou preuve absente.</text>
+<rect x="24" y="431" width="672" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="441" width="652" height="60" rx="14" fill="#FFF0E1"/>
+<text x="46" y="474" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">En retard</text>
+<text x="46" y="533" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Échéance dépassée ; non soldé.</text>
+<rect x="24" y="595" width="672" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="605" width="652" height="60" rx="14" fill="#E5F3EA"/>
+<text x="46" y="638" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">À vérifier</text>
+<text x="46" y="697" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Action faite ; efficacité non confirmée.</text>
+<rect x="24" y="759" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="769" width="652" height="60" rx="14" fill="#E5F4F8"/>
+<text x="46" y="802" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Prêt à solder</text>
+<text x="46" y="861" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Action faite, prouvée et efficacité</text>
+<text x="46" y="902" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">vérifiée.</text>
+<rect x="24" y="964" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="974" width="652" height="60" rx="14" fill="#F2EBFA"/>
+<text x="46" y="1007" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Soldé</text>
+<text x="46" y="1066" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Validation nominative et datée, pas de</text>
+<text x="46" y="1107" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">date future ni antérieure au constat.</text>
+<rect x="24" y="1175" width="672" height="198" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="1223.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Le retard se compte séparément,</text>
+<text x="360.0" y="1264.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">quel que soit l’état non soldé.</text>
+<text x="360.0" y="1305.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Conserver l’échéance initiale et</text>
+<text x="360.0" y="1346.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">l’historique des reports.</text>
+</g></svg>

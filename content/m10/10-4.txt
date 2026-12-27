@@ -15,6 +15,8 @@ Point fort | Pratique efficace à garder | Tournée de surveillance après trava
 
 Le classement ne mesure pas la dangerosité à lui seul : un écart « mineur » pour le système peut exiger une action immédiate sur le terrain.
 
+Une non-conformité « mineure » ne dispense jamais de traiter tout de suite un danger immédiat.
+
 ## Correction et action corrective
 La correction traite le problème constaté : refermer la porte, retrouver le permis, remettre la détection. L'action corrective traite la cause pour que cela ne se reproduise pas. La cause se cherche avec les faits : les cinq « pourquoi » ou un diagramme cause-effet aident, sans désigner un coupable par réflexe.
 
