@@ -38,7 +38,7 @@ Attention : un guide INRS ou une recommandation n'est pas une loi. Il sert pourt
 - Écris dans ton livrable la référence et la date de consultation.
 
 ## Le règlement intérieur
-Il est obligatoire dans les entreprises ou établissements d'au moins 50 salariés, au terme de 12 mois consécutifs à ce seuil (article L1311-2). Il fixe notamment les mesures d'application des règles de santé et de sécurité (article L1321-1). Une consigne utile dit qui fait quoi, quand, et ce qu'il faut faire en cas de problème.
+Il est obligatoire dans les entreprises ou établissements d'au moins 50 salariés. L’obligation s’applique au terme d’un nouveau délai de 12 mois, une fois le seuil atteint pendant 12 mois consécutifs (article L1311-2). Il fixe notamment les mesures d'application des règles de santé et de sécurité (article L1321-1). Une consigne utile dit qui fait quoi, quand, et ce qu'il faut faire en cas de problème.
 
 @cas Cas : « la norme nous oblige »
 Chez Logistique Bellevue (entreprise fictive), un chef d'équipe affirme : « ISO 45001 nous oblige à avoir un document unique. »
@@ -60,7 +60,7 @@ Chez Logistique Bellevue (entreprise fictive), un chef d'équipe affirme : « IS
 Site : Logistique Bellevue (fictif)
 Revue : chaque mois, par le préventeur
 Référence | Sujet | Applicable ? | Ce que ça demande | Écart constaté | Action, responsable, échéance | Preuve
-L1311-2 | Règlement intérieur | Oui, plus de 50 salariés depuis plus de 12 mois | Établir un règlement intérieur | Consignes de sécurité anciennes | Réviser, RH, 31/03/2027 | Version datée
+L1311-2 | Règlement intérieur | Oui, seuil de 50 atteint pendant 12 mois, puis délai de 12 mois écoulé | Établir un règlement intérieur | Consignes de sécurité anciennes | Réviser, RH, 31/03/2027 | Version datée
 R4323-63 | Escabeaux | Oui | Ne pas en faire un poste de travail | Escabeau utilisé au stock | Plateforme, chef de stock, immédiat | Photo, bon de commande
 Norme ISO 45001 | Système de management | Non, pas de certification visée | Rien d'obligatoire | Sans objet | Revoir si un client l'exige | Courriel direction
 @fin

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1010" viewBox="0 0 720 1010" role="img" aria-labelledby="titre description">
+<title id="titre">Conseiller, alerter, décider</title>
+<desc id="description">Trois temps du préventeur ; en cas de danger grave et immédiat, appliquer sans attendre les consignes d’urgence.</desc>
+<rect width="720" height="1010" rx="28" fill="#F2F5F8"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#172F43">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Conseiller, alerter, décider</text>
+<rect x="24" y="102" width="672" height="178" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="112" width="652" height="61" rx="14" fill="#E5F4F8"/>
+<text x="360.0" y="147" font-size="32" font-weight="700" text-anchor="middle" fill="#006886">1. Conseiller</text>
+<text x="360.0" y="218" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Solutions · effets · coûts</text>
+<rect x="24" y="316" width="672" height="178" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="326" width="652" height="61" rx="14" fill="#F2EBFA"/>
+<text x="360.0" y="361" font-size="32" font-weight="700" text-anchor="middle" fill="#6C48A2">2. Alerter</text>
+<text x="360.0" y="432" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Par écrit · à qui peut agir · avec délai</text>
+<rect x="24" y="530" width="672" height="178" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="540" width="652" height="61" rx="14" fill="#E5F3EA"/>
+<text x="360.0" y="575" font-size="32" font-weight="700" text-anchor="middle" fill="#206B4B">3. Décider</text>
+<text x="360.0" y="646" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Arbitrer et engager des moyens (pas</text>
+<text x="360.0" y="687" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">le préventeur)</text>
+<path d="M360 280 L360 313" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.0 300.0 L360 313 L368.0 300.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360 494 L360 527" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.0 514.0 L360 527 L368.0 514.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M48 738 H672" fill="none" stroke="#D8E2EA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 10"/>
+<rect x="24" y="766" width="672" height="214" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="776" width="652" height="61" rx="14" fill="#FFF0E1"/>
+<text x="360.0" y="811" font-size="32" font-weight="700" text-anchor="middle" fill="#A34E14">Danger grave et immédiat</text>
+<text x="360.0" y="882" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Appliquer les consignes d’urgence</text>
+<text x="360.0" y="923" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">sans attendre.</text>
+</g></svg>

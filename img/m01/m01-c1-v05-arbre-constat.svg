@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" role="img" aria-labelledby="titre description">
+<title id="titre">Exigence, observation ou opinion</title>
+<desc id="description">Arbre de décision : fait observé, exigence identifiée et écart à l’exigence.</desc>
+<rect width="720" height="1000" rx="28" fill="#F2F5F8"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#172F43">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Exigence, observation ou</text>
+<text x="360" y="96" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">opinion</text>
+<rect x="24" y="146" width="342" height="132" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="195.0" y="203.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Un fait est-il</text>
+<text x="195.0" y="243.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">observé ?</text>
+<path d="M366 212 L460 212" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M447.0 220.0 L460 212 L447.0 204.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="413" y="196" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Non</text>
+<rect x="460" y="138" width="236" height="148" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="578.0" y="223.2" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Opinion</text>
+<path d="M195 278 L195 368" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M187.0 355.0 L195 368 L203.0 355.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="215" y="330" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Oui</text>
+<rect x="24" y="376" width="342" height="132" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="195.0" y="433.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Exigence</text>
+<text x="195.0" y="473.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">identifiée ?</text>
+<path d="M366 442 L460 442" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M447.0 450.0 L460 442 L447.0 434.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="413" y="426" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Non</text>
+<rect x="460" y="368" width="236" height="148" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="578.0" y="433.2" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Observation</text>
+<text x="578.0" y="473.2" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">à investiguer</text>
+<path d="M195 508 L195 598" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M187.0 585.0 L195 598 L203.0 585.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="215" y="560" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Oui</text>
+<rect x="24" y="606" width="342" height="132" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="195.0" y="643.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Le fait</text>
+<text x="195.0" y="683.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">s’écarte-t-il de</text>
+<text x="195.0" y="723.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">l’exigence ?</text>
+<path d="M366 672 L460 672" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M447.0 680.0 L460 672 L447.0 664.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="413" y="656" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Non</text>
+<rect x="460" y="598" width="236" height="148" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="578.0" y="663.2" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Pas d’écart</text>
+<text x="578.0" y="703.2" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">observé</text>
+<path d="M195 738 L195 828" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M187.0 815.0 L195 828 L203.0 815.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="215" y="790" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Oui</text>
+<rect x="24" y="836" width="342" height="132" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="195.0" y="893.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Écart, avec sa</text>
+<text x="195.0" y="933.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">preuve</text>
+</g></svg>

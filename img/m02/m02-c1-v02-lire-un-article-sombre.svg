@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1029" viewBox="0 0 720 1029" role="img" aria-labelledby="titre description">
+<title id="titre">Lire L4121-1</title><desc id="description">Décodage des caractères de la référence L4121-1 et rappel des préfixes R et D.</desc>
+<rect width="720" height="1029" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Lire L4121-1</text>
+<rect x="24" y="103" width="108" height="97" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="78.0" y="166.2" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">L</text>
+<rect x="137" y="103" width="108" height="97" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="191.0" y="166.2" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">4</text>
+<rect x="250" y="103" width="108" height="97" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="304.0" y="166.2" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">1</text>
+<rect x="363" y="103" width="108" height="97" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="417.0" y="166.2" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">2</text>
+<rect x="476" y="103" width="108" height="97" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="530.0" y="166.2" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">1</text>
+<rect x="589" y="103" width="108" height="97" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="643.0" y="166.2" font-size="42" font-weight="700" text-anchor="middle" fill="#EDF4FA">-1</text>
+<rect x="24" y="223" width="108" height="78" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="78.0" y="273.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">L</text>
+<rect x="146" y="223" width="550" height="78" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="421.0" y="273.2" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Loi ou ordonnance</text>
+<rect x="24" y="313" width="108" height="116" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="78.0" y="382.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">4</text>
+<rect x="146" y="313" width="550" height="116" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="421.0" y="361.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Quatrième partie : santé et</text>
+<text x="421.0" y="402.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">sécurité</text>
+<rect x="24" y="441" width="108" height="78" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="78.0" y="491.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">1</text>
+<rect x="146" y="441" width="550" height="78" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="421.0" y="491.2" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Livre</text>
+<rect x="24" y="531" width="108" height="78" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="78.0" y="581.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">2</text>
+<rect x="146" y="531" width="550" height="78" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="421.0" y="581.2" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Titre</text>
+<rect x="24" y="621" width="108" height="78" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="78.0" y="671.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">1</text>
+<rect x="146" y="621" width="550" height="78" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="421.0" y="671.2" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Chapitre</text>
+<rect x="24" y="711" width="108" height="78" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="78.0" y="761.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">-1</text>
+<rect x="146" y="711" width="550" height="78" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="421.0" y="761.2" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Article : chiffre après le tiret</text>
+<rect x="24" y="813" width="672" height="188" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="823" width="652" height="59" rx="14" fill="#1D433A"/>
+<text x="46" y="856" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">Rappel</text>
+<text x="46" y="919" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">R : décret en Conseil d’État</text>
+<text x="46" y="960" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">D : décret simple</text>
+</g></svg>

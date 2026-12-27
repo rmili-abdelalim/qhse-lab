@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1015" viewBox="0 0 720 1015" role="img" aria-labelledby="titre description">
+<title id="titre">Mettre en sécurité avant de coter</title>
+<desc id="description">Arbre de décision pédagogique : danger immédiat priorité 0, puis gravité 4 priorité 1, sinon priorités selon note.</desc>
+<rect width="720" height="1015" rx="28" fill="#101C29"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#EDF4FA">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Mettre en sécurité avant de</text>
+<text x="360" y="96" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">coter</text>
+<rect x="24" y="146" width="325" height="110" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="186.5" y="192.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Danger</text>
+<text x="186.5" y="232.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">immédiat ?</text>
+<path d="M349 201 L451 201" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M438.0 209.0 L451 201 L438.0 193.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="400" y="184" font-size="32" font-weight="700" text-anchor="middle" fill="#FFC083">Oui</text>
+<rect x="451" y="130" width="245" height="315" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="573.5" y="178.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Priorité 0</text>
+<text x="573.5" y="218.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Arrêter ou</text>
+<text x="573.5" y="258.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">isoler,</text>
+<text x="573.5" y="298.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">alerter,</text>
+<text x="573.5" y="338.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">tracer.</text>
+<text x="573.5" y="378.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Coter</text>
+<text x="573.5" y="418.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">après.</text>
+<path d="M186 256 L186 326" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178.0 313.0 L186 326 L194.0 313.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="205" y="298" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Non</text>
+<rect x="24" y="326" width="325" height="90" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="186.5" y="382.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Coter</text>
+<path d="M186 416 L186 475" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178.0 462.0 L186 475 L194.0 462.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="475" width="325" height="108" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="186.5" y="540.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Gravité = 4 ?</text>
+<path d="M349 529 L451 529" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M438.0 537.0 L451 529 L438.0 521.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="400" y="511" font-size="32" font-weight="700" text-anchor="middle" fill="#FFC083">Oui</text>
+<rect x="451" y="475" width="245" height="108" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="573.5" y="540.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Priorité 1</text>
+<path d="M186 583 L186 648" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178.0 635.0 L186 648 L194.0 635.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="205" y="623" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Non</text>
+<rect x="24" y="648" width="672" height="270" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="48" y="693" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Sinon, selon la note</text>
+<text x="48" y="737" font-size="32" font-weight="400" text-anchor="start" fill="#EDF4FA">≥ 12</text>
+<text x="672" y="737" font-size="32" font-weight="700" text-anchor="end" fill="#EDF4FA">Priorité 2</text>
+<text x="48" y="788" font-size="32" font-weight="400" text-anchor="start" fill="#EDF4FA">Sinon ≥ 8</text>
+<text x="672" y="788" font-size="32" font-weight="700" text-anchor="end" fill="#EDF4FA">Priorité 3</text>
+<text x="48" y="839" font-size="32" font-weight="400" text-anchor="start" fill="#EDF4FA">Sinon ≥ 4</text>
+<text x="672" y="839" font-size="32" font-weight="700" text-anchor="end" fill="#EDF4FA">Priorité 4</text>
+<text x="48" y="890" font-size="32" font-weight="400" text-anchor="start" fill="#EDF4FA">En dessous</text>
+<text x="672" y="890" font-size="32" font-weight="700" text-anchor="end" fill="#EDF4FA">Priorité 5</text>
+<text x="360" y="962" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Convention pédagogique QHSE Lab</text>
+</g></svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="761" viewBox="0 0 720 761" role="img" aria-labelledby="titre description">
+<title id="titre">Le cycle de veille</title><desc id="description">Cycle en quatre actions : sources officielles, tri, action avec preuve, traçabilité de la revue.</desc>
+<rect width="720" height="761" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Le cycle de veille</text>
+<path d="M334 238.0 L386 238.0" fill="none" stroke="#75D1EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M373.0 246.0 L386 238.0 L373.0 230.0" fill="none" stroke="#75D1EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M541 373 L541 463" fill="none" stroke="#C3ABFA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M533.0 450.0 L541 463 L549.0 450.0" fill="none" stroke="#C3ABFA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M386 598.0 L334 598.0" fill="none" stroke="#FFC083" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M347.0 590.0 L334 598.0 L347.0 606.0" fill="none" stroke="#FFC083" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M179 463 L179 373" fill="none" stroke="#88DBAE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M187.0 386.0 L179 373 L171.0 386.0" fill="none" stroke="#88DBAE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="103" width="310" height="270" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="113" width="290" height="59" rx="14" fill="#173D4D"/>
+<text x="179.0" y="146" font-size="32" font-weight="700" text-anchor="middle" fill="#75D1EC">1. Sources</text>
+<text x="179.0" y="209" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Sources</text>
+<text x="179.0" y="250" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">officielles</text>
+<rect x="386" y="103" width="310" height="270" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="396" y="113" width="290" height="59" rx="14" fill="#352B50"/>
+<text x="541.0" y="146" font-size="32" font-weight="700" text-anchor="middle" fill="#C3ABFA">2. Trier</text>
+<text x="541.0" y="209" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Applicable, à</text>
+<text x="541.0" y="250" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">vérifier, non</text>
+<text x="541.0" y="291" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">applicable, avec</text>
+<text x="541.0" y="332" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">la raison.</text>
+<rect x="386" y="463" width="310" height="270" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="396" y="473" width="290" height="59" rx="14" fill="#4B3427"/>
+<text x="541.0" y="506" font-size="32" font-weight="700" text-anchor="middle" fill="#FFC083">3. Agir</text>
+<text x="541.0" y="569" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Écart,</text>
+<text x="541.0" y="610" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">responsable,</text>
+<text x="541.0" y="651" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">échéance,</text>
+<text x="541.0" y="692" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">preuve.</text>
+<rect x="24" y="463" width="310" height="270" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="473" width="290" height="59" rx="14" fill="#1D433A"/>
+<text x="179.0" y="506" font-size="32" font-weight="700" text-anchor="middle" fill="#88DBAE">4. Tracer</text>
+<text x="179.0" y="569" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">La revue, même</text>
+<text x="179.0" y="610" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">si rien ne</text>
+<text x="179.0" y="651" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">change.</text>
+<circle cx="360" cy="418" r="40" fill="#DCECF8"/>
+<text x="360" y="429" font-size="38" font-weight="700" text-anchor="middle" fill="#142D42">↻</text>
+</g></svg>

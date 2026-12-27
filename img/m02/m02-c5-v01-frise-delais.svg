@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="877" viewBox="0 0 720 877" role="img" aria-labelledby="titre description">
+<title id="titre">Les délais après un accident</title><desc id="description">Trois délais distincts : information du salarié, déclaration employeur, réserves motivées.</desc>
+<rect width="720" height="877" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Les délais après un accident</text>
+<rect x="24" y="103" width="672" height="229" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="59" rx="14" fill="#E5F4F8"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">24 h · Salarié</text>
+<text x="46" y="209" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Informer dans la journée, ou au plus</text>
+<text x="46" y="250" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">tard dans les 24 h, sauf exceptions</text>
+<text x="46" y="291" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">légales.</text>
+<rect x="24" y="354" width="672" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="364" width="652" height="59" rx="14" fill="#FFF0E1"/>
+<text x="46" y="397" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">48 h · Employeur</text>
+<text x="46" y="460" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Déclarer l’accident. Dimanches et</text>
+<text x="46" y="501" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">jours fériés non comptés.</text>
+<rect x="24" y="564" width="672" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="574" width="652" height="59" rx="14" fill="#F2EBFA"/>
+<text x="46" y="607" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">10 jours francs · Réserves</text>
+<text x="46" y="670" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Réserves motivées à compter de la</text>
+<text x="46" y="711" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">déclaration de l’employeur.</text>
+<text x="360" y="798" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">R441-2, R441-3 et R441-6 du Code de la</text>
+<text x="360" y="839" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">sécurité sociale.</text>
+</g></svg>

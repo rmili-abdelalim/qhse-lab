@@ -193,7 +193,7 @@
    },
    {
     "t": "p",
-    "x": "Il est obligatoire dans les entreprises ou établissements d'au moins 50 salariés, au terme de 12 mois consécutifs à ce seuil (article L1311-2). Il fixe notamment les mesures d'application des règles de santé et de sécurité (article L1321-1). Une consigne utile dit qui fait quoi, quand, et ce qu'il faut faire en cas de problème."
+    "x": "Il est obligatoire dans les entreprises ou établissements d'au moins 50 salariés. L’obligation s’applique au terme d’un nouveau délai de 12 mois, une fois le seuil atteint pendant 12 mois consécutifs (article L1311-2). Il fixe notamment les mesures d'application des règles de santé et de sécurité (article L1321-1). Une consigne utile dit qui fait quoi, quand, et ce qu'il faut faire en cas de problème."
    },
    {
     "t": "cas",
@@ -253,7 +253,7 @@
      [
       "L1311-2",
       "Règlement intérieur",
-      "Oui, plus de 50 salariés depuis plus de 12 mois",
+      "Oui, seuil de 50 atteint pendant 12 mois, puis délai de 12 mois écoulé",
       "Établir un règlement intérieur",
       "Consignes de sécurité anciennes",
       "Réviser, RH, 31/03/2027",
@@ -706,7 +706,7 @@
    },
    {
     "t": "p",
-    "x": "L'entreprise qui accueille et l'entreprise qui intervient restent chacune responsables de leurs salariés. Elles coordonnent la prévention : inspection commune des lieux et analyse des risques liés à la rencontre des activités. Un plan de prévention écrit est exigé si les travaux atteignent au moins 400 heures prévues sur 12 mois, ou s'ils figurent sur la liste des travaux dangereux (article R4512-7)."
+    "x": "L'entreprise qui accueille et l'entreprise qui intervient restent chacune responsables de leurs salariés. Elles coordonnent la prévention : inspection commune des lieux et analyse des risques liés à la rencontre des activités. Dès que des risques d’interférence existent, elles arrêtent un plan de prévention avant les travaux (article R4512-6). Il doit être écrit si l’opération, sous-traitants compris, représente au moins 400 heures prévisibles sur 12 mois au plus, y compris si ce seuil apparaît en cours d’exécution, ou si les travaux figurent sur la liste des travaux dangereux, quelle que soit leur durée (article R4512-7)."
    },
    {
     "t": "cas",
@@ -1081,7 +1081,7 @@
    },
    {
     "t": "p",
-    "x": "Un effectif qui passe à 50 ne change pas tout le lendemain. Les attributions élargies du CSE et le règlement intérieur supposent que le seuil soit atteint pendant 12 mois consécutifs. Note donc deux dates dans la veille : le jour du franchissement et le jour où les obligations s'appliquent."
+    "x": "Un effectif qui passe à 50 ne change pas tout le lendemain. Dans les deux cas suivants, le seuil doit d’abord être atteint pendant 12 mois consécutifs. CSE : les attributions récurrentes d’information et de consultation s’exercent au terme d’un nouveau délai de 12 mois (article L2312-2), avec des cas particuliers propres au CSE (absence de CSE, mandat proche de sa fin). Règlement intérieur : il est obligatoire au terme d’un nouveau délai de 12 mois (article L1311-2) ; les cas particuliers du CSE ne s’y appliquent pas automatiquement. Note dans la veille le franchissement, la fin des 12 mois consécutifs et les deux dates d’application."
    },
    {
     "t": "cas",
@@ -1090,7 +1090,7 @@
     "qr": [
      [
       "Que peux-tu annoncer à la direction en avril 2027 ?",
-      "Le seuil est franchi mais les 12 mois ne sont pas écoulés. Il faut préparer : règlement intérieur, consultations élargies, programme annuel de prévention, formation des élus. Faire confirmer chaque date d'application, les règles n'étant pas toutes identiques."
+      "Le seuil n’a pas encore été atteint pendant 12 mois consécutifs : ce sera vers mars 2028. CSE : les attributions récurrentes s’exerceront environ 12 mois plus tard, vers mars 2029, sous réserve des cas particuliers de l’article L2312-2. Règlement intérieur : il sera obligatoire vers mars 2029 également, selon sa propre règle (article L1311-2). Il faut préparer ces deux échéances, le programme annuel de prévention et la formation des élus, en faisant confirmer chaque date."
      ],
      [
       "La CSSCT devient-elle obligatoire ?",

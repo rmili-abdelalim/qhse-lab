@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="868" viewBox="0 0 720 868" role="img" aria-labelledby="titre description">
+<title id="titre">Arbre des causes de la chute</title>
+<desc id="description">Deux liens ET : fuite et signalement resté sans suite donnent sol mouillé ; sol mouillé et passage emprunté donnent chute.</desc>
+<rect width="720" height="868" rx="28" fill="#F2F5F8"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#172F43">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Arbre des causes de la chute</text>
+<path d="M185 264 V288 H360" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M535 264 V288 H360" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="360" cy="320" r="31" fill="#17344B"/>
+<text x="360" y="331" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">ET</text>
+<path d="M360 351 V371 H185" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M185 371 L185 397" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177.0 384.0 L185 397 L193.0 384.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="112" width="322" height="152" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="185.0" y="199.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Fuite</text>
+<rect x="374" y="112" width="322" height="152" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="535.0" y="179.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Signalement</text>
+<text x="535.0" y="219.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">resté sans suite</text>
+<rect x="24" y="397" width="322" height="128" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="185.0" y="472.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Sol mouillé</text>
+<rect x="374" y="397" width="322" height="128" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="535.0" y="452.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Passage</text>
+<text x="535.0" y="492.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">emprunté</text>
+<path d="M185 525 V559 H360" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M535 525 V559 H360" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="360" cy="590" r="31" fill="#17344B"/>
+<text x="360" y="601" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">ET</text>
+<path d="M360 621 L360 664" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.0 651.0 L360 664 L368.0 651.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="198" y="664" width="324" height="113" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="360.0" y="733.8" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Chute</text>
+<text x="360" y="831" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Faits, sans jugement</text>
+</g></svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="922" viewBox="0 0 720 922" role="img" aria-labelledby="titre description">
+<title id="titre">Après un accident : cinq réflexes</title><desc id="description">Secourir, sécuriser et préserver les faits, informer, déclarer et analyser.</desc>
+<rect width="720" height="922" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Après un accident : cinq</text>
+<text x="360" y="96" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">réflexes</text>
+<rect x="24" y="148" width="672" height="75" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="196.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">1. Secourir</text>
+<path d="M360 223 L360 253" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.0 240.0 L360 253 L368.0 240.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="255" width="672" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="265" width="652" height="59" rx="14" fill="#173D4D"/>
+<text x="360.0" y="298" font-size="32" font-weight="700" text-anchor="middle" fill="#75D1EC">2. Sécuriser</text>
+<text x="360.0" y="361" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Préserver les faits.</text>
+<path d="M360 402 L360 432" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.0 419.0 L360 432 L368.0 419.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="434" width="672" height="75" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="482.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">3. Informer</text>
+<path d="M360 509 L360 539" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.0 526.0 L360 539 L368.0 526.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="541" width="672" height="188" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="551" width="652" height="59" rx="14" fill="#1D433A"/>
+<text x="360.0" y="584" font-size="32" font-weight="700" text-anchor="middle" fill="#88DBAE">4. Déclarer</text>
+<text x="360.0" y="647" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Même en cas de doute, la caisse</text>
+<text x="360.0" y="688" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">décide.</text>
+<path d="M360 729 L360 759" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.0 746.0 L360 759 L368.0 746.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="761" width="672" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="809.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">5. Analyser</text>
+<text x="360" y="884" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Les délais légaux restent distincts.</text>
+</g></svg>

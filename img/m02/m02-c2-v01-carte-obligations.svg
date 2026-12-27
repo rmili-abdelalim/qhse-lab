@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1121" viewBox="0 0 720 1121" role="img" aria-labelledby="titre description">
+<title id="titre">Les obligations de l’employeur</title><desc id="description">Carte mentale des six obligations de prévention et des devoirs distincts du salarié.</desc>
+<rect width="720" height="1121" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Les obligations de</text>
+<text x="360" y="96" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">l’employeur</text>
+<rect x="24" y="148" width="672" height="116" rx="22" fill="#17344B"/>
+<text x="360.0" y="196.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">Santé physique et mentale des</text>
+<text x="360.0" y="237.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">travailleurs</text>
+<path d="M360 264 V824" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360 410.0 H340" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="304" width="316" height="212" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="182.0" y="359.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Évaluer les</text>
+<text x="182.0" y="400.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">risques</text>
+<text x="182.0" y="441.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Document</text>
+<text x="182.0" y="482.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">unique</text>
+<path d="M360 410.0 H380" fill="none" stroke="#A34E14" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="380" y="304" width="316" height="212" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="538.0" y="421.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Prévenir</text>
+<path d="M360 625.5 H340" fill="none" stroke="#6C48A2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="540" width="316" height="171" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="182.0" y="616.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Informer et</text>
+<text x="182.0" y="657.2" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">former</text>
+<path d="M360 625.5 H380" fill="none" stroke="#206B4B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="380" y="540" width="316" height="171" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="538.0" y="595.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Organiser et</text>
+<text x="538.0" y="636.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">donner des</text>
+<text x="538.0" y="677.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">moyens</text>
+<path d="M360 800.0 H340" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="735" width="316" height="130" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="182.0" y="790.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Adapter aux</text>
+<text x="182.0" y="831.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">changements</text>
+<path d="M360 800.0 H380" fill="none" stroke="#6C48A2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="380" y="735" width="316" height="130" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="538.0" y="790.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Coopérer entre</text>
+<text x="538.0" y="831.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">entreprises</text>
+<path d="M360 865 V901" fill="none" stroke="#465B6C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7"/>
+<rect x="24" y="905" width="672" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="915" width="652" height="59" rx="14" fill="#E5F3EA"/>
+<text x="360.0" y="948" font-size="32" font-weight="700" text-anchor="middle" fill="#206B4B">Devoirs du salarié</text>
+<text x="360.0" y="1011" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Ils ne retirent rien aux responsabilités</text>
+<text x="360.0" y="1052" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">de l’employeur.</text>
+</g></svg>

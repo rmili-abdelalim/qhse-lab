@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1175" viewBox="0 0 720 1175" role="img" aria-labelledby="titre description">
+<title id="titre">Les instances de prévention</title><desc id="description">Carte des acteurs et de leurs capacités : décision, représentation, conseil, contrôle, injonction et information.</desc>
+<rect width="720" height="1175" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Les instances de prévention</text>
+<path d="M42 157 H78" fill="none" stroke="#75D1EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="157" r="8" fill="#75D1EC"/>
+<rect x="78" y="103" width="618" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="88" y="113" width="598" height="59" rx="14" fill="#173D4D"/>
+<text x="100" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Employeur</text>
+<text x="100" y="209" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Décide.</text>
+<path d="M42 320 H78" fill="none" stroke="#C3ABFA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="320" r="8" fill="#C3ABFA"/>
+<rect x="78" y="266" width="618" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="88" y="276" width="598" height="59" rx="14" fill="#352B50"/>
+<text x="100" y="309" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">CSE</text>
+<text x="100" y="372" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Représente.</text>
+<path d="M42 483 H78" fill="none" stroke="#88DBAE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="483" r="8" fill="#88DBAE"/>
+<rect x="78" y="429" width="618" height="188" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="88" y="439" width="598" height="59" rx="14" fill="#1D433A"/>
+<text x="100" y="472" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">Conseil</text>
+<text x="100" y="535" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Salarié compétent et service de</text>
+<text x="100" y="576" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">prévention et de santé au travail.</text>
+<path d="M42 687 H78" fill="none" stroke="#FFC083" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="687" r="8" fill="#FFC083"/>
+<rect x="78" y="633" width="618" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="88" y="643" width="598" height="59" rx="14" fill="#4B3427"/>
+<text x="100" y="676" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Inspection du travail</text>
+<text x="100" y="739" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Contrôle.</text>
+<path d="M42 850 H78" fill="none" stroke="#FFC083" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="850" r="8" fill="#FFC083"/>
+<rect x="78" y="796" width="618" height="188" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="88" y="806" width="598" height="59" rx="14" fill="#4B3427"/>
+<text x="100" y="839" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Carsat / Cramif (Île-de-France)</text>
+<text x="100" y="902" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Conseil, mesures, injonctions, effet</text>
+<text x="100" y="943" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">sur la cotisation.</text>
+<path d="M42 1054 H78" fill="none" stroke="#75D1EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="1054" r="8" fill="#75D1EC"/>
+<rect x="78" y="1000" width="618" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="88" y="1010" width="598" height="59" rx="14" fill="#173D4D"/>
+<text x="100" y="1043" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">INRS, Anact, OPPBTP</text>
+<text x="100" y="1106" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Information.</text>
+<path d="M42 157 V1054" fill="none" stroke="#B9CAD9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

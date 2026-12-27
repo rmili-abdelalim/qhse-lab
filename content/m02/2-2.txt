@@ -76,7 +76,7 @@ Droits et devoirs | Signaler, se retirer en cas de danger grave et imminent | 05
 @fin
 
 ## Quand une entreprise extérieure intervient
-L'entreprise qui accueille et l'entreprise qui intervient restent chacune responsables de leurs salariés. Elles coordonnent la prévention : inspection commune des lieux et analyse des risques liés à la rencontre des activités. Un plan de prévention écrit est exigé si les travaux atteignent au moins 400 heures prévues sur 12 mois, ou s'ils figurent sur la liste des travaux dangereux (article R4512-7).
+L'entreprise qui accueille et l'entreprise qui intervient restent chacune responsables de leurs salariés. Elles coordonnent la prévention : inspection commune des lieux et analyse des risques liés à la rencontre des activités. Dès que des risques d’interférence existent, elles arrêtent un plan de prévention avant les travaux (article R4512-6). Il doit être écrit si l’opération, sous-traitants compris, représente au moins 400 heures prévisibles sur 12 mois au plus, y compris si ce seuil apparaît en cours d’exécution, ou si les travaux figurent sur la liste des travaux dangereux, quelle que soit leur durée (article R4512-7).
 
 @cas Cas complexe : la maintenance du soir
 Immeuble tertiaire fictif. Une société intervient 3 soirs par semaine, 2 techniciens pendant 3 heures, toute l'année, sur les installations de ventilation. Un agent de sécurité de ton équipe les accompagne en toiture.

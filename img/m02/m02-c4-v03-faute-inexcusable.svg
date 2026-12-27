@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="926" viewBox="0 0 720 926" role="img" aria-labelledby="titre description">
+<title id="titre">Risque signalé puis réalisé</title><desc id="description">Chronologie du risque signalé à l’employeur puis matérialisé, et bénéfice légal de la faute inexcusable.</desc>
+<rect width="720" height="926" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Risque signalé puis réalisé</text>
+<rect x="24" y="103" width="672" height="75" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Dater · Répondre · Agir · Prouver</text>
+<rect x="24" y="204" width="672" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="214" width="652" height="59" rx="14" fill="#F2EBFA"/>
+<text x="360.0" y="247" font-size="32" font-weight="700" text-anchor="middle" fill="#6C48A2">Signalement</text>
+<text x="360.0" y="310" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Par le salarié ou un élu du CSE, à</text>
+<text x="360.0" y="351" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">l’employeur.</text>
+<path d="M360 392 L360 426" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.0 413.0 L360 426 L368.0 413.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="428" width="672" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="438" width="652" height="59" rx="14" fill="#FFF0E1"/>
+<text x="360.0" y="471" font-size="32" font-weight="700" text-anchor="middle" fill="#A34E14">Le même risque se réalise</text>
+<text x="360.0" y="534" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Accident du travail ou maladie</text>
+<text x="360.0" y="575" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">professionnelle.</text>
+<path d="M360 616 L360 650" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.0 637.0 L360 650 L368.0 637.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="652" width="672" height="147" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="662" width="652" height="59" rx="14" fill="#E5F3EA"/>
+<text x="360.0" y="695" font-size="32" font-weight="700" text-anchor="middle" fill="#206B4B">Faute inexcusable</text>
+<text x="360.0" y="758" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Bénéfice de droit selon L4131-4.</text>
+<rect x="24" y="823" width="672" height="75" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="360.0" y="871.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Ne jamais antidater.</text>
+</g></svg>

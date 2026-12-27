@@ -63,12 +63,12 @@ Accueil intérimaires | Décision | Fiche obligatoire avant le poste | Diffuser 
 @fin
 
 ## Le seuil se compte dans le temps
-Un effectif qui passe à 50 ne change pas tout le lendemain. Les attributions élargies du CSE et le règlement intérieur supposent que le seuil soit atteint pendant 12 mois consécutifs. Note donc deux dates dans la veille : le jour du franchissement et le jour où les obligations s'appliquent.
+Un effectif qui passe à 50 ne change pas tout le lendemain. Dans les deux cas suivants, le seuil doit d’abord être atteint pendant 12 mois consécutifs. CSE : les attributions récurrentes d’information et de consultation s’exercent au terme d’un nouveau délai de 12 mois (article L2312-2), avec des cas particuliers propres au CSE (absence de CSE, mandat proche de sa fin). Règlement intérieur : il est obligatoire au terme d’un nouveau délai de 12 mois (article L1311-2) ; les cas particuliers du CSE ne s’y appliquent pas automatiquement. Note dans la veille le franchissement, la fin des 12 mois consécutifs et les deux dates d’application.
 
 @cas Cas complexe : l'entreprise qui grandit
 Société fictive : 46 salariés jusqu'en février 2027, puis 53 à partir du 1er mars 2027, sans redescendre.
 ? Que peux-tu annoncer à la direction en avril 2027 ?
-= Le seuil est franchi mais les 12 mois ne sont pas écoulés. Il faut préparer : règlement intérieur, consultations élargies, programme annuel de prévention, formation des élus. Faire confirmer chaque date d'application, les règles n'étant pas toutes identiques.
+= Le seuil n’a pas encore été atteint pendant 12 mois consécutifs : ce sera vers mars 2028. CSE : les attributions récurrentes s’exerceront environ 12 mois plus tard, vers mars 2029, sous réserve des cas particuliers de l’article L2312-2. Règlement intérieur : il sera obligatoire vers mars 2029 également, selon sa propre règle (article L1311-2). Il faut préparer ces deux échéances, le programme annuel de prévention et la formation des élus, en faisant confirmer chaque date.
 ? La CSSCT devient-elle obligatoire ?
 = Non à cet effectif, sauf décision de l'inspecteur du travail ou cas particulier.
 ? Un élu demande à voir le document unique. Réponds-tu « attendez 2028 » ?

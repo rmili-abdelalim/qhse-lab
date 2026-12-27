@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="923" viewBox="0 0 720 923" role="img" aria-labelledby="titre description">
+<title id="titre">Un accident, trois voies</title><desc id="description">Trois voies peuvent s’ouvrir simultanément : pénale, réparation et disciplinaire.</desc>
+<rect width="720" height="923" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Un accident, trois voies</text>
+<rect x="24" y="103" width="672" height="75" rx="22" fill="#17344B"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">Accident</text>
+<path d="M36 250 H68" fill="none" stroke="#A34E14" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="36" cy="250" r="8" fill="#A34E14"/>
+<rect x="68" y="202" width="628" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="78" y="212" width="608" height="59" rx="14" fill="#FFF0E1"/>
+<text x="90" y="245" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Pénale</text>
+<text x="90" y="308" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Sanctionner une infraction :</text>
+<text x="90" y="349" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">personne physique et morale.</text>
+<path d="M36 452 H68" fill="none" stroke="#206B4B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="36" cy="452" r="8" fill="#206B4B"/>
+<rect x="68" y="404" width="628" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="78" y="414" width="608" height="59" rx="14" fill="#E5F3EA"/>
+<text x="90" y="447" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Réparation</text>
+<text x="90" y="510" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Indemniser : assurance AT/MP,</text>
+<text x="90" y="551" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">faute inexcusable.</text>
+<path d="M36 654 H68" fill="none" stroke="#6C48A2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="36" cy="654" r="8" fill="#6C48A2"/>
+<rect x="68" y="606" width="628" height="147" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="78" y="616" width="608" height="59" rx="14" fill="#F2EBFA"/>
+<text x="90" y="649" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Disciplinaire</text>
+<text x="90" y="712" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Manquement du salarié.</text>
+<path d="M36 178 V654" fill="none" stroke="#465B6C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="779" width="672" height="116" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="360.0" y="827.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Les trois voies peuvent s’ouvrir en</text>
+<text x="360.0" y="868.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">même temps.</text>
+</g></svg>

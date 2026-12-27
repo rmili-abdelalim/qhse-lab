@@ -17,6 +17,11 @@ const rempli = (sim) => {
 const retour = (n) => el('p', { class: 'sans-impression' }, lien('#/module/' + n, 'Retour au module ' + n));
 const liste = (items) => el('ul', {}, items.map((i) => el('li', {}, i)));
 
+const rail = (d) => el('div', { class: 'rail' }, d.modules.map((m) => {
+  const a = el('a', { href: '#/module/' + m.n, class: etat.lus.filter((x) => num(x) === m.n).length === 5 ? 'seg fait' : 'seg', 'aria-label': `Module ${m.n}, ${m.titre}, ${m.heures} heures` }, String(m.n));
+  a.style.flexGrow = m.heures; return a;
+}));
+
 export function accueil(d, rafraichir) {
   const reste = d.cours.find((c) => !etat.lus.includes(c.id));
   const cible = d.cours.find((c) => c.id === etat.dernier && !etat.lus.includes(c.id)) || reste;
@@ -41,6 +46,11 @@ export function accueil(d, rafraichir) {
     el('p', {}, cible ? `Module ${num(cible.id)}, cours ${cible.id.split('-')[1]} : ${cible.titre}.` : 'Tous les cours disponibles sont lus. Passe aux TP et aux examens.'),
     el('div', { class: 'actions' }, lien(cible ? '#/cours/' + cible.id : '#/module/1', cible ? (etat.dernier ? 'Reprendre la leçon' : 'Ouvrir la leçon') : 'Ouvrir le module 1', 'bouton plein')),
     !persistant && el('p', { class: 'ko' }, 'Ce navigateur bloque l\'enregistrement. Exporte ta progression avant de fermer.'),
+    el('h2', {}, 'Ta progression'),
+    el('p', {}, el('b', {}, `${etat.lus.length} cours lu${etat.lus.length > 1 ? 's' : ''} sur ${d.modules.length * 5}`)),
+    el('progress', { max: d.modules.length * 5, value: etat.lus.length, 'aria-label': 'Cours lus' }),
+    el('h2', {}, `Les ${d.modules.reduce((t, m) => t + m.heures, 0)} heures`), rail(d),
+    el('p', { class: 'note' }, 'Largeur proportionnelle au volume estimé de chaque module.'),
     el('h2', {}, 'Registre des modules'),
     el('ul', { class: 'registre' }, d.modules.map((m) => ligne(String(m.n),
       m.disponible ? lien('#/module/' + m.n, m.titre) : el('strong', {}, m.titre),
@@ -84,6 +94,40 @@ function bloc(b) {
   return el('figure', {}, el('div', { class: 'schema ' + b.forme }, b.x.map((i) => el('div', {}, el('strong', {}, i.titre), i.texte))), el('figcaption', {}, b.legende));
 }
 
+const PRATIQUE = ['Étude de cas', 'Exercice', 'Livrable', 'Atelier numérique', 'Production personnelle'];
+const visuel = (v) => el('figure', { class: 'visuel' }, el('button', { type: 'button', class: 'zoom', 'aria-label': 'Agrandir : ' + v.alt },
+  el('img', { class: 'vis', loading: 'lazy', decoding: 'async', width: v.w, height: v.h, src: document.documentElement.dataset.theme === 'nuit' ? v.d : v.l, 'data-l': v.l, 'data-d': v.d, 'data-g': v.g, alt: v.alt })),
+  v.legende && el('figcaption', {}, v.legende));
+const repli = (titre, ...corps) => el('details', { class: 'section' }, el('summary', {}, titre), el('div', {}, corps.flat(Infinity)));
+const references = (c) => el('ul', {}, c.references.map((r) => el('li', {}, r.url ? el('a', { href: r.url, target: '_blank', rel: 'noopener noreferrer' }, r.titre) : r.titre, el('span', { class: 'note' }, ` (${r.date})`))));
+const temps = (c) => el('div', { class: 'table' }, el('table', {}, el('caption', {}, 'Repères de temps estimés, à ajuster à ton rythme.'), el('tbody', {}, c.temps.map(([a, t]) => el('tr', {}, el('th', { scope: 'row' }, a), el('td', {}, t))))));
+
+// Présentation illustrée : l'essentiel d'abord, le détail replié.
+function illustre(c, v) {
+  const sections = [['Pour commencer', []]];
+  c.blocs.forEach((b) => { if (b.t === 'h') sections.push([b.x, []]); else if (b.t !== 'img') sections.at(-1)[1].push(b); });
+  const visibles = [], notions = [], pratique = [];
+  let nNotions = 0, nPratique = 0;
+  sections.forEach(([titre, blocs]) => {
+    const vis = v.sections[titre];
+    if (vis) visibles.push(el('h3', {}, titre), ...vis.map(visuel), ...(blocs.length ? [repli('Lire les explications', blocs.map(bloc))] : []));
+    else if (blocs.length) {
+      const activite = PRATIQUE.some((p) => titre.startsWith(p));
+      if (activite) nPratique++; else nNotions++;
+      (activite ? pratique : notions).push(el('h3', {}, titre), ...blocs.map(bloc));
+    }
+  });
+  return [
+    el('h2', {}, 'L\'essentiel'), el('div', { class: 'essentiel' }, liste(c.retenir)),
+    visuel(v.tete),
+    el('h2', {}, 'Comprendre'), visibles,
+    repli(`Approfondir les notions (${nNotions} sujets)`, notions),
+    el('h2', {}, 'Aller plus loin'),
+    repli(`Mettre en pratique (${nPratique} activités)`, pratique),
+    repli('Objectifs, références et temps conseillé', el('h3', {}, 'Objectifs'), liste(c.objectifs), el('h3', {}, 'Références officielles'), references(c), el('h3', {}, 'Temps conseillé'), temps(c))
+  ];
+}
+
 export function cours(d, id) {
   const i = d.cours.findIndex((c) => c.id === id);
   if (i < 0) return null;
@@ -100,12 +144,13 @@ export function cours(d, id) {
     retour(n),
     el('h1', {}, c.titre),
     el('p', { class: 'note' }, `Module ${n}, cours ${rang + 1} sur 5, environ ${c.duree} avec les exercices et la production.`),
-    el('div', { class: 'table' }, el('table', {}, el('caption', {}, 'Repères de temps estimés, à ajuster à ton rythme.'), el('tbody', {}, c.temps.map(([a, t]) => el('tr', {}, el('th', { scope: 'row' }, a), el('td', {}, t)))))),
-    el('div', { class: 'feuillet' }, el('h3', {}, 'À la fin de ce cours, tu sais'), liste(c.objectifs)),
-    c.blocs.map(bloc),
-    el('h2', {}, 'À retenir'), liste(c.retenir),
-    el('h2', {}, 'Références officielles'),
-    el('ul', {}, c.references.map((r) => el('li', {}, r.url ? el('a', { href: r.url, target: '_blank', rel: 'noopener noreferrer' }, r.titre) : r.titre, el('span', { class: 'note' }, ` (${r.date})`)))),
+    d.visuels[id] ? illustre(c, d.visuels[id]) : [
+      temps(c),
+      el('div', { class: 'feuillet' }, el('h3', {}, 'À la fin de ce cours, tu sais'), liste(c.objectifs)),
+      c.blocs.map(bloc),
+      el('h2', {}, 'À retenir'), liste(c.retenir),
+      el('h2', {}, 'Références officielles'), references(c)
+    ],
     el('div', { class: 'actions' }, marquer, suivant && lien('#/cours/' + suivant.id, 'Cours suivant', 'bouton'), !suivant && lien('#/tp/' + m.tp[0].id, 'Passer aux TP', 'bouton'), pdf('Imprimer ou PDF'))
   ];
 }

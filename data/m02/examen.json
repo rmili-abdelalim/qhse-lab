@@ -36,15 +36,15 @@
   "cours": "2-1"
  },
  {
-  "q": "Le règlement intérieur est obligatoire à partir de :",
+  "q": "À partir de quand le règlement intérieur est-il obligatoire ?",
   "options": [
-   "11 salariés",
-   "20 salariés",
-   "300 salariés",
-   "50 salariés, atteints pendant 12 mois consécutifs"
+   "Dès que l’effectif atteint 20 salariés",
+   "Dès le 50e salarié, sans délai",
+   "Quand le CSE le demande",
+   "12 mois après que le seuil de 50 salariés a été atteint pendant 12 mois consécutifs"
   ],
   "bonne": 3,
-  "explication": "Article L1311-2.",
+  "explication": "Article L1311-2 : un nouveau délai de 12 mois suit les 12 mois consécutifs à 50 salariés.",
   "cours": "2-1"
  },
  {
@@ -392,7 +392,7 @@
    "1 607 heures"
   ],
   "bonne": 2,
-  "explication": "Article R4512-7, hors travaux dangereux listés.",
+  "explication": "Article R4512-7 : sous-traitants compris, sur 12 mois au plus ; les travaux dangereux listés exigent l’écrit quelle que soit la durée.",
   "cours": "2-2"
  },
  {

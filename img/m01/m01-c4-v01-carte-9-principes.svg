@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1510" viewBox="0 0 720 1510" role="img" aria-labelledby="titre description">
+<title id="titre">Les 9 principes de prévention</title>
+<desc id="description">Carte mentale numérotée des neuf principes généraux de prévention.</desc>
+<rect width="720" height="1510" rx="28" fill="#F2F5F8"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#172F43">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Les 9 principes de prévention</text>
+<rect x="195" y="140" width="330" height="82" rx="25" fill="#17344B"/>
+<text x="360.0" y="193.0" font-size="34" font-weight="700" text-anchor="middle" fill="#FFFFFF">Prévention</text>
+<path d="M360 222 V1316" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360 356 H340" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="250" width="316" height="212" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<circle cx="58" cy="283" r="23" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="58" y="294" font-size="32" font-weight="700" text-anchor="middle" fill="#006886">1</text>
+<text x="44" y="344" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Éviter les</text>
+<text x="44" y="383" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">risques</text>
+<path d="M360 356 H380" fill="none" stroke="#6C48A2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="380" y="250" width="316" height="212" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<circle cx="414" cy="283" r="23" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="414" y="294" font-size="32" font-weight="700" text-anchor="middle" fill="#6C48A2">2</text>
+<text x="400" y="344" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Évaluer ceux</text>
+<text x="400" y="383" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">qui ne peuvent</text>
+<text x="400" y="422" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">être évités</text>
+<path d="M360 590 H340" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="484" width="316" height="212" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<circle cx="58" cy="517" r="23" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="58" y="528" font-size="32" font-weight="700" text-anchor="middle" fill="#006886">3</text>
+<text x="44" y="578" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Combattre à la</text>
+<text x="44" y="617" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">source</text>
+<path d="M360 590 H380" fill="none" stroke="#6C48A2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="380" y="484" width="316" height="212" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<circle cx="414" cy="517" r="23" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="414" y="528" font-size="32" font-weight="700" text-anchor="middle" fill="#6C48A2">4</text>
+<text x="400" y="578" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Adapter le</text>
+<text x="400" y="617" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">travail à</text>
+<text x="400" y="656" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">l’homme</text>
+<path d="M360 824 H340" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="718" width="316" height="292" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<circle cx="58" cy="751" r="23" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="58" y="762" font-size="32" font-weight="700" text-anchor="middle" fill="#006886">5</text>
+<text x="44" y="812" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Tenir compte</text>
+<text x="44" y="851" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">de l’évolution</text>
+<text x="44" y="890" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">de la</text>
+<text x="44" y="929" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">technique</text>
+<path d="M360 824 H380" fill="none" stroke="#6C48A2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="380" y="718" width="316" height="292" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<circle cx="414" cy="751" r="23" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="414" y="762" font-size="32" font-weight="700" text-anchor="middle" fill="#6C48A2">6</text>
+<text x="400" y="812" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Remplacer le</text>
+<text x="400" y="851" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">dangereux par</text>
+<text x="400" y="890" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">le non ou</text>
+<text x="400" y="929" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">moins</text>
+<text x="400" y="968" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">dangereux</text>
+<path d="M360 1138 H340" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="1032" width="316" height="212" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<circle cx="58" cy="1065" r="23" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="58" y="1076" font-size="32" font-weight="700" text-anchor="middle" fill="#006886">7</text>
+<text x="44" y="1126" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Planifier la</text>
+<text x="44" y="1165" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">prévention</text>
+<path d="M360 1138 H380" fill="none" stroke="#6C48A2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="380" y="1032" width="316" height="212" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<circle cx="414" cy="1065" r="23" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="414" y="1076" font-size="32" font-weight="700" text-anchor="middle" fill="#6C48A2">8</text>
+<text x="400" y="1126" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Priorité au</text>
+<text x="400" y="1165" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">collectif sur</text>
+<text x="400" y="1204" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">l’individuel</text>
+<rect x="24" y="1280" width="672" height="155" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<circle cx="58" cy="1313" r="23" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="58" y="1324" font-size="32" font-weight="700" text-anchor="middle" fill="#206B4B">9</text>
+<text x="44" y="1374" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Donner les instructions</text>
+<text x="44" y="1413" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">appropriées</text>
+<text x="360" y="1480" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Code du travail · L4121-2</text>
+</g></svg>

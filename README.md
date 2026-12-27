@@ -1,6 +1,6 @@
 # QHSE Lab
 
-Plateforme personnelle d'apprentissage QHSE. Un produit 3RM Lab.
+Plateforme personnelle d'apprentissage QHSE.
 
 Formation non diplômante, sans affiliation avec un établissement. Elle ne garantit aucune conformité réglementaire. Toutes les données d'exercice sont fictives.
 

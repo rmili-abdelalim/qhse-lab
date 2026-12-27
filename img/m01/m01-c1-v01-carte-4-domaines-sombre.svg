@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" role="img" aria-labelledby="titre description">
+<title id="titre">Les quatre domaines du QHSE</title>
+<desc id="description">Carte mentale reliant le QHSE à la qualité, à la santé, à la sécurité et à l’environnement, avec leurs notions et exemples.</desc>
+<rect width="720" height="1080" rx="28" fill="#101C29"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#EDF4FA">
+<text x="360" y="53" text-anchor="middle" font-size="40" font-weight="700" fill="#EDF4FA">Les quatre domaines</text>
+<path d="M186 500 V539 Q186 565 210 565 H259" fill="none" stroke="#75D1EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M534 500 V539 Q534 565 510 565 H461" fill="none" stroke="#C3ABFA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M259 579 H210 Q186 579 186 605 V645" fill="none" stroke="#FFC083" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M461 579 H510 Q534 579 534 605 V645" fill="none" stroke="#88DBAE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="255" y="525" width="210" height="94" rx="28" fill="#DCECF8"/>
+<text x="360" y="587" text-anchor="middle" font-size="46" font-weight="700" fill="#142D42">QHSE</text>
+<rect x="24" y="86" width="322" height="414" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="96" width="302" height="100" rx="15" fill="#173D4D"/>
+<g transform="translate(165 106)" fill="none" stroke="#75D1EC" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h23v34H7z M12 13h13 M12 20h8 M12 29l4 4 9-9"/></g>
+<text x="185" y="179" text-anchor="middle" font-size="32" font-weight="700" fill="#75D1EC">Qualité</text>
+<rect x="374" y="86" width="322" height="414" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="384" y="96" width="302" height="100" rx="15" fill="#352B50"/>
+<g transform="translate(515 106)" fill="none" stroke="#C3ABFA" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 35C15 30 3 23 3 13A9 9 0 0 1 20 9 9 9 0 0 1 37 13C37 23 25 30 20 35Z"/><path d="M8 20h7l4-7 5 13 3-6h5"/></g>
+<text x="535" y="179" text-anchor="middle" font-size="32" font-weight="700" fill="#C3ABFA">Santé</text>
+<rect x="24" y="645" width="322" height="411" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="655" width="302" height="100" rx="15" fill="#4B3427"/>
+<g transform="translate(165 665)" fill="none" stroke="#FFC083" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 3 35 9v12c0 8-7 13-15 17C12 34 5 29 5 21V9Z"/><path d="m13 19 5 5 10-11"/></g>
+<text x="185" y="738" text-anchor="middle" font-size="32" font-weight="700" fill="#FFC083">Sécurité</text>
+<rect x="374" y="645" width="322" height="411" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="384" y="655" width="302" height="100" rx="15" fill="#1D433A"/>
+<g transform="translate(515 665)" fill="none" stroke="#88DBAE" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M34 5C17 5 7 11 7 23a10 10 0 0 0 10 10C29 33 35 20 34 5Z M5 36 25 16"/></g>
+<text x="535" y="738" text-anchor="middle" font-size="32" font-weight="700" fill="#88DBAE">Environnement</text>
+<circle cx="48" cy="248" r="4.5" fill="#75D1EC"/>
+<text x="62" y="258" text-anchor="start" font-size="32" font-weight="400" fill="#EDF4FA">Client</text>
+<circle cx="48" cy="303" r="4.5" fill="#75D1EC"/>
+<text x="62" y="313" text-anchor="start" font-size="32" font-weight="400" fill="#EDF4FA">Exigence</text>
+<circle cx="48" cy="358" r="4.5" fill="#75D1EC"/>
+<text x="62" y="368" text-anchor="start" font-size="32" font-weight="400" fill="#EDF4FA">Processus</text>
+<circle cx="48" cy="413" r="4.5" fill="#75D1EC"/>
+<text x="62" y="423" text-anchor="start" font-size="32" font-weight="400" fill="#EDF4FA">Non-conformité</text>
+<text x="399" y="232" text-anchor="start" font-size="32" font-weight="700" fill="#EDF4FA">Atteinte</text>
+<text x="399" y="272" text-anchor="start" font-size="32" font-weight="700" fill="#EDF4FA">immédiate ou</text>
+<text x="399" y="312" text-anchor="start" font-size="32" font-weight="700" fill="#EDF4FA">progressive</text>
+<path d="M399 330 H671" fill="none" stroke="#34495B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="399" y="370" text-anchor="start" font-size="32" font-weight="400" fill="#B9CAD9">TMS · Bruit</text>
+<text x="399" y="410" text-anchor="start" font-size="32" font-weight="400" fill="#B9CAD9">Chimique · Nuit</text>
+<text x="399" y="450" text-anchor="start" font-size="32" font-weight="400" fill="#B9CAD9">RPS</text>
+<text x="49" y="795" text-anchor="start" font-size="32" font-weight="700" fill="#EDF4FA">Événement</text>
+<text x="49" y="835" text-anchor="start" font-size="32" font-weight="700" fill="#EDF4FA">soudain</text>
+<path d="M49 852 H321" fill="none" stroke="#34495B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="49" y="891" text-anchor="start" font-size="32" font-weight="400" fill="#B9CAD9">Chute · Choc</text>
+<text x="49" y="931" text-anchor="start" font-size="32" font-weight="400" fill="#B9CAD9">Coupure</text>
+<text x="49" y="971" text-anchor="start" font-size="32" font-weight="400" fill="#B9CAD9">Incendie</text>
+<text x="49" y="1011" text-anchor="start" font-size="32" font-weight="400" fill="#B9CAD9">Électricité</text>
+<text x="535" y="790" text-anchor="middle" font-size="32" font-weight="700" fill="#88DBAE">Aspect</text>
+<text x="535" y="828" text-anchor="middle" font-size="32" font-weight="400" fill="#B9CAD9">Élément de</text>
+<text x="535" y="866" text-anchor="middle" font-size="32" font-weight="400" fill="#B9CAD9">l’activité</text>
+<path d="M535 879 V912 M526 903 L535 912 544 903" fill="none" stroke="#88DBAE" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="535" y="949" text-anchor="middle" font-size="32" font-weight="700" fill="#88DBAE">Impact</text>
+<text x="535" y="987" text-anchor="middle" font-size="32" font-weight="400" fill="#B9CAD9">Modification</text>
+<text x="535" y="1025" text-anchor="middle" font-size="32" font-weight="400" fill="#B9CAD9">qui en résulte</text>
+</g></svg>

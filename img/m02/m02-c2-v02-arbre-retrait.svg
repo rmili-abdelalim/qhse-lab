@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="940" viewBox="0 0 720 940" role="img" aria-labelledby="titre description">
+<title id="titre">Alerte et droit de retrait</title><desc id="description">Arbre de décision en cas de motif raisonnable de penser à un danger grave et imminent, avec alerte et droit de retrait.</desc>
+<rect width="720" height="940" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Alerte et droit de retrait</text>
+<rect x="24" y="103" width="672" height="116" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Motif raisonnable de penser à un</text>
+<text x="360.0" y="192.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">danger grave et imminent ?</text>
+<path d="M360 219 V244 H185 V296" fill="none" stroke="#206B4B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360 244 H535 V296" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="200" y="280" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Oui</text>
+<text x="550" y="280" font-size="32" font-weight="700" text-anchor="start" fill="#465B6C">Non</text>
+<rect x="24" y="296" width="406" height="516" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="306" width="386" height="59" rx="14" fill="#E5F3EA"/>
+<text x="46" y="339" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Droit de retrait</text>
+<text x="46" y="402" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Alerter</text>
+<text x="46" y="443" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">immédiatement</text>
+<text x="46" y="484" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">l’employeur.</text>
+<text x="46" y="525" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Retrait possible, sans</text>
+<text x="46" y="566" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">créer pour autrui un</text>
+<text x="46" y="607" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">nouveau danger</text>
+<text x="46" y="648" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">grave et imminent.</text>
+<text x="46" y="689" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Ni sanction ni retenue</text>
+<text x="46" y="730" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">si le motif est</text>
+<text x="46" y="771" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">raisonnable.</text>
+<rect x="450" y="296" width="246" height="229" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="460" y="306" width="226" height="59" rx="14" fill="#E5F4F8"/>
+<text x="472" y="339" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Prévention</text>
+<text x="472" y="402" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Signaler,</text>
+<text x="472" y="443" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">évaluer,</text>
+<text x="472" y="484" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">traiter.</text>
+<text x="360" y="861" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Code du travail · L4131-1, L4131-3,</text>
+<text x="360" y="902" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">L4132-1</text>
+</g></svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="961" viewBox="0 0 720 961" role="img" aria-labelledby="titre description">
+<title id="titre">Obligatoire, conventionnel, volontaire</title><desc id="description">Trois familles de règles et leur portée : obligatoire, conventionnelle ou volontaire sous conditions.</desc>
+<rect width="720" height="961" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Obligatoire, conventionnel,</text>
+<text x="360" y="96" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">volontaire</text>
+<rect x="24" y="148" width="672" height="188" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="158" width="652" height="59" rx="14" fill="#4B3427"/>
+<text x="46" y="191" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Obligatoire</text>
+<text x="46" y="254" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Loi, décret, arrêté.</text>
+<text x="46" y="295" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">On ne l’écarte pas.</text>
+<rect x="24" y="356" width="672" height="188" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="366" width="652" height="59" rx="14" fill="#352B50"/>
+<text x="46" y="399" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Conventionnel</text>
+<text x="46" y="462" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Convention, accord, contrat.</text>
+<text x="46" y="503" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">S’impose une fois applicable.</text>
+<rect x="24" y="564" width="672" height="270" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="574" width="652" height="59" rx="14" fill="#1D433A"/>
+<text x="46" y="607" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">Volontaire</text>
+<text x="46" y="670" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Norme ISO, recommandation, guide</text>
+<text x="46" y="711" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">INRS.</text>
+<text x="46" y="752" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Sauf si un texte ou un contrat</text>
+<text x="46" y="793" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">l’impose.</text>
+<rect x="24" y="858" width="672" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="906.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Un juge peut s’appuyer sur un guide.</text>
+</g></svg>

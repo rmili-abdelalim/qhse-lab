@@ -1,0 +1,301 @@
+{
+ "1-1": {
+  "tete": {
+   "l": "img/m01/m01-c1-v01-carte-4-domaines.svg",
+   "d": "img/m01/m01-c1-v01-carte-4-domaines-sombre.svg",
+   "w": 720,
+   "h": 1080,
+   "alt": "Carte mentale reliant le QHSE à la qualité, à la santé (atteinte immédiate ou progressive), à la sécurité et à l’environnement."
+  },
+  "sections": {
+   "Les quatre domaines, un par un": [
+    {
+     "l": "img/m01/m01-c1-v02-fuite-local-4-lectures-800.webp",
+     "d": "img/m01/m01-c1-v02-fuite-local-4-lectures-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Dans un local technique, un agent passe près d’un équipement et d’une flaque causée par une fuite d’eau, avec quatre repères.",
+     "g": "img/m01/m01-c1-v02-fuite-local-4-lectures-1600.webp",
+     "legende": "1 : qualité, service rendu ? ; 2 : santé ; 3 : sécurité, glissade ; 4 : environnement, ressource."
+    }
+   ],
+   "Atelier d'analyse : relier exigence, preuve et écart": [
+    {
+     "l": "img/m01/m01-c1-v05-arbre-constat.svg",
+     "d": "img/m01/m01-c1-v05-arbre-constat-sombre.svg",
+     "w": 720,
+     "h": 1000,
+     "alt": "Arbre de décision : fait observé, exigence identifiée et écart à l’exigence."
+    }
+   ]
+  }
+ },
+ "1-2": {
+  "tete": {
+   "l": "img/m01/m01-c2-v01-carte-acteurs.svg",
+   "d": "img/m01/m01-c2-v01-carte-acteurs-sombre.svg",
+   "w": 720,
+   "h": 1350,
+   "alt": "Carte mentale des rôles : décider, conseiller, représenter, contrôler ou vérifier ; devoirs des salariés."
+  },
+  "sections": {
+   "Le préventeur": [
+    {
+     "l": "img/m01/m01-c2-v02-conseiller-alerter-decider.svg",
+     "d": "img/m01/m01-c2-v02-conseiller-alerter-decider-sombre.svg",
+     "w": 720,
+     "h": 1010,
+     "alt": "Trois temps du préventeur ; en cas de danger grave et immédiat, appliquer sans attendre les consignes d’urgence."
+    }
+   ]
+  }
+ },
+ "1-3": {
+  "tete": {
+   "l": "img/m01/m01-c3-v01-chaine-danger-dommage.svg",
+   "d": "img/m01/m01-c3-v01-chaine-danger-dommage-sombre.svg",
+   "w": 720,
+   "h": 1170,
+   "alt": "Chaîne du solvant à l’intoxication, avec exposition, événement, barrières et risque combinant probabilité et gravité."
+  },
+  "sections": {
+   "Avant toute note : mettre en sécurité": [
+    {
+     "l": "img/m01/m01-c3-v03-arbre-mise-en-securite.svg",
+     "d": "img/m01/m01-c3-v03-arbre-mise-en-securite-sombre.svg",
+     "w": 720,
+     "h": 1015,
+     "alt": "Arbre de décision pédagogique : danger immédiat priorité 0, puis gravité 4 priorité 1, sinon priorités selon note."
+    }
+   ],
+   "Les limites de gravité × fréquence": [
+    {
+     "l": "img/m01/m01-c3-v04-matrice-limites.svg",
+     "d": "img/m01/m01-c3-v04-matrice-limites-sombre.svg",
+     "w": 720,
+     "h": 1100,
+     "alt": "Matrice de gravité et fréquence d’exposition ; 4 × 1 et 1 × 4 donnent la même note, mais gravité 4 prioritaire."
+    }
+   ],
+   "Étude de cas 3 : coter Les Trois Quais": [
+    {
+     "l": "img/m01/plan.svg",
+     "d": "img/m01/plan.svg",
+     "w": 360,
+     "h": 284,
+     "alt": "Plan simplifié de l’atelier du bâtiment C avec quatre points numérotés : escabeau, bidon de dégraissant, rallonge au sol et local bruyant",
+     "legende": "Plan de l’atelier du bâtiment C (données fictives)."
+    },
+    {
+     "l": "img/m01/m01-c3-v05-escabeau-vs-plateforme-800.webp",
+     "d": "img/m01/m01-c3-v05-escabeau-vs-plateforme-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Comparaison entre l’utilisation d’un escabeau et d’une plateforme roulante dont le garde-corps, la lisse intermédiaire, la plinthe et les freins sont représentés.",
+     "g": "img/m01/m01-c3-v05-escabeau-vs-plateforme-1600.webp",
+     "legende": "Gauche : escabeau utilisé comme poste de travail (croix). Droite : plateforme individuelle roulante avec garde-corps et freins visibles (coche). Les échelles, escabeaux et marchepieds ne doivent pas servir de poste de travail, sauf exceptions (art. R4323-63) : impossibilité technique de recourir à une protection collective, ou risque évalué comme faible pour des travaux de courte durée sans caractère répétitif. Ces exceptions ne concernent pas la plateforme individuelle roulante. Cette illustration ne suffit pas à attester la conformité d’un équipement ou de l’intervention. Travail en hauteur depuis une protection collective (art. R4323-59) : garde-corps de 1 à 1,10 m, plinthe de 10 à 15 cm, main courante et lisse intermédiaire, ou protection équivalente."
+    }
+   ]
+  }
+ },
+ "1-4": {
+  "tete": {
+   "l": "img/m01/m01-c4-v01-carte-9-principes.svg",
+   "d": "img/m01/m01-c4-v01-carte-9-principes-sombre.svg",
+   "w": 720,
+   "h": 1510,
+   "alt": "Carte mentale numérotée des neuf principes généraux de prévention."
+  },
+  "sections": {
+   "La logique d'efficacité": [
+    {
+     "l": "img/m01/m01-c4-v02-hierarchie-mesures.svg",
+     "d": "img/m01/m01-c4-v02-hierarchie-mesures-sombre.svg",
+     "w": 720,
+     "h": 850,
+     "alt": "Escalier de cinq mesures, de la suppression à la protection individuelle ; synthèse pédagogique distincte des neuf principes légaux."
+    }
+   ]
+  }
+ },
+ "1-5": {
+  "tete": {
+   "l": "img/m01/m01-c5-v01-pdca.svg",
+   "d": "img/m01/m01-c5-v01-pdca-sombre.svg",
+   "w": 720,
+   "h": 1270,
+   "alt": "Cycle planifier, faire, vérifier, agir, avec une preuve à chaque étape ; une cale standard maintient la progression."
+  },
+  "sections": {
+   "Correction, action corrective, prévention": [
+    {
+     "l": "img/m01/m01-c5-v02-correction-corrective-prevention-800.webp",
+     "d": "img/m01/m01-c5-v02-correction-corrective-prevention-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Agent balisant puis essuyant une flaque, préparant la réparation d’un meuble hors alimentation et contrôlant les autres meubles.",
+     "g": "img/m01/m01-c5-v02-correction-corrective-prevention-1600.webp",
+     "legende": "1 : correction, essuyer après balisage ; 2 : action corrective, réparer la cause après mise en sécurité par une personne compétente ; 3 : prévention, vérifier les autres meubles. Illustration conceptuelle : une prise débranchée ou un cadenas ne prouvent pas une consignation complète."
+    }
+   ],
+   "Analyser un événement avant d'agir": [
+    {
+     "l": "img/m01/m01-c5-v03-arbre-causes-chute.svg",
+     "d": "img/m01/m01-c5-v03-arbre-causes-chute-sombre.svg",
+     "w": 720,
+     "h": 868,
+     "alt": "Deux liens ET : fuite et signalement resté sans suite donnent sol mouillé ; sol mouillé et passage emprunté donnent chute."
+    }
+   ]
+  }
+ },
+ "2-1": {
+  "tete": {
+   "l": "img/m02/m02-c1-v01-pyramide-sources.svg",
+   "d": "img/m02/m02-c1-v01-pyramide-sources-sombre.svg",
+   "w": 720,
+   "h": 1108,
+   "alt": "Pyramide des six familles de sources, jurisprudence à côté comme interprétation des textes.",
+   "legende": "Repère pédagogique : ce n’est pas un ordre rigide pour tous les conflits de textes."
+  },
+  "sections": {
+   "Lire le Code du travail": [
+    {
+     "l": "img/m02/m02-c1-v02-lire-un-article.svg",
+     "d": "img/m02/m02-c1-v02-lire-un-article-sombre.svg",
+     "w": 720,
+     "h": 1029,
+     "alt": "Décodage des caractères de la référence L4121-1 et rappel des préfixes R et D."
+    }
+   ],
+   "Obligatoire, conventionnel, volontaire": [
+    {
+     "l": "img/m02/m02-c1-v03-obligatoire-volontaire.svg",
+     "d": "img/m02/m02-c1-v03-obligatoire-volontaire-sombre.svg",
+     "w": 720,
+     "h": 961,
+     "alt": "Trois familles de règles et leur portée : obligatoire, conventionnelle ou volontaire sous conditions.",
+     "legende": "« On ne l’écarte pas » vise les règles impératives : une dérogation n’est possible que si un texte l’autorise."
+    }
+   ]
+  }
+ },
+ "2-2": {
+  "tete": {
+   "l": "img/m02/m02-c2-v01-carte-obligations.svg",
+   "d": "img/m02/m02-c2-v01-carte-obligations-sombre.svg",
+   "w": 720,
+   "h": 1121,
+   "alt": "Carte mentale des six obligations de prévention et des devoirs distincts du salarié."
+  },
+  "sections": {
+   "Alerte et droit de retrait": [
+    {
+     "l": "img/m02/m02-c2-v02-arbre-retrait.svg",
+     "d": "img/m02/m02-c2-v02-arbre-retrait-sombre.svg",
+     "w": 720,
+     "h": 940,
+     "alt": "Arbre de décision en cas de motif raisonnable de penser à un danger grave et imminent, avec alerte et droit de retrait."
+    },
+    {
+     "l": "img/m02/m02-c2-v03-cable-denude-reflexes-800.webp",
+     "d": "img/m02/m02-c2-v03-cable-denude-reflexes-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Un agent reste à distance d’un câble dénudé, empêche l’accès à la zone depuis une position sûre puis alerte une personne habilitée.",
+     "g": "img/m02/m02-c2-v03-cable-denude-reflexes-1600.webp",
+     "legende": "1 ne pas approcher ni toucher ; 2 empêcher l’accès sans s’exposer, à distance du danger ; 3 alerter la personne habilitée. La distance nécessaire et les mesures de sécurisation dépendent de la situation ; l’image n’est pas une procédure électrique."
+    }
+   ],
+   "Quand une entreprise extérieure intervient": [
+    {
+     "l": "img/m02/m02-c2-v04-arbre-plan-prevention.svg",
+     "d": "img/m02/m02-c2-v04-arbre-plan-prevention-sombre.svg",
+     "w": 720,
+     "h": 924,
+     "alt": "Inspection commune et analyse de coactivité, plan écrit obligatoire à 400 heures ou pour les travaux dangereux.",
+     "legende": "Dès que des risques d’interférence existent, un plan de prévention est arrêté avant les travaux (R4512-6). Les 400 heures comptent les sous-traitants, sur 12 mois au plus, même si le seuil apparaît en cours de travaux (R4512-7)."
+    }
+   ]
+  }
+ },
+ "2-3": {
+  "tete": {
+   "l": "img/m02/m02-c3-v01-carte-instances.svg",
+   "d": "img/m02/m02-c3-v01-carte-instances-sombre.svg",
+   "w": 720,
+   "h": 1175,
+   "alt": "Carte des acteurs et de leurs capacités : décision, représentation, conseil, contrôle, injonction et information."
+  },
+  "sections": {
+   "Le comité social et économique": [
+    {
+     "l": "img/m02/m02-c3-v02-seuils-cse.svg",
+     "d": "img/m02/m02-c3-v02-seuils-cse-sombre.svg",
+     "w": 720,
+     "h": 969,
+     "alt": "Frise verticale des seuils de 11, 50 et 300 salariés et délais d’application.",
+     "legende": "Deux obligations distinctes partent du même point : 12 mois consécutifs à 50 salariés, puis un nouveau délai de 12 mois. CSE : attributions récurrentes (L2312-2), avec des cas particuliers propres au CSE. Règlement intérieur : L1311-2 ; les cas particuliers du CSE ne s’y appliquent pas automatiquement."
+    }
+   ]
+  }
+ },
+ "2-4": {
+  "tete": {
+   "l": "img/m02/m02-c4-v01-trois-voies.svg",
+   "d": "img/m02/m02-c4-v01-trois-voies-sombre.svg",
+   "w": 720,
+   "h": 923,
+   "alt": "Trois voies peuvent s’ouvrir simultanément : pénale, réparation et disciplinaire."
+  },
+  "sections": {
+   "La délégation de pouvoirs": [
+    {
+     "l": "img/m02/m02-c4-v02-delegation-3-conditions.svg",
+     "d": "img/m02/m02-c4-v02-delegation-3-conditions-sombre.svg",
+     "w": 720,
+     "h": 961,
+     "alt": "Trois conditions jurisprudentielles : compétence, autorité, moyens, et conditions de preuve de la délégation."
+    }
+   ],
+   "La réparation et la faute inexcusable": [
+    {
+     "l": "img/m02/m02-c4-v03-faute-inexcusable.svg",
+     "d": "img/m02/m02-c4-v03-faute-inexcusable-sombre.svg",
+     "w": 720,
+     "h": 926,
+     "alt": "Chronologie du risque signalé à l’employeur puis matérialisé, et bénéfice légal de la faute inexcusable."
+    }
+   ]
+  }
+ },
+ "2-5": {
+  "tete": {
+   "l": "img/m02/m02-c5-v01-frise-delais.svg",
+   "d": "img/m02/m02-c5-v01-frise-delais-sombre.svg",
+   "w": 720,
+   "h": 877,
+   "alt": "Trois délais distincts : information du salarié, déclaration employeur, réserves motivées."
+  },
+  "sections": {
+   "Les délais après un accident": [
+    {
+     "l": "img/m02/m02-c5-v02-reflexe-accident.svg",
+     "d": "img/m02/m02-c5-v02-reflexe-accident-sombre.svg",
+     "w": 720,
+     "h": 922,
+     "alt": "Secourir, sécuriser et préserver les faits, informer, déclarer et analyser."
+    }
+   ],
+   "Organiser sa veille": [
+    {
+     "l": "img/m02/m02-c5-v03-cycle-veille.svg",
+     "d": "img/m02/m02-c5-v03-cycle-veille-sombre.svg",
+     "w": 720,
+     "h": 761,
+     "alt": "Cycle en quatre actions : sources officielles, tri, action avec preuve, traçabilité de la revue."
+    }
+   ]
+  }
+ }
+}

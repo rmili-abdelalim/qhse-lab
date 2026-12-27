@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="961" viewBox="0 0 720 961" role="img" aria-labelledby="titre description">
+<title id="titre">Délégation de pouvoirs</title><desc id="description">Trois conditions jurisprudentielles : compétence, autorité, moyens, et conditions de preuve de la délégation.</desc>
+<rect width="720" height="961" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Délégation de pouvoirs</text>
+<rect x="24" y="103" width="672" height="75" rx="22" fill="#DCECF8"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#142D42">Jurisprudence</text>
+<rect x="24" y="193" width="672" height="36" rx="10" fill="#DCECF8"/>
+<rect x="24" y="229" width="216" height="218" rx="12" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="132" y="349" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Compétence</text>
+<rect x="24" y="425" width="216" height="22" rx="5" fill="#75D1EC"/>
+<rect x="252" y="229" width="216" height="218" rx="12" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360" y="349" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Autorité</text>
+<rect x="252" y="425" width="216" height="22" rx="5" fill="#C3ABFA"/>
+<rect x="480" y="229" width="216" height="218" rx="12" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="588" y="349" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Moyens</text>
+<rect x="480" y="425" width="216" height="22" rx="5" fill="#88DBAE"/>
+<rect x="24" y="473" width="672" height="116" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="521.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Une condition absente : délégation</text>
+<text x="360.0" y="562.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">fragile.</text>
+<rect x="24" y="609" width="672" height="188" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="619" width="652" height="59" rx="14" fill="#173D4D"/>
+<text x="46" y="652" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Réalité de la délégation</text>
+<text x="46" y="715" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Réelle, précise, acceptée ; l’écrit</text>
+<text x="46" y="756" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">prouve.</text>
+<rect x="24" y="817" width="672" height="116" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="865.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Un préventeur qui conseille n’est pas</text>
+<text x="360.0" y="906.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">délégataire.</text>
+</g></svg>
