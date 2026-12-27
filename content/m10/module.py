@@ -30,20 +30,20 @@ def tab(legende, tete, lignes): return {'legende': legende, 'tete': tete, 'ligne
 def TPx(i, titre, duree, livrable, contexte, consignes, corrige, grille, tableaux, **plus): return {'id': i, 'titre': titre, 'duree': duree, 'livrable': livrable, 'contexte': contexte, 'consignes': consignes, 'corrige': corrige, 'grille': grille, 'tableaux': tableaux, **plus}
 X = ['modeles/suivi-audits.xlsx', 'Programme, constats et conformité (XLSX)']
 TP = [
- TPx('m10tp1', 'TP 1 : programme d’audit d’un site tertiaire', '1 h', 'Un programme sur douze mois',
+ TPx('m10tp1', 'TP 1 : programme d’audit d’un site tertiaire', '40 min', 'Un programme sur douze mois',
   'Campus fictif : bâtiment B classé ERP, travaux au printemps, nouveau mainteneur SSI, avis de commission avec deux prescriptions, équipe de nuit jamais auditée.',
   ['Choisis six processus.', 'Cote-les avec la convention du cours 10-1.', 'Fixe dates, méthodes et auditeurs indépendants.', 'Écris ce qui ferait réviser le programme.'],
   ['SSI avec nouveau mainteneur et prescriptions : priorité haute, six mois.', 'Permis de feu pendant les travaux : audit au printemps, sur site.', 'Au moins un passage de nuit.', 'Révision après accident, avis défavorable, travaux ou changement de prestataire.'],
   ['La cotation est écrite', 'Les auditeurs ne s’auditent pas', 'La nuit est couverte', 'Les périodicités réglementaires restent inchangées'],
   [tab('Extrait corrigé', ['Processus', 'Score et fréquence'], ['Maintenance SSI|4 × (3 + 3) = 24, 6 mois', 'Permis de feu|4 × (2 + 3) = 20, 6 mois', 'Formation|3 × (2 + 1) = 9, 12 mois'])], fichier=X),
- TPx('m10tp2', 'TP 2 : entretien au poste de sécurité', '1 h', 'Une grille d’entretien remplie',
+ TPx('m10tp2', 'TP 2 : entretien au poste de sécurité', '40 min', 'Une grille d’entretien remplie',
   'Fictif. 19 h, début de vacation. La consigne demande une levée de doute immédiate. L’agent est seul et un responsable insiste pour répondre à sa place.',
   ['Joue le scénario d’entretien.', 'Écris cinq questions ouvertes.', 'Indique la preuve qui recoupe chacune.', 'Rédige les notes sans nom de personne.'],
   ['Ouvrir en rappelant que l’on audite le système.', 'Exemple : « Que faites-vous quand une alarme arrive alors que vous êtes seul ? »', 'Recouper avec l’historique de la centrale et la main courante.', 'La surveillance du poste passe avant l’entretien.'],
   ['Les questions sont ouvertes', 'Chaque réponse a une preuve', 'La continuité du poste est préservée', 'Les notes restent factuelles'],
   [tab('Recoupements', ['Question', 'Preuve'], ['Levée de doute ?|Historique horodaté de la centrale', 'Relève ?|Main courante signée', 'Recyclages ?|Attestations et dates'])],
   simulateur='#/scenario/entretien', libelle='Lancer le scénario d’entretien', fichier=X),
- TPx('m10tp3', 'TP 3 : rédiger et classer les constats', '1 h', 'Trois constats et un plan d’action',
+ TPx('m10tp3', 'TP 3 : rédiger et classer les constats', '40 min', 'Trois constats et un plan d’action',
   'Fictif. Sur 12 permis de feu, 2 manquent. Une porte coupe-feu est calée ouverte. Le tableau des recyclages ne signale pas les échéances.',
   ['Joue le scénario des constats.', 'Rédige les trois constats : exigence, preuve, écart.', 'Propose un classement justifié.', 'Sépare correction et action corrective.'],
   ['Permis : 2 sur 12, soit 17 % ; classement à justifier selon la convention et la gravité des travaux.', 'Mesure immédiate : aucun travail par point chaud sans permis signé avant le début, même pour une intervention urgente.', 'Porte : correction immédiate, puis cause (passage de chariots) et solution asservie étudiée.', 'Recyclages : sans écart prouvé, c’est une fragilité ; vérifier les dates de chaque agent avant de conclure.'],

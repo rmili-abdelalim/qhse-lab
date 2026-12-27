@@ -225,6 +225,8 @@ b['A14'] = 'Comparaison (R4431-2), avant arrondi'; b['B14'] = '=IF(SUM(D2:D11)=0
 b['A18'] = 'Proximité d’un seuil (repère pédagogique : moins de 0,5 dB sous 85)'; b['B18'] = '=IF(SUM(D2:D11)=0,"",IF(AND(ROUND(10*LOG10(SUM(D2:D11)/8),6)>84.5,ROUND(10*LOG10(SUM(D2:D11)/8),6)<85),"Sous 85 : valeur supérieure non atteinte, mais trop proche pour conclure sans l’incertitude de mesure","—"))'
 b['A16'] = 'Protecteurs (R4434-7)'; b['B16'] = '=IF(SUM(D2:D11)=0,"",IF(ROUND(10*LOG10(SUM(D2:D11)/8),6)>=85,"Veiller au port effectif",IF(ROUND(10*LOG10(SUM(D2:D11)/8),6)>80,"Mettre à disposition","Selon l’évaluation des risques")))'
 b['A15'] = 'Durée totale saisie (h)'; b['B15'] = '=SUM(C2:C11)'
+for cel in ('B13', 'B14', 'B15', 'B16', 'B18'):
+    b[cel] = '=IF(COUNTIF($C$2:$C$11,"<0")>0,"Durée négative : à corriger",' + b[cel].value[1:] + ')'
 b['A17'] = 'Remplis les colonnes A à C. Les niveaux de crête, en dB(C), ne sont PAS évalués. Une mesure par une personne compétente reste nécessaire.'
 proteger(b)
 p = wx.create_sheet('Produits'); feuille(p, ['Produit', 'Usage', 'CMR ?', 'Date de la FDS', 'Substitution étudiée ?', 'Alerte'], [30, 30, 10, 16, 22, 34], 40)
@@ -523,10 +525,10 @@ pj = wp.create_sheet('Projet')
 feuille(pj, ['Tâche', 'Responsable', 'Durée (jours)', 'Après 1', 'Après 2', 'Début au plus tôt', 'Fin au plus tôt', 'Échéance initiale', 'Fait le', 'Alerte'], [30, 20, 14, 26, 26, 18, 18, 18, 14, 34], 30)
 for r in range(2, 32):
     pred = lambda k: f'IF({k}{r}="",0,IFERROR(INDEX($G$1:G{r-1},MATCH({k}{r},$A$1:A{r-1},0))+0,"x"))' if r > 2 else f'IF({k}{r}="",0,"x")'
-    pj[f'F{r}'] = f'=IF(OR(A{r}="",NOT(ISNUMBER(C{r}))),"",IFERROR(MAX(0,{pred("D")}+0,{pred("E")}+0),"Erreur"))'
+    pj[f'F{r}'] = f'=IF(OR(A{r}="",NOT(ISNUMBER(C{r}))),"",IF(C{r}<0,"",IFERROR(MAX(0,{pred("D")}+0,{pred("E")}+0),"Erreur")))'
     pj[f'G{r}'] = f'=IF(ISNUMBER(F{r}),F{r}+C{r},"")'
-    pj[f'J{r}'] = (f'=IF(A{r}="","",IF(COUNTIF($A$2:$A$31,A{r})>1,"Tâche en double",IF(NOT(ISNUMBER(C{r})),"Durée manquante",IF(NOT(ISNUMBER(G{r})),"Prédécesseur introuvable ou placé après",'
-                   f'IF(TRIM(B{r})="","Responsable manquant",IF(I{r}<>"",IF(IF(ISNUMBER(I{r}),I{r}>TODAY(),TRUE),"Date invalide","Fait"),IF(NOT(ISNUMBER(H{r})),"Échéance manquante",IF(H{r}<TODAY(),"En retard","En cours"))))))))')
+    pj[f'J{r}'] = (f'=IF(A{r}="","",IF(COUNTIF($A$2:$A$31,A{r})>1,"Tâche en double",IF(NOT(ISNUMBER(C{r})),"Durée manquante",IF(C{r}<0,"Durée négative refusée",IF(NOT(ISNUMBER(G{r})),"Prédécesseur introuvable ou placé après",'
+                   f'IF(TRIM(B{r})="","Responsable manquant",IF(I{r}<>"",IF(IF(ISNUMBER(I{r}),I{r}>TODAY(),TRUE),"Date invalide","Fait"),IF(NOT(ISNUMBER(H{r})),"Échéance manquante",IF(H{r}<TODAY(),"En retard","En cours")))))))))')
     for k in 'HI': pj[f'{k}{r}'].number_format = 'dd/mm/yyyy'
 positif(pj, 'C2:C31', 0, 3650); dates(pj, 'H2:H31'); passee(pj, 'I2:I31'); verrouiller(pj, 31, 'FGJ'); rouge(pj, 'J2:J31', 'AND(J2<>"",J2<>"Fait",J2<>"En cours")')
 pj['L1'] = 'Durée du projet (jours ouvrés)'
@@ -580,11 +582,11 @@ for i, l in enumerate(EVENEMENTS, 2):
 for r in range(2, 202):
     date_ok = f'IF(ISNUMBER(B{r}),B{r}<=TODAY(),FALSE)'
     delai_ok = f'IF(E{r}="",TRUE,IF(ISNUMBER(E{r}),AND(E{r}>=0,E{r}<=1440),FALSE))'
-    ev[f'H{r}'] = (f'=IF(COUNTA(A{r}:G{r})=0,"",IF(TRIM(A{r})="","Identifiant manquant",IF(COUNTIF($A$2:A{r},A{r})>1,"Identifiant déjà utilisé",IF(NOT({date_ok}),"Date impossible ou future",'
-                   f'IF(AND(C{r}<>"A",C{r}<>"B",C{r}<>"C"),"Bâtiment inconnu",IF(NOT({delai_ok}),"Délai refusé",""))))))')
+    ev[f'H{r}'] = (f'=IF(COUNTA(A{r}:G{r})=0,"",IF(TRIM(A{r})="","Identifiant manquant",IF(COUNTIF($A$2:$A$201,A{r})>1,"Identifiant en double",IF(NOT({date_ok}),"Date impossible ou future",'
+                   f'IF(AND(C{r}<>"A",C{r}<>"B",C{r}<>"C"),"Bâtiment inconnu",IF(NOT({delai_ok}),"Délai refusé",IF(F{r}="","",IF(NOT(ISNUMBER(F{r})),"Échéance illisible",IF(TRIM(G{r})="","Échéance sans équipement","")))))))))')
     ev[f'I{r}'] = f'=IF(COUNTA(A{r}:G{r})=0,"",IF(H{r}="",1,0))'
     for k in 'BF': ev[f'{k}{r}'].number_format = 'dd/mm/yyyy'
-libre(ev, 'A2:G201'); verrouiller(ev, 201, 'HI'); rouge(ev, 'H2:H201', 'H2<>""')
+libre(ev, 'A2:G201'); positif(ev, 'E2:E201', 0, 1440); passee(ev, 'B2:B201'); dates(ev, 'F2:F201'); verrouiller(ev, 201, 'HI'); rouge(ev, 'H2:H201', 'H2<>""')
 sn = wn.create_sheet('Synthèse')
 feuille(sn, ['Mesure', 'Bâtiment A', 'Bâtiment B', 'Bâtiment C', 'Total'], [40, 14, 14, 14, 12], 6)
 crit = {'Événements retenus': None, 'Alarmes intempestives': 'Alarme intempestive', 'Vérifications dues': 'Vérification due', 'Observations': 'Observation'}
@@ -601,3 +603,12 @@ sn['F1'] = 'Délais retenus'
 for r in range(2, 202): sn[f'F{r}'] = f'=IF(AND(Événements!I{r}=1,ISNUMBER(Événements!E{r})),Événements!E{r},"")'
 sn.column_dimensions['F'].width = 16; proteger(sn)
 wn.save(OUT / 'pilotage-digital.xlsx')
+
+# Module 12 : exemple de projet final corrigé.
+tp5 = next(t for t in json.loads((ROOT / 'data/m12/tp.json').read_text()) if t['id'] == 'm12tp5')
+d = document('Projet final corrigé : le campus des Trois Quais', True)
+d.add_paragraph('Exemple entièrement fictif. Une réponse possible, pas la seule. Les valeurs, dates et cotations sont inventées.')
+d.add_paragraph(tp5['contexte'])
+for t in tp5['tableaux']:
+    d.add_heading(t['legende'], 2); tableau(d, t['tete'], t['lignes'])
+d.save(OUT / 'projet-final-corrige.docx')

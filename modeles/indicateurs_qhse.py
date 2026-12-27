@@ -1,6 +1,7 @@
 """Atelier QHSE Lab, module 11 : indicateurs et Pareto. Données entièrement fictives."""
 import csv
 import math
+from collections import Counter
 from statistics import mean, median
 
 # (identifiant de l'alarme, délai de levée de doute en minutes tel que saisi) ; certaines saisies sont volontairement mauvaises
@@ -13,13 +14,13 @@ TAUX = {"Vérifications à temps": (45, 50), "Observations levées à temps": (6
 
 def lire_delais(saisies):
     """Sépare les délais retenus des saisies refusées (sans identifiant, en double, vide, texte, négatif, infini)."""
-    valides, refus, vus = [], [], set()
+    valides, refus = [], []
+    occurrences = Counter(ident.strip() for ident, _ in saisies)
     for ligne, (ident, texte) in enumerate(saisies, 1):
         ident = ident.strip()
         try:
-            if not ident or ident in vus:
+            if not ident or occurrences[ident] > 1:
                 raise ValueError
-            vus.add(ident)
             valeur = float(texte.replace(",", "."))
             if not math.isfinite(valeur) or not 0 <= valeur <= 1440:
                 raise ValueError

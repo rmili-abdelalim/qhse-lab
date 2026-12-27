@@ -69,10 +69,10 @@
    "Écris trois phrases pour la direction, avec la base et les lignes exclues."
   ],
   "corrige": [
-   "20 lignes saisies : 14 retenues, 6 refusées.",
-   "Retenues par bâtiment : A 6, B 5, C 3.",
+   "20 lignes saisies : 13 retenues, 7 refusées. Les deux lignes E14 sont refusées : on ne sait pas laquelle est juste.",
+   "Retenues par bâtiment : A 6, B 4, C 3.",
    "Alarmes intempestives retenues : 8 ; délai médian mesuré : 5 minutes.",
-   "La synthèse doit dire que 6 lignes sur 20 sont à corriger avant de conclure à une tendance."
+   "La synthèse doit dire que 7 lignes sur 20 sont à corriger avant de conclure à une tendance."
   ],
   "grille": [
    "Les refus sont expliqués",
@@ -90,11 +90,11 @@
     "lignes": [
      [
       "Lignes retenues",
-      "14"
+      "13"
      ],
      [
       "Lignes refusées",
-      "6"
+      "7"
      ],
      [
       "Alarmes intempestives",
@@ -110,6 +110,12 @@
   "fichier": [
    "modeles/pilotage-digital.xlsx",
    "Registre de traitement, événements et tableau de bord (XLSX)"
+  ],
+  "autres": [
+   [
+    "modeles/evenements.csv",
+    "Jeu d’essai fictif (CSV)"
+   ]
   ]
  },
  {
@@ -169,17 +175,17 @@
   "livrable": "Un script exécuté, modifié, et trois fichiers de résultats",
   "contexte": "Données entièrement fictives. Place le script et le fichier evenements.csv dans le même dossier, puis lance : python3 analyse_qhse.py",
   "consignes": [
-   "Exécute et lis les six refus.",
+   "Exécute et lis les sept refus.",
    "Relance : vérifie que les rappels ne sont pas répétés.",
    "Renomme le fichier d’entrée et observe le message.",
    "Ajoute le nombre d’événements par type, puis un cas d’essai."
   ],
   "corrige": [
-   "14 lignes retenues et 6 refusées, motif affiché pour chacune.",
+   "13 lignes retenues et 7 refusées, motif affiché pour chacune.",
    "Au premier passage, les rappels sont écrits ; au second, 0 nouveau rappel.",
    "Fichier absent : le script le dit et s’arrête sans écrire de faux résultat.",
    "Ajout : Counter(l[\"type\"] for l in retenues).",
-   "Le journal garde date, lues, retenues, refusées."
+   "Le journal garde la date et le statut de chaque passage, réussi ou en échec, avec les comptes ou le message d’erreur."
   ],
   "grille": [
    "Le script tourne sans erreur",
@@ -201,11 +207,11 @@
      ],
      [
       "Retenues",
-      "14"
+      "13"
      ],
      [
       "Refusées",
-      "6"
+      "7"
      ],
      [
       "Rappels au second passage",
@@ -217,6 +223,12 @@
   "fichier": [
    "modeles/analyse_qhse.py",
    "Script Python"
+  ],
+  "autres": [
+   [
+    "modeles/evenements.csv",
+    "Jeu d’essai fictif (CSV)"
+   ]
   ]
  },
  {
@@ -233,6 +245,7 @@
    "Prévois audit, formation de nuit, données personnelles et usage de l’IA."
   ],
   "corrige": [
+   "Exemple ci-dessous : une réponse possible, pas la seule. Toutes les valeurs sont inventées.",
    "Régimes : Code du travail partout ; règlement ERP pour A et B selon type et catégorie à confirmer ; règlement IGH pour C.",
    "Risques attendus : travaux par point chaud, détection neutralisée, travailleur ou agent isolé de nuit, à justifier par des faits.",
    "Indicateurs avec numérateur, dénominateur et lignes exclues ; compétence confirmée distincte du geste observé.",
@@ -247,38 +260,226 @@
   ],
   "tableaux": [
    {
-    "legende": "Plan du dossier",
+    "legende": "1. Contexte et régimes",
     "tete": [
-     "Page",
-     "Contenu"
+     "Bâtiment",
+     "Ce qui s’applique",
+     "À confirmer avant de conclure"
     ],
     "lignes": [
      [
-      "1",
-      "Contexte et régimes"
+      "A, bureaux recevant du public",
+      "Code du travail ; règlement ERP",
+      "Type, effectif admis, catégorie"
      ],
      [
-      "2",
-      "Risques et mesures"
+      "B, salle de conférences",
+      "Code du travail ; règlement ERP",
+      "Type L probable, effectif, catégorie"
      ],
      [
-      "3",
-      "Indicateurs"
+      "C, tour",
+      "Code du travail ; règlement IGH",
+      "Hauteur, classe, mandataire de sécurité"
+     ]
+    ]
+   },
+   {
+    "legende": "2. Risques prioritaires (gravité et probabilité de 1 à 4)",
+    "tete": [
+     "Risque et fait observé",
+     "Cotation G × P",
+     "Mesures, dans l’ordre de prévention",
+     "Responsable, échéance"
+    ],
+    "lignes": [
+     [
+      "Incendie lors de travaux par point chaud : deux permis incomplets sur dix",
+      "4 × 2 = 8",
+      "Procédé sans flamme quand c’est possible ; isoler et retirer les combustibles ; permis de feu et surveillance",
+      "Chef de service, 31/01/2027"
      ],
      [
-      "4",
-      "Projet"
+      "Détection neutralisée sans suivi : une zone retrouvée hors service",
+      "4 × 2 = 8",
+      "Supprimer les causes d’alarme ; limiter zone et durée ; mesure compensatoire et remise en service tracée",
+      "Mandataire ou responsable unique, 15/02/2027"
      ],
      [
+      "Agent seul en ronde de nuit sans alerte possible",
+      "4 × 2 = 8",
+      "Éviter la tâche isolée ; liaison et point régulier ; dispositif d’alerte et procédure de secours",
+      "Employeur, 28/02/2027"
+     ]
+    ]
+   },
+   {
+    "legende": "3. Indicateurs du trimestre",
+    "tete": [
+     "Indicateur",
+     "Base et valeur de départ",
+     "Cible",
+     "Responsable"
+    ],
+    "lignes": [
+     [
+      "Vérifications à temps",
+      "42 sur 48 échues : 87,5 %",
+      "100 %",
+      "Responsable technique"
+     ],
+     [
+      "Observations en retard",
+      "7 sur 20 ouvertes : 35 %",
+      "10 % au plus",
+      "Chef de service"
+     ],
+     [
+      "Alarmes intempestives",
+      "60 en six mois : 10 par mois",
+      "5 par mois au plus, sans réduire la détection",
+      "Chef de service"
+     ],
+     [
+      "Compétences confirmées",
+      "5 agents sur 12 concernés : 42 %",
+      "12 sur 12",
+      "Chefs d’équipe"
+     ],
+     [
+      "Délai médian de levée de doute",
+      "5 min sur 48 mesures ; 4 alarmes sans mesure",
+      "Maintenir et mesurer toutes les alarmes",
+      "Chef d’équipe"
+     ]
+    ]
+   },
+   {
+    "legende": "4. Projet : six tâches, aucun logiciel à acheter",
+    "tete": [
+     "Tâche",
+     "Durée en jours ouvrés",
+     "Après",
+     "Marge"
+    ],
+    "lignes": [
+     [
+      "A Cadrer et recueillir les registres",
       "5",
-      "Audit, formation, données, IA"
+      "Aucune",
+      "0"
+     ],
+     [
+      "B Reprendre les échéances dans le tableur",
+      "8",
+      "A",
+      "2"
+     ],
+     [
+      "C Analyser les alarmes",
+      "10",
+      "A",
+      "0"
+     ],
+     [
+      "D Former, jour et nuit",
+      "6",
+      "A",
+      "14"
+     ],
+     [
+      "E Essayer en parallèle de l’ancien suivi",
+      "10",
+      "B et C",
+      "0"
+     ],
+     [
+      "F Réceptionner et basculer",
+      "2",
+      "D et E",
+      "0"
+     ]
+    ]
+   },
+   {
+    "legende": "Chemin critique et repli",
+    "tete": [
+     "Question",
+     "Réponse"
+    ],
+    "lignes": [
+     [
+      "Chemin critique",
+      "A, C, E, F"
+     ],
+     [
+      "Durée",
+      "5 + 10 + 10 + 2 = 27 jours ouvrés"
+     ],
+     [
+      "Repli",
+      "Ancien suivi maintenu jusqu’à la réception ; retour à la liste papier en cas d’écart inexpliqué"
+     ],
+     [
+      "Coût logiciel",
+      "Aucun achat ; temps des personnes à chiffrer à part"
+     ]
+    ]
+   },
+   {
+    "legende": "5. Audit, formation, données et IA",
+    "tete": [
+     "Sujet",
+     "Décision",
+     "Preuve attendue"
+    ],
+    "lignes": [
+     [
+      "Audit",
+      "Un audit à 3 mois par une personne extérieure au suivi",
+      "Plan, constats, actions"
+     ],
+     [
+      "Formation de nuit",
+      "Séance à la relève, surveillance assurée, confirmation en situation après 30 jours",
+      "Grille par agent"
+     ],
+     [
+      "Données",
+      "Matricules, accès nominatifs, durée à fixer avec le DPO ; CSE consulté avant tout contrôle d’activité",
+      "Fiche au registre"
+     ],
+     [
+      "IA",
+      "Aide à la rédaction sur cas fictifs ; aucune décision de sécurité",
+      "Fiche d’usage et nom du valideur"
+     ]
+    ]
+   },
+   {
+    "legende": "Décisions demandées à la direction",
+    "tete": [
+     "Décision",
+     "Pour le",
+     "Conséquence si refus"
+    ],
+    "lignes": [
+     [
+      "Nommer le décideur du projet et réserver le temps des équipes",
+      "15/01/2027",
+      "Le projet ne démarre pas"
+     ],
+     [
+      "Valider les mesures sur les points chauds et la détection",
+      "31/01/2027",
+      "Les deux risques restent sans maîtrise suffisante"
      ]
     ]
    }
   ],
   "fichier": [
-   "modeles/pilotage-digital.xlsx",
-   "Registre de traitement, événements et tableau de bord (XLSX)"
+   "modeles/projet-final-corrige.docx",
+   "Exemple de dossier corrigé (DOCX)"
   ]
  }
 ]

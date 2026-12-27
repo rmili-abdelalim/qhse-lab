@@ -113,3 +113,11 @@ Module 2 (droit du travail) ajouté, bouton mode nuit en icône. Reconstruire : 
 - Module 9 : rectificatif PFAS du 8 octobre 2025, champ du paragraphe 7, restrictions, lien R541-45 à jour.
 - Module 10 : R143-44 à jour, R141-10 et R141-11, CO 45 et MS 38 au corrigé, cas d'audit en IGH, compléments ISO 19011:2026.
 - Suivi d'audit (Excel et Python) : dates contrôlées, validation nominative, « prêt à solder » distinct de « soldé », conformité à justifier, reports historisés.
+
+## Version 1.19
+- Rappels Python : contrôles renforcés, écriture sans fichier partiel, chaque passage (réussi ou en échec) inscrit dans journal.csv.
+- Doublons : toutes les occurrences d'un identifiant répété sont refusées (Python et Excel). Jeu fictif : 13 retenues, 7 refusées.
+- Durées négatives refusées (projet, bruit, délais).
+- CSV d'essai téléchargeable ; précisions RGPD (cours 12-1).
+- 264 heures détaillées par module (content/durees.py) ; TP 1 à 3 du module 10 ramenés à 40 min pour tenir dans ses 18 h.
+- Exemple de projet final corrigé (modeles/projet-final-corrige.docx).

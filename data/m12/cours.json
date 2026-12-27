@@ -14,7 +14,7 @@
    "Pas de dispositif caché sur les salariés.",
    "Violation : alerter tout de suite."
   ],
-  "refs": "rgpd durees l1222 l2312",
+  "refs": "rgpd violation acces durees l1222 l2312",
   "duree": "3 h",
   "temps": [
    [
@@ -38,6 +38,16 @@
    {
     "titre": "Règlement (UE) 2016/679 (RGPD), EUR-Lex",
     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "CNIL, violations de données personnelles : les règles à suivre",
+    "url": "https://www.cnil.fr/fr/violations-de-donnees-personnelles-les-regles-suivre",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "CNIL, répondre à une demande de droit d’accès",
+    "url": "https://www.cnil.fr/fr/repondre-une-demande-de-droit-dacces",
     "date": "consulté le 27/12/2026"
    },
    {
@@ -150,7 +160,23 @@
    },
    {
     "t": "h",
-    "x": "Prestataires et hébergement"
+    "x": "Précisions utiles"
+   },
+   {
+    "t": "p",
+    "x": "Le RGPD prévoit six bases légales (article 6) : consentement, contrat, obligation légale, sauvegarde des intérêts vitaux, mission d'intérêt public, intérêt légitime. Pour la santé, il faut en plus une exception de l'article 9, par exemple les obligations en droit du travail : une base légale seule ne suffit pas."
+   },
+   {
+    "t": "p",
+    "x": "La personne est informée dès la collecte : qui traite, pourquoi, sur quelle base, qui reçoit, combien de temps, quels droits et comment saisir la CNIL (article 13). Selon les cas, elle dispose aussi d'un droit d'opposition et de portabilité. Le mois de réponse peut être prolongé de deux mois si la demande est complexe ; la personne en est avertie dans le premier mois (article 12)."
+   },
+   {
+    "t": "p",
+    "x": "Toute violation est consignée en interne, même si elle n'est pas notifiée. Le sous-traitant prévient le responsable de traitement dans les meilleurs délais. Si le risque est élevé, les personnes concernées sont aussi informées, sauf exceptions prévues (articles 33 et 34)."
+   },
+   {
+    "t": "p",
+    "x": "La durée se raisonne en étapes : usage courant avec accès des seuls utilisateurs, archivage à accès restreint si une obligation ou un litige le justifie, puis suppression ou anonymisation."
    },
    {
     "t": "p",

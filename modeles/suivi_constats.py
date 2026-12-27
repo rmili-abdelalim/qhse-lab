@@ -89,9 +89,12 @@ def en_retard(c, etat, echeances):
 
 def main():
     lignes = []
+    numeros = [v[0] for v in CONSTATS]
     for valeurs in CONSTATS:
         c = dict(zip(CLES, valeurs))
         etat, alertes, echeances = analyser(c)
+        if numeros.count(c["numero"]) > 1:
+            etat, alertes = "N° en double", ["même numéro sur plusieurs constats : à corriger"]
         retard = {True: "Oui", False: "Non", None: "Échéance à corriger"}[en_retard(c, etat, echeances)]
         lignes.append({**c, "historique_echeances": " -> ".join(d.isoformat() for d in echeances), "etat": etat, "retard": retard, "alertes": ", ".join(alertes)})
         print(f'{c["numero"]} | {c["classe"]:11} | {etat:13} | {", ".join(alertes) or "aucune alerte"}')

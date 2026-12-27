@@ -2,7 +2,7 @@
  {
   "id": "m10tp1",
   "titre": "TP 1 : programme d’audit d’un site tertiaire",
-  "duree": "1 h",
+  "duree": "40 min",
   "livrable": "Un programme sur douze mois",
   "contexte": "Campus fictif : bâtiment B classé ERP, travaux au printemps, nouveau mainteneur SSI, avis de commission avec deux prescriptions, équipe de nuit jamais auditée.",
   "consignes": [
@@ -54,7 +54,7 @@
  {
   "id": "m10tp2",
   "titre": "TP 2 : entretien au poste de sécurité",
-  "duree": "1 h",
+  "duree": "40 min",
   "livrable": "Une grille d’entretien remplie",
   "contexte": "Fictif. 19 h, début de vacation. La consigne demande une levée de doute immédiate. L’agent est seul et un responsable insiste pour répondre à sa place.",
   "consignes": [
@@ -108,7 +108,7 @@
  {
   "id": "m10tp3",
   "titre": "TP 3 : rédiger et classer les constats",
-  "duree": "1 h",
+  "duree": "40 min",
   "livrable": "Trois constats et un plan d’action",
   "contexte": "Fictif. Sur 12 permis de feu, 2 manquent. Une porte coupe-feu est calée ouverte. Le tableau des recyclages ne signale pas les échéances.",
   "consignes": [
