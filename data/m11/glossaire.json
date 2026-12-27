@@ -1,0 +1,46 @@
+[
+ {
+  "terme": "Indicateur",
+  "definition": "Mesure définie qui aide à répondre à une question et à décider."
+ },
+ {
+  "terme": "Moyenne",
+  "definition": "Somme des valeurs divisée par leur nombre."
+ },
+ {
+  "terme": "Médiane",
+  "definition": "Valeur qui sépare en deux les données rangées."
+ },
+ {
+  "terme": "Taux",
+  "definition": "Nombre rapporté à une base et à une période."
+ },
+ {
+  "terme": "Pareto",
+  "definition": "Classement des catégories avec parts cumulées."
+ },
+ {
+  "terme": "Ishikawa",
+  "definition": "Diagramme des causes possibles par familles."
+ },
+ {
+  "terme": "Causerie sécurité",
+  "definition": "Séance courte sur un sujet précis, au plus près du travail."
+ },
+ {
+  "terme": "Partie prenante",
+  "definition": "Personne ou groupe concerné ou pouvant influencer."
+ },
+ {
+  "terme": "Jalon",
+  "definition": "Événement daté qui marque une étape."
+ },
+ {
+  "terme": "Chemin critique",
+  "definition": "Chaîne de tâches qui fixe la durée du projet."
+ },
+ {
+  "terme": "Réception",
+  "definition": "Acceptation du résultat après vérification, avec ou sans réserves."
+ }
+]

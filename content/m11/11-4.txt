@@ -1,0 +1,64 @@
+Une bonne mesure mal expliquée échoue. Communiquer, c'est faire comprendre et obtenir une action ; conduire le changement, c'est aider une équipe à passer d'une habitude à une autre sans perdre la sécurité en route.
+
+@img changement | Expliquer, écouter, tester, accompagner, ancrer | Un changement se construit avec ceux qui le vivent.
+
+## Adapter le message
+La direction veut le risque, le coût, l'échéance et la décision attendue. L'équipe veut savoir ce qui change, pourquoi, à partir de quand et comment faire. Le prestataire veut l'exigence, la preuve attendue et le délai. Le même fait, trois messages, aucune contradiction.
+
+@tab Message en quatre lignes, exemple fictif.
+Élément | Exemple
+Fait | Deux volets de désenfumage ne s'ouvrent pas au niveau 4
+Conséquence | Désenfumage de la zone non assuré
+Demande | Intervention du mainteneur et mesure compensatoire
+Échéance et suivi | Aujourd'hui ; point à 18 h
+
+## Alerter, puis rédiger
+Un danger immédiat se signale de vive voix au responsable, selon la consigne, avant tout courriel. L'écrit confirme : qui a été prévenu, à quelle heure, quelle mesure a été prise.
+
+## Écouter les résistances
+« On a toujours fait comme ça » cache souvent une information : la nouvelle procédure ajoute dix minutes, le matériel est loin, l'agent est seul la nuit. On demande des faits, on corrige ce qui doit l'être et on dit ce qui ne se négocie pas, par exemple une exigence réglementaire.
+
+## Les parties prenantes
+On les place selon leur influence et leur intérêt : direction, équipe, CSE, occupants, prestataires, commission de sécurité selon le cas. On choisit pour chacune un canal, un rythme et un porteur. Le CSE est informé et consulté quand la loi le prévoit : on vérifie ce point avant d'annoncer une nouvelle organisation.
+
+## Accompagner le changement
+Expliquer le problème avec des faits ; faire essayer par une équipe volontaire ; recueillir les difficultés ; ajuster ; former ; fixer la date ; observer sur le terrain ; retirer les anciens documents. Deux consignes différentes au poste sont un danger.
+
+## La réunion courte
+Un objectif, les bonnes personnes, quinze minutes, des décisions écrites avec un responsable et une date. Qui n'est pas là, notamment la nuit, reçoit le même relevé.
+
+## Communiquer avec l'IA
+Une IA peut raccourcir un message ou le traduire. On relit les chiffres, les dates et les noms d'équipements, et l'on ne lui donne aucune donnée sensible. Le message reste signé par une personne.
+
+@cas La consigne par messagerie
+Fictif. Une nouvelle consigne de levée de doute est envoyée un vendredi sur une messagerie de groupe.
+? Quels risques ?
+= Des agents ne la lisent pas, l'ancienne reste affichée et personne ne sait si elle est comprise.
+? Que faire ?
+= Version datée au poste, retrait de l'ancienne, explication à chaque équipe, mise en situation et question ouverte sur les difficultés.
+
+@exo S'entraîner
+? Quel ordre pour un danger immédiat ?
+= Alerter et protéger, puis tracer par écrit.
+? Une équipe objecte que le nouveau parcours est trop long ?
+= Le chronométrer avec elle, chercher la cause et ajuster sans abandonner l'exigence.
+
+@liv Plan de communication
+Exemple fictif : nouvelle consigne de nuit
+Public | Message et canal | Porteur et date
+Équipe de nuit | Geste attendu ; relève et mise en situation | Chef d'équipe, semaine 2
+Direction | Risque et moyens ; note d'une page | Chef de service, semaine 1
+Prestataire | Exigence et preuve ; réunion | Chef de service, semaine 2
+@fin
+
+## Professional English
+Stakeholder | Partie prenante
+Resistance to change | Résistance au changement
+Escalation | Remontée au niveau supérieur
+"Here is what changes from Monday, and why." | « Voici ce qui change dès lundi, et pourquoi. »
+
+## Bureautique
+Prépare un plan de communication en tableau et un modèle de message à quatre lignes.
+
+## Production personnelle (25 min)
+Rédige trois messages sur le même fait fictif : direction, équipe, prestataire.

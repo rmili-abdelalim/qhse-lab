@@ -99,3 +99,10 @@ Module 2 (droit du travail) ajouté, bouton mode nuit en icône. Reconstruire : 
 
 - `modeles/` : modèles DOCX et XLSX, régénérés par `python3 content/tools_modeles.py` (nécessite python-docx et openpyxl).
 - `data/m01/epreuve.json` : épreuve pratique et barème. `data/referentiel.json` : correspondance RNCP40331 et Cnam.
+
+## Version 1.17
+
+- Module 11 : statistiques, indicateurs, résolution de problèmes, formation, communication et projet (5 cours, 3 TP, atelier Python, 2 scénarios, 40 questions, épreuve, tableaux de bord Excel).
+- Module 9 : rectificatif PFAS du 8 octobre 2025, champ du paragraphe 7, restrictions, lien R541-45 à jour.
+- Module 10 : R143-44 à jour, R141-10 et R141-11, CO 45 et MS 38 au corrigé, cas d'audit en IGH, compléments ISO 19011:2026.
+- Suivi d'audit (Excel et Python) : dates contrôlées, validation nominative, « prêt à solder » distinct de « soldé », conformité à justifier, reports historisés.

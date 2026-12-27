@@ -1,0 +1,1305 @@
+[
+ {
+  "id": "11-1",
+  "titre": "Statistiques appliquées et indicateurs",
+  "objectifs": [
+   "Calculer moyenne, médiane et étendue",
+   "Construire un taux et une proportion",
+   "Écrire une fiche d’indicateur",
+   "Repérer un chiffre trompeur"
+  ],
+  "retenir": [
+   "La médiane résiste aux valeurs extrêmes.",
+   "Un taux a une base et une période.",
+   "Dénominateur absent : non calculable.",
+   "Une cible ne doit pas pousser à cacher."
+  ],
+  "refs": "i9",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "ISO 9001:2026, fiche officielle ISO",
+    "url": "https://www.iso.org/standard/9001",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Un chiffre ne décide rien. Il aide à décider quand on sait ce qu'il compte, sur quelle période, avec quelles données et ce qu'il laisse de côté. Au poste de sécurité, les données existent déjà : historique de la centrale, main courante, rapports de vérification, tickets de maintenance. Ce cours les transforme en indicateurs honnêtes."
+   },
+   {
+    "t": "img",
+    "src": "img/indicateur.svg",
+    "alt": "Question, définition, données, calcul, décision",
+    "legende": "On part de la question, jamais du graphique."
+   },
+   {
+    "t": "h",
+    "x": "Moyenne, médiane, étendue"
+   },
+   {
+    "t": "p",
+    "x": "La moyenne est la somme divisée par le nombre de valeurs. La médiane est la valeur du milieu quand on les range. L'étendue est l'écart entre la plus grande et la plus petite."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Valeurs rangées",
+     "Moyenne",
+     "Médiane",
+     "Étendue"
+    ],
+    "lignes": [
+     [
+      "3, 4, 4, 5, 5, 6, 7, 8, 30",
+      "72 ÷ 9 = 8",
+      "5",
+      "30 − 3 = 27"
+     ]
+    ],
+    "legende": "Délais fictifs de levée de doute, en minutes, sur neuf alarmes."
+   },
+   {
+    "t": "p",
+    "x": "Un seul délai de 30 minutes tire la moyenne à 8 alors que la moitié des levées de doute prennent 5 minutes ou moins. La médiane décrit le cas courant ; le maximum signale le cas qu'il faut expliquer. On donne les deux et on ne supprime jamais la valeur gênante sans preuve qu'elle est fausse."
+   },
+   {
+    "t": "h",
+    "x": "Proportion et taux"
+   },
+   {
+    "t": "p",
+    "x": "Une proportion rapporte une partie au tout : 5 levées de doute sur 9 en 5 minutes au plus, soit 56 %. Un taux rapporte un nombre à une base : 12 alarmes intempestives pour 400 détecteurs sur un an, soit 3 pour 100 détecteurs et par an. Sans la base et la période, deux sites ne se comparent pas."
+   },
+   {
+    "t": "h",
+    "x": "La fiche d'un indicateur"
+   },
+   {
+    "t": "p",
+    "x": "Chaque indicateur a un nom, une question à laquelle il répond, un numérateur, un dénominateur, une source, une fréquence, un sens souhaité, un seuil d'alerte et un responsable. Si le dénominateur vaut zéro ou manque, le résultat est « non calculable », jamais 0 % ni 100 %."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Indicateur",
+     "Calcul",
+     "Décision possible"
+    ],
+    "lignes": [
+     [
+      "Vérifications faites à échéance",
+      "Faites à temps ÷ prévues",
+      "Relancer un prestataire"
+     ],
+     [
+      "Délai médian de levée de doute",
+      "Médiane des délais horodatés",
+      "Revoir l'organisation de nuit"
+     ],
+     [
+      "Observations levées à échéance",
+      "Levées à temps ÷ échues",
+      "Arbitrer un budget"
+     ]
+    ],
+    "legende": "Trois indicateurs fictifs d'un service de sécurité."
+   },
+   {
+    "t": "h",
+    "x": "Résultat et activité"
+   },
+   {
+    "t": "p",
+    "x": "Un indicateur d'activité compte ce que l'on fait : rondes, formations. Un indicateur de résultat montre ce que cela change : délais, écarts, accidents. Cent rondes pointées ne prouvent pas que les issues sont dégagées."
+   },
+   {
+    "t": "h",
+    "x": "Les petits nombres"
+   },
+   {
+    "t": "p",
+    "x": "Passer de 1 à 2 accidents, c'est « plus 100 % », mais cela ne démontre pas une tendance. Avec peu de cas, on présente les nombres, les faits et plusieurs périodes. Deux courbes qui montent ensemble ne prouvent pas que l'une cause l'autre : en hiver, les alarmes et les heures de chauffage augmentent, sans que l'on puisse conclure trop vite."
+   },
+   {
+    "t": "h",
+    "x": "Une cible ne doit pas pousser à tricher"
+   },
+   {
+    "t": "p",
+    "x": "Si l'on récompense le zéro écart, les écarts disparaissent du registre. Une cible s'accompagne d'un contrôle par sondage des données et du droit de signaler sans reproche."
+   },
+   {
+    "t": "cas",
+    "titre": "Le délai moyen magique",
+    "x": "Fictif. Le prestataire annonce un délai moyen de levée de doute de 3 minutes. Les alarmes sans heure d'arrivée ont été retirées du calcul : 14 sur 60.",
+    "qr": [
+     [
+      "Que vaut le chiffre ?",
+      "Il porte sur 46 alarmes documentées sur 60 ; 23 % n'ont pas de mesure et le résultat peut être faussé."
+     ],
+     [
+      "Que demandes-tu ?",
+      "La règle de calcul, le nombre d'alarmes exclues, la médiane et le maximum, puis la correction de l'horodatage."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "Valeurs 2, 3, 3, 4, 18 : moyenne et médiane ?",
+      "Moyenne 30 ÷ 5 = 6 ; médiane 3."
+     ],
+     [
+      "45 vérifications faites à temps sur 50 prévues ?",
+      "45 ÷ 50 = 90 %."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Fiche d'indicateur",
+    "champs": [
+     "Exemple fictif : campus des Trois Quais"
+    ],
+    "tete": [
+     "Rubrique",
+     "Contenu",
+     "Contrôle"
+    ],
+    "lignes": [
+     [
+      "Question",
+      "Les vérifications sont-elles faites à temps ?",
+      "Une seule question"
+     ],
+     [
+      "Calcul",
+      "Faites à échéance ÷ échues sur le mois",
+      "Zéro échue : non calculable"
+     ],
+     [
+      "Source et responsable",
+      "Registre de suivi ; chef de service",
+      "Sondage trimestriel"
+     ]
+    ],
+    "fichier": "modeles/livrable-11-1.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Key performance indicator | Indicateur clé"
+   },
+   {
+    "t": "p",
+    "x": "Median | Médiane"
+   },
+   {
+    "t": "p",
+    "x": "Rate | Taux"
+   },
+   {
+    "t": "p",
+    "x": "\"What is the denominator?\" | « Quel est le dénominateur ? »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Utilise MOYENNE, MEDIANE, MAX et NB.SI ; protège le calcul contre la division par zéro avec SI."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "p",
+    "x": "Écris la fiche de deux indicateurs d'un site inventé, avec ce que chacun ne montre pas."
+   }
+  ]
+ },
+ {
+  "id": "11-2",
+  "titre": "Pareto, Ishikawa et résolution de problèmes",
+  "objectifs": [
+   "Décrire un problème avec des faits",
+   "Construire un Pareto",
+   "Chercher et prouver les causes",
+   "Protéger la sécurité pendant l’analyse"
+  ],
+  "retenir": [
+   "Fréquence n’est pas gravité.",
+   "Une cause est une hypothèse tant qu’elle n’est pas prouvée.",
+   "On ne neutralise pas une détection à la légère.",
+   "On vérifie avec le même indicateur."
+  ],
+  "refs": "i9 ms73",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "ISO 9001:2026, fiche officielle ISO",
+    "url": "https://www.iso.org/standard/9001",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Légifrance, arrêté du 25 juin 1980, article MS 73 (vérifications)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020317755",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Quand un problème revient, corriger une fois de plus ne suffit pas. Il faut le décrire, le trier, chercher ses causes, tester une solution et vérifier. Ce cours réunit les outils les plus utiles au chef de service."
+   },
+   {
+    "t": "img",
+    "src": "img/probleme.svg",
+    "alt": "Décrire, trier, chercher les causes, agir, vérifier",
+    "legende": "Pas de solution avant la description."
+   },
+   {
+    "t": "h",
+    "x": "Décrire avant de chercher"
+   },
+   {
+    "t": "p",
+    "x": "Qui, quoi, où, quand, combien, comment le sait-on ? « Les détecteurs marchent mal » ne se traite pas. « Soixante alarmes intempestives en six mois, dont les deux tiers au niveau 3 en journée » se traite."
+   },
+   {
+    "t": "h",
+    "x": "Le Pareto"
+   },
+   {
+    "t": "p",
+    "x": "On classe les causes ou les catégories de la plus fréquente à la moins fréquente, puis on cumule les pourcentages. Souvent, peu de catégories expliquent une grande part des cas ; la règle « 80/20 » est un repère, pas une loi."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Catégorie",
+     "Nombre",
+     "Part cumulée"
+    ],
+    "lignes": [
+     [
+      "Poussière de travaux",
+      "24",
+      "40 %"
+     ],
+     [
+      "Vapeur de cuisine",
+      "15",
+      "65 %"
+     ],
+     [
+      "Détecteur encrassé",
+      "9",
+      "80 %"
+     ],
+     [
+      "Erreur d'un prestataire",
+      "6",
+      "90 %"
+     ],
+     [
+      "Malveillance",
+      "3",
+      "95 %"
+     ],
+     [
+      "Cause inconnue",
+      "3",
+      "100 %"
+     ]
+    ],
+    "legende": "Soixante alarmes intempestives fictives sur six mois."
+   },
+   {
+    "t": "p",
+    "x": "Les trois premières catégories font 80 %. On commence par elles, sauf si une catégorie rare est grave : la fréquence ne remplace jamais la gravité. Une issue verrouillée une seule fois passe avant trente oublis de signature."
+   },
+   {
+    "t": "h",
+    "x": "L'Ishikawa"
+   },
+   {
+    "t": "p",
+    "x": "Le diagramme en arêtes de poisson range les causes possibles par familles pour n'en oublier aucune. On utilise souvent les 5M : main-d'œuvre, matériel, méthodes, milieu, matière. « Main-d'œuvre » ne veut pas dire coupable : on cherche la formation, l'effectif, les consignes, la fatigue."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Famille",
+     "Cause possible",
+     "Preuve à chercher"
+    ],
+    "lignes": [
+     [
+      "Méthodes",
+      "Protection des détecteurs non prévue au permis",
+      "Permis et modes opératoires"
+     ],
+     [
+      "Matériel",
+      "Pas de capots disponibles",
+      "Stock et commandes"
+     ],
+     [
+      "Main-d'œuvre",
+      "Entreprise non informée",
+      "Plan de prévention, accueil"
+     ],
+     [
+      "Milieu",
+      "Ponçage près d'un détecteur",
+      "Constat sur place"
+     ]
+    ],
+    "legende": "Exemple fictif : alarmes dues à la poussière."
+   },
+   {
+    "t": "p",
+    "x": "Une cause écrite sur le diagramme est une hypothèse tant qu'une preuve ne la confirme pas."
+   },
+   {
+    "t": "h",
+    "x": "Les cinq « pourquoi »"
+   },
+   {
+    "t": "p",
+    "x": "On demande pourquoi jusqu'à une cause sur laquelle on peut agir. Pourquoi l'alarme ? La poussière a atteint le détecteur. Pourquoi ? Il n'était pas protégé. Pourquoi ? Le mode opératoire ne le prévoyait pas. Le nombre cinq n'a rien de magique et un problème a souvent plusieurs branches."
+   },
+   {
+    "t": "h",
+    "x": "Ne jamais neutraliser à la légère"
+   },
+   {
+    "t": "p",
+    "x": "Protéger ou mettre hors service une détection diminue la sécurité. Cela se décide par une personne habilitée, sur une zone et une durée limitées, avec des mesures compensatoires, une traçabilité et une remise en service vérifiée. On ne supprime pas des alarmes intempestives en supprimant la détection."
+   },
+   {
+    "t": "h",
+    "x": "PDCA et vérification"
+   },
+   {
+    "t": "p",
+    "x": "Planifier l'action et le résultat attendu, la faire sur un périmètre limité, vérifier avec le même indicateur, puis généraliser ou corriger. Comparer juin à décembre n'a de sens que si les travaux et la période sont comparables."
+   },
+   {
+    "t": "h",
+    "x": "L'IA comme assistant"
+   },
+   {
+    "t": "p",
+    "x": "Une IA peut proposer des familles de causes à partir d'une description fictive. Elle ne connaît pas le site : chaque hypothèse se vérifie, et aucun plan ni nom réel ne lui est confié."
+   },
+   {
+    "t": "cas",
+    "titre": "La solution avant la cause",
+    "x": "Fictif. Après dix alarmes de cuisine, un responsable demande de déconnecter le détecteur de l'office la journée.",
+    "qr": [
+     [
+      "Quelle réponse ?",
+      "Refus de la neutralisation permanente ; mesure de la situation, vérification de la ventilation et du type de détecteur avec une personne compétente."
+     ],
+     [
+      "Quelle action immédiate possible ?",
+      "Consigne sur la cuisson, porte et extraction, et suivi de chaque alarme ; aucune modification du SSI sans étude."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "Catégories 18, 12, 6 et 4 : parts cumulées ?",
+      "Total 40 : 45 %, 75 %, 90 %, 100 %."
+     ],
+     [
+      "Une cause notée sur l'Ishikawa est-elle prouvée ?",
+      "Non, c'est une hypothèse à vérifier."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Fiche de résolution de problème",
+    "champs": [
+     "Exemple fictif : alarmes de chantier"
+    ],
+    "tete": [
+     "Étape",
+     "Contenu",
+     "Preuve"
+    ],
+    "lignes": [
+     [
+      "Problème",
+      "24 alarmes de poussière en six mois",
+      "Historique de la centrale"
+     ],
+     [
+      "Cause vérifiée",
+      "Protection absente du mode opératoire",
+      "Permis et constat"
+     ],
+     [
+      "Action et vérification",
+      "Clause au permis ; bilan à 3 mois",
+      "Même indicateur"
+     ]
+    ],
+    "fichier": "modeles/livrable-11-2.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Root cause | Cause profonde"
+   },
+   {
+    "t": "p",
+    "x": "Fishbone diagram | Diagramme en arêtes de poisson"
+   },
+   {
+    "t": "p",
+    "x": "False alarm | Alarme intempestive"
+   },
+   {
+    "t": "p",
+    "x": "\"What evidence supports this cause?\" | « Quelle preuve soutient cette cause ? »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Trie les catégories par effectif, calcule le cumul et fais un histogramme avec une courbe."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "p",
+    "x": "Prends un problème inventé, construis un Pareto de cinq catégories et un Ishikawa de six causes."
+   }
+  ]
+ },
+ {
+  "id": "11-3",
+  "titre": "Sensibiliser et former",
+  "objectifs": [
+   "Distinguer informer, sensibiliser, former",
+   "Écrire un objectif observable",
+   "Bâtir une séance courte",
+   "Évaluer le transfert"
+  ],
+  "retenir": [
+   "Le geste se vérifie en situation.",
+   "Une signature ne prouve pas la compétence.",
+   "La nuit a droit à la même formation.",
+   "Les qualifications réglementaires ne sont pas remplacées."
+  ],
+  "refs": "r4141-3 r4141-31 r4141-4 r4227-39 inrs i10015",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Légifrance, Code du travail, article R4141-3 (objet de la formation à la sécurité)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018532878",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Légifrance, Code du travail, article R4141-3-1 (information sur les risques)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000021723595",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Légifrance, Code du travail, article R4141-4 (utilité des mesures)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018532876",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Code du travail numérique, article R4227-39 (essais et exercices)",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4227-39",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "INRS, la formation au risque d’incendie : obligations de l’employeur",
+    "url": "https://www.inrs.fr/publications/juridique/focus-juridiques/focus-juridique-formation-risque-incendie-obligations-pour-employeur.html",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "ISO 10015:2019, compétences et développement des personnes (fiche ISO)",
+    "url": "https://www.iso.org/standard/69459.html",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Informer fait savoir, sensibiliser fait prendre conscience, former fait acquérir un savoir-faire vérifiable. Une affiche n'apprend pas à manœuvrer un tableau de signalisation. Ce cours construit des séances courtes, utiles et évaluées, y compris la nuit."
+   },
+   {
+    "t": "img",
+    "src": "img/pedagogie.svg",
+    "alt": "Besoin, objectif, séance, évaluation, suivi sur le terrain",
+    "legende": "On mesure ce que la personne sait faire ensuite."
+   },
+   {
+    "t": "h",
+    "x": "Ce que dit le Code du travail"
+   },
+   {
+    "t": "p",
+    "x": "La formation à la sécurité instruit le travailleur des précautions à prendre pour lui-même et, le cas échéant, pour les autres (article R4141-3). L'employeur explique l'utilité des mesures prescrites en fonction des risques (R4141-4). Les consignes incendie s'accompagnent d'essais et d'exercices périodiques là où elles sont exigées (R4227-39, au moins tous les six mois)."
+   },
+   {
+    "t": "p",
+    "x": "Ces séances internes ne remplacent ni les qualifications SSIAP, ni les habilitations, ni leurs recyclages."
+   },
+   {
+    "t": "h",
+    "x": "Partir du besoin"
+   },
+   {
+    "t": "p",
+    "x": "D'où vient la demande : un accident, un écart d'audit, un nouvel équipement, un arrivant ? La formation ne règle pas tout. Si le matériel manque ou si la consigne est impraticable, on corrige d'abord l'organisation."
+   },
+   {
+    "t": "h",
+    "x": "Un objectif observable"
+   },
+   {
+    "t": "p",
+    "x": "« Connaître l'évacuation » ne s'évalue pas. « À la fin, l'agent guide l'évacuation d'une zone et rend compte en moins de deux minutes lors d'une mise en situation » s'évalue. Un bon objectif dit qui, fait quoi, dans quelles conditions, avec quel critère."
+   },
+   {
+    "t": "h",
+    "x": "Construire la séance"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Temps",
+     "Activité",
+     "But"
+    ],
+    "lignes": [
+     [
+      "3 min",
+      "Un incident fictif raconté",
+      "Capter l'attention"
+     ],
+     [
+      "5 min",
+      "Trois points clés montrés",
+      "Comprendre"
+     ],
+     [
+      "8 min",
+      "Chacun fait le geste",
+      "Savoir faire"
+     ],
+     [
+      "4 min",
+      "Questions et test rapide",
+      "Vérifier"
+     ]
+    ],
+    "legende": "Séance fictive de 20 minutes à la relève."
+   },
+   {
+    "t": "p",
+    "x": "Les adultes retiennent mieux ce qui part de leur travail et ce qu'ils pratiquent. On parle moins, on fait faire plus."
+   },
+   {
+    "t": "h",
+    "x": "Évaluer à quatre niveaux"
+   },
+   {
+    "t": "p",
+    "x": "La réaction : la séance a-t-elle été jugée utile ? L'acquis : test avant et après, ou geste observé. Le transfert : le geste est-il appliqué un mois après ? Le résultat : l'indicateur visé a-t-il bougé, sans oublier les autres causes ? Une bonne note de satisfaction ne prouve pas un apprentissage."
+   },
+   {
+    "t": "h",
+    "x": "Tracer sans surveiller"
+   },
+   {
+    "t": "p",
+    "x": "On note la date, le contenu, les présents, l'évaluation et les rappels à prévoir. Les résultats individuels sont des données personnelles : accès limité, durée définie, usage annoncé. Une feuille d'émargement prouve la présence, pas la compétence."
+   },
+   {
+    "t": "h",
+    "x": "La nuit et les prestataires"
+   },
+   {
+    "t": "p",
+    "x": "Prévoir la séance sur le temps de travail et sans découvrir le poste. Les agents de nuit ne doivent pas apprendre les changements par hasard. Pour les prestataires, l'accueil précise les consignes du site, les zones, l'alerte et le point de rassemblement."
+   },
+   {
+    "t": "h",
+    "x": "Langue et accessibilité"
+   },
+   {
+    "t": "p",
+    "x": "Phrases courtes, pictogrammes, démonstration, reformulation par la personne. On vérifie la compréhension en demandant de montrer, pas en demandant « c'est clair ? »."
+   },
+   {
+    "t": "cas",
+    "titre": "La signature avant la séance",
+    "x": "Fictif. Un responsable fait signer l'émargement à toute l'équipe de nuit et laisse un diaporama sur le poste.",
+    "qr": [
+     [
+      "Qu'est-ce qui est prouvé ?",
+      "Au mieux une signature ; ni la présence à une séance ni un acquis."
+     ],
+     [
+      "Que proposes-tu ?",
+      "Vingt minutes à la relève, une mise en situation, une évaluation par geste, puis un rappel et un contrôle sur le terrain."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "Test fictif : 8 sur 20 avant, 14 sur 20 après. Progrès ?",
+      "Six points ; il reste à vérifier le transfert sur le terrain."
+     ],
+     [
+      "18 agents formés sur 24 concernés ?",
+      "75 % ; les six restants sont nommés dans le plan et programmés."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Fiche de séance",
+    "champs": [
+     "Exemple fictif : alerte et évacuation de nuit"
+    ],
+    "tete": [
+     "Rubrique",
+     "Contenu",
+     "Preuve"
+    ],
+    "lignes": [
+     [
+      "Objectif",
+      "Alerter et guider une zone selon la consigne",
+      "Mise en situation"
+     ],
+     [
+      "Déroulé",
+      "Récit, démonstration, pratique, test",
+      "Support daté"
+     ],
+     [
+      "Suivi",
+      "Observation à un mois",
+      "Grille remplie"
+     ]
+    ],
+    "fichier": "modeles/livrable-11-3.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Training objective | Objectif de formation"
+   },
+   {
+    "t": "p",
+    "x": "Toolbox talk | Causerie sécurité"
+   },
+   {
+    "t": "p",
+    "x": "Refresher course | Recyclage"
+   },
+   {
+    "t": "p",
+    "x": "\"Can you show me how you would raise the alarm?\" | « Pouvez-vous me montrer comment vous donneriez l'alerte ? »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Suis les présences et les notes dans un tableau avec la date de rappel calculée."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "p",
+    "x": "Écris un objectif observable et le déroulé d'une séance de 20 minutes pour un sujet inventé."
+   }
+  ]
+ },
+ {
+  "id": "11-4",
+  "titre": "Communiquer et conduire le changement",
+  "objectifs": [
+   "Adapter un message à son public",
+   "Alerter puis tracer",
+   "Traiter les résistances",
+   "Déployer une nouvelle consigne"
+  ],
+  "retenir": [
+   "Fait, conséquence, demande, échéance.",
+   "Le danger immédiat se dit de vive voix.",
+   "Une résistance contient souvent une information.",
+   "Une seule version de la consigne au poste."
+  ],
+  "refs": "i9 gh62",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "ISO 9001:2026, fiche officielle ISO",
+    "url": "https://www.iso.org/standard/9001",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Légifrance, arrêté du 30 décembre 2011, article GH 62 (service de sécurité en IGH)",
+    "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000025170370",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Une bonne mesure mal expliquée échoue. Communiquer, c'est faire comprendre et obtenir une action ; conduire le changement, c'est aider une équipe à passer d'une habitude à une autre sans perdre la sécurité en route."
+   },
+   {
+    "t": "img",
+    "src": "img/changement.svg",
+    "alt": "Expliquer, écouter, tester, accompagner, ancrer",
+    "legende": "Un changement se construit avec ceux qui le vivent."
+   },
+   {
+    "t": "h",
+    "x": "Adapter le message"
+   },
+   {
+    "t": "p",
+    "x": "La direction veut le risque, le coût, l'échéance et la décision attendue. L'équipe veut savoir ce qui change, pourquoi, à partir de quand et comment faire. Le prestataire veut l'exigence, la preuve attendue et le délai. Le même fait, trois messages, aucune contradiction."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Élément",
+     "Exemple"
+    ],
+    "lignes": [
+     [
+      "Fait",
+      "Deux volets de désenfumage ne s'ouvrent pas au niveau 4"
+     ],
+     [
+      "Conséquence",
+      "Désenfumage de la zone non assuré"
+     ],
+     [
+      "Demande",
+      "Intervention du mainteneur et mesure compensatoire"
+     ],
+     [
+      "Échéance et suivi",
+      "Aujourd'hui ; point à 18 h"
+     ]
+    ],
+    "legende": "Message en quatre lignes, exemple fictif."
+   },
+   {
+    "t": "h",
+    "x": "Alerter, puis rédiger"
+   },
+   {
+    "t": "p",
+    "x": "Un danger immédiat se signale de vive voix au responsable, selon la consigne, avant tout courriel. L'écrit confirme : qui a été prévenu, à quelle heure, quelle mesure a été prise."
+   },
+   {
+    "t": "h",
+    "x": "Écouter les résistances"
+   },
+   {
+    "t": "p",
+    "x": "« On a toujours fait comme ça » cache souvent une information : la nouvelle procédure ajoute dix minutes, le matériel est loin, l'agent est seul la nuit. On demande des faits, on corrige ce qui doit l'être et on dit ce qui ne se négocie pas, par exemple une exigence réglementaire."
+   },
+   {
+    "t": "h",
+    "x": "Les parties prenantes"
+   },
+   {
+    "t": "p",
+    "x": "On les place selon leur influence et leur intérêt : direction, équipe, CSE, occupants, prestataires, commission de sécurité selon le cas. On choisit pour chacune un canal, un rythme et un porteur. Le CSE est informé et consulté quand la loi le prévoit : on vérifie ce point avant d'annoncer une nouvelle organisation."
+   },
+   {
+    "t": "h",
+    "x": "Accompagner le changement"
+   },
+   {
+    "t": "p",
+    "x": "Expliquer le problème avec des faits ; faire essayer par une équipe volontaire ; recueillir les difficultés ; ajuster ; former ; fixer la date ; observer sur le terrain ; retirer les anciens documents. Deux consignes différentes au poste sont un danger."
+   },
+   {
+    "t": "h",
+    "x": "La réunion courte"
+   },
+   {
+    "t": "p",
+    "x": "Un objectif, les bonnes personnes, quinze minutes, des décisions écrites avec un responsable et une date. Qui n'est pas là, notamment la nuit, reçoit le même relevé."
+   },
+   {
+    "t": "h",
+    "x": "Communiquer avec l'IA"
+   },
+   {
+    "t": "p",
+    "x": "Une IA peut raccourcir un message ou le traduire. On relit les chiffres, les dates et les noms d'équipements, et l'on ne lui donne aucune donnée sensible. Le message reste signé par une personne."
+   },
+   {
+    "t": "cas",
+    "titre": "La consigne par messagerie",
+    "x": "Fictif. Une nouvelle consigne de levée de doute est envoyée un vendredi sur une messagerie de groupe.",
+    "qr": [
+     [
+      "Quels risques ?",
+      "Des agents ne la lisent pas, l'ancienne reste affichée et personne ne sait si elle est comprise."
+     ],
+     [
+      "Que faire ?",
+      "Version datée au poste, retrait de l'ancienne, explication à chaque équipe, mise en situation et question ouverte sur les difficultés."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "Quel ordre pour un danger immédiat ?",
+      "Alerter et protéger, puis tracer par écrit."
+     ],
+     [
+      "Une équipe objecte que le nouveau parcours est trop long ?",
+      "Le chronométrer avec elle, chercher la cause et ajuster sans abandonner l'exigence."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Plan de communication",
+    "champs": [
+     "Exemple fictif : nouvelle consigne de nuit"
+    ],
+    "tete": [
+     "Public",
+     "Message et canal",
+     "Porteur et date"
+    ],
+    "lignes": [
+     [
+      "Équipe de nuit",
+      "Geste attendu ; relève et mise en situation",
+      "Chef d'équipe, semaine 2"
+     ],
+     [
+      "Direction",
+      "Risque et moyens ; note d'une page",
+      "Chef de service, semaine 1"
+     ],
+     [
+      "Prestataire",
+      "Exigence et preuve ; réunion",
+      "Chef de service, semaine 2"
+     ]
+    ],
+    "fichier": "modeles/livrable-11-4.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Stakeholder | Partie prenante"
+   },
+   {
+    "t": "p",
+    "x": "Resistance to change | Résistance au changement"
+   },
+   {
+    "t": "p",
+    "x": "Escalation | Remontée au niveau supérieur"
+   },
+   {
+    "t": "p",
+    "x": "\"Here is what changes from Monday, and why.\" | « Voici ce qui change dès lundi, et pourquoi. »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Prépare un plan de communication en tableau et un modèle de message à quatre lignes."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "p",
+    "x": "Rédige trois messages sur le même fait fictif : direction, équipe, prestataire."
+   }
+  ]
+ },
+ {
+  "id": "11-5",
+  "titre": "Gérer un projet",
+  "objectifs": [
+   "Cadrer un projet",
+   "Calculer un chemin critique",
+   "Piloter risques et prestataires",
+   "Réceptionner et clore"
+  ],
+  "retenir": [
+   "Sans décideur, pas d’arbitrage.",
+   "Un retard sur le chemin critique retarde la fin.",
+   "La fonction de sécurité est assurée pendant la transition.",
+   "Installé n’est pas réceptionné."
+  ],
+  "refs": "i21502",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "ISO 21502:2020, management de projet (fiche ISO)",
+    "url": "https://www.iso.org/standard/74947.html",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Un projet a un début, une fin, un résultat attendu et des moyens limités. Remplacer des blocs autonomes ou déployer un logiciel de suivi est un projet ; faire les rondes ne l'est pas. L'ISO 21502:2020 donne des recommandations générales ; ce cours en retient l'essentiel sans la reproduire."
+   },
+   {
+    "t": "img",
+    "src": "img/projet.svg",
+    "alt": "Cadrer, découper, planifier, piloter, réceptionner",
+    "legende": "On sait ce que veut dire « terminé » avant de commencer."
+   },
+   {
+    "t": "h",
+    "x": "Cadrer"
+   },
+   {
+    "t": "p",
+    "x": "La fiche de cadrage tient sur une page : problème, objectif mesurable, périmètre et hors périmètre, résultat livré, budget, échéance, décideur, chef de projet, parties prenantes, contraintes et critères de réception. Sans décideur, les arbitrages n'arrivent jamais."
+   },
+   {
+    "t": "h",
+    "x": "Découper et ordonner"
+   },
+   {
+    "t": "p",
+    "x": "On découpe en tâches avec un responsable, une durée et les tâches à finir avant."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Tâche",
+     "Durée",
+     "Après"
+    ],
+    "lignes": [
+     [
+      "A État des lieux",
+      "5 jours",
+      "Aucune"
+     ],
+     [
+      "B Consultation du prestataire",
+      "10 jours",
+      "A"
+     ],
+     [
+      "C Formation de l'équipe",
+      "4 jours",
+      "A"
+     ],
+     [
+      "D Mise en place",
+      "8 jours",
+      "B"
+     ],
+     [
+      "E Recette",
+      "2 jours",
+      "C et D"
+     ]
+    ],
+    "legende": "Projet fictif : moderniser le suivi des vérifications."
+   },
+   {
+    "t": "h",
+    "x": "Le chemin critique"
+   },
+   {
+    "t": "p",
+    "x": "On additionne les durées de chaque chaîne. A, B, D, E : 5 + 10 + 8 + 2 = 25 jours. A, C, E : 5 + 4 + 2 = 11 jours. La plus longue est le chemin critique : un jour de retard sur B retarde la fin d'un jour. La formation C dispose d'une marge de 14 jours. La marge se recalcule dès qu'une durée change."
+   },
+   {
+    "t": "h",
+    "x": "Les risques du projet"
+   },
+   {
+    "t": "p",
+    "x": "Pour chaque risque : cause, effet, probabilité, gravité, action, responsable et date de revue. Un risque de sécurité pendant le projet ne s'échange pas contre un délai. Tant que le nouveau dispositif n'est pas réceptionné, l'ancien ou une mesure compensatoire assure la fonction."
+   },
+   {
+    "t": "h",
+    "x": "Piloter les prestataires"
+   },
+   {
+    "t": "p",
+    "x": "Le cahier des charges dit le résultat attendu, les preuves, les délais et les conditions d'intervention. Avant les travaux : plan de prévention ou autre document requis, permis de feu pour les points chauds, information des occupants. Pendant : un point régulier avec les écarts et les décisions. Le donneur d'ordre suit le résultat ; il ne manœuvre pas à la place du spécialiste."
+   },
+   {
+    "t": "h",
+    "x": "Suivre sans se mentir"
+   },
+   {
+    "t": "p",
+    "x": "On compare à la planification initiale, que l'on conserve. Un avancement de « 90 % » pendant trois semaines ne veut rien dire : mieux vaut des tâches courtes, faites ou non faites. Tout changement de périmètre, de coût ou de date est décidé par la bonne personne et tracé."
+   },
+   {
+    "t": "h",
+    "x": "Réceptionner et clore"
+   },
+   {
+    "t": "p",
+    "x": "On vérifie chaque critère de réception, on liste les réserves avec leur échéance, on récupère les documents, on met à jour le registre et les consignes, on forme, puis on tire les leçons. « Installé » ne veut pas dire « réceptionné »."
+   },
+   {
+    "t": "h",
+    "x": "Outils numériques"
+   },
+   {
+    "t": "p",
+    "x": "Un tableur suffit pour un petit projet : tâches, responsables, dates, état, alertes. Les automatisations alertent ; elles ne signent aucune réception."
+   },
+   {
+    "t": "cas",
+    "titre": "La mise en service pressée",
+    "x": "Fictif. Pour tenir la date, on propose d'arrêter l'ancien système de suivi avant d'avoir vérifié la reprise des échéances.",
+    "qr": [
+     [
+      "Quel risque ?",
+      "Perdre des échéances de vérification sans le voir."
+     ],
+     [
+      "Que décides-tu de proposer ?",
+      "Fonctionnement en parallèle, contrôle des échéances reprises, critères de bascule et décision du responsable ; report de la date si nécessaire."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "B passe de 10 à 13 jours : nouvelle durée du projet ?",
+      "28 jours, car B est sur le chemin critique."
+     ],
+     [
+      "C passe de 4 à 10 jours : effet ?",
+      "La chaîne A, C, E fait 17 jours ; la fin reste à 25 jours."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Fiche de cadrage",
+    "champs": [
+     "Exemple fictif : suivi des vérifications"
+    ],
+    "tete": [
+     "Rubrique",
+     "Contenu",
+     "Validation"
+    ],
+    "lignes": [
+     [
+      "Objectif",
+      "Toutes les échéances reprises et alertées à 60 jours",
+      "Chef de service"
+     ],
+     [
+      "Hors périmètre",
+      "Remplacement d'équipements",
+      "Direction"
+     ],
+     [
+      "Réception",
+      "Contrôle des échéances reprises, sans écart non expliqué",
+      "Décideur nommé"
+     ]
+    ],
+    "fichier": "modeles/livrable-11-5.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Project charter | Fiche de cadrage"
+   },
+   {
+    "t": "p",
+    "x": "Critical path | Chemin critique"
+   },
+   {
+    "t": "p",
+    "x": "Milestone | Jalon"
+   },
+   {
+    "t": "p",
+    "x": "\"Is this task on the critical path?\" | « Cette tâche est-elle sur le chemin critique ? »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Fais un planning avec dates de début et de fin calculées et une alerte sur les retards."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "p",
+    "x": "Cadre un projet inventé, découpe-le en six tâches et trouve son chemin critique."
+   }
+  ]
+ }
+]

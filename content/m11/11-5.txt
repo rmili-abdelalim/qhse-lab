@@ -1,0 +1,68 @@
+Un projet a un début, une fin, un résultat attendu et des moyens limités. Remplacer des blocs autonomes ou déployer un logiciel de suivi est un projet ; faire les rondes ne l'est pas. L'ISO 21502:2020 donne des recommandations générales ; ce cours en retient l'essentiel sans la reproduire.
+
+@img projet | Cadrer, découper, planifier, piloter, réceptionner | On sait ce que veut dire « terminé » avant de commencer.
+
+## Cadrer
+La fiche de cadrage tient sur une page : problème, objectif mesurable, périmètre et hors périmètre, résultat livré, budget, échéance, décideur, chef de projet, parties prenantes, contraintes et critères de réception. Sans décideur, les arbitrages n'arrivent jamais.
+
+## Découper et ordonner
+On découpe en tâches avec un responsable, une durée et les tâches à finir avant.
+
+@tab Projet fictif : moderniser le suivi des vérifications.
+Tâche | Durée | Après
+A État des lieux | 5 jours | Aucune
+B Consultation du prestataire | 10 jours | A
+C Formation de l'équipe | 4 jours | A
+D Mise en place | 8 jours | B
+E Recette | 2 jours | C et D
+
+## Le chemin critique
+On additionne les durées de chaque chaîne. A, B, D, E : 5 + 10 + 8 + 2 = 25 jours. A, C, E : 5 + 4 + 2 = 11 jours. La plus longue est le chemin critique : un jour de retard sur B retarde la fin d'un jour. La formation C dispose d'une marge de 14 jours. La marge se recalcule dès qu'une durée change.
+
+## Les risques du projet
+Pour chaque risque : cause, effet, probabilité, gravité, action, responsable et date de revue. Un risque de sécurité pendant le projet ne s'échange pas contre un délai. Tant que le nouveau dispositif n'est pas réceptionné, l'ancien ou une mesure compensatoire assure la fonction.
+
+## Piloter les prestataires
+Le cahier des charges dit le résultat attendu, les preuves, les délais et les conditions d'intervention. Avant les travaux : plan de prévention ou autre document requis, permis de feu pour les points chauds, information des occupants. Pendant : un point régulier avec les écarts et les décisions. Le donneur d'ordre suit le résultat ; il ne manœuvre pas à la place du spécialiste.
+
+## Suivre sans se mentir
+On compare à la planification initiale, que l'on conserve. Un avancement de « 90 % » pendant trois semaines ne veut rien dire : mieux vaut des tâches courtes, faites ou non faites. Tout changement de périmètre, de coût ou de date est décidé par la bonne personne et tracé.
+
+## Réceptionner et clore
+On vérifie chaque critère de réception, on liste les réserves avec leur échéance, on récupère les documents, on met à jour le registre et les consignes, on forme, puis on tire les leçons. « Installé » ne veut pas dire « réceptionné ».
+
+## Outils numériques
+Un tableur suffit pour un petit projet : tâches, responsables, dates, état, alertes. Les automatisations alertent ; elles ne signent aucune réception.
+
+@cas La mise en service pressée
+Fictif. Pour tenir la date, on propose d'arrêter l'ancien système de suivi avant d'avoir vérifié la reprise des échéances.
+? Quel risque ?
+= Perdre des échéances de vérification sans le voir.
+? Que décides-tu de proposer ?
+= Fonctionnement en parallèle, contrôle des échéances reprises, critères de bascule et décision du responsable ; report de la date si nécessaire.
+
+@exo S'entraîner
+? B passe de 10 à 13 jours : nouvelle durée du projet ?
+= 28 jours, car B est sur le chemin critique.
+? C passe de 4 à 10 jours : effet ?
+= La chaîne A, C, E fait 17 jours ; la fin reste à 25 jours.
+
+@liv Fiche de cadrage
+Exemple fictif : suivi des vérifications
+Rubrique | Contenu | Validation
+Objectif | Toutes les échéances reprises et alertées à 60 jours | Chef de service
+Hors périmètre | Remplacement d'équipements | Direction
+Réception | Contrôle des échéances reprises, sans écart non expliqué | Décideur nommé
+@fin
+
+## Professional English
+Project charter | Fiche de cadrage
+Critical path | Chemin critique
+Milestone | Jalon
+"Is this task on the critical path?" | « Cette tâche est-elle sur le chemin critique ? »
+
+## Bureautique
+Fais un planning avec dates de début et de fin calculées et une alerte sur les retards.
+
+## Production personnelle (25 min)
+Cadre un projet inventé, découpe-le en six tâches et trouve son chemin critique.

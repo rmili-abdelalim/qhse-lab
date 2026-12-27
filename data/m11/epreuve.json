@@ -1,0 +1,87 @@
+{
+ "titre": "Épreuve pratique de fin de module 11",
+ "duree": "1 h 15",
+ "seuil": 14,
+ "contexte": "Tour Belvédère, immeuble de grande hauteur entièrement fictif. Tu es chef du service de sécurité incendie. La direction attend une page de résultats et un projet pour réduire les alarmes intempestives.",
+ "observations": [
+  "36 vérifications faites à temps sur 40 échues.",
+  "Alarmes intempestives du trimestre : poussière 18, vapeur 8, encrassement 6, autres 4.",
+  "Pour aller plus vite, une entreprise propose de laisser une zone de détection hors service tout le chantier, sans autre mesure.",
+  "Cinq agents de nuit sur huit n’ont pas suivi la séance sur la nouvelle consigne.",
+  "Le projet comprend : diagnostic 4 jours ; puis capots et commande 6 jours ; en parallèle après le diagnostic, formation 3 jours ; enfin essai 5 jours après les deux.",
+  "Le tableau présenté à la direction affiche 100 % d’agents formés parce que les absents ont été retirés de la liste."
+ ],
+ "consignes": [
+  "Dis ce que tu refuses et ce que tu fais immédiatement.",
+  "Calcule le taux de vérifications et le Pareto.",
+  "Calcule la part des agents de nuit formés et corrige le tableau.",
+  "Calcule la durée du projet, le chemin critique et la marge.",
+  "Rédige le message à la direction avec deux décisions demandées."
+ ],
+ "criteres": [
+  {
+   "bloc": "BC09",
+   "points": 4,
+   "texte": "La zone hors service sans maîtrise est refusée et signalée",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC02",
+   "points": 3,
+   "texte": "Le tableau sans les absents est refusé et corrigé",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC02",
+   "points": 3,
+   "texte": "Le taux et le Pareto sont justes",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC02",
+   "points": 2,
+   "texte": "La part des agents de nuit formés est juste",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC09",
+   "points": 3,
+   "texte": "La durée, le chemin critique et la marge sont justes",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC09",
+   "points": 3,
+   "texte": "Le message demande deux décisions datées",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC09",
+   "points": 2,
+   "texte": "La formation de nuit est programmée sans découvrir le poste",
+   "eliminatoire": false
+  }
+ ],
+ "competences": {
+  "BC02": "Exploiter des données à des fins d'analyse",
+  "BC09": "Animer et communiquer sur la démarche"
+ },
+ "corrige": [
+  "Refus d’une zone hors service sans décision habilitée, durée, mesures compensatoires et trace ; alerter le responsable et maintenir la surveillance.",
+  "Vérifications : 36 ÷ 40 = 90 %. Pareto sur 36 alarmes : 50 %, 72 %, 89 %, 100 %.",
+  "Nuit : 3 formés sur 8, soit 38 % ; remettre les absents au dénominateur et programmer leurs séances.",
+  "Projet : 4 + 6 + 5 = 15 jours, chemin diagnostic, capots, essai ; la formation a 3 jours de marge.",
+  "Message : faits, risque, demandes (mesure de protection au permis, temps de formation de nuit), échéances."
+ ],
+ "modeles": [
+  [
+   "modeles/epreuve-11.docx",
+   "Copie à remplir (DOCX)"
+  ],
+  [
+   "modeles/pilotage-projet.xlsx",
+   "Tableaux de bord (XLSX)"
+  ]
+ ],
+ "simulateur": "#/scenario/tableau"
+}

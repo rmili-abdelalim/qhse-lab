@@ -1,0 +1,482 @@
+[
+ {
+  "cours": "11-1",
+  "q": "Médiane de 2, 3, 3, 4, 18 ?",
+  "options": [
+   "3",
+   "6",
+   "4",
+   "18"
+  ],
+  "bonne": 0,
+  "explication": "Valeur du milieu."
+ },
+ {
+  "cours": "11-1",
+  "q": "Moyenne de 2, 3, 3, 4, 18 ?",
+  "options": [
+   "3",
+   "6",
+   "5",
+   "30"
+  ],
+  "bonne": 1,
+  "explication": "30 ÷ 5."
+ },
+ {
+  "cours": "11-1",
+  "q": "45 vérifications à temps sur 50 échues ?",
+  "options": [
+   "45 %",
+   "95 %",
+   "90 %",
+   "111 %"
+  ],
+  "bonne": 2,
+  "explication": "45 ÷ 50."
+ },
+ {
+  "cours": "11-1",
+  "q": "Aucune échéance dans le mois : taux à échéance ?",
+  "options": [
+   "0 %",
+   "100 %",
+   "50 %",
+   "Non calculable"
+  ],
+  "bonne": 3,
+  "explication": "Dénominateur nul."
+ },
+ {
+  "cours": "11-1",
+  "q": "12 alarmes pour 400 détecteurs ?",
+  "options": [
+   "3 pour 100 détecteurs",
+   "12 pour 100",
+   "33 pour 100",
+   "0,3 pour 100"
+  ],
+  "bonne": 0,
+  "explication": "12 ÷ 400 × 100, avec la période."
+ },
+ {
+  "cours": "11-1",
+  "q": "Une valeur extrême gênante ?",
+  "options": [
+   "La supprimer",
+   "La garder et l’expliquer, sauf erreur prouvée",
+   "La remplacer par la moyenne",
+   "La cacher"
+  ],
+  "bonne": 1,
+  "explication": "Honnêteté des données."
+ },
+ {
+  "cours": "11-1",
+  "q": "« 200 rondes faites » est un indicateur ?",
+  "options": [
+   "De résultat",
+   "De gravité",
+   "D’activité",
+   "Sans unité"
+  ],
+  "bonne": 2,
+  "explication": "Il ne montre pas l’effet."
+ },
+ {
+  "cours": "11-1",
+  "q": "Deux séries qui montent ensemble prouvent ?",
+  "options": [
+   "Que l’une cause l’autre",
+   "Une fraude",
+   "Une amélioration",
+   "Rien sur la cause sans autre analyse"
+  ],
+  "bonne": 3,
+  "explication": "Corrélation n’est pas causalité."
+ },
+ {
+  "cours": "11-2",
+  "q": "Un Pareto classe ?",
+  "options": [
+   "Les catégories de la plus fréquente à la moins fréquente",
+   "Les agents par note",
+   "Les dates",
+   "Les coûts seuls"
+  ],
+  "bonne": 0,
+  "explication": "Puis on cumule."
+ },
+ {
+  "cours": "11-2",
+  "q": "24 puis 15 sur 60 : cumul ?",
+  "options": [
+   "39 %",
+   "65 %",
+   "40 %",
+   "80 %"
+  ],
+  "bonne": 1,
+  "explication": "39 ÷ 60."
+ },
+ {
+  "cours": "11-2",
+  "q": "Une cause rare mais très grave ?",
+  "options": [
+   "Elle est ignorée",
+   "Elle attend 80 %",
+   "Elle peut passer en priorité",
+   "Elle sort du registre"
+  ],
+  "bonne": 2,
+  "explication": "La gravité compte."
+ },
+ {
+  "cours": "11-2",
+  "q": "Les 5M comprennent ?",
+  "options": [
+   "Marge et marché",
+   "Moyenne et médiane",
+   "Message et média",
+   "Méthodes et milieu"
+  ],
+  "bonne": 3,
+  "explication": "Familles de causes."
+ },
+ {
+  "cours": "11-2",
+  "q": "Une arête de l’Ishikawa est ?",
+  "options": [
+   "Une hypothèse à vérifier",
+   "Une preuve",
+   "Une sanction",
+   "Une décision"
+  ],
+  "bonne": 0,
+  "explication": "Chercher la preuve."
+ },
+ {
+  "cours": "11-2",
+  "q": "Alarmes dues à une vapeur d’office ?",
+  "options": [
+   "Retirer le détecteur",
+   "Étudier la situation sans neutraliser la détection en permanence",
+   "Mettre la zone hors service chaque jour sans trace",
+   "Ignorer les alarmes"
+  ],
+  "bonne": 1,
+  "explication": "La sécurité d’abord."
+ },
+ {
+  "cours": "11-2",
+  "q": "Les « cinq pourquoi » ?",
+  "options": [
+   "Exigent exactement cinq réponses",
+   "Désignent un coupable",
+   "Vont jusqu’à une cause sur laquelle agir",
+   "Remplacent les preuves"
+  ],
+  "bonne": 2,
+  "explication": "Le nombre est indicatif."
+ },
+ {
+  "cours": "11-2",
+  "q": "Vérifier l’action ?",
+  "options": [
+   "Au ressenti",
+   "Le jour même seulement",
+   "Sans mesure",
+   "Avec le même indicateur sur une période comparable"
+  ],
+  "bonne": 3,
+  "explication": "PDCA."
+ },
+ {
+  "cours": "11-3",
+  "q": "Objectif observable ?",
+  "options": [
+   "Guider une zone et rendre compte en situation",
+   "Connaître la sécurité",
+   "Être sensibilisé",
+   "Avoir vu le diaporama"
+  ],
+  "bonne": 0,
+  "explication": "Il se vérifie."
+ },
+ {
+  "cours": "11-3",
+  "q": "Un émargement prouve ?",
+  "options": [
+   "La compétence",
+   "La présence",
+   "Le transfert",
+   "La conformité du site"
+  ],
+  "bonne": 1,
+  "explication": "Pas l’acquis."
+ },
+ {
+  "cours": "11-3",
+  "q": "R4141-3 : la formation à la sécurité ?",
+  "options": [
+   "Remplace l’évaluation des risques",
+   "Est facultative",
+   "Instruit le travailleur des précautions à prendre",
+   "Ne concerne que les cadres"
+  ],
+  "bonne": 2,
+  "explication": "Pour lui et les autres."
+ },
+ {
+  "cours": "11-3",
+  "q": "Essais et exercices prévus par R4227-39 ?",
+  "options": [
+   "Tous les cinq ans",
+   "Jamais",
+   "Seulement après un feu",
+   "Au moins tous les six mois"
+  ],
+  "bonne": 3,
+  "explication": "Là où la consigne est exigée."
+ },
+ {
+  "cours": "11-3",
+  "q": "Une causerie de 20 minutes remplace un recyclage SSIAP ?",
+  "options": [
+   "Non",
+   "Oui",
+   "Oui la nuit",
+   "Oui si signée"
+  ],
+  "bonne": 0,
+  "explication": "Qualifications distinctes."
+ },
+ {
+  "cours": "11-3",
+  "q": "Le transfert se vérifie ?",
+  "options": [
+   "À l’émargement",
+   "Sur le terrain, plus tard",
+   "Par la note de satisfaction",
+   "Par le nombre de diapositives"
+  ],
+  "bonne": 1,
+  "explication": "Le geste appliqué."
+ },
+ {
+  "cours": "11-3",
+  "q": "Agents de nuit ?",
+  "options": [
+   "Un courriel suffit",
+   "Ils sont exemptés",
+   "Une séance accessible sans découvrir le poste",
+   "Seul le chef est formé"
+  ],
+  "bonne": 2,
+  "explication": "Même droit à la formation."
+ },
+ {
+  "cours": "11-3",
+  "q": "18 formés sur 24 ?",
+  "options": [
+   "18 %",
+   "25 %",
+   "133 %",
+   "75 %"
+  ],
+  "bonne": 3,
+  "explication": "18 ÷ 24."
+ },
+ {
+  "cours": "11-4",
+  "q": "Danger immédiat : premier geste de communication ?",
+  "options": [
+   "Alerter de vive voix selon la consigne",
+   "Envoyer un courriel et attendre",
+   "Préparer un diaporama",
+   "Noter à la fin du mois"
+  ],
+  "bonne": 0,
+  "explication": "Puis tracer."
+ },
+ {
+  "cours": "11-4",
+  "q": "La direction attend surtout ?",
+  "options": [
+   "Tous les détails techniques",
+   "Risque, coût, échéance et décision",
+   "Les noms des fautifs",
+   "Un slogan"
+  ],
+  "bonne": 1,
+  "explication": "Message adapté."
+ },
+ {
+  "cours": "11-4",
+  "q": "« Le nouveau parcours est trop long » ?",
+  "options": [
+   "Une faute disciplinaire",
+   "À ignorer",
+   "Une information à vérifier avec eux",
+   "Un motif d’abandon immédiat"
+  ],
+  "bonne": 2,
+  "explication": "Chronométrer et ajuster."
+ },
+ {
+  "cours": "11-4",
+  "q": "Deux versions d’une consigne au poste ?",
+  "options": [
+   "Une richesse",
+   "Sans effet",
+   "Obligatoire",
+   "Un danger : retirer l’ancienne"
+  ],
+  "bonne": 3,
+  "explication": "Une seule version datée."
+ },
+ {
+  "cours": "11-4",
+  "q": "Un relevé de réunion contient ?",
+  "options": [
+   "Décisions, responsables, dates",
+   "Des impressions",
+   "Seulement les présents",
+   "Rien"
+  ],
+  "bonne": 0,
+  "explication": "Utile aux absents."
+ },
+ {
+  "cours": "11-4",
+  "q": "Le CSE ?",
+  "options": [
+   "À éviter toujours",
+   "À informer et consulter quand la loi le prévoit",
+   "Remplace la direction",
+   "Signe les permis de feu"
+  ],
+  "bonne": 1,
+  "explication": "Vérifier avant d’annoncer."
+ },
+ {
+  "cours": "11-4",
+  "q": "Essai par une équipe volontaire ?",
+  "options": [
+   "Il dispense de former",
+   "Il remplace la décision",
+   "Il révèle les difficultés avant généralisation",
+   "Il est interdit"
+  ],
+  "bonne": 2,
+  "explication": "Déploiement progressif."
+ },
+ {
+  "cours": "11-4",
+  "q": "Un message écrit avec l’IA ?",
+  "options": [
+   "Envoyé sans relecture",
+   "Nourri de données du site",
+   "Anonyme et non daté",
+   "Relu et assumé par une personne"
+  ],
+  "bonne": 3,
+  "explication": "Chiffres et noms à vérifier."
+ },
+ {
+  "cours": "11-5",
+  "q": "Durée de A, B, D, E : 5, 10, 8, 2 ?",
+  "options": [
+   "25 jours",
+   "11 jours",
+   "29 jours",
+   "10 jours"
+  ],
+  "bonne": 0,
+  "explication": "Somme de la chaîne."
+ },
+ {
+  "cours": "11-5",
+  "q": "Marge de C si l’autre chaîne fait 25 jours et la sienne 11 ?",
+  "options": [
+   "4 jours",
+   "14 jours",
+   "25 jours",
+   "0 jour"
+  ],
+  "bonne": 1,
+  "explication": "25 − 11."
+ },
+ {
+  "cours": "11-5",
+  "q": "Retard d’un jour sur une tâche critique ?",
+  "options": [
+   "Aucun effet",
+   "La marge augmente",
+   "La fin glisse d’un jour",
+   "Le budget disparaît"
+  ],
+  "bonne": 2,
+  "explication": "Définition."
+ },
+ {
+  "cours": "11-5",
+  "q": "Fiche de cadrage sans décideur ?",
+  "options": [
+   "Projet plus libre",
+   "Sans conséquence",
+   "Conforme",
+   "Les arbitrages sont bloqués"
+  ],
+  "bonne": 3,
+  "explication": "Nommer le décideur."
+ },
+ {
+  "cours": "11-5",
+  "q": "Pendant la transition vers un nouveau système ?",
+  "options": [
+   "La fonction reste assurée ou compensée",
+   "L’ancien est coupé d’emblée",
+   "On attend sans rien faire",
+   "Les échéances sont suspendues"
+  ],
+  "bonne": 0,
+  "explication": "La sécurité ne s’interrompt pas."
+ },
+ {
+  "cours": "11-5",
+  "q": "« Installé » signifie ?",
+  "options": [
+   "Réceptionné",
+   "Pas encore réceptionné",
+   "Conforme",
+   "Clos"
+  ],
+  "bonne": 1,
+  "explication": "Vérifier les critères."
+ },
+ {
+  "cours": "11-5",
+  "q": "Changement de date ?",
+  "options": [
+   "Modifié en silence",
+   "Impossible",
+   "Décidé par la bonne personne et tracé",
+   "Décidé par le tableur"
+  ],
+  "bonne": 2,
+  "explication": "Garder le plan initial."
+ },
+ {
+  "cours": "11-5",
+  "q": "Travaux par point chaud pendant le projet ?",
+  "options": [
+   "Permis après",
+   "Aucun document",
+   "Accord oral du vendeur",
+   "Permis de feu avant de commencer"
+  ],
+  "bonne": 3,
+  "explication": "Maîtrise des travaux."
+ }
+]

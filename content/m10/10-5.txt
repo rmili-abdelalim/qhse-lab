@@ -8,13 +8,28 @@ On part d'un registre des obligations : texte, exigence, application au site, re
 ## En ERP et en IGH
 @tab Exemples de preuves à rassembler ; la liste exacte dépend du classement du bâtiment.
 Sujet | Preuve
-Registre de sécurité | Vérifications, exercices, travaux, consignes, personnel chargé du service incendie (article R143-44 du CCH)
+Registre de sécurité incendie | Vérifications, mesures de correction des écarts, consignes (article R141-10 du CCH)
+Complément en ERP | Travaux, personnel du service de sécurité, consignes, contrôles, dates des exercices (R143-44)
+Solutions d'effet équivalent | Dossier et attestations annexés au registre (R141-11), s'il y en a
 Vérifications techniques | Rapports, observations et preuves de leur levée
 Commission de sécurité | Procès-verbal, avis, prescriptions et suites données
 Service de sécurité incendie | Qualifications, recyclages, effectif présent selon le planning
 IGH | Contrôles prévus par le règlement IGH et leur suivi
 
 Le registre de sécurité rassemble des enregistrements ; il ne prouve pas à lui seul que les observations sont levées. Un avis favorable de la commission ne transfère pas la responsabilité de l'exploitant.
+
+Depuis le 1er juillet 2026, les articles R141-10 et R141-11 posent le socle du registre de sécurité incendie, et R143-44 le complète pour les ERP.
+
+@cas Audit de nuit dans un IGH
+Fictif. Tour Belvédère, immeuble de bureaux de grande hauteur. Audit à 22 h du service de sécurité incendie. Constats bruts : un agent permanent est parti réceptionner une livraison au sous-sol sur demande du gestionnaire ; le dernier exercice d'évacuation du compartiment 7 date de quatorze mois ; le contrat d'entretien du désenfumage est annexé au registre, mais deux observations du dernier rapport n'ont pas de suite écrite ; le chef de service est responsable d'un second poste central dans une tour voisine.
+? Quel est le premier écart à traiter, et à quel texte le rattaches-tu ?
+= L'agent détourné de sa fonction : l'article GH 62 interdit de distraire les agents permanents de leurs missions de sécurité. Alerte immédiate, retour au service, puis recherche de la cause (demande du gestionnaire).
+? L'exercice du compartiment 7 est-il conforme ?
+= Non au vu de la preuve : l'article GH 60 prévoit au moins un exercice par an et par compartiment dans les immeubles qu'il vise. Vérifier l'applicabilité à la tour, puis programmer.
+? Que dire du désenfumage ?
+= Le contrat prouve l'entretien prévu (GH 59), pas la levée des observations : demander les preuves de levée, à défaut constat.
+? Et le chef de service ?
+= GH 62 limite sa responsabilité à un seul poste central. Une mutualisation entre tours n'est possible qu'aux conditions du même article, avec avis de la commission : demander ces preuves avant de conclure.
 
 ## La revue de direction
 La direction examine à intervalles planifiés si le système reste adapté, suffisant et efficace. Elle regarde notamment les actions des revues précédentes, les changements, les résultats (objectifs, indicateurs, audits, conformité, accidents), les retours des parties intéressées, les risques et les ressources. Elle en tire des décisions : priorités, moyens, changements, responsables. Une réunion qui ne décide rien est une présentation, pas une revue. Vérifie les rubriques exactes dans la norme de chaque système, car elles diffèrent.

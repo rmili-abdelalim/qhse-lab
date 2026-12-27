@@ -1,0 +1,184 @@
+[
+ {
+  "id": "tableau",
+  "titre": "Le tableau de bord du lundi",
+  "contexte": "Campus fictif. La direction attend les résultats du mois.",
+  "etapes": [
+   {
+    "heure": "Étape 1",
+    "situation": "Deux alarmes n’ont pas d’heure d’arrivée.",
+    "choix": [
+     {
+      "texte": "Calculer sur les mesures connues et annoncer les deux manquantes",
+      "points": 2,
+      "retour": "Le lecteur sait ce que vaut le chiffre."
+     },
+     {
+      "texte": "Les compter à zéro minute",
+      "points": 0,
+      "retour": "Le résultat est faussé."
+     },
+     {
+      "texte": "Les retirer sans le dire",
+      "points": 0,
+      "retour": "Biais caché."
+     }
+    ]
+   },
+   {
+    "heure": "Étape 2",
+    "situation": "Un délai de 30 minutes fait monter la moyenne.",
+    "choix": [
+     {
+      "texte": "Présenter médiane et maximum, et enquêter sur ce cas",
+      "points": 2,
+      "retour": "Cas courant et cas grave sont visibles."
+     },
+     {
+      "texte": "Supprimer la valeur",
+      "points": 0,
+      "retour": "On efface le problème."
+     },
+     {
+      "texte": "Ne donner que la moyenne",
+      "points": 1,
+      "retour": "Exact mais incomplet."
+     }
+    ]
+   },
+   {
+    "heure": "Étape 3",
+    "situation": "Aucun exercice n’était prévu ce mois.",
+    "choix": [
+     {
+      "texte": "Afficher « non calculable » et la prochaine date prévue",
+      "points": 2,
+      "retour": "Aucun taux sans échéance."
+     },
+     {
+      "texte": "Afficher 100 %",
+      "points": 0,
+      "retour": "Chiffre inventé."
+     },
+     {
+      "texte": "Afficher 0 %",
+      "points": 0,
+      "retour": "Fausse alerte."
+     }
+    ]
+   },
+   {
+    "heure": "Étape 4",
+    "situation": "La direction veut « tout au vert » le mois prochain.",
+    "choix": [
+     {
+      "texte": "Proposer des cibles avec contrôle des données et moyens nécessaires",
+      "points": 2,
+      "retour": "La cible reste utile."
+     },
+     {
+      "texte": "Retirer les retards du calcul",
+      "points": 0,
+      "retour": "Falsification."
+     },
+     {
+      "texte": "Accepter sans condition",
+      "points": 0,
+      "retour": "Incite à cacher."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "changement",
+  "titre": "La nouvelle consigne de nuit",
+  "contexte": "Basculement dans trois semaines.",
+  "etapes": [
+   {
+    "heure": "J − 21",
+    "situation": "Deux agents jugent le parcours trop long.",
+    "choix": [
+     {
+      "texte": "Le chronométrer avec eux et examiner la cause",
+      "points": 2,
+      "retour": "On teste la réalité."
+     },
+     {
+      "texte": "Leur ordonner de se taire",
+      "points": 0,
+      "retour": "L’information disparaît."
+     },
+     {
+      "texte": "Abandonner la consigne",
+      "points": 0,
+      "retour": "Décision sans analyse."
+     }
+    ]
+   },
+   {
+    "heure": "J − 14",
+    "situation": "Les agents de nuit ne peuvent pas quitter le poste.",
+    "choix": [
+     {
+      "texte": "Organiser la séance à la relève avec la surveillance assurée",
+      "points": 2,
+      "retour": "Formation sans découvrir le poste."
+     },
+     {
+      "texte": "Leur envoyer le diaporama",
+      "points": 1,
+      "retour": "Information, pas formation."
+     },
+     {
+      "texte": "Former uniquement le jour",
+      "points": 0,
+      "retour": "La nuit reste exposée."
+     }
+    ]
+   },
+   {
+    "heure": "J",
+    "situation": "L’ancienne consigne est encore affichée.",
+    "choix": [
+     {
+      "texte": "La retirer et afficher la version datée, puis le dire à l’équipe",
+      "points": 2,
+      "retour": "Une seule référence."
+     },
+     {
+      "texte": "Laisser les deux quelques semaines",
+      "points": 0,
+      "retour": "Confusion en urgence."
+     },
+     {
+      "texte": "Attendre un incident",
+      "points": 0,
+      "retour": "Inacceptable."
+     }
+    ]
+   },
+   {
+    "heure": "J + 30",
+    "situation": "Tout le monde a signé.",
+    "choix": [
+     {
+      "texte": "Observer le geste sur le terrain et mesurer le délai",
+      "points": 2,
+      "retour": "Le transfert se vérifie."
+     },
+     {
+      "texte": "Clore sur les signatures",
+      "points": 0,
+      "retour": "La signature ne prouve pas."
+     },
+     {
+      "texte": "Ne plus suivre",
+      "points": 0,
+      "retour": "Le changement retombe."
+     }
+    ]
+   }
+  ]
+ }
+]

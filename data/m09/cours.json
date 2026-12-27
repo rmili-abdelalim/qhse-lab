@@ -270,7 +270,7 @@
    "PFAS : seuil de 1 mg/L ; extincteurs portatifs utilisables au plus tard le 31 décembre 2030.",
    "OPERAT : déclaration au plus tard le 30 septembre."
   ],
-  "refs": "env l511-1 fgas pfas operat bacs",
+  "refs": "env l511-1 fgas pfas pfasrect operat bacs",
   "duree": "2 h 30",
   "temps": [
    [
@@ -309,6 +309,11 @@
    {
     "titre": "Règlement (UE) 2025/1988, PFAS dans les mousses anti-incendie",
     "url": "https://eur-lex.europa.eu/eli/reg/2025/1988/oj/eng",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Rectificatif du 8 octobre 2025 au règlement (UE) 2025/1988 (JO L 2025/90800)",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=OJ:L_202590800",
     "date": "consulté le 27/12/2026"
    },
    {
@@ -427,7 +432,7 @@
    },
    {
     "t": "p",
-    "x": "Le règlement (UE) 2025/1988 vise les mousses qui atteignent 1 mg/L pour la somme de tous les PFAS. Interdiction générale de mise sur le marché et d'utilisation : 23 octobre 2030. Des dérogations avancent ou repoussent cette date selon l'usage."
+    "x": "Le règlement (UE) 2025/1988 vise les mousses qui atteignent 1 mg/L pour la somme de tous les PFAS. Interdiction générale de mise sur le marché et d'utilisation : 23 octobre 2030. Des dérogations avancent ou repoussent cette date selon l'usage. Un rectificatif publié le 8 octobre 2025 précise que l'échéance de mise sur le marché du 23 octobre 2026 concerne les mousses utilisées dans les extincteurs portatifs : lis le texte rectifié ou la version consolidée de REACH."
    },
    {
     "t": "tableau",
@@ -475,8 +480,33 @@
     "x": "L'aviation civile n'a pas la dérogation de 2035. Celle des navires civils vise les mousses déjà à bord avant le 23 octobre 2025. Les services d'incendie intervenant sur des feux industriels de sites Seveso ont un régime à part : relis le texte."
    },
    {
+    "t": "h3",
+    "x": "Le champ du paragraphe 7"
+   },
+   {
     "t": "p",
-    "x": "Depuis le 23 octobre 2026, l'utilisateur d'une telle mousse doit la réserver aux feux de classe B, réduire les émissions et l'exposition, collecter à part les stocks et déchets (eaux comprises) pour un traitement qui détruit les PFAS, étiqueter stocks et déchets, et tenir un plan de gestion du site, revu chaque année et conservé au moins quinze ans. Ne vide jamais un extincteur à l'égout et ne retire pas un appareil sans solution de remplacement en place."
+    "x": "Depuis le 23 octobre 2026, le paragraphe 7 pose des conditions aux usages couverts par le paragraphe 1 et par le paragraphe 6, point c). Le point c) vise notamment les sites Seveso, les installations en mer et les navires jusqu'en 2035. La formation, les essais, les services d'incendie (point a) et les extincteurs portatifs (point b) ne sont pas cités dans ce renvoi : ne leur applique pas le paragraphe 7 sans avoir relu le texte."
+   },
+   {
+    "t": "p",
+    "x": "Pour les usages visés : feux de classe B seulement, émissions et exposition aussi faibles que possible, stocks inutilisés et déchets (eaux comprises) collectés à part pour un traitement qui détruit les PFAS, plan de gestion du site revu chaque année et conservé au moins quinze ans."
+   },
+   {
+    "t": "h3",
+    "x": "Restrictions particulières"
+   },
+   {
+    "t": "liste",
+    "x": [
+     "Stocks de mousse inutilisée et déchets à 1 mg/L ou plus : à étiqueter par les utilisateurs depuis le 23 octobre 2026.",
+     "Mousses mises sur le marché : étiquetage depuis la même date, sauf dans les extincteurs portatifs.",
+     "Matériel nettoyé puis rempli de mousse sans fluor (hors extincteurs portatifs) : le texte tolère jusqu'à 50 mg/L de PFAS résiduels.",
+     "Les PFAS déjà interdits par le règlement sur les polluants organiques persistants restent soumis à ce règlement."
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Ne vide jamais un extincteur à l'égout et ne retire pas un appareil sans solution de remplacement en place."
    },
    {
     "t": "h",
@@ -647,8 +677,8 @@
     "date": "consulté le 27/12/2026"
    },
    {
-    "titre": "Code de l’environnement, article R541-45 (bordereaux, Trackdéchets)",
-    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044266524",
+    "titre": "Code de l’environnement, article R541-45 (bordereaux, Trackdéchets, version en vigueur depuis le 05/06/2026)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054196196",
     "date": "consulté le 27/12/2026"
    },
    {

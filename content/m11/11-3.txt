@@ -1,0 +1,69 @@
+Informer fait savoir, sensibiliser fait prendre conscience, former fait acquérir un savoir-faire vérifiable. Une affiche n'apprend pas à manœuvrer un tableau de signalisation. Ce cours construit des séances courtes, utiles et évaluées, y compris la nuit.
+
+@img pedagogie | Besoin, objectif, séance, évaluation, suivi sur le terrain | On mesure ce que la personne sait faire ensuite.
+
+## Ce que dit le Code du travail
+La formation à la sécurité instruit le travailleur des précautions à prendre pour lui-même et, le cas échéant, pour les autres (article R4141-3). L'employeur explique l'utilité des mesures prescrites en fonction des risques (R4141-4). Les consignes incendie s'accompagnent d'essais et d'exercices périodiques là où elles sont exigées (R4227-39, au moins tous les six mois).
+
+Ces séances internes ne remplacent ni les qualifications SSIAP, ni les habilitations, ni leurs recyclages.
+
+## Partir du besoin
+D'où vient la demande : un accident, un écart d'audit, un nouvel équipement, un arrivant ? La formation ne règle pas tout. Si le matériel manque ou si la consigne est impraticable, on corrige d'abord l'organisation.
+
+## Un objectif observable
+« Connaître l'évacuation » ne s'évalue pas. « À la fin, l'agent guide l'évacuation d'une zone et rend compte en moins de deux minutes lors d'une mise en situation » s'évalue. Un bon objectif dit qui, fait quoi, dans quelles conditions, avec quel critère.
+
+## Construire la séance
+@tab Séance fictive de 20 minutes à la relève.
+Temps | Activité | But
+3 min | Un incident fictif raconté | Capter l'attention
+5 min | Trois points clés montrés | Comprendre
+8 min | Chacun fait le geste | Savoir faire
+4 min | Questions et test rapide | Vérifier
+
+Les adultes retiennent mieux ce qui part de leur travail et ce qu'ils pratiquent. On parle moins, on fait faire plus.
+
+## Évaluer à quatre niveaux
+La réaction : la séance a-t-elle été jugée utile ? L'acquis : test avant et après, ou geste observé. Le transfert : le geste est-il appliqué un mois après ? Le résultat : l'indicateur visé a-t-il bougé, sans oublier les autres causes ? Une bonne note de satisfaction ne prouve pas un apprentissage.
+
+## Tracer sans surveiller
+On note la date, le contenu, les présents, l'évaluation et les rappels à prévoir. Les résultats individuels sont des données personnelles : accès limité, durée définie, usage annoncé. Une feuille d'émargement prouve la présence, pas la compétence.
+
+## La nuit et les prestataires
+Prévoir la séance sur le temps de travail et sans découvrir le poste. Les agents de nuit ne doivent pas apprendre les changements par hasard. Pour les prestataires, l'accueil précise les consignes du site, les zones, l'alerte et le point de rassemblement.
+
+## Langue et accessibilité
+Phrases courtes, pictogrammes, démonstration, reformulation par la personne. On vérifie la compréhension en demandant de montrer, pas en demandant « c'est clair ? ».
+
+@cas La signature avant la séance
+Fictif. Un responsable fait signer l'émargement à toute l'équipe de nuit et laisse un diaporama sur le poste.
+? Qu'est-ce qui est prouvé ?
+= Au mieux une signature ; ni la présence à une séance ni un acquis.
+? Que proposes-tu ?
+= Vingt minutes à la relève, une mise en situation, une évaluation par geste, puis un rappel et un contrôle sur le terrain.
+
+@exo S'entraîner
+? Test fictif : 8 sur 20 avant, 14 sur 20 après. Progrès ?
+= Six points ; il reste à vérifier le transfert sur le terrain.
+? 18 agents formés sur 24 concernés ?
+= 75 % ; les six restants sont nommés dans le plan et programmés.
+
+@liv Fiche de séance
+Exemple fictif : alerte et évacuation de nuit
+Rubrique | Contenu | Preuve
+Objectif | Alerter et guider une zone selon la consigne | Mise en situation
+Déroulé | Récit, démonstration, pratique, test | Support daté
+Suivi | Observation à un mois | Grille remplie
+@fin
+
+## Professional English
+Training objective | Objectif de formation
+Toolbox talk | Causerie sécurité
+Refresher course | Recyclage
+"Can you show me how you would raise the alarm?" | « Pouvez-vous me montrer comment vous donneriez l'alerte ? »
+
+## Bureautique
+Suis les présences et les notes dans un tableau avec la date de rappel calculée.
+
+## Production personnelle (25 min)
+Écris un objectif observable et le déroulé d'une séance de 20 minutes pour un sujet inventé.

@@ -169,3 +169,8 @@ etapes('preparation', ['Objectif', 'Périmètre et critères', 'Documents', 'Pla
 etapes('entretien', ['Accueillir', 'Questionner', 'Écouter', 'Faire montrer', 'Reformuler'], 'Dire, montrer, écrire')
 etapes('constat', ['Exigence', 'Preuve', 'Écart', 'Risque', 'Suite à donner'], 'Un constat se vérifie')
 etapes('amelioration', ['Obligations', 'Évaluation', 'Décisions', 'Actions', 'Nouvelle évaluation'], 'La boucle recommence')
+etapes('indicateur', ['Question', 'Définition', 'Données', 'Calcul', 'Décision'], 'On part de la question')
+etapes('probleme', ['Décrire', 'Trier', 'Chercher les causes', 'Agir', 'Vérifier'], 'Pas de solution avant la description')
+etapes('pedagogie', ['Besoin', 'Objectif', 'Séance', 'Évaluation', 'Suivi sur le terrain'], 'Ce que la personne sait faire ensuite')
+etapes('changement', ['Expliquer', 'Écouter', 'Tester', 'Accompagner', 'Ancrer'], 'Avec ceux qui le vivent')
+etapes('projet', ['Cadrer', 'Découper', 'Planifier', 'Piloter', 'Réceptionner'], 'Définir « terminé » dès le début')

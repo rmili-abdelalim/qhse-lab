@@ -1,0 +1,122 @@
+[
+ {
+  "cours": "11-1",
+  "titre": "Statistiques appliquées et indicateurs",
+  "points": [
+   "La médiane résiste aux valeurs extrêmes.",
+   "Un taux a une base et une période.",
+   "Dénominateur absent : non calculable.",
+   "Une cible ne doit pas pousser à cacher."
+  ],
+  "questions": [
+   [
+    "Médiane ?",
+    "La valeur du milieu."
+   ],
+   [
+    "Taux ?",
+    "Un nombre rapporté à une base et une période."
+   ],
+   [
+    "Dénominateur nul ?",
+    "Non calculable."
+   ]
+  ]
+ },
+ {
+  "cours": "11-2",
+  "titre": "Pareto, Ishikawa et résolution de problèmes",
+  "points": [
+   "Fréquence n’est pas gravité.",
+   "Une cause est une hypothèse tant qu’elle n’est pas prouvée.",
+   "On ne neutralise pas une détection à la légère.",
+   "On vérifie avec le même indicateur."
+  ],
+  "questions": [
+   [
+    "Pareto ?",
+    "Classer puis cumuler."
+   ],
+   [
+    "Ishikawa ?",
+    "Des hypothèses par familles."
+   ],
+   [
+    "Gravité ?",
+    "Peut primer sur la fréquence."
+   ]
+  ]
+ },
+ {
+  "cours": "11-3",
+  "titre": "Sensibiliser et former",
+  "points": [
+   "Le geste se vérifie en situation.",
+   "Une signature ne prouve pas la compétence.",
+   "La nuit a droit à la même formation.",
+   "Les qualifications réglementaires ne sont pas remplacées."
+  ],
+  "questions": [
+   [
+    "Objectif ?",
+    "Observable."
+   ],
+   [
+    "Émargement ?",
+    "Présence seulement."
+   ],
+   [
+    "Transfert ?",
+    "Sur le terrain."
+   ]
+  ]
+ },
+ {
+  "cours": "11-4",
+  "titre": "Communiquer et conduire le changement",
+  "points": [
+   "Fait, conséquence, demande, échéance.",
+   "Le danger immédiat se dit de vive voix.",
+   "Une résistance contient souvent une information.",
+   "Une seule version de la consigne au poste."
+  ],
+  "questions": [
+   [
+    "Message ?",
+    "Fait, conséquence, demande, échéance."
+   ],
+   [
+    "Résistance ?",
+    "Chercher l’information."
+   ],
+   [
+    "Consigne ?",
+    "Une seule version."
+   ]
+  ]
+ },
+ {
+  "cours": "11-5",
+  "titre": "Gérer un projet",
+  "points": [
+   "Sans décideur, pas d’arbitrage.",
+   "Un retard sur le chemin critique retarde la fin.",
+   "La fonction de sécurité est assurée pendant la transition.",
+   "Installé n’est pas réceptionné."
+  ],
+  "questions": [
+   [
+    "Cadrage ?",
+    "Objectif, périmètre, décideur, réception."
+   ],
+   [
+    "Chemin critique ?",
+    "La chaîne la plus longue."
+   ],
+   [
+    "Clôture ?",
+    "Réception, réserves, registre, leçons."
+   ]
+  ]
+ }
+]

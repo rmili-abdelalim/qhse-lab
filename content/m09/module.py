@@ -8,7 +8,7 @@ REF = {
  'afnor': R('AFNOR Certification, transition ISO 14001 vers 2026', 'https://certification.afnor.org/environnement/faq-transition-iso-14001-vers-la-version-2026'),
  'env': R('Code de l’environnement (Légifrance) : L511-1, L541-1, L541-2', ENV),
  'fgas': R('Règlement (UE) 2024/573 sur les gaz à effet de serre fluorés', 'https://eur-lex.europa.eu/eli/reg/2024/573/oj'),
- 'r541-45': R('Code de l’environnement, article R541-45 (bordereaux, Trackdéchets)', 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044266524'),
+ 'r541-45': R('Code de l’environnement, article R541-45 (bordereaux, Trackdéchets, version en vigueur depuis le 05/06/2026)', 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054196196'),
  'l541-2': R('Code de l’environnement, article L541-2 (responsabilité du producteur)', 'https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000023268608'),
  'l511-1': R('Code de l’environnement, article L511-1 (installations classées)', 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043978078'),
  'bacs': R('Code de la construction, article R175-2 (décret BACS)', 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053216492'),
@@ -16,7 +16,7 @@ REF = {
  'alleg': R('Ministère de la Transition écologique, allégations environnementales et directive (UE) 2024/825', 'https://www.ecologie.gouv.fr/politiques-publiques/renforcement-lencadrement-allegations-environnementales-effets-directive'),
  'empco': R('Directive (UE) 2024/825', 'https://eur-lex.europa.eu/eli/dir/2024/825/oj'),
  'ukas': R('UKAS, calendrier de transition ISO 14001:2026 (31 octobre 2027)', 'https://www.ukas.com/resources/technical-bulletins/ems-iso-14001-2026-transition/'),
- 'pfas': R('Règlement (UE) 2025/1988, PFAS dans les mousses anti-incendie', 'https://eur-lex.europa.eu/eli/reg/2025/1988/oj/eng'),
+ 'pfasrect': R('Rectificatif du 8 octobre 2025 au règlement (UE) 2025/1988 (JO L 2025/90800)', 'https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=OJ:L_202590800'), 'pfas': R('Règlement (UE) 2025/1988, PFAS dans les mousses anti-incendie', 'https://eur-lex.europa.eu/eli/reg/2025/1988/oj/eng'),
  'td': R('Trackdéchets, service du ministère chargé de l’environnement', 'https://trackdechets.beta.gouv.fr/'),
  'sp': R('Service-public Entreprendre, gestion des déchets de l’entreprise', 'https://entreprendre.service-public.gouv.fr/vosdroits/F37825'),
  'operat': R('ADEME, plateforme OPERAT (Éco Énergie Tertiaire)', 'https://operat.ademe.fr/'),
@@ -28,7 +28,7 @@ TEMPS = [['Lecture et prise de notes', '1 h'], ['Exercices et cas, réponses éc
 def K(i, titre, obj, retenir, refs): return {'id': i, 'titre': titre, 'objectifs': obj, 'retenir': retenir, 'refs': refs}
 COURS = [
  K('9-1', 'Aspects et impacts', ['Distinguer aspect et impact', 'Examiner les trois conditions', 'Choisir les aspects significatifs', 'Regarder le cycle de vie'], ['L’aspect interagit ; l’impact est la modification.', 'Normal, anormal, urgence.', 'Les critères sont définis par l’organisme.', 'Une obligation mal maîtrisée reste significative.'], 'isochg iso'),
- K('9-2', "Droit de l'environnement et installations classées", ['Cartographier les obligations', 'Situer les régimes ICPE', 'Calculer des tonnes équivalent CO2', 'Anticiper les PFAS et les obligations d’énergie'], ['ICPE : relever rubriques et seuils avant de conclure.', 'Charge × potentiel ÷ 1 000.', 'PFAS : seuil de 1 mg/L ; extincteurs portatifs utilisables au plus tard le 31 décembre 2030.', 'OPERAT : déclaration au plus tard le 30 septembre.'], 'env l511-1 fgas pfas operat bacs'),
+ K('9-2', "Droit de l'environnement et installations classées", ['Cartographier les obligations', 'Situer les régimes ICPE', 'Calculer des tonnes équivalent CO2', 'Anticiper les PFAS et les obligations d’énergie'], ['ICPE : relever rubriques et seuils avant de conclure.', 'Charge × potentiel ÷ 1 000.', 'PFAS : seuil de 1 mg/L ; extincteurs portatifs utilisables au plus tard le 31 décembre 2030.', 'OPERAT : déclaration au plus tard le 30 septembre.'], 'env l511-1 fgas pfas pfasrect operat bacs'),
  K('9-3', 'Déchets, eau, air, sols et énergie', ['Situer la responsabilité du producteur', 'Tracer les déchets dangereux', 'Prévoir les eaux d’extinction', 'Économiser sans dégrader la sécurité'], ['Le producteur reste responsable jusqu’au traitement final.', 'Déchets dangereux : Trackdéchets.', 'Une donnée manquante n’est pas un zéro.', 'Aucune économie ne touche aux équipements de sécurité.'], 'l541-2 r541-45 td sp'),
  K('9-4', 'ISO 14001:2026 et cycle de vie', ['Dater la transition', 'Lire les évolutions', 'Planifier un changement', 'Distinguer maîtrise et influence'], ['Publiée le 15 avril 2026.', 'Nouvelles certifications 2015 jusqu’au 31 octobre 2027 ; certificats 2015 jusqu’au 30 avril 2029.', 'Contexte environnemental élargi et changements planifiés.', 'Un certificat ne prouve pas la conformité de chaque installation.'], 'iso isochg aci ukas afnor'),
  K('9-5', 'RSE, climat et durabilité', ['Situer ISO 26000 et CSRD', 'Classer des émissions', 'Distinguer atténuation et adaptation', 'Éviter l’écoblanchiment'], ['ISO 26000 : lignes directrices, pas de certification.', 'CSRD : plus de 1 000 salariés et 450 M€.', 'Toute affirmation a une preuve, une date, un périmètre.'], 'iso26000 civil csrd l229-68 empco alleg'),

@@ -14,7 +14,7 @@ REF = {
  'afnorint': R('AFNOR International, ISO 9001:2026 est publiée', 'https://international.afnor.com/actualites-internationales/iso-90012026-un-nouveau-chapitre-pour-la-qualite-et-la-resilience-des-organisations/'),
  'cofrac': R('Cofrac, organisme national d’accréditation', 'https://www.cofrac.fr/'),
  'ms69': LF('arrêté du 25 juin 1980, article MS 69', 'loda/article_lc/LEGIARTI000020317748'),
- 'r143-44': LF('Code de la construction, article R143-44 (registre de sécurité)', 'codes/article_lc/LEGIARTI000043819037'),
+ 'r143-44': LF('Code de la construction, article R143-44 (registre de sécurité)', 'codes/article_lc/LEGIARTI000052645048/2026-07-01'),
  'r4512-7': CT('R4512-7'), 'l4121-1': CT('L4121-1'),
 }
 TEMPS = [['Lecture et prise de notes', '1 h'], ['Exercices et cas, réponses écrites avant le corrigé', '45 min'], ['Livrable à refaire', '20 min'], ['Production personnelle', '25 min']]

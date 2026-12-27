@@ -150,7 +150,8 @@
    "Communiquer et conduire le changement",
    "Gérer un projet"
   ],
-  "disponible": false
+  "disponible": true,
+  "resume": "Exploiter les données d’un service de sécurité incendie, résoudre un problème, former, faire accepter un changement et conduire un projet."
  },
  {
   "n": 12,

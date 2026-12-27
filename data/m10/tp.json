@@ -119,6 +119,7 @@
   ],
   "corrige": [
    "Permis : 2 sur 12, soit 17 % ; classement à justifier selon la convention et la gravité des travaux.",
+   "Mesure immédiate : aucun travail par point chaud sans permis signé avant le début, même pour une intervention urgente.",
    "Porte : correction immédiate, puis cause (passage de chariots) et solution asservie étudiée.",
    "Recyclages : sans écart prouvé, c’est une fragilité ; vérifier les dates de chaque agent avant de conclure."
   ],
@@ -138,7 +139,7 @@
     "lignes": [
      [
       "2 permis absents sur 12",
-      "Permis d’urgence et contrôle mensuel"
+      "Aucun point chaud sans permis signé avant le début, puis recherche de la cause et contrôle mensuel"
      ],
      [
       "Porte calée",
@@ -163,22 +164,24 @@
   "titre": "Atelier Python : suivre les constats d’audit",
   "duree": "1 h 30",
   "livrable": "Un script exécuté, complété et un fichier de synthèse",
-  "contexte": "Six constats entièrement fictifs sont écrits dans le script, avec une date de référence fixe pour que tout le monde obtienne le même résultat. Télécharge-le puis lance : python3 suivi_constats.py",
+  "contexte": "Huit constats et un report, entièrement fictifs, sont écrits dans le script, avec une date de référence fixe pour que tout le monde obtienne le même résultat. Télécharge-le puis lance : python3 suivi_constats.py",
   "consignes": [
    "Exécute le script et lis les alertes.",
-   "Explique pourquoi un constat clos sans vérification reste en alerte.",
+   "Explique la différence entre « Prêt à solder » et « Soldé », puis retrouve l’échéance initiale de C1.",
    "Ajoute une alerte pour une non-conformité majeure ouverte.",
    "Ouvre le fichier synthese_constats.csv dans un tableur."
   ],
   "corrige": [
-   "Le script signale cause manquante, retard, preuve absente et efficacité non vérifiée.",
+   "Le script signale cause manquante, retard, preuve absente, efficacité non vérifiée et date invalide (C8 : date future).",
+   "C7 est prêt à solder : il manque le nom et la date de la personne qui valide.",
+   "C1 garde son échéance initiale (15/02) et son report (20/03) : il reste en retard.",
    "L’action faite ne prouve pas que l’écart a disparu.",
    "Ajout : if c[\"classe\"] == \"NC majeure\" and etat != \"Soldé\": alertes.append(\"NC majeure ouverte\").",
    "Le CSV ne contient que des données fictives."
   ],
   "grille": [
    "Le script tourne sans erreur",
-   "Les quatre types d’alerte sont compris",
+   "Les alertes et la validation nominative sont comprises",
    "La modification est commentée",
    "Aucune clôture n’est automatique"
   ],
@@ -192,15 +195,23 @@
     "lignes": [
      [
       "Constats",
-      "6"
+      "8"
      ],
      [
       "Soldés",
       "1"
      ],
      [
+      "Prêts à solder",
+      "1"
+     ],
+     [
       "En retard",
       "2"
+     ],
+     [
+      "Date invalide",
+      "1"
      ]
     ]
    }

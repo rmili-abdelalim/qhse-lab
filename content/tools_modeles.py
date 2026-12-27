@@ -382,29 +382,131 @@ for r in range(2, 32):
 positif(a, 'B2:B31', 1, 4); positif(a, 'C2:D31', 1, 3); dates(a, 'G2:G31'); verrouiller(a, 31, 'EFHI'); rouge(a, 'I2:I31', 'I2<>""')
 a['A33'] = MENTION; a['A34'] = 'Convention pédagogique : à adapter. Elle ne modifie aucune périodicité réglementaire de vérification.'
 c = wa.create_sheet('Constats')
-feuille(c, ['N°', 'Classe', 'Exigence', 'Preuve', 'Cause', 'Action', 'Responsable', 'Échéance', 'Action faite le', 'Preuve d’efficacité', 'Efficacité vérifiée le', 'État'], [8, 18, 34, 34, 30, 30, 18, 14, 18, 30, 24, 26], 60)
+feuille(c, ['N°', 'Classe', 'Date du constat', 'Exigence', 'Preuve', 'Cause', 'Action', 'Responsable', 'Échéance initiale', 'Action faite le', 'Preuve d’efficacité', 'Efficacité vérifiée le', 'Validé par (nom)', 'Validé le', 'Échéance en vigueur', 'Reports', 'État'], [8, 24, 16, 34, 34, 30, 30, 18, 18, 16, 30, 24, 22, 14, 22, 10, 26], 60)
+R = 'Reports!$A$2:$A$61'; OK = 'Reports!$H$2:$H$61'
 for r in range(2, 62):
-    nc = f'AND(LEFT(B{r},3)="Non",TRIM(E{r})="")'
-    c[f'L{r}'] = (f'=IF(COUNTA(B{r}:D{r})=0,"",IF(B{r}="","Classe manquante",IF(OR(TRIM(C{r})="",TRIM(D{r})=""),"Constat incomplet",IF(B{r}="Point fort","Sans action",'
-                  f'IF({nc},"Cause manquante",IF(TRIM(F{r})="","Action manquante",IF(I{r}="",IF(NOT(ISNUMBER(H{r})),"À planifier",IF(H{r}<TODAY(),"En retard","Ouvert")),'
-                  f'IF(OR(NOT(ISNUMBER(I{r})),N(I{r})>TODAY()),"Date invalide",IF(K{r}="","Efficacité à vérifier",IF(OR(NOT(ISNUMBER(K{r})),N(K{r})>TODAY(),N(K{r})<N(I{r})),"Date invalide",'
-                  f'IF(TRIM(J{r})="","Preuve manquante","Soldé")))))))))))')
-    for k in 'HIK': c[f'{k}{r}'].number_format = 'dd/mm/yyyy'
-liste_choix(c, 'B2:B61', '"Non-conformité majeure,Non-conformité mineure,Observation,Point fort"'); [dates(c, p) for p in ('H2:H61', 'I2:I61', 'K2:K61')]; verrouiller(c, 61, 'L'); rouge(c, 'L2:L61', 'AND(L2<>"",L2<>"Soldé",L2<>"Ouvert",L2<>"Sans action")')
+    der = f'SUMPRODUCT(MAX(({R}=A{r})*({OK}=1)*ROW({R})))'
+    c[f'O{r}'] = f'=IF(OR(A{r}="",NOT(ISNUMBER(I{r}))),"",IF(COUNTIFS({R},A{r},{OK},1)=0,I{r},INDEX(Reports!$C$1:$C$61,{der})))'
+    c[f'P{r}'] = f'=IF(A{r}="","",COUNTIFS({R},A{r},{OK},1))'
+    nc = f'AND(LEFT(B{r},3)="Non",TRIM(F{r})="")'
+    def bad(cell, mini): return f'IF(NOT(ISNUMBER({cell})),TRUE,OR({cell}>TODAY(),{cell}<N({mini})))'
+    suite = f'IF(TRIM(G{r})="","Action manquante",IF(I{r}="",IF(J{r}="","À planifier","Date invalide"),IF(IF(ISNUMBER(I{r}),I{r}<N(C{r}),TRUE),"Date invalide",IF(TRIM(H{r})="","Responsable manquant",'
+    suite += f'IF(J{r}="",IF(COUNTA(K{r}:N{r})>0,"Date incohérente : action non faite",IF(O{r}<TODAY(),"En retard","Ouvert")),'
+    suite += f'IF({bad(f"J{r}", f"C{r}")},"Date invalide",IF(L{r}="","Efficacité à vérifier",IF({bad(f"L{r}", f"J{r}")},"Date invalide",IF(TRIM(K{r})="","Preuve manquante",'
+    suite += f'IF(AND(TRIM(M{r})="",N{r}=""),"Prêt à solder",IF(OR(TRIM(M{r})="",N{r}=""),"Validation incomplète",IF({bad(f"N{r}", f"L{r}")},"Date invalide","Soldé"))))))))))))'
+    c[f'Q{r}'] = (f'=IF(COUNTA(B{r}:E{r})=0,"",IF(A{r}="","N° manquant",IF(COUNTIF($A$2:$A$61,A{r})>1,"N° en double",IF(B{r}="","Classe manquante",'
+                  f'IF({bad(f"C{r}", 0)},"Date invalide",IF(OR(TRIM(D{r})="",TRIM(E{r})=""),"Constat incomplet",IF(B{r}="Point fort","Sans action",IF({nc},"Cause manquante",{suite}))))))))')
+    for k in 'CIJLNO': c[f'{k}{r}'].number_format = 'dd/mm/yyyy'
+liste_choix(c, 'B2:B61', '"Non-conformité majeure,Non-conformité mineure,Observation,Point fort"')
+dates(c, 'I2:I61')
+for p_ in ('C2:C61', 'J2:J61', 'L2:L61', 'N2:N61'):
+    v = DataValidation(type='date', operator='between', formula1='DATE(2000,1,1)', formula2='TODAY()', allow_blank=True)
+    v.error = 'Saisis une date passée ou du jour, par exemple 31/03/2027.'; c.add_data_validation(v); v.add(p_)
+verrouiller(c, 61, 'OPQ'); rouge(c, 'Q2:Q61', 'AND(Q2<>"",Q2<>"Soldé",Q2<>"Ouvert",Q2<>"Sans action",Q2<>"Prêt à solder")')
+h = wa.create_sheet('Reports')
+feuille(h, ['N° du constat', 'Échéance précédente', 'Nouvelle échéance', 'Motif', 'Décidé par (nom)', 'Date de la décision', 'Alerte', 'Complet'], [16, 22, 20, 40, 22, 20, 44, 10], 60)
+for r in range(2, 62):
+    avant = f'SUMPRODUCT(MAX(($A$1:A{r-1}=A{r})*($H$1:H{r-1}=1)*ROW($A$1:A{r-1})))'
+    h[f'B{r}'] = (f'=IF(A{r}="","",IF(COUNTIF(Constats!$A$2:$A$61,A{r})=0,"",IF(COUNTIFS($A$1:A{r-1},A{r},$H$1:H{r-1},1)=0,'
+                  f'INDEX(Constats!$I$2:$I$61,MATCH(A{r},Constats!$A$2:$A$61,0)),INDEX($C$1:C{r-1},{avant}))))')
+    h[f'G{r}'] = (f'=IF(COUNTA(A{r},C{r}:F{r})=0,"",IF(COUNTIF(Constats!$A$2:$A$61,A{r})=0,"Constat introuvable",IF(N(B{r})=0,"Échéance initiale manquante",'
+                  f'IF(OR(NOT(ISNUMBER(C{r})),N(C{r})<=N(B{r})),"La nouvelle date doit suivre la précédente",IF(OR(TRIM(D{r})="",TRIM(E{r})=""),"Motif ou décideur manquant",'
+                  f'IF(IF(ISNUMBER(F{r}),F{r}>TODAY(),TRUE),"Date de décision invalide",""))))))')
+    h[f'H{r}'] = f'=IF(AND(COUNTA(A{r},C{r}:F{r})>0,G{r}=""),1,0)'
+    for k in 'BCF': h[f'{k}{r}'].number_format = 'dd/mm/yyyy'
+dates(h, 'C2:C61'); dates(h, 'F2:F61'); verrouiller(h, 61, 'BGH'); rouge(h, 'G2:G61', 'G2<>""')
+h['A63'] = 'Ajoute une ligne à chaque report, dans l’ordre des décisions. Ne modifie jamais l’échéance initiale ni une ligne passée : le tableur ne peut pas l’empêcher seul.'
 o = wa.create_sheet('Conformité')
-feuille(o, ['Obligation', 'Référence', 'Preuve', 'Responsable', 'Évaluée le', 'Résultat', 'Alerte'], [38, 26, 34, 18, 16, 18, 30], 40)
+feuille(o, ['Obligation', 'Référence réglementaire', 'Preuve', 'Responsable', 'Évaluée le', 'Résultat déclaré', 'Preuve suffisante ?', 'Évaluateur (nom)', 'Résultat retenu', 'Alerte'], [38, 26, 34, 18, 16, 20, 20, 22, 18, 44], 40)
 for r in range(2, 42):
-    o[f'G{r}'] = (f'=IF(A{r}="","",IF(F{r}="","Résultat manquant",IF(N(E{r})>TODAY(),"Date future",IF(F{r}="Non évalué","À évaluer",'
-                  f'IF(OR(TRIM(C{r})="",NOT(ISNUMBER(E{r}))),"Preuve datée manquante",IF(F{r}="Non conforme","Action à suivre",""))))))')
+    complet = f'AND(TRIM(B{r})<>"",TRIM(C{r})<>"",G{r}="Oui",TRIM(H{r})<>"",IF(ISNUMBER(E{r}),E{r}<=TODAY(),FALSE))'
+    o[f'I{r}'] = f'=IF(A{r}="","",IF(F{r}="Non conforme","Non conforme",IF(F{r}="Conforme",IF({complet},"Conforme","Non évalué"),"Non évalué")))'
+    o[f'J{r}'] = (f'=IF(A{r}="","",IF(F{r}="","Résultat manquant",IF(N(E{r})>TODAY(),"Date future",IF(F{r}="Non évalué","À évaluer",'
+                  f'IF(F{r}="Non conforme","Action à suivre",IF(I{r}="Conforme","","Conformité non recevable : référence, preuve suffisante, date et évaluateur exigés"))))))')
     o[f'E{r}'].number_format = 'dd/mm/yyyy'
-liste_choix(o, 'F2:F41', '"Conforme,Non conforme,Non évalué"'); dates(o, 'E2:E41'); verrouiller(o, 41, 'G'); rouge(o, 'G2:G41', 'G2<>""')
+v = DataValidation(type='custom', formula1='OR(F2="Non conforme",F2="Non évalué",AND(F2="Conforme",TRIM(B2)<>"",TRIM(C2)<>"",G2="Oui",TRIM(H2)<>"",ISNUMBER(E2)))', allow_blank=True)
+v.error = 'Écris « Non conforme », « Non évalué » ou « Conforme ». « Conforme » exige d’abord la référence, la preuve, sa date, « Oui » et le nom de l’évaluateur.'; o.add_data_validation(v); v.add('F2:F41')
+liste_choix(o, 'G2:G41', '"Oui,Non"'); dates(o, 'E2:E41'); verrouiller(o, 41, 'IJ'); rouge(o, 'J2:J41', 'J2<>""')
 sy = wa.create_sheet('Synthèse')
-feuille(sy, ['Mesure', 'Nombre'], [36, 14], 1)
+feuille(sy, ['Mesure', 'Nombre'], [40, 14], 1)
 for i, (nom, formule) in enumerate([
-    ('Constats en retard', '=COUNTIF(Constats!L2:L61,"En retard")'), ('Constats soldés', '=COUNTIF(Constats!L2:L61,"Soldé")'),
-    ('Causes manquantes', '=COUNTIF(Constats!L2:L61,"Cause manquante")'), ('Efficacité à vérifier', '=COUNTIF(Constats!L2:L61,"Efficacité à vérifier")'),
-    ('Obligations conformes avec preuve', '=COUNTIFS(Conformité!F2:F41,"Conforme",Conformité!G2:G41,"")'), ('Obligations non conformes', '=COUNTIF(Conformité!F2:F41,"Non conforme")'),
-    ('Obligations non évaluées', '=COUNTIF(Conformité!F2:F41,"Non évalué")'), ('Audits en retard', '=COUNTIF(Programme!I2:I31,"En retard")')], 2):
+    ('Constats en retard', '=COUNTIF(Constats!Q2:Q61,"En retard")'), ('Constats prêts à solder', '=COUNTIF(Constats!Q2:Q61,"Prêt à solder")'), ('Constats soldés', '=COUNTIF(Constats!Q2:Q61,"Soldé")'),
+    ('Causes manquantes', '=COUNTIF(Constats!Q2:Q61,"Cause manquante")'), ('Efficacité à vérifier', '=COUNTIF(Constats!Q2:Q61,"Efficacité à vérifier")'),
+    ('Dates invalides ou incohérentes', '=COUNTIF(Constats!Q2:Q61,"Date*")'), ('Reports tracés', '=SUM(Reports!H2:H61)'),
+    ('Obligations conformes avec preuve suffisante', '=COUNTIF(Conformité!I2:I41,"Conforme")'), ('Obligations non conformes', '=COUNTIF(Conformité!I2:I41,"Non conforme")'),
+    ('Obligations non évaluées', '=COUNTIF(Conformité!I2:I41,"Non évalué")'), ('Conformités déclarées non recevables', '=COUNTIF(Conformité!J2:J41,"Conformité non recevable*")'),
+    ('Audits en retard', '=COUNTIF(Programme!I2:I31,"En retard")')], 2):
     sy[f'A{i}'] = nom; sy[f'B{i}'] = formule
 proteger(sy)
 wa.save(OUT / 'suivi-audits.xlsx')
+
+# Module 11 : copie de l'épreuve et tableaux de bord.
+e11 = json.loads((ROOT / 'data/m11/epreuve.json').read_text())
+d = document(e11['titre'], True)
+d.add_paragraph(f"Nom ou pseudonyme :        Date :        Durée : {e11['duree']}"); d.add_paragraph(e11['contexte'])
+for o in e11['observations']: d.add_paragraph(o, style='List Number 2')
+d.add_heading('1. Refus et actions immédiates', 1); tableau(d, ['Situation', 'Ma décision', 'Personne alertée'], [['', '', '']] * 3)
+d.add_heading('2. Indicateurs', 1); tableau(d, ['Indicateur', 'Calcul', 'Résultat'], [['', '', '']] * 3)
+d.add_heading('3. Pareto', 1); tableau(d, ['Catégorie', 'Nombre', 'Part cumulée'], [['', '', '']] * 4)
+d.add_heading('4. Projet', 1); tableau(d, ['Tâche', 'Durée', 'Après', 'Marge'], [['', '', '', '']] * 4)
+d.add_heading('5. Message à la direction', 1); tableau(d, ['Fait', 'Conséquence', 'Décision demandée', 'Échéance'], [['', '', '', '']] * 2)
+d.save(OUT / 'epreuve-11.docx')
+
+def entier(ws, plage, message='Saisis un nombre positif ou nul.'):
+    v = DataValidation(type='decimal', operator='between', formula1='0', formula2='1000000', allow_blank=True)
+    v.error = message; v.showErrorMessage = True; v.errorStyle = 'stop'; ws.add_data_validation(v); v.add(plage)
+def passee(ws, plage):
+    v = DataValidation(type='date', operator='between', formula1='DATE(2000,1,1)', formula2='TODAY()', allow_blank=True)
+    v.error = 'Saisis une date passée ou du jour.'; v.showErrorMessage = True; v.errorStyle = 'stop'; ws.add_data_validation(v); v.add(plage)
+
+wp = Workbook(); i_ = wp.active; i_.title = 'Indicateurs'
+feuille(i_, ['Indicateur', 'Période', 'Numérateur', 'Dénominateur', 'Résultat', 'Cible', 'Sens souhaité', 'Responsable', 'Source', 'État'], [34, 14, 14, 16, 16, 10, 18, 20, 26, 28], 30)
+for r in range(2, 32):
+    ok = f'IF(AND(ISNUMBER(C{r}),ISNUMBER(D{r})),AND(D{r}>0,C{r}>=0,C{r}<=D{r}),FALSE)'
+    i_[f'E{r}'] = f'=IF(A{r}="","",IF({ok},C{r}/D{r},"Non calculable"))'
+    i_[f'J{r}'] = f'=IF(A{r}="","",IF(NOT(ISNUMBER(E{r})),"Vérifier les données",IF(OR(NOT(ISNUMBER(F{r})),G{r}="",TRIM(H{r})="",TRIM(I{r})="",TRIM(B{r})=""),"Fiche incomplète",IF(IF(G{r}="Plus haut",E{r}>=F{r},E{r}<=F{r}),"Cible atteinte","Sous la cible"))))'
+    for k in 'EF': i_[f'{k}{r}'].number_format = '0%'
+entier(i_, 'C2:D31'); positif(i_, 'F2:F31', 0, 1); liste_choix(i_, 'G2:G31', '"Plus haut,Plus bas"'); verrouiller(i_, 31, 'EJ'); rouge(i_, 'J2:J31', 'AND(J2<>"",J2<>"Cible atteinte")')
+i_['A33'] = 'Numérateur : partie du dénominateur (0 à dénominateur). La cible se saisit en pourcentage, par exemple 95 %.'; i_['A34'] = MENTION
+
+dl = wp.create_sheet('Délais')
+feuille(dl, ['Alarme', 'Délai en minutes'], [30, 20], 200)
+positif(dl, 'B2:B201', 0, 1440); libre(dl, 'A2:B201'); dl['D1'] = 'Mesure'; dl['E1'] = 'Valeur'
+for n, (nom, f) in enumerate([('Alarmes listées', '=COUNTA(A2:A201)'), ('Délais mesurés', '=COUNT(B2:B201)'), ('Alarmes sans mesure', '=SUMPRODUCT((A2:A201<>"")*(1-ISNUMBER(B2:B201)))'),
+        ('Moyenne', '=IF(COUNT(B2:B201)=0,"Non calculable",AVERAGE(B2:B201))'), ('Médiane', '=IF(COUNT(B2:B201)=0,"Non calculable",MEDIAN(B2:B201))'), ('Maximum', '=IF(COUNT(B2:B201)=0,"Non calculable",MAX(B2:B201))')], 2):
+    dl[f'D{n}'] = nom; dl[f'E{n}'] = f
+dl.column_dimensions['D'].width = 26; dl.column_dimensions['E'].width = 18; proteger(dl)
+
+pt = wp.create_sheet('Pareto')
+feuille(pt, ['Catégorie (saisie)', 'Nombre', 'Rang', 'Catégorie classée', 'Nombre classé', 'Part cumulée'], [34, 12, 8, 34, 16, 16], 20)
+for r in range(2, 22):
+    pt[f'C{r}'] = f'=IF(AND(TRIM(A{r})<>"",ISNUMBER(B{r})),COUNTIFS($A$2:$A$21,"?*",$B$2:$B$21,">"&B{r})+COUNTIFS($B$2:B{r},B{r},$A$2:A{r},"?*"),"")'
+    pt[f'D{r}'] = f'=IFERROR(INDEX($A$2:$A$21,MATCH(ROW()-1,$C$2:$C$21,0)),"")'
+    pt[f'E{r}'] = f'=IF(D{r}="","",INDEX($B$2:$B$21,MATCH(ROW()-1,$C$2:$C$21,0)))'
+    pt[f'F{r}'] = f'=IF(E{r}="","",IF(SUM($E$2:$E$21)=0,"Non calculable",SUM($E$2:E{r})/SUM($E$2:$E$21)))'
+    pt[f'F{r}'].number_format = '0%'
+entier(pt, 'B2:B21'); libre(pt, 'A2:B21'); proteger(pt)
+pt['A23'] = 'Une ligne avec catégorie mais sans nombre n’est pas classée. La fréquence ne remplace pas la gravité.'
+
+fo = wp.create_sheet('Formation')
+feuille(fo, ['Agent (pseudonyme)', 'Équipe', 'Concerné ?', 'Date de la séance', 'Geste observé le', 'Observé par (nom)', 'État'], [24, 10, 12, 20, 18, 22, 30], 60)
+for r in range(2, 62):
+    mauvais = lambda x, mini: f'IF(ISNUMBER({x}),OR({x}>TODAY(),{x}<N({mini})),TRUE)'
+    fo[f'G{r}'] = (f'=IF(A{r}="","",IF(C{r}="","Préciser si concerné",IF(C{r}="Non","Non concerné",IF(D{r}="","À former",IF({mauvais(f"D{r}", 0)},"Date invalide",'
+                   f'IF(E{r}="","Formé, geste à observer",IF({mauvais(f"E{r}", f"D{r}")},"Date invalide",IF(TRIM(F{r})="","Observateur manquant","Acquis observé"))))))))')
+    for k in 'DE': fo[f'{k}{r}'].number_format = 'dd/mm/yyyy'
+liste_choix(fo, 'B2:B61', '"Jour,Nuit"'); liste_choix(fo, 'C2:C61', '"Oui,Non"'); passee(fo, 'D2:E61'); verrouiller(fo, 61, 'G')
+
+pj = wp.create_sheet('Projet')
+feuille(pj, ['Tâche', 'Responsable', 'Durée (jours)', 'Après 1', 'Après 2', 'Début au plus tôt', 'Fin au plus tôt', 'Échéance initiale', 'Fait le', 'Alerte'], [30, 20, 14, 26, 26, 18, 18, 18, 14, 34], 30)
+for r in range(2, 32):
+    pred = lambda k: f'IF({k}{r}="",0,IFERROR(INDEX($G$1:G{r-1},MATCH({k}{r},$A$1:A{r-1},0))+0,"x"))' if r > 2 else f'IF({k}{r}="",0,"x")'
+    pj[f'F{r}'] = f'=IF(OR(A{r}="",NOT(ISNUMBER(C{r}))),"",IFERROR(MAX(0,{pred("D")}+0,{pred("E")}+0),"Erreur"))'
+    pj[f'G{r}'] = f'=IF(ISNUMBER(F{r}),F{r}+C{r},"")'
+    pj[f'J{r}'] = (f'=IF(A{r}="","",IF(COUNTIF($A$2:$A$31,A{r})>1,"Tâche en double",IF(NOT(ISNUMBER(C{r})),"Durée manquante",IF(NOT(ISNUMBER(G{r})),"Prédécesseur introuvable ou placé après",'
+                   f'IF(TRIM(B{r})="","Responsable manquant",IF(I{r}<>"",IF(IF(ISNUMBER(I{r}),I{r}>TODAY(),TRUE),"Date invalide","Fait"),IF(NOT(ISNUMBER(H{r})),"Échéance manquante",IF(H{r}<TODAY(),"En retard","En cours"))))))))')
+    for k in 'HI': pj[f'{k}{r}'].number_format = 'dd/mm/yyyy'
+positif(pj, 'C2:C31', 0, 3650); dates(pj, 'H2:H31'); passee(pj, 'I2:I31'); verrouiller(pj, 31, 'FGJ'); rouge(pj, 'J2:J31', 'AND(J2<>"",J2<>"Fait",J2<>"En cours")')
+pj['L1'] = 'Durée du projet (jours ouvrés)'; pj['L2'] = '=IF(COUNT(G2:G31)=0,"Non calculable",IF(COUNTIF(F2:F31,"Erreur")>0,"Non calculable",MAX(G2:G31)))'; pj.column_dimensions['L'].width = 34
+pj['A33'] = 'Saisis les tâches dans l’ordre : un prédécesseur doit être au-dessus. Conserve l’échéance initiale et note chaque report à part.'
+wp.save(OUT / 'pilotage-projet.xlsx')

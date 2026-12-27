@@ -21,6 +21,11 @@ L'ISO 19011 repose sur sept principes : intégrité, présentation impartiale, c
 ## Ce que 2026 renforce
 La nouvelle édition développe surtout l'audit à distance : réunions en visioconférence, documents partagés, visite guidée par caméra, lieux virtuels comme un logiciel de gestion de maintenance. Le programme précise les méthodes retenues : sur site, à distance ou mixte. Une porte coupe-feu qui ne se ferme pas seule se vérifie mal sur une photo : la méthode suit le risque.
 
+### Compétences numériques, confidentialité et risques informatiques
+L'édition 2026 attend aussi de l'auditeur qu'il sache quand un outil numérique, y compris un outil d'évaluation à base d'IA, convient à l'audit et avec quelles conséquences. Il doit maîtriser l'outil utilisé, juger la fiabilité d'une preuve numérique (auteur, date, version, possibilité de modification) et connaître les règles de protection des données et de sécurité de l'information.
+
+En pratique : accès en lecture seule, créé pour l'audit puis fermé ; autorisation demandée avant toute capture ou enregistrement ; aucun plan de sécurité, code d'accès ou liste nominative dans un service non autorisé ; solution de repli si la connexion tombe. Les risques informatiques de la méthode (fuite, accès non autorisé, preuve altérée, panne) entrent dans le programme d'audit.
+
 ## Le programme d'audit
 Le programme organise plusieurs audits sur une période. Il fixe des objectifs, un périmètre, des méthodes, des ressources, des compétences et un calendrier. La fréquence n'est pas la même partout : elle suit l'importance du processus, les risques, les changements et les résultats précédents. La direction l'approuve et il est revu quand la situation change : travaux, nouveau prestataire, accident, avis défavorable.
 

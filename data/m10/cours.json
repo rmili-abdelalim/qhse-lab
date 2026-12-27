@@ -115,6 +115,18 @@
     "x": "La nouvelle édition développe surtout l'audit à distance : réunions en visioconférence, documents partagés, visite guidée par caméra, lieux virtuels comme un logiciel de gestion de maintenance. Le programme précise les méthodes retenues : sur site, à distance ou mixte. Une porte coupe-feu qui ne se ferme pas seule se vérifie mal sur une photo : la méthode suit le risque."
    },
    {
+    "t": "h3",
+    "x": "Compétences numériques, confidentialité et risques informatiques"
+   },
+   {
+    "t": "p",
+    "x": "L'édition 2026 attend aussi de l'auditeur qu'il sache quand un outil numérique, y compris un outil d'évaluation à base d'IA, convient à l'audit et avec quelles conséquences. Il doit maîtriser l'outil utilisé, juger la fiabilité d'une preuve numérique (auteur, date, version, possibilité de modification) et connaître les règles de protection des données et de sécurité de l'information."
+   },
+   {
+    "t": "p",
+    "x": "En pratique : accès en lecture seule, créé pour l'audit puis fermé ; autorisation demandée avant toute capture ou enregistrement ; aucun plan de sécurité, code d'accès ou liste nominative dans un service non autorisé ; solution de repli si la connexion tombe. Les risques informatiques de la méthode (fuite, accès non autorisé, preuve altérée, panne) entrent dans le programme d'audit."
+   },
+   {
     "t": "h",
     "x": "Le programme d'audit"
    },
@@ -902,6 +914,14 @@
     "x": "Un tableur ou un script peut repérer les retards, les constats sans preuve et les clôtures sans vérification d'efficacité, puis préparer une synthèse. Une IA peut reformuler un brouillon fictif. Ni l'un ni l'autre ne décide de la classe d'un constat ou de sa clôture : une personne nommée le fait."
    },
    {
+    "t": "h",
+    "x": "Prêt à solder n'est pas soldé"
+   },
+   {
+    "t": "p",
+    "x": "Quand l'action est faite, prouvée et vérifiée, le constat est « prêt à solder ». Il devient « soldé » seulement lorsqu'une personne nommée le valide et date sa décision. Une date future ou antérieure au constat est refusée. L'échéance initiale reste écrite : chaque report ajoute une ligne avec la nouvelle date, le motif, le décideur et la date de décision."
+   },
+   {
     "t": "cas",
     "titre": "Le constat vague",
     "x": "Un rapport écrit : « Les extincteurs ne sont pas bien suivis. »",
@@ -1019,7 +1039,7 @@
    "Une revue produit des décisions.",
    "On garde l’échéance initiale."
   ],
-  "refs": "i9 r143-44 visites r146-3 gh5 ms73",
+  "refs": "i9 r143-44 r141-10 r141-11 co45 ms38 visites r146-3 gh5 gh59 gh60 gh62 ms73",
   "duree": "2 h 30",
   "temps": [
    [
@@ -1047,7 +1067,27 @@
    },
    {
     "titre": "Légifrance, Code de la construction, article R143-44 (registre de sécurité)",
-    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043819037",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052645048/2026-07-01",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Légifrance, Code de la construction, article R141-10 (registre de sécurité incendie)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052644865",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Légifrance, Code de la construction, article R141-11 (solutions d’effet équivalent)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052644863/2026-07-01",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Légifrance, arrêté du 25 juin 1980, article CO 45 (manœuvre des portes)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020304276",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Légifrance, arrêté du 25 juin 1980, article MS 38 (extincteurs)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020382888",
     "date": "consulté le 27/12/2026"
    },
    {
@@ -1063,6 +1103,21 @@
    {
     "titre": "Légifrance, arrêté du 30 décembre 2011, article GH 5 (vérifications en IGH)",
     "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052234026",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Légifrance, arrêté du 30 décembre 2011, article GH 59 (entretien en IGH)",
+    "url": "https://www.legifrance.gouv.fr/affichTexteArticle.do?categorieLien=cid&cidTexte=JORFTEXT000025167121&dateTexte=20120118&idArticle=LEGIARTI000025170340",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Légifrance, arrêté du 30 décembre 2011, article GH 60 (surveillance et exercices en IGH)",
+    "url": "https://www.legifrance.gouv.fr/affichTexteArticle.do?categorieLien=cid&cidTexte=JORFTEXT000025167121&dateTexte=20120118&idArticle=LEGIARTI000025170345",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Légifrance, arrêté du 30 décembre 2011, article GH 62 (service de sécurité en IGH)",
+    "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000025170370",
     "date": "consulté le 27/12/2026"
    },
    {
@@ -1102,8 +1157,16 @@
     ],
     "lignes": [
      [
-      "Registre de sécurité",
-      "Vérifications, exercices, travaux, consignes, personnel chargé du service incendie (article R143-44 du CCH)"
+      "Registre de sécurité incendie",
+      "Vérifications, mesures de correction des écarts, consignes (article R141-10 du CCH)"
+     ],
+     [
+      "Complément en ERP",
+      "Travaux, personnel du service de sécurité, consignes, contrôles, dates des exercices (R143-44)"
+     ],
+     [
+      "Solutions d'effet équivalent",
+      "Dossier et attestations annexés au registre (R141-11), s'il y en a"
      ],
      [
       "Vérifications techniques",
@@ -1127,6 +1190,33 @@
    {
     "t": "p",
     "x": "Le registre de sécurité rassemble des enregistrements ; il ne prouve pas à lui seul que les observations sont levées. Un avis favorable de la commission ne transfère pas la responsabilité de l'exploitant."
+   },
+   {
+    "t": "p",
+    "x": "Depuis le 1er juillet 2026, les articles R141-10 et R141-11 posent le socle du registre de sécurité incendie, et R143-44 le complète pour les ERP."
+   },
+   {
+    "t": "cas",
+    "titre": "Audit de nuit dans un IGH",
+    "x": "Fictif. Tour Belvédère, immeuble de bureaux de grande hauteur. Audit à 22 h du service de sécurité incendie. Constats bruts : un agent permanent est parti réceptionner une livraison au sous-sol sur demande du gestionnaire ; le dernier exercice d'évacuation du compartiment 7 date de quatorze mois ; le contrat d'entretien du désenfumage est annexé au registre, mais deux observations du dernier rapport n'ont pas de suite écrite ; le chef de service est responsable d'un second poste central dans une tour voisine.",
+    "qr": [
+     [
+      "Quel est le premier écart à traiter, et à quel texte le rattaches-tu ?",
+      "L'agent détourné de sa fonction : l'article GH 62 interdit de distraire les agents permanents de leurs missions de sécurité. Alerte immédiate, retour au service, puis recherche de la cause (demande du gestionnaire)."
+     ],
+     [
+      "L'exercice du compartiment 7 est-il conforme ?",
+      "Non au vu de la preuve : l'article GH 60 prévoit au moins un exercice par an et par compartiment dans les immeubles qu'il vise. Vérifier l'applicabilité à la tour, puis programmer."
+     ],
+     [
+      "Que dire du désenfumage ?",
+      "Le contrat prouve l'entretien prévu (GH 59), pas la levée des observations : demander les preuves de levée, à défaut constat."
+     ],
+     [
+      "Et le chef de service ?",
+      "GH 62 limite sa responsabilité à un seul poste central. Une mutualisation entre tours n'est possible qu'aux conditions du même article, avec avis de la commission : demander ces preuves avant de conclure."
+     ]
+    ]
    },
    {
     "t": "h",

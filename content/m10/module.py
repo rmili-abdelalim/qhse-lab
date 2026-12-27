@@ -4,7 +4,14 @@ def LF(t, i): return R('Légifrance, ' + t, 'https://www.legifrance.gouv.fr/' + 
 REF = {
  'i19': R('ISO 19011:2026, lignes directrices pour l’audit (fiche ISO)', 'https://www.iso.org/standard/19011'),
  'i9': R('ISO 9001:2026, fiche officielle ISO', 'https://www.iso.org/standard/9001'),
- 'r143-44': LF('Code de la construction, article R143-44 (registre de sécurité)', 'codes/article_lc/LEGIARTI000043819037'),
+ 'r143-44': LF('Code de la construction, article R143-44 (registre de sécurité)', 'codes/article_lc/LEGIARTI000052645048/2026-07-01'),
+ 'r141-10': LF('Code de la construction, article R141-10 (registre de sécurité incendie)', 'codes/article_lc/LEGIARTI000052644865'),
+ 'r141-11': LF('Code de la construction, article R141-11 (solutions d’effet équivalent)', 'codes/article_lc/LEGIARTI000052644863/2026-07-01'),
+ 'co45': LF('arrêté du 25 juin 1980, article CO 45 (manœuvre des portes)', 'codes/article_lc/LEGIARTI000020304276'),
+ 'ms38': LF('arrêté du 25 juin 1980, article MS 38 (extincteurs)', 'codes/article_lc/LEGIARTI000020382888'),
+ 'gh59': LF('arrêté du 30 décembre 2011, article GH 59 (entretien en IGH)', 'affichTexteArticle.do?categorieLien=cid&cidTexte=JORFTEXT000025167121&dateTexte=20120118&idArticle=LEGIARTI000025170340'),
+ 'gh60': LF('arrêté du 30 décembre 2011, article GH 60 (surveillance et exercices en IGH)', 'affichTexteArticle.do?categorieLien=cid&cidTexte=JORFTEXT000025167121&dateTexte=20120118&idArticle=LEGIARTI000025170345'),
+ 'gh62': LF('arrêté du 30 décembre 2011, article GH 62 (service de sécurité en IGH)', 'loda/article_lc/LEGIARTI000025170370'),
  'visites': LF('Code de la construction, visites des ERP', 'codes/section_lc/LEGITEXT000006074096/LEGISCTA000043819015'),
  'r146-3': LF('Code de la construction, article R146-3 (IGH)', 'codes/article_lc/LEGIARTI000043819081'),
  'gh5': LF('arrêté du 30 décembre 2011, article GH 5 (vérifications en IGH)', 'loda/article_lc/LEGIARTI000052234026'),
@@ -17,7 +24,7 @@ COURS = [
  K('10-2', 'Préparer un audit', ['Fixer objectif, périmètre et critères', 'Exploiter les documents', 'Échantillonner honnêtement', 'Écrire un plan d’une page'], ['Pas de critère, pas de constat.', 'L’auditeur choisit son échantillon.', 'L’auditeur ne manœuvre pas les équipements de sécurité.', 'Aucune donnée sensible dans une IA.'], 'i19'),
  K('10-3', 'Conduire un entretien', ['Ouvrir et clore une réunion', 'Poser des questions ouvertes', 'Recouper les preuves', 'Réagir à un danger immédiat'], ['Dire, montrer, écrire.', 'On audite le système, pas la personne.', 'Un danger immédiat est signalé tout de suite.', 'La nuit fait partie du périmètre.'], 'i19'),
  K('10-4', 'Constats, rapport et suivi', ['Rédiger un constat vérifiable', 'Classer les constats', 'Distinguer correction et action corrective', 'Vérifier l’efficacité'], ['Exigence, preuve, écart, risque.', 'Correction : le problème ; action corrective : la cause.', 'Faite ne veut pas dire efficace.', 'La clôture est décidée par une personne.'], 'i19 i9'),
- K('10-5', 'Conformité et revue de direction', ['Tenir un registre d’obligations', 'Rassembler les preuves en ERP et IGH', 'Préparer une revue', 'Mesurer sans maquiller'], ['Conforme, non conforme ou non évalué.', 'Le registre de sécurité ne prouve pas la levée des observations.', 'Une revue produit des décisions.', 'On garde l’échéance initiale.'], 'i9 r143-44 visites r146-3 gh5 ms73'),
+ K('10-5', 'Conformité et revue de direction', ['Tenir un registre d’obligations', 'Rassembler les preuves en ERP et IGH', 'Préparer une revue', 'Mesurer sans maquiller'], ['Conforme, non conforme ou non évalué.', 'Le registre de sécurité ne prouve pas la levée des observations.', 'Une revue produit des décisions.', 'On garde l’échéance initiale.'], 'i9 r143-44 r141-10 r141-11 co45 ms38 visites r146-3 gh5 gh59 gh60 gh62 ms73'),
 ]
 def tab(legende, tete, lignes): return {'legende': legende, 'tete': tete, 'lignes': [l.split('|') for l in lignes]}
 def TPx(i, titre, duree, livrable, contexte, consignes, corrige, grille, tableaux, **plus): return {'id': i, 'titre': titre, 'duree': duree, 'livrable': livrable, 'contexte': contexte, 'consignes': consignes, 'corrige': corrige, 'grille': grille, 'tableaux': tableaux, **plus}
@@ -39,16 +46,16 @@ TP = [
  TPx('m10tp3', 'TP 3 : rédiger et classer les constats', '1 h', 'Trois constats et un plan d’action',
   'Fictif. Sur 12 permis de feu, 2 manquent. Une porte coupe-feu est calée ouverte. Le tableau des recyclages ne signale pas les échéances.',
   ['Joue le scénario des constats.', 'Rédige les trois constats : exigence, preuve, écart.', 'Propose un classement justifié.', 'Sépare correction et action corrective.'],
-  ['Permis : 2 sur 12, soit 17 % ; classement à justifier selon la convention et la gravité des travaux.', 'Porte : correction immédiate, puis cause (passage de chariots) et solution asservie étudiée.', 'Recyclages : sans écart prouvé, c’est une fragilité ; vérifier les dates de chaque agent avant de conclure.'],
+  ['Permis : 2 sur 12, soit 17 % ; classement à justifier selon la convention et la gravité des travaux.', 'Mesure immédiate : aucun travail par point chaud sans permis signé avant le début, même pour une intervention urgente.', 'Porte : correction immédiate, puis cause (passage de chariots) et solution asservie étudiée.', 'Recyclages : sans écart prouvé, c’est une fragilité ; vérifier les dates de chaque agent avant de conclure.'],
   ['Chaque constat cite son critère', 'La preuve est datée ou chiffrée', 'La porte est traitée tout de suite', 'La cause est distinguée du symptôme'],
-  [tab('Extrait corrigé', ['Constat', 'Suite'], ['2 permis absents sur 12|Permis d’urgence et contrôle mensuel', 'Porte calée|Retrait immédiat, étude d’une ventouse', 'Recyclages|Contrôle des dates et alerte'])],
+  [tab('Extrait corrigé', ['Constat', 'Suite'], ['2 permis absents sur 12|Aucun point chaud sans permis signé avant le début, puis recherche de la cause et contrôle mensuel', 'Porte calée|Retrait immédiat, étude d’une ventouse', 'Recyclages|Contrôle des dates et alerte'])],
   simulateur='#/scenario/constats', libelle='Lancer le scénario des constats', fichier=X),
  TPx('m10tp4', 'Atelier Python : suivre les constats d’audit', '1 h 30', 'Un script exécuté, complété et un fichier de synthèse',
-  'Six constats entièrement fictifs sont écrits dans le script, avec une date de référence fixe pour que tout le monde obtienne le même résultat. Télécharge-le puis lance : python3 suivi_constats.py',
-  ['Exécute le script et lis les alertes.', 'Explique pourquoi un constat clos sans vérification reste en alerte.', 'Ajoute une alerte pour une non-conformité majeure ouverte.', 'Ouvre le fichier synthese_constats.csv dans un tableur.'],
-  ['Le script signale cause manquante, retard, preuve absente et efficacité non vérifiée.', 'L’action faite ne prouve pas que l’écart a disparu.', 'Ajout : if c["classe"] == "NC majeure" and etat != "Soldé": alertes.append("NC majeure ouverte").', 'Le CSV ne contient que des données fictives.'],
-  ['Le script tourne sans erreur', 'Les quatre types d’alerte sont compris', 'La modification est commentée', 'Aucune clôture n’est automatique'],
-  [tab('Résultats attendus', ['Mesure', 'Valeur'], ['Constats|6', 'Soldés|1', 'En retard|2'])],
+  'Huit constats et un report, entièrement fictifs, sont écrits dans le script, avec une date de référence fixe pour que tout le monde obtienne le même résultat. Télécharge-le puis lance : python3 suivi_constats.py',
+  ['Exécute le script et lis les alertes.', 'Explique la différence entre « Prêt à solder » et « Soldé », puis retrouve l’échéance initiale de C1.', 'Ajoute une alerte pour une non-conformité majeure ouverte.', 'Ouvre le fichier synthese_constats.csv dans un tableur.'],
+  ['Le script signale cause manquante, retard, preuve absente, efficacité non vérifiée et date invalide (C8 : date future).', 'C7 est prêt à solder : il manque le nom et la date de la personne qui valide.', 'C1 garde son échéance initiale (15/02) et son report (20/03) : il reste en retard.', 'L’action faite ne prouve pas que l’écart a disparu.', 'Ajout : if c["classe"] == "NC majeure" and etat != "Soldé": alertes.append("NC majeure ouverte").', 'Le CSV ne contient que des données fictives.'],
+  ['Le script tourne sans erreur', 'Les alertes et la validation nominative sont comprises', 'La modification est commentée', 'Aucune clôture n’est automatique'],
+  [tab('Résultats attendus', ['Mesure', 'Valeur'], ['Constats|8', 'Soldés|1', 'Prêts à solder|1', 'En retard|2', 'Date invalide|1'])],
   fichier=['modeles/suivi_constats.py', 'Script Python']),
 ]
 EXAMEN = []
@@ -99,7 +106,7 @@ lot('10-4', [
 lot('10-5', [
  ('Résultats honnêtes d’une évaluation ?', 'Conforme, non conforme, non évalué', ['Vert ou vert', 'Plutôt conforme', 'Certifié donc conforme'], 'Sans preuve, pas de conforme.'),
  ('Certificat ISO et conformité réglementaire ?', 'Le certificat ne prouve pas la conformité de tout', ['C’est identique', 'Il remplace la commission', 'Il dispense des vérifications'], 'Objets différents.'),
- ('Article du CCH sur le registre de sécurité ?', 'R143-44', ['L4121-1', 'R4624-31', 'L541-2'], 'Registre des ERP.'),
+ ('Article qui complète le registre de sécurité en ERP ?', 'R143-44', ['L4121-1', 'R4624-31', 'L541-2'], 'Registre des ERP.'),
  ('Avis favorable de la commission ?', 'L’exploitant reste responsable', ['Plus de responsabilité', 'Plus de vérifications', 'Plus d’audit'], 'La responsabilité demeure.'),
  ('Une revue de direction doit produire ?', 'Des décisions et des responsables', ['Un diaporama seul', 'Des photos', 'Une liste de présence seulement'], 'Sinon ce n’est pas une revue.'),
  ('18 actions à l’échéance sur 24 ?', '75 %', ['18 %', '133 %', '25 %'], '18 ÷ 24.'),
@@ -111,7 +118,7 @@ qr = [
  [['Avant tout ?', 'Objectif, périmètre, critères.'], ['Échantillon ?', 'Choisi par l’auditeur.'], ['Essai SSI ?', 'Personne habilitée, compensation.']],
  [['Recouper ?', 'Dire, montrer, écrire.'], ['Danger immédiat ?', 'Alerte sans attendre.'], ['Clôture ?', 'Aucune surprise ensuite.']],
  [['Constat ?', 'Exigence, preuve, écart.'], ['Correction ?', 'Traite le problème.'], ['Corrective ?', 'Traite la cause.']],
- [['Trois résultats ?', 'Conforme, non conforme, non évalué.'], ['Registre ERP ?', 'R143-44.'], ['Revue ?', 'Des décisions.']],
+ [['Trois résultats ?', 'Conforme, non conforme, non évalué.'], ['Registre ERP ?', 'R141-10, R141-11 et R143-44.'], ['Revue ?', 'Des décisions.']],
 ]
 def F(cours, titre, points, questions): return {'cours': cours, 'titre': titre, 'points': points, 'questions': questions}
 FICHES = [F(k['id'], k['titre'], k['retenir'], q) for k, q in zip(COURS, qr)]
@@ -128,7 +135,7 @@ EPREUVE = {'titre': 'Épreuve pratique de fin de module 10', 'duree': '1 h', 'se
  'consignes': ['Dis ce que tu fais immédiatement.', 'Rédige trois constats complets et classe-les.', 'Calcule le pourcentage d’extincteurs en écart.', 'Fais un plan d’action avec vérification d’efficacité.', 'Prépare la page de revue de direction et réponds au chef de poste.'],
  'criteres': [],
  'competences': {'BC07': 'Analyser les risques et dysfonctionnements', 'BC08': 'Évaluer et améliorer un système QHSSE'},
- 'corrige': ['Immédiat : faire déverrouiller l’issue et alerter le responsable sans attendre la fin de l’audit.', 'Extincteurs : 6 ÷ 20 = 30 % de l’échantillon ; faire vérifier et maintenir la protection.', 'Constats : exigence, preuve chiffrée ou datée, écart ; l’issue et la levée de doute sont prioritaires.', 'Antidater : refuser, c’est un faux ; consigner l’absence de preuve et programmer un exercice.', 'Revue : point fort sur les permis, écarts critiques, décisions, moyens, responsables et échéances.'],
+ 'corrige': ['Immédiat : faire déverrouiller l’issue et alerter le responsable sans attendre la fin de l’audit. Critère : article CO 45, en présence du public les portes s’ouvrent de l’intérieur par une manœuvre simple ; un verrouillage n’est possible que dans les conditions prévues par le règlement, avec avis de la commission.', 'Extincteurs : 6 ÷ 20 = 30 % de l’échantillon ; critère : article MS 38 (vérification annuelle et révision tous les dix ans par une personne ou un organisme compétent, étiquette, relevé au registre) ; faire vérifier et maintenir la protection.', 'Constats : exigence, preuve chiffrée ou datée, écart ; l’issue et la levée de doute sont prioritaires.', 'Antidater : refuser, c’est un faux ; consigner l’absence de preuve et programmer un exercice.', 'Revue : point fort sur les permis, écarts critiques, décisions, moyens, responsables et échéances.'],
  'modeles': [['modeles/epreuve-10.docx', 'Copie à remplir (DOCX)'], ['modeles/suivi-audits.xlsx', 'Programme, constats et conformité (XLSX)']],
  'simulateur': '#/scenario/constats'}
 def cr(bloc, points, texte, eliminatoire=False): return {'bloc': bloc, 'points': points, 'texte': texte, 'eliminatoire': eliminatoire}

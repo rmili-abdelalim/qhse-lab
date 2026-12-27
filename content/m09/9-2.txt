@@ -26,7 +26,7 @@ Exception : un équipement étiqueté « hermétiquement scellé » est dispens�
 Exemple : 12 kg d'un fluide de potentiel 2 088 font 25,056 tonnes équivalent CO2 : contrôle annuel sans détection, par un opérateur attesté, avec fiche d'intervention conservée.
 
 ## Mousses anti-incendie et PFAS
-Le règlement (UE) 2025/1988 vise les mousses qui atteignent 1 mg/L pour la somme de tous les PFAS. Interdiction générale de mise sur le marché et d'utilisation : 23 octobre 2030. Des dérogations avancent ou repoussent cette date selon l'usage.
+Le règlement (UE) 2025/1988 vise les mousses qui atteignent 1 mg/L pour la somme de tous les PFAS. Interdiction générale de mise sur le marché et d'utilisation : 23 octobre 2030. Des dérogations avancent ou repoussent cette date selon l'usage. Un rectificatif publié le 8 octobre 2025 précise que l'échéance de mise sur le marché du 23 octobre 2026 concerne les mousses utilisées dans les extincteurs portatifs : lis le texte rectifié ou la version consolidée de REACH.
 
 @tab Échéances à 1 mg/L ou plus, pour la somme des PFAS.
 Usage | Mise sur le marché jusqu'au | Utilisation jusqu'au
@@ -39,7 +39,18 @@ Autres usages | 23 octobre 2030 | 23 octobre 2030
 
 L'aviation civile n'a pas la dérogation de 2035. Celle des navires civils vise les mousses déjà à bord avant le 23 octobre 2025. Les services d'incendie intervenant sur des feux industriels de sites Seveso ont un régime à part : relis le texte.
 
-Depuis le 23 octobre 2026, l'utilisateur d'une telle mousse doit la réserver aux feux de classe B, réduire les émissions et l'exposition, collecter à part les stocks et déchets (eaux comprises) pour un traitement qui détruit les PFAS, étiqueter stocks et déchets, et tenir un plan de gestion du site, revu chaque année et conservé au moins quinze ans. Ne vide jamais un extincteur à l'égout et ne retire pas un appareil sans solution de remplacement en place.
+### Le champ du paragraphe 7
+Depuis le 23 octobre 2026, le paragraphe 7 pose des conditions aux usages couverts par le paragraphe 1 et par le paragraphe 6, point c). Le point c) vise notamment les sites Seveso, les installations en mer et les navires jusqu'en 2035. La formation, les essais, les services d'incendie (point a) et les extincteurs portatifs (point b) ne sont pas cités dans ce renvoi : ne leur applique pas le paragraphe 7 sans avoir relu le texte.
+
+Pour les usages visés : feux de classe B seulement, émissions et exposition aussi faibles que possible, stocks inutilisés et déchets (eaux comprises) collectés à part pour un traitement qui détruit les PFAS, plan de gestion du site revu chaque année et conservé au moins quinze ans.
+
+### Restrictions particulières
+- Stocks de mousse inutilisée et déchets à 1 mg/L ou plus : à étiqueter par les utilisateurs depuis le 23 octobre 2026.
+- Mousses mises sur le marché : étiquetage depuis la même date, sauf dans les extincteurs portatifs.
+- Matériel nettoyé puis rempli de mousse sans fluor (hors extincteurs portatifs) : le texte tolère jusqu'à 50 mg/L de PFAS résiduels.
+- Les PFAS déjà interdits par le règlement sur les polluants organiques persistants restent soumis à ce règlement.
+
+Ne vide jamais un extincteur à l'égout et ne retire pas un appareil sans solution de remplacement en place.
 
 ## Énergie
 Le dispositif Éco Énergie Tertiaire vise les activités tertiaires d'au moins 1 000 m² : réduire la consommation d'énergie finale de 40 % en 2030, 50 % en 2040 et 60 % en 2050 par rapport à une année de référence, ou atteindre un seuil fixé, et déclarer chaque année sur la plateforme OPERAT au plus tard le 30 septembre.

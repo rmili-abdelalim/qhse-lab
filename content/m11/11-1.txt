@@ -1,0 +1,66 @@
+Un chiffre ne décide rien. Il aide à décider quand on sait ce qu'il compte, sur quelle période, avec quelles données et ce qu'il laisse de côté. Au poste de sécurité, les données existent déjà : historique de la centrale, main courante, rapports de vérification, tickets de maintenance. Ce cours les transforme en indicateurs honnêtes.
+
+@img indicateur | Question, définition, données, calcul, décision | On part de la question, jamais du graphique.
+
+## Moyenne, médiane, étendue
+La moyenne est la somme divisée par le nombre de valeurs. La médiane est la valeur du milieu quand on les range. L'étendue est l'écart entre la plus grande et la plus petite.
+
+@tab Délais fictifs de levée de doute, en minutes, sur neuf alarmes.
+Valeurs rangées | Moyenne | Médiane | Étendue
+3, 4, 4, 5, 5, 6, 7, 8, 30 | 72 ÷ 9 = 8 | 5 | 30 − 3 = 27
+
+Un seul délai de 30 minutes tire la moyenne à 8 alors que la moitié des levées de doute prennent 5 minutes ou moins. La médiane décrit le cas courant ; le maximum signale le cas qu'il faut expliquer. On donne les deux et on ne supprime jamais la valeur gênante sans preuve qu'elle est fausse.
+
+## Proportion et taux
+Une proportion rapporte une partie au tout : 5 levées de doute sur 9 en 5 minutes au plus, soit 56 %. Un taux rapporte un nombre à une base : 12 alarmes intempestives pour 400 détecteurs sur un an, soit 3 pour 100 détecteurs et par an. Sans la base et la période, deux sites ne se comparent pas.
+
+## La fiche d'un indicateur
+Chaque indicateur a un nom, une question à laquelle il répond, un numérateur, un dénominateur, une source, une fréquence, un sens souhaité, un seuil d'alerte et un responsable. Si le dénominateur vaut zéro ou manque, le résultat est « non calculable », jamais 0 % ni 100 %.
+
+@tab Trois indicateurs fictifs d'un service de sécurité.
+Indicateur | Calcul | Décision possible
+Vérifications faites à échéance | Faites à temps ÷ prévues | Relancer un prestataire
+Délai médian de levée de doute | Médiane des délais horodatés | Revoir l'organisation de nuit
+Observations levées à échéance | Levées à temps ÷ échues | Arbitrer un budget
+
+## Résultat et activité
+Un indicateur d'activité compte ce que l'on fait : rondes, formations. Un indicateur de résultat montre ce que cela change : délais, écarts, accidents. Cent rondes pointées ne prouvent pas que les issues sont dégagées.
+
+## Les petits nombres
+Passer de 1 à 2 accidents, c'est « plus 100 % », mais cela ne démontre pas une tendance. Avec peu de cas, on présente les nombres, les faits et plusieurs périodes. Deux courbes qui montent ensemble ne prouvent pas que l'une cause l'autre : en hiver, les alarmes et les heures de chauffage augmentent, sans que l'on puisse conclure trop vite.
+
+## Une cible ne doit pas pousser à tricher
+Si l'on récompense le zéro écart, les écarts disparaissent du registre. Une cible s'accompagne d'un contrôle par sondage des données et du droit de signaler sans reproche.
+
+@cas Le délai moyen magique
+Fictif. Le prestataire annonce un délai moyen de levée de doute de 3 minutes. Les alarmes sans heure d'arrivée ont été retirées du calcul : 14 sur 60.
+? Que vaut le chiffre ?
+= Il porte sur 46 alarmes documentées sur 60 ; 23 % n'ont pas de mesure et le résultat peut être faussé.
+? Que demandes-tu ?
+= La règle de calcul, le nombre d'alarmes exclues, la médiane et le maximum, puis la correction de l'horodatage.
+
+@exo S'entraîner
+? Valeurs 2, 3, 3, 4, 18 : moyenne et médiane ?
+= Moyenne 30 ÷ 5 = 6 ; médiane 3.
+? 45 vérifications faites à temps sur 50 prévues ?
+= 45 ÷ 50 = 90 %.
+
+@liv Fiche d'indicateur
+Exemple fictif : campus des Trois Quais
+Rubrique | Contenu | Contrôle
+Question | Les vérifications sont-elles faites à temps ? | Une seule question
+Calcul | Faites à échéance ÷ échues sur le mois | Zéro échue : non calculable
+Source et responsable | Registre de suivi ; chef de service | Sondage trimestriel
+@fin
+
+## Professional English
+Key performance indicator | Indicateur clé
+Median | Médiane
+Rate | Taux
+"What is the denominator?" | « Quel est le dénominateur ? »
+
+## Bureautique
+Utilise MOYENNE, MEDIANE, MAX et NB.SI ; protège le calcul contre la division par zéro avec SI.
+
+## Production personnelle (25 min)
+Écris la fiche de deux indicateurs d'un site inventé, avec ce que chacun ne montre pas.

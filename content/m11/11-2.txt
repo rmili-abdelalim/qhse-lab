@@ -1,0 +1,77 @@
+Quand un problème revient, corriger une fois de plus ne suffit pas. Il faut le décrire, le trier, chercher ses causes, tester une solution et vérifier. Ce cours réunit les outils les plus utiles au chef de service.
+
+@img probleme | Décrire, trier, chercher les causes, agir, vérifier | Pas de solution avant la description.
+
+## Décrire avant de chercher
+Qui, quoi, où, quand, combien, comment le sait-on ? « Les détecteurs marchent mal » ne se traite pas. « Soixante alarmes intempestives en six mois, dont les deux tiers au niveau 3 en journée » se traite.
+
+## Le Pareto
+On classe les causes ou les catégories de la plus fréquente à la moins fréquente, puis on cumule les pourcentages. Souvent, peu de catégories expliquent une grande part des cas ; la règle « 80/20 » est un repère, pas une loi.
+
+@tab Soixante alarmes intempestives fictives sur six mois.
+Catégorie | Nombre | Part cumulée
+Poussière de travaux | 24 | 40 %
+Vapeur de cuisine | 15 | 65 %
+Détecteur encrassé | 9 | 80 %
+Erreur d'un prestataire | 6 | 90 %
+Malveillance | 3 | 95 %
+Cause inconnue | 3 | 100 %
+
+Les trois premières catégories font 80 %. On commence par elles, sauf si une catégorie rare est grave : la fréquence ne remplace jamais la gravité. Une issue verrouillée une seule fois passe avant trente oublis de signature.
+
+## L'Ishikawa
+Le diagramme en arêtes de poisson range les causes possibles par familles pour n'en oublier aucune. On utilise souvent les 5M : main-d'œuvre, matériel, méthodes, milieu, matière. « Main-d'œuvre » ne veut pas dire coupable : on cherche la formation, l'effectif, les consignes, la fatigue.
+
+@tab Exemple fictif : alarmes dues à la poussière.
+Famille | Cause possible | Preuve à chercher
+Méthodes | Protection des détecteurs non prévue au permis | Permis et modes opératoires
+Matériel | Pas de capots disponibles | Stock et commandes
+Main-d'œuvre | Entreprise non informée | Plan de prévention, accueil
+Milieu | Ponçage près d'un détecteur | Constat sur place
+
+Une cause écrite sur le diagramme est une hypothèse tant qu'une preuve ne la confirme pas.
+
+## Les cinq « pourquoi »
+On demande pourquoi jusqu'à une cause sur laquelle on peut agir. Pourquoi l'alarme ? La poussière a atteint le détecteur. Pourquoi ? Il n'était pas protégé. Pourquoi ? Le mode opératoire ne le prévoyait pas. Le nombre cinq n'a rien de magique et un problème a souvent plusieurs branches.
+
+## Ne jamais neutraliser à la légère
+Protéger ou mettre hors service une détection diminue la sécurité. Cela se décide par une personne habilitée, sur une zone et une durée limitées, avec des mesures compensatoires, une traçabilité et une remise en service vérifiée. On ne supprime pas des alarmes intempestives en supprimant la détection.
+
+## PDCA et vérification
+Planifier l'action et le résultat attendu, la faire sur un périmètre limité, vérifier avec le même indicateur, puis généraliser ou corriger. Comparer juin à décembre n'a de sens que si les travaux et la période sont comparables.
+
+## L'IA comme assistant
+Une IA peut proposer des familles de causes à partir d'une description fictive. Elle ne connaît pas le site : chaque hypothèse se vérifie, et aucun plan ni nom réel ne lui est confié.
+
+@cas La solution avant la cause
+Fictif. Après dix alarmes de cuisine, un responsable demande de déconnecter le détecteur de l'office la journée.
+? Quelle réponse ?
+= Refus de la neutralisation permanente ; mesure de la situation, vérification de la ventilation et du type de détecteur avec une personne compétente.
+? Quelle action immédiate possible ?
+= Consigne sur la cuisson, porte et extraction, et suivi de chaque alarme ; aucune modification du SSI sans étude.
+
+@exo S'entraîner
+? Catégories 18, 12, 6 et 4 : parts cumulées ?
+= Total 40 : 45 %, 75 %, 90 %, 100 %.
+? Une cause notée sur l'Ishikawa est-elle prouvée ?
+= Non, c'est une hypothèse à vérifier.
+
+@liv Fiche de résolution de problème
+Exemple fictif : alarmes de chantier
+Étape | Contenu | Preuve
+Problème | 24 alarmes de poussière en six mois | Historique de la centrale
+Cause vérifiée | Protection absente du mode opératoire | Permis et constat
+Action et vérification | Clause au permis ; bilan à 3 mois | Même indicateur
+@fin
+
+## Professional English
+Root cause | Cause profonde
+Fishbone diagram | Diagramme en arêtes de poisson
+False alarm | Alarme intempestive
+"What evidence supports this cause?" | « Quelle preuve soutient cette cause ? »
+
+## Bureautique
+Trie les catégories par effectif, calcule le cumul et fais un histogramme avec une courbe.
+
+## Production personnelle (25 min)
+Prends un problème inventé, construis un Pareto de cinq catégories et un Ishikawa de six causes.

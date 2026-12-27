@@ -1,0 +1,222 @@
+[
+ {
+  "id": "m11tp1",
+  "titre": "TP 1 : tableau de bord du service",
+  "duree": "1 h 30",
+  "livrable": "Un tableau de bord d’une page et trois décisions",
+  "contexte": "Entièrement fictif, un mois au campus des Trois Quais. Vérifications : 45 faites à temps sur 50 échues. Levées de doute, en minutes : 3, 4, 4, 5, 5, 6, 7, 8, 30, et deux alarmes sans heure d’arrivée. Observations de vérification : 6 levées à temps sur 10 échues. Exercices : aucun prévu ce mois.",
+  "consignes": [
+   "Calcule chaque indicateur avec sa base.",
+   "Traite les données manquantes et le mois sans exercice.",
+   "Choisis une cible et un responsable.",
+   "Propose trois décisions à la direction."
+  ],
+  "corrige": [
+   "Vérifications : 90 %. Observations : 60 %.",
+   "Délai : médiane 5 min, moyenne 8 min, maximum 30 min, sur 9 mesures ; 2 alarmes sur 11 sans mesure (18 %).",
+   "Exercices : non calculable ce mois, pas 100 %.",
+   "Décisions possibles : corriger l’horodatage, expliquer le délai de 30 min, arbitrer les quatre observations en retard."
+  ],
+  "grille": [
+   "Chaque taux a numérateur et dénominateur",
+   "Les données manquantes sont annoncées",
+   "Le non calculable n’est pas transformé en zéro",
+   "Les décisions ont un responsable"
+  ],
+  "tableaux": [
+   {
+    "legende": "Résultats attendus",
+    "tete": [
+     "Indicateur",
+     "Valeur"
+    ],
+    "lignes": [
+     [
+      "Vérifications à temps",
+      "90 %"
+     ],
+     [
+      "Délai médian",
+      "5 min"
+     ],
+     [
+      "Observations levées à temps",
+      "60 %"
+     ],
+     [
+      "Exercices",
+      "Non calculable"
+     ]
+    ]
+   }
+  ],
+  "simulateur": "#/scenario/tableau",
+  "libelle": "Lancer le scénario du tableau de bord",
+  "fichier": [
+   "modeles/pilotage-projet.xlsx",
+   "Tableaux de bord : indicateurs, Pareto, formation, projet (XLSX)"
+  ]
+ },
+ {
+  "id": "m11tp2",
+  "titre": "TP 2 : alarmes intempestives dans un IGH",
+  "duree": "1 h 30",
+  "livrable": "Un Pareto, un Ishikawa et un plan d’essai",
+  "contexte": "Fictif. Tour Belvédère : 60 alarmes intempestives en six mois. Travaux de ponçage 24, vapeur d’office 15, détecteur encrassé 9, erreur de prestataire 6, malveillance 3, cause inconnue 3.",
+  "consignes": [
+   "Calcule les parts et les parts cumulées.",
+   "Construis un Ishikawa pour la première catégorie.",
+   "Écris deux causes à vérifier et leur preuve.",
+   "Propose un essai sans dégrader la détection."
+  ],
+  "corrige": [
+   "Parts cumulées : 40, 65, 80, 90, 95 et 100 %.",
+   "Causes à vérifier : protection non prévue au permis, entreprise non informée.",
+   "Preuves : permis, plan de prévention, constat sur place, historique.",
+   "Essai : clause au permis et contrôle avant travaux sur un étage pendant trois mois ; toute neutralisation reste décidée, limitée, compensée et tracée."
+  ],
+  "grille": [
+   "Le cumul est juste",
+   "Les causes restent des hypothèses avant preuve",
+   "La détection n’est pas sacrifiée",
+   "La vérification utilise le même indicateur"
+  ],
+  "tableaux": [
+   {
+    "legende": "Extrait corrigé",
+    "tete": [
+     "Catégorie",
+     "Cumul"
+    ],
+    "lignes": [
+     [
+      "Poussière",
+      "40 %"
+     ],
+     [
+      "Vapeur",
+      "65 %"
+     ],
+     [
+      "Encrassement",
+      "80 %"
+     ]
+    ]
+   }
+  ],
+  "fichier": [
+   "modeles/pilotage-projet.xlsx",
+   "Tableaux de bord : indicateurs, Pareto, formation, projet (XLSX)"
+  ]
+ },
+ {
+  "id": "m11tp3",
+  "titre": "TP 3 : déployer une consigne de nuit",
+  "duree": "1 h 30",
+  "livrable": "Une fiche de séance, trois messages et un mini-projet",
+  "contexte": "Fictif. La consigne de levée de doute change dans trois semaines. Douze agents, dont cinq de nuit ; un prestataire ; deux agents disent que le nouveau parcours est trop long.",
+  "consignes": [
+   "Écris un objectif observable.",
+   "Prépare une séance de 20 minutes.",
+   "Rédige les messages direction, équipe, prestataire.",
+   "Planifie le déploiement et le retrait de l’ancienne consigne."
+  ],
+  "corrige": [
+   "Objectif : en mise en situation, l’agent applique les étapes de la consigne et rend compte sans erreur.",
+   "Séance à la relève, de jour et de nuit, avec geste et test.",
+   "Le parcours contesté est chronométré avec les agents avant la date.",
+   "Une seule version au poste le jour du basculement, l’ancienne retirée."
+  ],
+  "grille": [
+   "L’objectif s’observe",
+   "La nuit est couverte",
+   "La résistance est examinée avec des faits",
+   "L’ancienne consigne est retirée"
+  ],
+  "tableaux": [
+   {
+    "legende": "Jalons",
+    "tete": [
+     "Semaine",
+     "Action"
+    ],
+    "lignes": [
+     [
+      "1",
+      "Essai et chronométrage"
+     ],
+     [
+      "2",
+      "Séances et messages"
+     ],
+     [
+      "3",
+      "Basculement et observation"
+     ]
+    ]
+   }
+  ],
+  "simulateur": "#/scenario/changement",
+  "libelle": "Lancer le scénario du changement",
+  "fichier": [
+   "modeles/pilotage-projet.xlsx",
+   "Tableaux de bord : indicateurs, Pareto, formation, projet (XLSX)"
+  ]
+ },
+ {
+  "id": "m11tp4",
+  "titre": "Atelier Python : indicateurs et Pareto",
+  "duree": "2 h",
+  "livrable": "Un script exécuté, complété et deux fichiers de résultats",
+  "contexte": "Données entièrement fictives écrites dans le script, dont des valeurs manquantes, négatives et illisibles. Télécharge-le puis lance : python3 indicateurs_qhse.py",
+  "consignes": [
+   "Exécute le script et lis les lignes refusées.",
+   "Explique la différence entre la moyenne et la médiane obtenues.",
+   "Ajoute le pourcentage de levées de doute en 5 minutes au plus.",
+   "Ouvre pareto.csv dans un tableur et trace le graphique."
+  ],
+  "corrige": [
+   "Neuf délais valides, trois lignes refusées : vide, négative et texte.",
+   "La valeur de 30 minutes tire la moyenne à 8 ; la médiane reste 5.",
+   "Ajout : part = sum(v <= 5 for v in valeurs) / len(valeurs), soit 56 % ; prévoir le cas d’une liste vide.",
+   "Un indicateur à dénominateur nul affiche « non calculable »."
+  ],
+  "grille": [
+   "Le script tourne sans erreur",
+   "Les refus sont expliqués",
+   "La liste vide est prévue",
+   "La modification est commentée"
+  ],
+  "tableaux": [
+   {
+    "legende": "Résultats attendus",
+    "tete": [
+     "Mesure",
+     "Valeur"
+    ],
+    "lignes": [
+     [
+      "Délais valides",
+      "9"
+     ],
+     [
+      "Moyenne",
+      "8,0"
+     ],
+     [
+      "Médiane",
+      "5"
+     ],
+     [
+      "Alarmes du Pareto",
+      "60"
+     ]
+    ]
+   }
+  ],
+  "fichier": [
+   "modeles/indicateurs_qhse.py",
+   "Script Python"
+  ]
+ }
+]

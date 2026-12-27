@@ -6,7 +6,7 @@ REF = {a.lower(): CT(a) for a in 'L4121-1 R4227-29 R4227-34 R4227-37 R4227-38 R4
 REF.update({
  'r143-3': LF('Code de la construction, article R143-3', 'codes/article_lc/LEGIARTI000043818943'),
  'r143-19': LF('Code de la construction, article R143-19 (catégories d’ERP)', 'codes/article_lc/LEGIARTI000043818977'),
- 'r143-44': LF('Code de la construction, article R143-44 (registre de sécurité)', 'codes/article_lc/LEGIARTI000043819037'),
+ 'r143-44': LF('Code de la construction, article R143-44 (registre de sécurité)', 'codes/article_lc/LEGIARTI000052645048/2026-07-01'),
  'visites': LF('Code de la construction, visites des ERP', 'codes/section_lc/LEGITEXT000006074096/LEGISCTA000043819015'),
  'ge4': LF('arrêté du 25 juin 1980, article GE 4', 'codes/article_lc/LEGIARTI000029642660'),
  'ms46': LF('arrêté du 25 juin 1980, article MS 46', 'codes/article_lc/LEGIARTI000021838331'),
