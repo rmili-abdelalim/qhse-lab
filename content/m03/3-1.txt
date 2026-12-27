@@ -3,7 +3,7 @@
 @img demarche | Boucle en cinq étapes : préparer, découper en unités de travail, identifier et analyser, décider les actions, suivre et mettre à jour, puis recommencer | La boucle ne se ferme jamais : chaque changement la relance.
 
 ## Ce que demande la loi
-L'employeur évalue les risques pour la santé et la sécurité (article L4121-3 du Code du travail), dans le choix des procédés, des équipements, des substances, des aménagements et de l'organisation des postes. L'évaluation tient compte de l'impact différencié de l'exposition selon le sexe. Les résultats sont transcrits dans le document unique, avec un inventaire par unité de travail (article R4121-1).
+L'employeur évalue les risques pour la santé et la sécurité (article L4121-3 du Code du travail), dans le choix des procédés, des équipements, des substances, des aménagements et de l'organisation des postes. L'évaluation tient compte de l'impact différencié de l'exposition selon le sexe. Les résultats sont transcrits dans le document unique, avec un inventaire par unité de travail, y compris les risques liés aux ambiances thermiques (article R4121-1).
 
 Le document unique est dû dès le premier salarié. Aucun modèle n'est imposé : la forme est libre, papier ou numérique, à condition d'être complète, datée, accessible et conservée.
 

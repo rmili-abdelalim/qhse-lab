@@ -77,7 +77,7 @@
    },
    {
     "t": "p",
-    "x": "L'employeur évalue les risques pour la santé et la sécurité (article L4121-3 du Code du travail), dans le choix des procédés, des équipements, des substances, des aménagements et de l'organisation des postes. L'évaluation tient compte de l'impact différencié de l'exposition selon le sexe. Les résultats sont transcrits dans le document unique, avec un inventaire par unité de travail (article R4121-1)."
+    "x": "L'employeur évalue les risques pour la santé et la sécurité (article L4121-3 du Code du travail), dans le choix des procédés, des équipements, des substances, des aménagements et de l'organisation des postes. L'évaluation tient compte de l'impact différencié de l'exposition selon le sexe. Les résultats sont transcrits dans le document unique, avec un inventaire par unité de travail, y compris les risques liés aux ambiances thermiques (article R4121-1)."
    },
    {
     "t": "p",
@@ -1182,7 +1182,7 @@
    {
     "t": "liste",
     "x": [
-     "L'inventaire des risques identifiés dans chaque unité de travail (article R4121-1).",
+     "L'inventaire des risques identifiés dans chaque unité de travail, y compris ceux liés aux ambiances thermiques (article R4121-1).",
      "Les résultats de l'évaluation.",
      "Les données collectives utiles à l'évaluation des expositions aux facteurs de risques professionnels et la proportion de salariés exposés au-delà des seuils, en annexe quand l'entreprise est concernée (article R4121-1-1).",
      "Les actions de prévention : programme annuel à partir de 50 salariés, liste d'actions en dessous (article L4121-3-1).",
@@ -1262,7 +1262,7 @@
    },
    {
     "t": "p",
-    "x": "Lorsqu'un CSE existe (il est à mettre en place à partir de 11 salariés pendant 12 mois consécutifs), il est consulté sur le document unique et sur ses mises à jour (article L4121-3). La CSSCT, quand elle existe, contribue à l'évaluation. La consultation n'est pas une simple information : transmets le projet assez tôt, recueille l'avis et garde la trace au procès-verbal. À partir de 50 salariés s'ajoute la consultation sur le programme annuel (article L2312-27)."
+    "x": "Lorsqu'un CSE existe (il est à mettre en place à partir de 11 salariés pendant 12 mois consécutifs), il est consulté sur le document unique et sur ses mises à jour (article L4121-3). La CSSCT, quand elle existe, contribue à l'évaluation. La consultation n'est pas une simple information : transmets le projet assez tôt, recueille l'avis et garde la trace au procès-verbal. À partir de 50 salariés s'ajoute la consultation sur le programme annuel (article L2312-27), selon le délai d'application propre aux attributions du CSE (article L2312-2)."
    },
    {
     "t": "h",
@@ -1583,7 +1583,7 @@
    },
    {
     "t": "p",
-    "x": "Le programme annuel fixe la liste détaillée des mesures de l'année, avec leurs conditions d'exécution, des indicateurs de résultat et l'estimation du coût. Il identifie les ressources mobilisables et comprend un calendrier. Le CSE est consulté sur ce programme dans les entreprises d'au moins 50 salariés (article L2312-27)."
+    "x": "Le programme annuel fixe la liste détaillée des mesures de l'année, avec leurs conditions d'exécution, des indicateurs de résultat et l'estimation du coût. Il identifie les ressources mobilisables et comprend un calendrier. Le CSE est consulté sur ce programme dans les entreprises d'au moins 50 salariés (article L2312-27). Ne confonds pas deux règles : le seuil qui impose le programme (article L4121-3-1) et le délai d'entrée en application des consultations du CSE (article L2312-2)."
    },
    {
     "t": "h",

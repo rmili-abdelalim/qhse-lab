@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1162" viewBox="0 0 720 1162" role="img" aria-labelledby="titre description">
+<title id="titre">Arbitrer avec un budget limité</title><desc id="description">Exemple fictif avec budget de 12 000 €, 9 200 € prioritaires, 1 900 € de stores, reste 900 € et fauteuils de 3 500 € reportés.</desc>
+<rect width="720" height="1162" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Arbitrer avec un budget limité</text>
+<text x="24" y="127" font-size="38" font-weight="700" text-anchor="start" fill="#EDF4FA">Budget : 12 000 €</text>
+<rect x="24.0" y="155" width="380.8" height="90" rx="0" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="214.4" y="212" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">1</text>
+<rect x="404.8" y="155" width="134.4" height="90" rx="0" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="472.0" y="212" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">2</text>
+<rect x="539.2" y="155" width="106.4" height="90" rx="0" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="592.4000000000001" y="212" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">3</text>
+<rect x="645.6" y="155" width="50.4" height="90" rx="0" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="670.8000000000001" y="212" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">4</text>
+<rect x="24" y="267" width="672" height="100" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<circle cx="55" cy="317" r="23" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="55" y="328" font-size="32" font-weight="700" text-anchor="middle" fill="#FFC083">1</text>
+<text x="91" y="325" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Garde-corps</text>
+<text x="676" y="325" font-size="32" font-weight="700" text-anchor="end" fill="#FFC083">6 800 €</text>
+<rect x="24" y="377" width="672" height="100" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<circle cx="55" cy="427" r="23" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="55" y="438" font-size="32" font-weight="700" text-anchor="middle" fill="#FFC083">2</text>
+<text x="91" y="435" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Alerte agents isolés</text>
+<text x="676" y="435" font-size="32" font-weight="700" text-anchor="end" fill="#FFC083">2 400 €</text>
+<rect x="24" y="487" width="672" height="100" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<circle cx="55" cy="537" r="23" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="55" y="548" font-size="32" font-weight="700" text-anchor="middle" fill="#75D1EC">3</text>
+<text x="91" y="545" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Stores</text>
+<text x="676" y="545" font-size="32" font-weight="700" text-anchor="end" fill="#75D1EC">1 900 €</text>
+<rect x="24" y="597" width="672" height="100" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<circle cx="55" cy="647" r="23" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="55" y="658" font-size="32" font-weight="700" text-anchor="middle" fill="#88DBAE">4</text>
+<text x="91" y="655" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Reste</text>
+<text x="676" y="655" font-size="32" font-weight="700" text-anchor="end" fill="#88DBAE">900 €</text>
+<rect x="24" y="717" width="672" height="75" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="765.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Gravité 4 : 9 200 €</text>
+<rect x="24" y="810" width="672" height="188" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="820" width="652" height="59" rx="14" fill="#352B50"/>
+<text x="46" y="853" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Total demandé : 14 600 €</text>
+<text x="46" y="916" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Fauteuils : 3 500 € reportés en deux</text>
+<text x="46" y="957" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">tranches.</text>
+<rect x="24" y="1018" width="672" height="116" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="1066.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Un danger grave et immédiat</text>
+<text x="360.0" y="1107.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">n’attend pas le budget.</text>
+</g></svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="897" viewBox="0 0 720 897" role="img" aria-labelledby="titre description">
+<title id="titre">Quel risque traiter d’abord ?</title><desc id="description">Arbre d’aide à la décision : mise en sécurité immédiate, gravité 4, puis note ; le risque résiduel ne baisse pas la priorité dans la grille pédagogique.</desc>
+<rect width="720" height="897" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Quel risque traiter d’abord ?</text>
+<rect x="24" y="103" width="334" height="132" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="191.0" y="159.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Danger</text>
+<text x="191.0" y="200.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">immédiat ?</text>
+<path d="M358 169 L450 169" fill="none" stroke="#FFC083" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M437.0 177.0 L450 169 L437.0 161.0" fill="none" stroke="#FFC083" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="404" y="151" font-size="32" font-weight="700" text-anchor="middle" fill="#FFC083">Oui</text>
+<rect x="450" y="93" width="246" height="152" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="573.0" y="139.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">1. Mise en</text>
+<text x="573.0" y="180.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">sécurité</text>
+<text x="573.0" y="221.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">immédiate</text>
+<path d="M191 235 L191 313" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M183.0 300.0 L191 313 L199.0 300.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="212" y="280" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Non</text>
+<rect x="24" y="320" width="334" height="132" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="191.0" y="397.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Gravité = 4 ?</text>
+<path d="M358 386 L450 386" fill="none" stroke="#FFC083" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M437.0 394.0 L450 386 L437.0 378.0" fill="none" stroke="#FFC083" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="404" y="368" font-size="32" font-weight="700" text-anchor="middle" fill="#FFC083">Oui</text>
+<rect x="450" y="310" width="246" height="152" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="573.0" y="356.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">2. Traiter</text>
+<text x="573.0" y="397.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">les gravités</text>
+<text x="573.0" y="438.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">4</text>
+<path d="M191 452 L191 530" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M183.0 517.0 L191 530 L199.0 517.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="212" y="497" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Non</text>
+<rect x="24" y="537" width="334" height="132" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="191.0" y="593.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">3. Traiter selon</text>
+<text x="191.0" y="634.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">la note</text>
+<rect x="24" y="695" width="672" height="116" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="743.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Le risque résiduel ne baisse jamais</text>
+<text x="360.0" y="784.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">la priorité.</text>
+<text x="360" y="859" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Convention pédagogique QHSE Lab</text>
+</g></svg>

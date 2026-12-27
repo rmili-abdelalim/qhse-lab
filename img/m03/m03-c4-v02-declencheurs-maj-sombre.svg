@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="751" viewBox="0 0 720 751" role="img" aria-labelledby="titre description">
+<title id="titre">Quand actualiser le DUERP ?</title><desc id="description">Trois déclencheurs : update annuel à partir de 11 salariés, aménagement important et nouvelle information sur un risque.</desc>
+<rect width="720" height="751" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Quand actualiser le DUERP ?</text>
+<rect x="24" y="103" width="672" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="59" rx="14" fill="#173D4D"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Au moins une fois par an</text>
+<text x="46" y="209" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Entreprises d’au moins 11 salariés.</text>
+<rect x="24" y="271" width="672" height="186" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="281" width="652" height="98" rx="14" fill="#352B50"/>
+<text x="46" y="314" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Décision d’aménagement</text>
+<text x="46" y="353" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">important</text>
+<text x="46" y="416" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Toutes les entreprises.</text>
+<rect x="24" y="478" width="672" height="186" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="488" width="652" height="98" rx="14" fill="#1D433A"/>
+<text x="46" y="521" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">Information supplémentaire sur un</text>
+<text x="46" y="560" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">risque</text>
+<text x="46" y="623" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Toutes les entreprises.</text>
+<text x="360" y="713" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Code du travail · R4121-2</text>
+</g></svg>

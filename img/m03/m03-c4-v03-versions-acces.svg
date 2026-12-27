@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1041" viewBox="0 0 720 1041" role="img" aria-labelledby="titre description">
+<title id="titre">Versions et accès au DUERP</title><desc id="description">Conservation des versions au moins quarante ans et principaux bénéficiaires de l’accès.</desc>
+<rect width="720" height="1041" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Versions et accès au DUERP</text>
+<rect x="24" y="103" width="672" height="160" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<text x="48" y="150" font-size="38" font-weight="700" text-anchor="start" fill="#172F43">Conserver ≥ 40 ans</text>
+<path d="M48 195 L672 195" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M659.0 203.0 L672 195 L659.0 187.0" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="243" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Élaboration</text>
+<text x="672" y="243" font-size="32" font-weight="700" text-anchor="end" fill="#006886">40 ans</text>
+<rect x="24" y="287" width="672" height="75" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="360.0" y="335.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Ne jamais antidater</text>
+<text x="24" y="408" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Principaux accès</text>
+<rect x="24" y="428" width="672" height="75" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<text x="360.0" y="476.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Salariés</text>
+<rect x="24" y="513" width="672" height="116" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<text x="360.0" y="561.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Anciens salariés (versions les</text>
+<text x="360.0" y="602.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">concernant)</text>
+<rect x="24" y="639" width="672" height="75" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<text x="360.0" y="687.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Élus du CSE</text>
+<rect x="24" y="724" width="672" height="75" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<text x="360.0" y="772.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Service de santé au travail</text>
+<rect x="24" y="809" width="672" height="75" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<text x="360.0" y="857.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Inspection du travail</text>
+<rect x="24" y="894" width="672" height="75" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<text x="360.0" y="942.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Carsat ou Cramif</text>
+<text x="360" y="1003" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Code du travail · R4121-4 et L4121-3-1</text>
+</g></svg>

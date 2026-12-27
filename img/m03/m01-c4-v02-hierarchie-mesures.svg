@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="850" viewBox="0 0 720 850" role="img" aria-labelledby="titre description">
+<title id="titre">Hiérarchie des mesures</title>
+<desc id="description">Escalier de cinq mesures, de la suppression à la protection individuelle ; synthèse pédagogique distincte des neuf principes légaux.</desc>
+<rect width="720" height="850" rx="28" fill="#F2F5F8"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#172F43">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Hiérarchie des mesures</text>
+<text x="360" y="151" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Du plus au moins efficace ↓</text>
+<rect x="24" y="185" width="672" height="88" rx="15" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<circle cx="63" cy="229" r="25" fill="#FFFFFF" stroke="#206B4B" stroke-width="2"/>
+<text x="63" y="240" font-size="32" font-weight="700" text-anchor="middle" fill="#206B4B">1</text>
+<text x="102" y="240" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Supprimer</text>
+<rect x="53" y="288" width="643" height="88" rx="15" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<circle cx="92" cy="332" r="25" fill="#FFFFFF" stroke="#206B4B" stroke-width="2"/>
+<text x="92" y="343" font-size="32" font-weight="700" text-anchor="middle" fill="#206B4B">2</text>
+<text x="131" y="343" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Remplacer</text>
+<rect x="82" y="391" width="614" height="88" rx="15" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<circle cx="121" cy="435" r="25" fill="#FFFFFF" stroke="#006886" stroke-width="2"/>
+<text x="121" y="446" font-size="32" font-weight="700" text-anchor="middle" fill="#006886">3</text>
+<text x="160" y="446" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Protéger collectivement</text>
+<rect x="111" y="494" width="585" height="88" rx="15" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<circle cx="150" cy="538" r="25" fill="#FFFFFF" stroke="#6C48A2" stroke-width="2"/>
+<text x="150" y="549" font-size="32" font-weight="700" text-anchor="middle" fill="#6C48A2">4</text>
+<text x="189" y="549" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Organiser et instruire</text>
+<rect x="140" y="597" width="556" height="88" rx="15" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<circle cx="179" cy="641" r="25" fill="#FFFFFF" stroke="#A34E14" stroke-width="2"/>
+<text x="179" y="652" font-size="32" font-weight="700" text-anchor="middle" fill="#A34E14">5</text>
+<text x="218" y="633" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">Protéger</text>
+<text x="218" y="668" font-size="32" font-weight="700" text-anchor="start" fill="#172F43">individuellement</text>
+<text x="360" y="733" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Synthèse pédagogique, distincte des</text>
+<text x="360" y="775" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">neuf principes légaux.</text>
+</g></svg>

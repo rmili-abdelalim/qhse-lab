@@ -8,7 +8,7 @@ Effectif | Forme attendue
 Moins de 50 salariés | Liste d'actions de prévention et de protection, consignée dans le document unique
 50 salariés et plus | Programme annuel de prévention des risques professionnels et d'amélioration des conditions de travail (PAPRIPACT)
 
-Le programme annuel fixe la liste détaillée des mesures de l'année, avec leurs conditions d'exécution, des indicateurs de résultat et l'estimation du coût. Il identifie les ressources mobilisables et comprend un calendrier. Le CSE est consulté sur ce programme dans les entreprises d'au moins 50 salariés (article L2312-27).
+Le programme annuel fixe la liste détaillée des mesures de l'année, avec leurs conditions d'exécution, des indicateurs de résultat et l'estimation du coût. Il identifie les ressources mobilisables et comprend un calendrier. Le CSE est consulté sur ce programme dans les entreprises d'au moins 50 salariés (article L2312-27). Ne confonds pas deux règles : le seuil qui impose le programme (article L4121-3-1) et le délai d'entrée en application des consultations du CSE (article L2312-2).
 
 ## Une mesure bien définie
 - Quoi : une action observable, pas « sensibiliser ».

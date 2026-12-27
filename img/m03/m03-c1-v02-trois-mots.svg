@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="767" viewBox="0 0 720 767" role="img" aria-labelledby="titre description">
+<title id="titre">Trois mots à ne pas confondre</title><desc id="description">Exemple pédagogique associant un danger électrique, une situation d’exposition et le risque d’électrisation pendant la ronde.</desc>
+<rect width="720" height="767" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Trois mots à ne pas confondre</text>
+<rect x="24" y="103" width="672" height="147" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="59" rx="14" fill="#FFF0E1"/>
+<text x="360.0" y="146" font-size="32" font-weight="700" text-anchor="middle" fill="#A34E14">Danger</text>
+<text x="360.0" y="209" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Conducteur électrique sous tension.</text>
+<path d="M360 251 L360 284" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.0 271.0 L360 284 L368.0 271.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="286" width="672" height="229" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="296" width="652" height="59" rx="14" fill="#E5F4F8"/>
+<text x="360.0" y="329" font-size="32" font-weight="700" text-anchor="middle" fill="#006886">Situation d’exposition</text>
+<text x="360.0" y="392" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Un agent entre dans un local avec de</text>
+<text x="360.0" y="433" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">l’eau au sol, près du conducteur sous</text>
+<text x="360.0" y="474" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">tension.</text>
+<path d="M360 516 L360 549" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.0 536.0 L360 549 L368.0 536.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="551" width="672" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="561" width="652" height="59" rx="14" fill="#F2EBFA"/>
+<text x="360.0" y="594" font-size="32" font-weight="700" text-anchor="middle" fill="#6C48A2">Risque</text>
+<text x="360.0" y="657" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Électrisation pendant la ronde :</text>
+<text x="360.0" y="698" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">dommage possible et probabilité.</text>
+</g></svg>

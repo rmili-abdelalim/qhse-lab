@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1084" viewBox="0 0 720 1084" role="img" aria-labelledby="titre description">
+<title id="titre">Gravité × fréquence</title><desc id="description">Matrice à quatre degrés, avec résultats, niveaux de risque écrits et grille pédagogique.</desc>
+<rect width="720" height="1084" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Gravité × fréquence</text>
+<text x="360" y="123" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Fréquence →</text>
+<text x="191.0" y="173" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">1</text>
+<text x="331.0" y="173" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">2</text>
+<text x="471.0" y="173" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">3</text>
+<text x="611.0" y="173" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">4</text>
+<text x="26" y="173" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">G</text>
+<text x="53" y="247" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">4</text>
+<rect x="126" y="188" width="130" height="92" rx="12" fill="#173D4D" stroke="#34495B" stroke-width="2"/>
+<text x="171" y="246" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">4</text>
+<text x="226" y="246" font-size="32" font-weight="700" text-anchor="middle" fill="#75D1EC">M</text>
+<rect x="266" y="188" width="130" height="92" rx="12" fill="#352B50" stroke="#34495B" stroke-width="2"/>
+<text x="311" y="246" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">8</text>
+<text x="366" y="246" font-size="32" font-weight="700" text-anchor="middle" fill="#C3ABFA">E</text>
+<rect x="406" y="188" width="130" height="92" rx="12" fill="#4B3427" stroke="#34495B" stroke-width="2"/>
+<text x="451" y="246" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">12</text>
+<text x="506" y="246" font-size="32" font-weight="700" text-anchor="middle" fill="#FFC083">C</text>
+<rect x="546" y="188" width="130" height="92" rx="12" fill="#4B3427" stroke="#34495B" stroke-width="2"/>
+<text x="591" y="246" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">16</text>
+<text x="646" y="246" font-size="32" font-weight="700" text-anchor="middle" fill="#FFC083">C</text>
+<text x="53" y="351" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">3</text>
+<rect x="126" y="292" width="130" height="92" rx="12" fill="#1D433A" stroke="#34495B" stroke-width="2"/>
+<text x="171" y="350" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">3</text>
+<text x="226" y="350" font-size="32" font-weight="700" text-anchor="middle" fill="#88DBAE">F</text>
+<rect x="266" y="292" width="130" height="92" rx="12" fill="#173D4D" stroke="#34495B" stroke-width="2"/>
+<text x="311" y="350" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">6</text>
+<text x="366" y="350" font-size="32" font-weight="700" text-anchor="middle" fill="#75D1EC">M</text>
+<rect x="406" y="292" width="130" height="92" rx="12" fill="#352B50" stroke="#34495B" stroke-width="2"/>
+<text x="451" y="350" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">9</text>
+<text x="506" y="350" font-size="32" font-weight="700" text-anchor="middle" fill="#C3ABFA">E</text>
+<rect x="546" y="292" width="130" height="92" rx="12" fill="#4B3427" stroke="#34495B" stroke-width="2"/>
+<text x="591" y="350" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">12</text>
+<text x="646" y="350" font-size="32" font-weight="700" text-anchor="middle" fill="#FFC083">C</text>
+<text x="53" y="455" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">2</text>
+<rect x="126" y="396" width="130" height="92" rx="12" fill="#1D433A" stroke="#34495B" stroke-width="2"/>
+<text x="171" y="454" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">2</text>
+<text x="226" y="454" font-size="32" font-weight="700" text-anchor="middle" fill="#88DBAE">F</text>
+<rect x="266" y="396" width="130" height="92" rx="12" fill="#173D4D" stroke="#34495B" stroke-width="2"/>
+<text x="311" y="454" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">4</text>
+<text x="366" y="454" font-size="32" font-weight="700" text-anchor="middle" fill="#75D1EC">M</text>
+<rect x="406" y="396" width="130" height="92" rx="12" fill="#173D4D" stroke="#34495B" stroke-width="2"/>
+<text x="451" y="454" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">6</text>
+<text x="506" y="454" font-size="32" font-weight="700" text-anchor="middle" fill="#75D1EC">M</text>
+<rect x="546" y="396" width="130" height="92" rx="12" fill="#352B50" stroke="#34495B" stroke-width="2"/>
+<text x="591" y="454" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">8</text>
+<text x="646" y="454" font-size="32" font-weight="700" text-anchor="middle" fill="#C3ABFA">E</text>
+<text x="53" y="559" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">1</text>
+<rect x="126" y="500" width="130" height="92" rx="12" fill="#1D433A" stroke="#34495B" stroke-width="2"/>
+<text x="171" y="558" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">1</text>
+<text x="226" y="558" font-size="32" font-weight="700" text-anchor="middle" fill="#88DBAE">F</text>
+<rect x="266" y="500" width="130" height="92" rx="12" fill="#1D433A" stroke="#34495B" stroke-width="2"/>
+<text x="311" y="558" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">2</text>
+<text x="366" y="558" font-size="32" font-weight="700" text-anchor="middle" fill="#88DBAE">F</text>
+<rect x="406" y="500" width="130" height="92" rx="12" fill="#1D433A" stroke="#34495B" stroke-width="2"/>
+<text x="451" y="558" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">3</text>
+<text x="506" y="558" font-size="32" font-weight="700" text-anchor="middle" fill="#88DBAE">F</text>
+<rect x="546" y="500" width="130" height="92" rx="12" fill="#173D4D" stroke="#34495B" stroke-width="2"/>
+<text x="591" y="558" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">4</text>
+<text x="646" y="558" font-size="32" font-weight="700" text-anchor="middle" fill="#75D1EC">M</text>
+<text x="24" y="638" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">G = gravité · Note = G × fréquence</text>
+<rect x="24" y="654" width="672" height="73" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="701.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">F · Faible : 1 à 3</text>
+<rect x="24" y="743" width="672" height="73" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="790.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">M · Modéré : 4 à 6</text>
+<rect x="24" y="832" width="672" height="73" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="879.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">E · Élevé : 8 à 9</text>
+<rect x="24" y="921" width="672" height="73" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="968.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">C · Critique : 12 à 16</text>
+<text x="360" y="1046" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Grille pédagogique QHSE Lab</text>
+</g></svg>

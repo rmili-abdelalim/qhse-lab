@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="872" viewBox="0 0 720 872" role="img" aria-labelledby="titre description">
+<title id="titre">Découper en unités de travail</title><desc id="description">Comparaison des découpages par métier, lieu et activité, avec avantages et limites.</desc>
+<rect width="720" height="872" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Découper en unités de travail</text>
+<rect x="24" y="103" width="672" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="59" rx="14" fill="#E5F4F8"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Métier</text>
+<text x="46" y="209" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Atout : parle aux équipes.</text>
+<text x="46" y="250" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Limite : oublie les lieux partagés.</text>
+<rect x="24" y="308" width="672" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="318" width="652" height="59" rx="14" fill="#F2EBFA"/>
+<text x="46" y="351" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Lieu</text>
+<text x="46" y="414" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Atout : rien n’échappe sur le plan.</text>
+<text x="46" y="455" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Limite : oublie l’organisation et la nuit.</text>
+<rect x="24" y="513" width="672" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="523" width="652" height="59" rx="14" fill="#E5F3EA"/>
+<text x="46" y="556" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Activité</text>
+<text x="46" y="619" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Atout : suit le travail réel.</text>
+<text x="46" y="660" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Limite : demande plus d’observation.</text>
+<rect x="24" y="728" width="672" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="776.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Un découpage mixte est souvent le</text>
+<text x="360.0" y="817.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">plus juste.</text>
+</g></svg>

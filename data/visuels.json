@@ -297,5 +297,167 @@
     }
    ]
   }
+ },
+ "3-1": {
+  "tete": {
+   "l": "img/m03/m03-c1-v01-boucle-demarche.svg",
+   "d": "img/m03/m03-c1-v01-boucle-demarche-sombre.svg",
+   "w": 720,
+   "h": 755,
+   "alt": "Boucle de cinq étapes : préparer, découper, identifier et analyser, décider les actions, suivre et mettre à jour."
+  },
+  "sections": {
+   "Trois mots à ne pas confondre": [
+    {
+     "l": "img/m03/m03-c1-v02-trois-mots.svg",
+     "d": "img/m03/m03-c1-v02-trois-mots-sombre.svg",
+     "w": 720,
+     "h": 767,
+     "alt": "Exemple pédagogique associant un danger électrique, une situation d’exposition et le risque d’électrisation pendant la ronde."
+    }
+   ],
+   "Découper en unités de travail": [
+    {
+     "l": "img/m03/m03-c1-v03-decoupage-unites.svg",
+     "d": "img/m03/m03-c1-v03-decoupage-unites-sombre.svg",
+     "w": 720,
+     "h": 872,
+     "alt": "Comparaison des découpages par métier, lieu et activité, avec avantages et limites."
+    }
+   ],
+   "Les neuf principes, boussole de la décision": [
+    {
+     "l": "img/m03/m01-c4-v02-hierarchie-mesures.svg",
+     "d": "img/m03/m01-c4-v02-hierarchie-mesures-sombre.svg",
+     "w": 720,
+     "h": 850,
+     "alt": "Escalier de cinq mesures, de la suppression à la protection individuelle ; synthèse pédagogique distincte des neuf principes légaux."
+    }
+   ]
+  }
+ },
+ "3-2": {
+  "tete": {
+   "l": "img/m03/m03-c2-v01-trois-sources.svg",
+   "d": "img/m03/m03-c2-v01-trois-sources-sombre.svg",
+   "w": 720,
+   "h": 753,
+   "alt": "Observation, dialogue avec les salariés et traces écrites convergent vers le travail réel, comparé au prescrit."
+  },
+  "sections": {
+   "Observer sans piéger": [
+    {
+     "l": "img/m03/m03-c2-v02-observer-sans-pieger-800.webp",
+     "d": "img/m03/m03-c2-v02-observer-sans-pieger-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "En ronde de nuit, un observateur explique sa démarche, observe l'agent à distance en notant sur un carnet puis échange avec lui.",
+     "g": "img/m03/m03-c2-v02-observer-sans-pieger-1600.webp",
+     "legende": "Expliquer, observer sans piéger, échanger sur le travail réel."
+    }
+   ],
+   "Incendie : immeuble tertiaire et ERP": [
+    {
+     "l": "img/m03/m03-c2-v03-porte-coupe-feu-800.webp",
+     "d": "img/m03/m03-c2-v03-porte-coupe-feu-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Avant : porte coupe-feu maintenue ouverte par un extincteur au sol. Après : porte fermée et extincteur replacé sur son support.",
+     "g": "img/m03/m03-c2-v03-porte-coupe-feu-1600.webp",
+     "legende": "Une porte coupe-feu ne se cale pas avec un objet ; retirer le calage indu selon la procédure et vérifier la fermeture."
+    }
+   ]
+  }
+ },
+ "3-3": {
+  "tete": {
+   "l": "img/m03/m03-c3-v01-matrice-niveaux.svg",
+   "d": "img/m03/m03-c3-v01-matrice-niveaux-sombre.svg",
+   "w": 720,
+   "h": 1084,
+   "alt": "Matrice à quatre degrés, avec résultats, niveaux de risque écrits et grille pédagogique.",
+   "legende": "Coefficients et niveaux : convention pédagogique propre à QHSE Lab, ni norme ni méthode réglementaire."
+  },
+  "sections": {
+   "Les limites du produit": [
+    {
+     "l": "img/m03/m03-c3-v02-ordre-de-traitement.svg",
+     "d": "img/m03/m03-c3-v02-ordre-de-traitement-sombre.svg",
+     "w": 720,
+     "h": 897,
+     "alt": "Arbre d’aide à la décision : mise en sécurité immédiate, gravité 4, puis note ; le risque résiduel ne baisse pas la priorité dans la grille pédagogique.",
+     "legende": "Ordre de priorité propre à QHSE Lab. Un danger grave et immédiat est mis en sécurité sans attendre la cotation."
+    }
+   ],
+   "La maîtrise, à part": [
+    {
+     "l": "img/m03/m03-c3-v03-risque-residuel.svg",
+     "d": "img/m03/m03-c3-v03-risque-residuel-sombre.svg",
+     "w": 720,
+     "h": 902,
+     "alt": "Exemple rampe de parking : score brut 12 puis résiduel 9 avec maîtrise partielle, sans changement de priorité gravité 4."
+    }
+   ]
+  }
+ },
+ "3-4": {
+  "tete": {
+   "l": "img/m03/m03-c4-v01-contenu-duerp.svg",
+   "d": "img/m03/m03-c4-v01-contenu-duerp-sombre.svg",
+   "w": 720,
+   "h": 1339,
+   "alt": "Inventaire et résultats de l’évaluation, annexe d’exposition, suites en actions ; bonnes pratiques distinctes."
+  },
+  "sections": {
+   "Quand le mettre à jour": [
+    {
+     "l": "img/m03/m03-c4-v02-declencheurs-maj.svg",
+     "d": "img/m03/m03-c4-v02-declencheurs-maj-sombre.svg",
+     "w": 720,
+     "h": 751,
+     "alt": "Trois déclencheurs : update annuel à partir de 11 salariés, aménagement important et nouvelle information sur un risque."
+    }
+   ],
+   "Conserver les versions": [
+    {
+     "l": "img/m03/m03-c4-v03-versions-acces.svg",
+     "d": "img/m03/m03-c4-v03-versions-acces-sombre.svg",
+     "w": 720,
+     "h": 1041,
+     "alt": "Conservation des versions au moins quarante ans et principaux bénéficiaires de l’accès."
+    }
+   ]
+  }
+ },
+ "3-5": {
+  "tete": {
+   "l": "img/m03/m03-c5-v01-du-duerp-au-terrain.svg",
+   "d": "img/m03/m03-c5-v01-du-duerp-au-terrain-sombre.svg",
+   "w": 720,
+   "h": 825,
+   "alt": "Cycle de prévention : priorités, mesures, moyens et calendrier, réalisation, vérification, retour au document unique."
+  },
+  "sections": {
+   "Liste d'actions ou PAPRIPACT": [
+    {
+     "l": "img/m03/m03-c5-v02-liste-ou-papripact.svg",
+     "d": "img/m03/m03-c5-v02-liste-ou-papripact-sombre.svg",
+     "w": 720,
+     "h": 1051,
+     "alt": "Arbre du seuil de cinquante salariés et contenu du programme annuel, à distinguer du régime des consultations CSE.",
+     "legende": "Le seuil du programme (L4121-3-1) et le délai d’application des consultations du CSE (L2312-2, L2312-27) sont deux règles distinctes."
+    }
+   ],
+   "Choisir avec un budget limité": [
+    {
+     "l": "img/m03/m03-c5-v03-budget-priorites.svg",
+     "d": "img/m03/m03-c5-v03-budget-priorites-sombre.svg",
+     "w": 720,
+     "h": 1162,
+     "alt": "Exemple fictif avec budget de 12 000 €, 9 200 € prioritaires, 1 900 € de stores, reste 900 € et fauteuils de 3 500 € reportés.",
+     "legende": "Exemple d’arbitrage fictif : reporter une dépense ne permet jamais de différer la mise en sécurité d’un danger grave et immédiat."
+    }
+   ]
+  }
  }
 }

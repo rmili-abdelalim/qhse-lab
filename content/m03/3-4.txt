@@ -3,7 +3,7 @@ Le document unique rassemble l'évaluation et les décisions. Il n'est utile que
 @img contenu | Le document unique contient : inventaire par unité de travail, cotation et justification, actions, données d'exposition collectives, date et version | Le tableau n'est qu'une partie du dossier.
 
 ## Ce qu'il contient
-- L'inventaire des risques identifiés dans chaque unité de travail (article R4121-1).
+- L'inventaire des risques identifiés dans chaque unité de travail, y compris ceux liés aux ambiances thermiques (article R4121-1).
 - Les résultats de l'évaluation.
 - Les données collectives utiles à l'évaluation des expositions aux facteurs de risques professionnels et la proportion de salariés exposés au-delà des seuils, en annexe quand l'entreprise est concernée (article R4121-1-1).
 - Les actions de prévention : programme annuel à partir de 50 salariés, liste d'actions en dessous (article L4121-3-1).
@@ -35,7 +35,7 @@ Le document est tenu à disposition des salariés, des anciens salariés pour le
 Aucun nom associé à une maladie, à un traitement ou à une aptitude. Aucune donnée médicale. Le document parle de situations de travail.
 
 ## Le CSE est consulté
-Lorsqu'un CSE existe (il est à mettre en place à partir de 11 salariés pendant 12 mois consécutifs), il est consulté sur le document unique et sur ses mises à jour (article L4121-3). La CSSCT, quand elle existe, contribue à l'évaluation. La consultation n'est pas une simple information : transmets le projet assez tôt, recueille l'avis et garde la trace au procès-verbal. À partir de 50 salariés s'ajoute la consultation sur le programme annuel (article L2312-27).
+Lorsqu'un CSE existe (il est à mettre en place à partir de 11 salariés pendant 12 mois consécutifs), il est consulté sur le document unique et sur ses mises à jour (article L4121-3). La CSSCT, quand elle existe, contribue à l'évaluation. La consultation n'est pas une simple information : transmets le projet assez tôt, recueille l'avis et garde la trace au procès-verbal. À partir de 50 salariés s'ajoute la consultation sur le programme annuel (article L2312-27), selon le délai d'application propre aux attributions du CSE (article L2312-2).
 
 ## Les sanctions
 @tab Trois voies à ne pas confondre.

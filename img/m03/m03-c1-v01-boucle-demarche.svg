@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="755" viewBox="0 0 720 755" role="img" aria-labelledby="titre description">
+<title id="titre">La démarche d’évaluation</title><desc id="description">Boucle de cinq étapes : préparer, découper, identifier et analyser, décider les actions, suivre et mettre à jour.</desc>
+<rect width="720" height="755" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">La démarche d’évaluation</text>
+<rect x="24" y="103" width="602" height="75" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="325.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">1. Préparer</text>
+<path d="M325 181 L325 212" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M317.0 199.0 L325 212 L333.0 199.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="214" width="602" height="116" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="325.0" y="262.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">2. Découper en unités de</text>
+<text x="325.0" y="303.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">travail</text>
+<path d="M325 333 L325 364" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M317.0 351.0 L325 364 L333.0 351.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="366" width="602" height="75" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="325.0" y="414.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">3. Identifier et analyser</text>
+<path d="M325 444 L325 475" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M317.0 462.0 L325 475 L333.0 462.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="477" width="602" height="75" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="325.0" y="525.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">4. Décider les actions</text>
+<path d="M325 555 L325 586" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M317.0 573.0 L325 586 L333.0 573.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="588" width="602" height="75" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="325.0" y="636.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">5. Suivre et mettre à jour</text>
+<path d="M626 625 H681 V140 H646" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M646 140 L626 140" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M639.0 132.0 L626 140 L639.0 148.0" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="717" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Puis recommencer</text>
+</g></svg>

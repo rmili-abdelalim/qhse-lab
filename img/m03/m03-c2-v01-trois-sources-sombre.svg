@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="753" viewBox="0 0 720 753" role="img" aria-labelledby="titre description">
+<title id="titre">Trois sources du travail réel</title><desc id="description">Observation, dialogue avec les salariés et traces écrites convergent vers le travail réel, comparé au prescrit.</desc>
+<rect width="720" height="753" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Trois sources du travail réel</text>
+<rect x="24" y="103" width="430" height="102" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="239.0" y="144.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Observer sur le</text>
+<text x="239.0" y="185.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">terrain</text>
+<path d="M454 154 H486" fill="none" stroke="#75D1EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="239" width="430" height="102" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="239.0" y="301.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Écouter les salariés</text>
+<path d="M454 290 H486" fill="none" stroke="#C3ABFA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="375" width="430" height="102" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="239.0" y="437.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Lire les traces écrites</text>
+<path d="M454 426 H486" fill="none" stroke="#88DBAE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M486 154 V426" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M486 290 L510 290" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M497.0 298.0 L510 290 L497.0 282.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="510" y="229" width="186" height="124" rx="22" fill="#DCECF8"/>
+<text x="603.0" y="281.7" font-size="32" font-weight="700" text-anchor="middle" fill="#142D42">Travail</text>
+<text x="603.0" y="322.7" font-size="32" font-weight="700" text-anchor="middle" fill="#142D42">réel</text>
+<rect x="24" y="503" width="672" height="90" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<text x="360.0" y="559.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Travail prescrit (consigne)</text>
+<rect x="24" y="609" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="657.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Un écart est une information, pas</text>
+<text x="360.0" y="698.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">une faute.</text>
+</g></svg>

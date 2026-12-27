@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="825" viewBox="0 0 720 825" role="img" aria-labelledby="titre description">
+<title id="titre">Du DUERP au terrain</title><desc id="description">Cycle de prévention : priorités, mesures, moyens et calendrier, réalisation, vérification, retour au document unique.</desc>
+<rect width="720" height="825" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Du DUERP au terrain</text>
+<rect x="24" y="103" width="602" height="75" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="325.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">1. Priorités</text>
+<path d="M325 181 L325 212" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M317.0 199.0 L325 212 L333.0 199.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="214" width="602" height="75" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="325.0" y="262.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">2. Mesures</text>
+<path d="M325 292 L325 323" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M317.0 310.0 L325 323 L333.0 310.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="325" width="602" height="75" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="325.0" y="373.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">3. Moyens et calendrier</text>
+<path d="M325 403 L325 434" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M317.0 421.0 L325 434 L333.0 421.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="436" width="602" height="75" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="325.0" y="484.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">4. Réalisation</text>
+<path d="M325 514 L325 545" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M317.0 532.0 L325 545 L333.0 532.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="547" width="602" height="75" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="325.0" y="595.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">5. Vérification de l’efficacité</text>
+<path d="M325 625 L325 656" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M317.0 643.0 L325 656 L333.0 643.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="658" width="602" height="75" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="325.0" y="706.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">6. Retour au document unique</text>
+<path d="M626 695 H681 V140 H646" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M646 140 L626 140" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M639.0 132.0 L626 140 L639.0 148.0" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="787" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Puis recommencer</text>
+</g></svg>
