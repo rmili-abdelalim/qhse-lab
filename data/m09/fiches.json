@@ -1,0 +1,121 @@
+[
+ {
+  "cours": "9-1",
+  "titre": "Aspects et impacts",
+  "points": [
+   "L’aspect interagit ; l’impact est la modification.",
+   "Normal, anormal, urgence.",
+   "Les critères sont définis par l’organisme.",
+   "Une obligation mal maîtrisée reste significative."
+  ],
+  "questions": [
+   [
+    "Aspect ?",
+    "Ce qui interagit."
+   ],
+   [
+    "Impact ?",
+    "La modification."
+   ],
+   [
+    "Conditions ?",
+    "Normales, anormales, urgence."
+   ]
+  ]
+ },
+ {
+  "cours": "9-2",
+  "titre": "Droit de l'environnement et installations classées",
+  "points": [
+   "ICPE : relever rubriques et seuils avant de conclure.",
+   "Charge × potentiel ÷ 1 000.",
+   "Extincteurs avec PFAS : inventaire et remplacement avant 2030.",
+   "OPERAT : déclaration au plus tard le 30 septembre."
+  ],
+  "questions": [
+   [
+    "Tonnes éq. CO2 ?",
+    "kg × potentiel ÷ 1 000."
+   ],
+   [
+    "Régimes ICPE ?",
+    "Déclaration, enregistrement, autorisation."
+   ],
+   [
+    "OPERAT ?",
+    "30 septembre."
+   ]
+  ]
+ },
+ {
+  "cours": "9-3",
+  "titre": "Déchets, eau, air, sols et énergie",
+  "points": [
+   "Le producteur reste responsable jusqu’au traitement final.",
+   "Déchets dangereux : Trackdéchets.",
+   "Une donnée manquante n’est pas un zéro.",
+   "Aucune économie ne touche aux équipements de sécurité."
+  ],
+  "questions": [
+   [
+    "Qui reste responsable ?",
+    "Le producteur ou détenteur."
+   ],
+   [
+    "Dangereux ?",
+    "Trackdéchets."
+   ],
+   [
+    "Eaux d’extinction ?",
+    "Savoir où elles vont, à l’avance."
+   ]
+  ]
+ },
+ {
+  "cours": "9-4",
+  "titre": "ISO 14001:2026 et cycle de vie",
+  "points": [
+   "Publiée le 15 avril 2026.",
+   "Certificats 2015 : fin au 30 avril 2029.",
+   "Contexte environnemental élargi et changements planifiés.",
+   "Un certificat ne prouve pas la conformité de chaque installation."
+  ],
+  "questions": [
+   [
+    "Publication ?",
+    "15 avril 2026."
+   ],
+   [
+    "Transition ?",
+    "30 avril 2029."
+   ],
+   [
+    "Exigences ?",
+    "Articles 4 à 10."
+   ]
+  ]
+ },
+ {
+  "cours": "9-5",
+  "titre": "RSE, climat et durabilité",
+  "points": [
+   "ISO 26000 : lignes directrices, pas de certification.",
+   "CSRD : plus de 1 000 salariés et 450 M€.",
+   "Toute affirmation a une preuve, une date, un périmètre."
+  ],
+  "questions": [
+   [
+    "ISO 26000 ?",
+    "Lignes directrices."
+   ],
+   [
+    "CSRD ?",
+    "1 000 salariés et 450 M€."
+   ],
+   [
+    "Allégation ?",
+    "Preuve, date, périmètre."
+   ]
+  ]
+ }
+]

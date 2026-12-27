@@ -160,3 +160,7 @@ etapes('participation', ['Informer', 'Consulter', 'Faire participer', 'Décider'
 etapes('hierarchie', ['Supprimer le danger', 'Substituer', 'Protections collectives', 'Organisation et consignes', 'Équipements individuels'], 'Du plus efficace au moins efficace')
 etapes('soustraitance', ['Choisir', 'Informer', 'Inspection commune', 'Coordonner', 'Contrôler et réceptionner'], 'Un plan quand il est requis')
 etapes('arbre', ['Secourir et préserver', 'Recueillir les faits', 'Construire l’arbre', 'Choisir les mesures', 'Vérifier et partager'], 'Des faits, pas des fautes')
+etapes('iso14001', ['Contexte', 'Aspects et impacts', 'Objectifs et actions', 'Maîtrise au quotidien', 'Mesurer et revoir'], 'Puis on améliore')
+etapes('cycledevie', ['Acheter', 'Transporter', 'Installer et exploiter', 'Maintenir', 'Déposer et traiter'], 'Regarder avant et après le site', fleches=True)
+etapes('dechets', ['Éviter', 'Réemployer', 'Recycler', 'Valoriser', 'Éliminer'], 'L’ordre de priorité des déchets')
+colonnes('rse', 'Trois choses différentes', [('ISO 14001', 'Exigences d’un système, avec certificat'), ('ISO 26000', 'Lignes directrices RSE, sans certification'), ('CSRD', 'Obligation de rapport pour les très grandes entreprises')], 'Ne pas les confondre')

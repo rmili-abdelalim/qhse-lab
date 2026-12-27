@@ -1,0 +1,63 @@
+La RSE, responsabilité sociétale des entreprises, est la façon dont une organisation répond des effets de ses décisions sur la société et l'environnement. Elle est plus large que l'ISO 14001 et se prête à l'affichage sans preuve : ce cours apprend à distinguer.
+
+@img rse | ISO 14001, ISO 26000 et CSRD | Une exigence, des lignes directrices, une obligation de rapport.
+
+## Les repères
+L'ISO 26000 donne des lignes directrices autour de sept questions centrales : gouvernance, droits de l'homme, relations et conditions de travail, environnement, loyauté des pratiques, consommateurs, communautés et développement local. Elle n'est pas destinée à la certification.
+
+En droit français, la société est gérée dans son intérêt social en prenant en considération les enjeux sociaux et environnementaux de son activité (article 1833 du Code civil).
+
+## La durabilité en Europe
+La directive CSRD organise un rapport de durabilité. La directive (UE) 2026/470, dite Omnibus I, a relevé les seuils : plus de 1 000 salariés et plus de 450 millions d'euros de chiffre d'affaires net, les deux ensemble. Vérifie la transposition française et le calendrier qui concernent l'entreprise. Les autres peuvent publier volontairement, par exemple avec le référentiel VSME, et reçoivent souvent des demandes de leurs grands clients.
+
+## Climat
+Les émissions se comptent en équivalent CO2, en distinguant les émissions directes (gazole, fuites de fluides), indirectes liées à l'énergie achetée, et les autres émissions indirectes (achats, déplacements, déchets). Calcul : donnée d'activité × facteur d'émission, avec la source et l'année du facteur. Exemple avec un facteur fictif de 3 kg par litre : 400 litres de gazole donnent 1 200 kg.
+
+Atténuer, c'est réduire les émissions ; s'adapter, c'est se préparer aux effets : chaleur dans les locaux techniques, inondation d'un sous-sol, tension sur l'eau.
+
+## Éviter l'écoblanchiment
+@tab Rendre une affirmation vérifiable.
+Affirmation floue | Version prouvable
+Bâtiment vert | Consommation de 115 kWh par m² en 2026, méthode jointe
+Zéro déchet | 65 % valorisés sur 18 tonnes, bordereaux à l'appui
+Neutre en carbone | Périmètre, réductions réelles et compensation séparés
+
+## Le social compte aussi
+Conditions de travail des prestataires, horaires de nuit, formation, achats responsables. Une action environnementale qui fait peser un risque sur les agents n'est pas une réussite.
+
+## La sécurité incendie dans la durabilité
+Une protection incendie fiable évite des destructions, des fumées et des eaux polluées. Elle se défend comme un sujet de durabilité, sans maquiller une obligation réglementaire en action volontaire.
+
+@cas La brochure du campus
+Le service communication veut écrire « campus neutre en carbone » grâce à l'achat de crédits.
+? Que demandes-tu ?
+= Le périmètre, les émissions mesurées, les réductions réalisées, la nature des crédits et le droit de formuler cette allégation.
+? Que proposes-tu à la place ?
+= Une phrase précise et datée sur les réductions mesurées, sans mot absolu.
+
+@exo S'entraîner
+? Fuite de fluide d'un groupe froid : quelle catégorie d'émission ?
+= Une émission directe.
+? Une entreprise de 1 200 salariés et 200 millions d'euros de chiffre d'affaires est-elle au-dessus des deux seuils ?
+= Non : les salariés dépassent 1 000, le chiffre d'affaires reste sous 450 millions.
+
+@liv Fiche d'action RSE
+Exemple fictif : éclairage des parkings
+Rubrique | Contenu | Preuve
+Objectif | −25 % sur l'éclairage en un an | Sous-compteur
+Garde-fou | Niveaux d'éclairement et sécurité maintenus | Mesures et visite de nuit
+Parties associées | Agents, locataires, mainteneur | Compte rendu
+Limite | Occupation variable | Note de méthode
+@fin
+
+## Professional English
+Corporate social responsibility | Responsabilité sociétale des entreprises
+Greenwashing | Écoblanchiment
+Climate change adaptation | Adaptation au changement climatique
+"What evidence supports this claim?" | « Quelle preuve appuie cette affirmation ? »
+
+## Bureautique
+Fais un tableau d'indicateurs avec unité, source, année et personne responsable sur chaque ligne.
+
+## Production personnelle (25 min)
+Réécris trois slogans environnementaux inventés en affirmations vérifiables.

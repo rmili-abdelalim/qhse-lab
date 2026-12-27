@@ -44,7 +44,7 @@ export function vueVerifications() {
 }
 
 export function vueScenario(scenarios, id) {
-  const n = ['ecart', 'audit'].includes(id) ? 7 : ['accident', 'intervention'].includes(id) ? 8 : 6;
+  const n = ['ecart', 'audit'].includes(id) ? 7 : ['accident', 'intervention'].includes(id) ? 8 : ['deversement', 'dechets'].includes(id) ? 9 : 6;
   const s = scenarios.find((x) => x.id === id);
   if (!s) return null;
   const zone = el('div');

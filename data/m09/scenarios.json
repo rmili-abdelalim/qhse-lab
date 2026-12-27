@@ -1,0 +1,184 @@
+[
+ {
+  "id": "deversement",
+  "titre": "Gazole près de l’avaloir",
+  "contexte": "Local de la pompe, campus fictif.",
+  "etapes": [
+   {
+    "heure": "6 h 00",
+    "situation": "Du gazole s’étend vers un avaloir pendant un essai.",
+    "choix": [
+     {
+      "texte": "Alerter, écarter toute source d’inflammation et contenir si c’est sans danger",
+      "points": 2,
+      "retour": "Les personnes puis le milieu."
+     },
+     {
+      "texte": "Rincer à grande eau",
+      "points": 0,
+      "retour": "Le polluant part dans le réseau."
+     },
+     {
+      "texte": "Finir l’essai puis voir",
+      "points": 0,
+      "retour": "La fuite continue."
+     }
+    ]
+   },
+   {
+    "heure": "6 h 10",
+    "situation": "La pompe doit être arrêtée pour réparer.",
+    "choix": [
+     {
+      "texte": "Signaler la pompe indisponible et déclencher les mesures compensatoires",
+      "points": 2,
+      "retour": "La protection incendie reste traitée."
+     },
+     {
+      "texte": "Ne rien dire avant réparation",
+      "points": 0,
+      "retour": "Protection perdue cachée."
+     },
+     {
+      "texte": "Remettre en service sans réparer",
+      "points": 0,
+      "retour": "La fuite reprend."
+     }
+    ]
+   },
+   {
+    "heure": "7 h 00",
+    "situation": "Les absorbants sont souillés.",
+    "choix": [
+     {
+      "texte": "Les stocker comme déchets dangereux et les faire suivre",
+      "points": 2,
+      "retour": "Filière et traçabilité."
+     },
+     {
+      "texte": "Les jeter aux ordures",
+      "points": 0,
+      "retour": "Filière interdite."
+     },
+     {
+      "texte": "Les laisser sur place",
+      "points": 1,
+      "retour": "Contenu, mais pas traité."
+     }
+    ]
+   },
+   {
+    "heure": "J + 2",
+    "situation": "La direction demande de classer l’affaire.",
+    "choix": [
+     {
+      "texte": "Analyser la cause, vérifier la rétention et mettre à jour la consigne",
+      "points": 2,
+      "retour": "On évite la récidive."
+     },
+     {
+      "texte": "Classer sans analyse",
+      "points": 0,
+      "retour": "Rien n’est appris."
+     },
+     {
+      "texte": "Supprimer les essais mensuels",
+      "points": 0,
+      "retour": "La fiabilité incendie chute."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dechets",
+  "titre": "Enlèvement après travaux",
+  "contexte": "Campus fictif.",
+  "etapes": [
+   {
+    "heure": "Jour 1",
+    "situation": "Tout est mélangé dans un coin du parking.",
+    "choix": [
+     {
+      "texte": "Sécuriser, trier par nature et identifier chaque flux",
+      "points": 2,
+      "retour": "On ne peut tracer que ce qu’on a identifié."
+     },
+     {
+      "texte": "Tout mettre dans une benne",
+      "points": 0,
+      "retour": "Mélange de déchets dangereux."
+     },
+     {
+      "texte": "Laisser au mainteneur sans écrit",
+      "points": 0,
+      "retour": "La responsabilité ne disparaît pas."
+     }
+    ]
+   },
+   {
+    "heure": "Jour 2",
+    "situation": "Deux détecteurs ioniques sont trouvés.",
+    "choix": [
+     {
+      "texte": "Les isoler et faire intervenir une entreprise habilitée",
+      "points": 2,
+      "retour": "Source radioactive."
+     },
+     {
+      "texte": "Les casser pour récupérer le métal",
+      "points": 0,
+      "retour": "Exposition possible."
+     },
+     {
+      "texte": "Les jeter avec les lampes",
+      "points": 0,
+      "retour": "Mauvaise filière."
+     }
+    ]
+   },
+   {
+    "heure": "Jour 5",
+    "situation": "Le transporteur propose un enlèvement sans bordereau.",
+    "choix": [
+     {
+      "texte": "Refuser et établir la traçabilité requise",
+      "points": 2,
+      "retour": "Pas d’enlèvement sans suivi."
+     },
+     {
+      "texte": "Accepter pour libérer le parking",
+      "points": 0,
+      "retour": "Manquement."
+     },
+     {
+      "texte": "Signer un papier vierge",
+      "points": 0,
+      "retour": "Aucune preuve fiable."
+     }
+    ]
+   },
+   {
+    "heure": "Jour 30",
+    "situation": "Le stock est parti.",
+    "choix": [
+     {
+      "texte": "Vérifier le traitement final et compléter le registre",
+      "points": 2,
+      "retour": "Le producteur suit jusqu’au bout."
+     },
+     {
+      "texte": "S’arrêter à la facture",
+      "points": 1,
+      "retour": "La facture ne prouve pas le traitement."
+     },
+     {
+      "texte": "Effacer l’inventaire",
+      "points": 0,
+      "retour": "La preuve disparaît."
+     }
+    ]
+   }
+  ]
+ }
+]

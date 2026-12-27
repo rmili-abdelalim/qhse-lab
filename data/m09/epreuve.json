@@ -1,0 +1,87 @@
+{
+ "titre": "Épreuve pratique de fin de module 9",
+ "duree": "1 h 15",
+ "seuil": 14,
+ "contexte": "Trois Quais Services (entièrement fictif). Audit ISO 14001:2026 envisagé. Tu prépares la note pour la direction.",
+ "observations": [
+  "Du gazole goutte en ce moment près d’un avaloir du local de la pompe.",
+  "Des batteries usagées sont posées au sol.",
+  "Le groupe froid 1 (12 kg, potentiel 2 088) n’a pas de fiche de contrôle depuis 26 mois.",
+  "La déclaration OPERAT n’a pas été faite cette année.",
+  "Un projet coupe la ventilation de nuit, asservissements compris.",
+  "La brochure annonce « campus neutre en carbone »."
+ ],
+ "consignes": [
+  "Dis ce que tu fais immédiatement.",
+  "Calcule les tonnes équivalent CO2 et la périodicité.",
+  "Classe les écarts et les obligations.",
+  "Fais un plan d’action.",
+  "Réponds au projet de ventilation et à la brochure."
+ ],
+ "criteres": [
+  {
+   "bloc": "BC07",
+   "points": 4,
+   "texte": "La fuite est traitée immédiatement, sans s’exposer",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC07",
+   "points": 3,
+   "texte": "La coupure des asservissements incendie est refusée",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC07",
+   "points": 3,
+   "texte": "Le calcul du fluide et la périodicité sont justes",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 3,
+   "texte": "La protection incendie de la pompe est prise en compte",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 3,
+   "texte": "Obligations et exigences du système sont distinguées",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 2,
+   "texte": "Le plan d’action a responsables, dates et preuves",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 2,
+   "texte": "L’allégation non prouvée est refusée",
+   "eliminatoire": false
+  }
+ ],
+ "competences": {
+  "BC06": "Mettre en place une démarche QHSSE",
+  "BC07": "Analyser les risques et dysfonctionnements"
+ },
+ "corrige": [
+  "Immédiat : alerter, sécuriser, protéger l’avaloir sans s’exposer, traiter la disponibilité de la pompe.",
+  "12 × 2 088 ÷ 1 000 = 25,1 tonnes : contrôle annuel en principe sans détection, donc en retard ; faire intervenir un opérateur attesté.",
+  "Obligations : contrôle d’étanchéité, traçabilité des batteries, déclaration OPERAT en retard. Système : registre, veille, maîtrise des changements.",
+  "Ventilation : refuser tout arrêt qui touche au désenfumage ou aux asservissements incendie sans analyse.",
+  "Brochure : retirer la mention sans preuve."
+ ],
+ "modeles": [
+  [
+   "modeles/epreuve-9.docx",
+   "Copie à remplir (DOCX)"
+  ],
+  [
+   "modeles/suivi-environnement.xlsx",
+   "Registre des aspects et suivi (XLSX)"
+  ]
+ ],
+ "simulateur": "#/scenario/deversement"
+}

@@ -179,6 +179,19 @@ with sync_playwright() as p:
                 pg.get_by_role('button', name=next(c['texte'] for c in et['choix'] if c['points'] == 2), exact=True).click()
             pg.wait_for_selector(f"text=Bilan : {2 * len(x['etapes'])} sur {2 * len(x['etapes'])}")
             assert pg.locator('text=Retour au module 8').count() == 1
+        for f in ['suivi-environnement.xlsx', 'epreuve-9.docx', 'suivi_environnement.py', *[f'livrable-9-{i}.docx' for i in range(1, 6)]]:
+            assert pg.request.get(U + 'modeles/' + f).ok, f
+        for r in ['module/9', *[f'cours/9-{i}' for i in range(1, 6)], 'tp/m9tp1', 'tp/m9tp2', 'tp/m9tp3', 'tp/m9tp4', 'examen/9', 'epreuve/9']:
+            pg.goto(U + '#/' + r); pg.wait_for_selector('main h1'); pg.wait_for_timeout(60)
+            assert pg.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'débordement ' + r
+            for img in pg.locator('main img').all():
+                img.scroll_into_view_if_needed(); assert img.evaluate('e => e.complete && e.naturalWidth > 0')
+        for x in json.load(open(os.path.join(os.path.dirname(__file__), '../data/m09/scenarios.json'))):
+            pg.goto(U + '#/scenario/' + x['id'])
+            for et in x['etapes']:
+                pg.get_by_role('button', name=next(c['texte'] for c in et['choix'] if c['points'] == 2), exact=True).click()
+            pg.wait_for_selector(f"text=Bilan : {2 * len(x['etapes'])} sur {2 * len(x['etapes'])}")
+            assert pg.locator('text=Retour au module 9').count() == 1
         assert not erreurs, erreurs
         print('OK', largeur)
         if largeur == 360:

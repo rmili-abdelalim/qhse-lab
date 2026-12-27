@@ -1,0 +1,63 @@
+L'environnement d'un bâtiment, ce n'est pas seulement le tri des cartons. C'est l'électricité, les fluides frigorigènes, les batteries des blocs de secours, le gazole du groupe électrogène, les eaux qui ont servi à éteindre un feu. Ce cours apprend à les repérer et à les classer.
+
+@img iso14001 | Contexte, aspects, objectifs, maîtrise, revue | La démarche part des aspects réels du site.
+
+## Le site fictif
+Le campus des Trois Quais, entièrement inventé : trois bâtiments tertiaires, 9 600 m², un groupe électrogène, une pompe de sprinkleurs à moteur diesel, deux groupes froids, un local de charge. Trois Quais Services en assure la sécurité incendie et le suivi technique.
+
+## Aspect et impact
+Un aspect environnemental est un élément d'une activité, d'un produit ou d'un service qui interagit avec l'environnement. L'impact est la modification qui en résulte. L'essai mensuel de la pompe diesel est une activité ; la consommation de gazole et les émissions sont des aspects ; l'épuisement d'une ressource et la pollution de l'air sont des impacts.
+
+@tab Extrait du registre des aspects, exemple fictif.
+Activité | Aspect | Impact | Conditions
+Essai de la pompe diesel | Gazole, fumées, bruit | Air, climat, voisinage | Normales
+Dépotage de gazole | Déversement possible | Sol et eau | Anormales
+Charge des batteries | Électricité, gaz possibles | Ressources, air | Normales
+Maintenance des groupes froids | Fuite de fluide fluoré | Climat | Anormales
+Incendie en local technique | Fumées, eaux d'extinction | Air, eau, sol | Urgence
+Relamping | Lampes usagées | Déchets | Normales
+
+## Trois conditions à examiner
+Normales, anormales (démarrage, arrêt, panne, travaux) et situations d'urgence. Un registre qui ne décrit que la journée ordinaire oublie les cas les plus graves.
+
+## Choisir les aspects significatifs
+La norme demande des critères définis par l'organisme ; elle n'impose pas de formule. Exemple de convention : gravité de 1 à 4, fréquence de 1 à 4, maîtrise de 1 (bonne) à 3 (faible). Un aspect soumis à une obligation légale mal maîtrisée reste significatif même si la note est basse.
+
+## Ce que 2026 élargit
+D'après la présentation publique de l'ISO, le contexte doit considérer plus largement l'état de l'environnement : pollution, disponibilité des ressources, changement climatique, biodiversité et santé des écosystèmes. Pour le campus : restrictions d'eau en été, canicules qui sollicitent les groupes froids, pluies intenses qui inondent un local en sous-sol.
+
+## Le cycle de vie
+Regarde l'amont et l'aval : choix d'un matériel réparable, reprise de l'ancien, transport du prestataire, fin de vie. On ne demande pas une analyse de cycle de vie complète.
+
+@cas Le registre « papier et plastique »
+Le registre du campus ne contient que le tri des bureaux et l'éclairage.
+? Que manque-t-il ?
+= Gazole, fluides frigorigènes, batteries, déchets techniques, eaux d'extinction, travaux, urgences.
+? Comment vérifier sur place ?
+= Visiter les locaux techniques, lire les fiches de maintenance et les bordereaux, interroger les mainteneurs et les agents de nuit.
+
+@exo S'entraîner
+? Aspect ou impact : « pollution d'un cours d'eau » ?
+= Un impact ; l'aspect est le rejet ou le déversement.
+? Gravité 3, fréquence 2, maîtrise 3 dans la convention ?
+= 3 × 2 × 3 = 18, à comparer au seuil fixé par l'organisme.
+
+@liv Registre des aspects et impacts
+Exemple fictif : locaux techniques
+Aspect | Obligation liée | Maîtrise actuelle | Action
+Gazole de la pompe | Prévention des pollutions, règles du site | Cuve sans rétention vérifiée | Vérifier la rétention, kit antipollution
+Fluide des groupes froids | Contrôles d'étanchéité | Fiches dispersées | Registre unique par équipement
+Batteries des blocs | Traçabilité des déchets dangereux | Stock au sol | Bac adapté et enlèvement
+@fin
+
+## Professional English
+Environmental aspect | Aspect environnemental
+Environmental impact | Impact environnemental
+Life cycle perspective | Perspective de cycle de vie
+"What happens to this equipment at the end of its life?" | « Que devient ce matériel en fin de vie ? »
+
+## Bureautique
+Construis le registre avec des listes déroulantes pour la condition (normale, anormale, urgence) et une note calculée.
+
+## Production personnelle (25 min)
+Choisis un local technique inventé et liste six aspects, dont deux en situation anormale ou d'urgence.

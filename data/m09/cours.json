@@ -1,0 +1,1294 @@
+[
+ {
+  "id": "9-1",
+  "titre": "Aspects et impacts",
+  "objectifs": [
+   "Distinguer aspect et impact",
+   "Examiner les trois conditions",
+   "Choisir les aspects significatifs",
+   "Regarder le cycle de vie"
+  ],
+  "retenir": [
+   "L’aspect interagit ; l’impact est la modification.",
+   "Normal, anormal, urgence.",
+   "Les critères sont définis par l’organisme.",
+   "Une obligation mal maîtrisée reste significative."
+  ],
+  "refs": "isochg iso",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "ISO, ce qui change avec ISO 14001:2026",
+    "url": "https://www.iso.org/climate-change/iso-14001-what-has-changed",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "ISO, ISO 14001:2026 est publiée",
+    "url": "https://www.iso.org/news/2026/04/iso-14001-2026-published",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "L'environnement d'un bâtiment, ce n'est pas seulement le tri des cartons. C'est l'électricité, les fluides frigorigènes, les batteries des blocs de secours, le gazole du groupe électrogène, les eaux qui ont servi à éteindre un feu. Ce cours apprend à les repérer et à les classer."
+   },
+   {
+    "t": "img",
+    "src": "img/iso14001.svg",
+    "alt": "Contexte, aspects, objectifs, maîtrise, revue",
+    "legende": "La démarche part des aspects réels du site."
+   },
+   {
+    "t": "h",
+    "x": "Le site fictif"
+   },
+   {
+    "t": "p",
+    "x": "Le campus des Trois Quais, entièrement inventé : trois bâtiments tertiaires, 9 600 m², un groupe électrogène, une pompe de sprinkleurs à moteur diesel, deux groupes froids, un local de charge. Trois Quais Services en assure la sécurité incendie et le suivi technique."
+   },
+   {
+    "t": "h",
+    "x": "Aspect et impact"
+   },
+   {
+    "t": "p",
+    "x": "Un aspect environnemental est un élément d'une activité, d'un produit ou d'un service qui interagit avec l'environnement. L'impact est la modification qui en résulte. L'essai mensuel de la pompe diesel est une activité ; la consommation de gazole et les émissions sont des aspects ; l'épuisement d'une ressource et la pollution de l'air sont des impacts."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Activité",
+     "Aspect",
+     "Impact",
+     "Conditions"
+    ],
+    "lignes": [
+     [
+      "Essai de la pompe diesel",
+      "Gazole, fumées, bruit",
+      "Air, climat, voisinage",
+      "Normales"
+     ],
+     [
+      "Dépotage de gazole",
+      "Déversement possible",
+      "Sol et eau",
+      "Anormales"
+     ],
+     [
+      "Charge des batteries",
+      "Électricité, gaz possibles",
+      "Ressources, air",
+      "Normales"
+     ],
+     [
+      "Maintenance des groupes froids",
+      "Fuite de fluide fluoré",
+      "Climat",
+      "Anormales"
+     ],
+     [
+      "Incendie en local technique",
+      "Fumées, eaux d'extinction",
+      "Air, eau, sol",
+      "Urgence"
+     ],
+     [
+      "Relamping",
+      "Lampes usagées",
+      "Déchets",
+      "Normales"
+     ]
+    ],
+    "legende": "Extrait du registre des aspects, exemple fictif."
+   },
+   {
+    "t": "h",
+    "x": "Trois conditions à examiner"
+   },
+   {
+    "t": "p",
+    "x": "Normales, anormales (démarrage, arrêt, panne, travaux) et situations d'urgence. Un registre qui ne décrit que la journée ordinaire oublie les cas les plus graves."
+   },
+   {
+    "t": "h",
+    "x": "Choisir les aspects significatifs"
+   },
+   {
+    "t": "p",
+    "x": "La norme demande des critères définis par l'organisme ; elle n'impose pas de formule. Exemple de convention : gravité de 1 à 4, fréquence de 1 à 4, maîtrise de 1 (bonne) à 3 (faible). Un aspect soumis à une obligation légale mal maîtrisée reste significatif même si la note est basse."
+   },
+   {
+    "t": "h",
+    "x": "Ce que 2026 élargit"
+   },
+   {
+    "t": "p",
+    "x": "D'après la présentation publique de l'ISO, le contexte doit considérer plus largement l'état de l'environnement : pollution, disponibilité des ressources, changement climatique, biodiversité et santé des écosystèmes. Pour le campus : restrictions d'eau en été, canicules qui sollicitent les groupes froids, pluies intenses qui inondent un local en sous-sol."
+   },
+   {
+    "t": "h",
+    "x": "Le cycle de vie"
+   },
+   {
+    "t": "p",
+    "x": "Regarde l'amont et l'aval : choix d'un matériel réparable, reprise de l'ancien, transport du prestataire, fin de vie. On ne demande pas une analyse de cycle de vie complète."
+   },
+   {
+    "t": "cas",
+    "titre": "Le registre « papier et plastique »",
+    "x": "Le registre du campus ne contient que le tri des bureaux et l'éclairage.",
+    "qr": [
+     [
+      "Que manque-t-il ?",
+      "Gazole, fluides frigorigènes, batteries, déchets techniques, eaux d'extinction, travaux, urgences."
+     ],
+     [
+      "Comment vérifier sur place ?",
+      "Visiter les locaux techniques, lire les fiches de maintenance et les bordereaux, interroger les mainteneurs et les agents de nuit."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "Aspect ou impact : « pollution d'un cours d'eau » ?",
+      "Un impact ; l'aspect est le rejet ou le déversement."
+     ],
+     [
+      "Gravité 3, fréquence 2, maîtrise 3 dans la convention ?",
+      "3 × 2 × 3 = 18, à comparer au seuil fixé par l'organisme."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Registre des aspects et impacts",
+    "champs": [
+     "Exemple fictif : locaux techniques"
+    ],
+    "tete": [
+     "Aspect",
+     "Obligation liée",
+     "Maîtrise actuelle",
+     "Action"
+    ],
+    "lignes": [
+     [
+      "Gazole de la pompe",
+      "Prévention des pollutions, règles du site",
+      "Cuve sans rétention vérifiée",
+      "Vérifier la rétention, kit antipollution"
+     ],
+     [
+      "Fluide des groupes froids",
+      "Contrôles d'étanchéité",
+      "Fiches dispersées",
+      "Registre unique par équipement"
+     ],
+     [
+      "Batteries des blocs",
+      "Traçabilité des déchets dangereux",
+      "Stock au sol",
+      "Bac adapté et enlèvement"
+     ]
+    ],
+    "fichier": "modeles/livrable-9-1.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Environmental aspect | Aspect environnemental"
+   },
+   {
+    "t": "p",
+    "x": "Environmental impact | Impact environnemental"
+   },
+   {
+    "t": "p",
+    "x": "Life cycle perspective | Perspective de cycle de vie"
+   },
+   {
+    "t": "p",
+    "x": "\"What happens to this equipment at the end of its life?\" | « Que devient ce matériel en fin de vie ? »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Construis le registre avec des listes déroulantes pour la condition (normale, anormale, urgence) et une note calculée."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "p",
+    "x": "Choisis un local technique inventé et liste six aspects, dont deux en situation anormale ou d'urgence."
+   }
+  ]
+ },
+ {
+  "id": "9-2",
+  "titre": "Droit de l'environnement et installations classées",
+  "objectifs": [
+   "Cartographier les obligations",
+   "Situer les régimes ICPE",
+   "Calculer des tonnes équivalent CO2",
+   "Anticiper les PFAS et les obligations d’énergie"
+  ],
+  "retenir": [
+   "ICPE : relever rubriques et seuils avant de conclure.",
+   "Charge × potentiel ÷ 1 000.",
+   "Extincteurs avec PFAS : inventaire et remplacement avant 2030.",
+   "OPERAT : déclaration au plus tard le 30 septembre."
+  ],
+  "refs": "env fgas pfas operat",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code de l’environnement (Légifrance) : L511-1, L541-1, L541-2",
+    "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074220/",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Règlement (UE) 2024/573 sur les gaz à effet de serre fluorés",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/573/oj",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Règlement (UE) 2025/1988, PFAS dans les mousses anti-incendie",
+    "url": "https://eur-lex.europa.eu/eli/reg/2025/1988/oj/eng",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "ADEME, plateforme OPERAT (Éco Énergie Tertiaire)",
+    "url": "https://operat.ademe.fr/",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "La norme demande de connaître ses obligations. Ce cours donne une carte pour les chercher dans le bâtiment, sans la prendre pour un avis juridique : chaque texte se relit dans sa version en vigueur."
+   },
+   {
+    "t": "h",
+    "x": "Les grandes familles"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Sujet",
+     "Point d'entrée",
+     "Au campus"
+    ],
+    "lignes": [
+     [
+      "Installations classées",
+      "Code de l'environnement, article L511-1 et nomenclature",
+      "Groupe électrogène, ateliers de charge, fluides"
+     ],
+     [
+      "Déchets",
+      "Articles L541-1 et suivants",
+      "Batteries, lampes, extincteurs, huiles"
+     ],
+     [
+      "Gaz fluorés",
+      "Règlement (UE) 2024/573",
+      "Groupes froids, extinction à gaz fluoré"
+     ],
+     [
+      "Mousses anti-incendie",
+      "Règlement (UE) 2025/1988",
+      "Extincteurs et émulseurs avec PFAS"
+     ],
+     [
+      "Énergie",
+      "Dispositif Éco Énergie Tertiaire, décret BACS",
+      "9 600 m² tertiaires"
+     ]
+    ],
+    "legende": "Carte de veille pour un site tertiaire, à vérifier au cas par cas."
+   },
+   {
+    "t": "h",
+    "x": "Les installations classées"
+   },
+   {
+    "t": "p",
+    "x": "Une installation classée pour la protection de l'environnement (ICPE) peut présenter des dangers ou des inconvénients pour le voisinage, la santé, la sécurité ou l'environnement. La nomenclature fixe des rubriques et des seuils. Selon le seuil, le régime est la déclaration, l'enregistrement ou l'autorisation ; en dessous, d'autres règles peuvent s'appliquer. Ne conclus jamais « pas ICPE » sans avoir relevé les puissances, les quantités stockées et les rubriques candidates."
+   },
+   {
+    "t": "h",
+    "x": "Gaz fluorés : lire une plaque"
+   },
+   {
+    "t": "p",
+    "x": "Le contrôle d'étanchéité périodique dépend de la quantité en tonnes équivalent CO2 : charge en kilogrammes × potentiel de réchauffement ÷ 1 000. Pour les gaz de l'annexe I, le seuil d'entrée est de 5 tonnes, avec en principe un contrôle tous les douze mois, six mois à partir de 50 tonnes et trois mois à partir de 500 tonnes ; une détection de fuites adaptée allonge l'intervalle. D'autres gaz ont des seuils en kilogrammes et certains équipements hermétiques des règles particulières."
+   },
+   {
+    "t": "p",
+    "x": "Exemple : 12 kg d'un fluide de potentiel 2 088 font 25,1 tonnes équivalent CO2 : contrôle annuel en principe, par un opérateur attesté, avec fiche d'intervention conservée."
+   },
+   {
+    "t": "h",
+    "x": "Mousses anti-incendie et PFAS"
+   },
+   {
+    "t": "p",
+    "x": "Le règlement (UE) 2025/1988 restreint les PFAS dans les mousses, par étapes et avec des dérogations : mise sur le marché des extincteurs portatifs concernés à partir d'octobre 2026, extincteurs à mousse résistante à l'alcool en 2027, usage des extincteurs concernés au plus tard jusqu'au 31 décembre 2030. Inventorie tes appareils avec la fiche du fabricant, planifie le remplacement, ne vide jamais un extincteur à l'égout et ne retire pas un appareil sans solution de remplacement en place."
+   },
+   {
+    "t": "h",
+    "x": "Énergie"
+   },
+   {
+    "t": "p",
+    "x": "Le dispositif Éco Énergie Tertiaire vise les activités tertiaires d'au moins 1 000 m² : réduire la consommation d'énergie finale de 40 % en 2030, 50 % en 2040 et 60 % en 2050 par rapport à une année de référence, ou atteindre un seuil fixé, et déclarer chaque année sur la plateforme OPERAT au plus tard le 30 septembre. Le décret BACS impose un système d'automatisation au-delà de 290 kW de puissance de chauffage ou de climatisation, puis au-delà de 70 kW pour les bâtiments existants au 1er janvier 2030, avec des exceptions."
+   },
+   {
+    "t": "h",
+    "x": "Tenir un registre d'obligations"
+   },
+   {
+    "t": "p",
+    "x": "Texte, application au site, preuve, responsable, date de la dernière évaluation, résultat. « Non évalué » est une réponse honnête ; « conforme » sans preuve ne l'est pas."
+   },
+   {
+    "t": "cas",
+    "titre": "L'extincteur à mousse ancien",
+    "x": "Un inventaire montre 30 extincteurs à eau avec additif, fiches produits absentes.",
+    "qr": [
+     [
+      "Peux-tu dire qu'ils contiennent des PFAS ?",
+      "Non. Demande les fiches de données de sécurité et l'attestation du fabricant ou du mainteneur."
+     ],
+     [
+      "Que prépares-tu ?",
+      "Un inventaire, un calendrier de remplacement financé avant l'échéance, la filière d'élimination et le maintien de la protection pendant la bascule."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "3 kg d'un fluide de potentiel 2 088 ?",
+      "3 × 2 088 ÷ 1 000 = 6,3 tonnes équivalent CO2 : au-dessus du seuil de 5 tonnes pour un gaz de l'annexe I."
+     ],
+     [
+      "Un objectif de −40 % sur 800 MWh de référence ?",
+      "800 × 0,60 = 480 MWh au plus en 2030, avant ajustements prévus par les textes."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Fiche d'obligation",
+    "champs": [
+     "Exemple fictif : contrôle d'étanchéité"
+    ],
+    "tete": [
+     "Rubrique",
+     "Contenu",
+     "Preuve"
+    ],
+    "lignes": [
+     [
+      "Équipement",
+      "Groupe froid 1, 12 kg",
+      "Plaque et registre"
+     ],
+     [
+      "Calcul",
+      "25,1 tonnes équivalent CO2",
+      "Note de calcul"
+     ],
+     [
+      "Périodicité",
+      "12 mois sans détection",
+      "Fiche d'intervention datée"
+     ],
+     [
+      "Responsable",
+      "Chargé de maintenance",
+      "Désignation"
+     ]
+    ],
+    "fichier": "modeles/livrable-9-2.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Compliance obligations | Obligations de conformité"
+   },
+   {
+    "t": "p",
+    "x": "Leak check | Contrôle d'étanchéité"
+   },
+   {
+    "t": "p",
+    "x": "Firefighting foam | Mousse anti-incendie"
+   },
+   {
+    "t": "p",
+    "x": "\"Which regulation applies to this unit?\" | « Quelle réglementation s'applique à cet équipement ? »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Calcule les tonnes équivalent CO2 dans un tableur à partir de la charge et du potentiel de réchauffement, avec une alerte à 5."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "p",
+    "x": "Fais la carte de veille d'un immeuble inventé : cinq sujets, le texte d'entrée et la donnée à aller chercher."
+   }
+  ]
+ },
+ {
+  "id": "9-3",
+  "titre": "Déchets, eau, air, sols et énergie",
+  "objectifs": [
+   "Situer la responsabilité du producteur",
+   "Tracer les déchets dangereux",
+   "Prévoir les eaux d’extinction",
+   "Économiser sans dégrader la sécurité"
+  ],
+  "retenir": [
+   "Le producteur reste responsable jusqu’au traitement final.",
+   "Déchets dangereux : Trackdéchets.",
+   "Une donnée manquante n’est pas un zéro.",
+   "Aucune économie ne touche aux équipements de sécurité."
+  ],
+  "refs": "env td sp",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Code de l’environnement (Légifrance) : L511-1, L541-1, L541-2",
+    "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074220/",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Trackdéchets, service du ministère chargé de l’environnement",
+    "url": "https://trackdechets.beta.gouv.fr/",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Service-public Entreprendre, gestion des déchets de l’entreprise",
+    "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37825",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Un déchet mal géré, une fuite d'eau non vue ou un groupe froid déréglé coûtent de l'argent et abîment l'environnement. Ce cours va du tri aux kilowattheures."
+   },
+   {
+    "t": "img",
+    "src": "img/dechets.svg",
+    "alt": "Éviter, réemployer, recycler, valoriser, éliminer",
+    "legende": "L'élimination vient en dernier."
+   },
+   {
+    "t": "h",
+    "x": "Qui est responsable du déchet ?"
+   },
+   {
+    "t": "p",
+    "x": "Le producteur ou le détenteur reste responsable de la gestion de ses déchets jusqu'à leur élimination ou valorisation finale (article L541-2). Confier un bac à un prestataire ne transfère pas cette responsabilité. Précise au contrat qui est producteur des déchets de maintenance et qui établit les bordereaux."
+   },
+   {
+    "t": "h",
+    "x": "Les déchets techniques"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Déchet",
+     "Point d'attention"
+    ],
+    "lignes": [
+     [
+      "Batteries des blocs de secours et onduleurs",
+      "Courts-circuits, métaux, acide : bac adapté et couvert"
+     ],
+     [
+      "Lampes et équipements électriques",
+      "Filière des déchets d'équipements électriques"
+     ],
+     [
+      "Extincteurs réformés",
+      "Sous pression, agent à identifier"
+     ],
+     [
+      "Huiles, filtres, chiffons souillés",
+      "Dangereux, pas avec les ordures"
+     ],
+     [
+      "Détecteurs ioniques anciens",
+      "Source radioactive : entreprise habilitée seulement"
+     ]
+    ],
+    "legende": "Exemples à qualifier avec la fiche du produit et la filière."
+   },
+   {
+    "t": "h",
+    "x": "Tri, registre et bordereaux"
+   },
+   {
+    "t": "p",
+    "x": "Les entreprises trient à la source plusieurs flux (papier et carton, métal, plastique, verre, bois, textile, fraction minérale, plâtre) et les biodéchets, selon les règles en vigueur. Les déchets dangereux se suivent avec un bordereau électronique sur Trackdéchets. Un registre chronologique des déchets est tenu ; vérifie ce que la plateforme couvre déjà et ce qui reste à consigner."
+   },
+   {
+    "t": "h",
+    "x": "Eau"
+   },
+   {
+    "t": "p",
+    "x": "Relève les compteurs, compare la nuit et le jour : un débit nocturne sans occupant signale une fuite possible. Les essais de sprinkleurs et de robinets d'incendie armés consomment de l'eau : on la mesure, on ne supprime jamais l'essai pour économiser."
+   },
+   {
+    "t": "h",
+    "x": "Air et sols"
+   },
+   {
+    "t": "p",
+    "x": "Fumées des groupes, fluides fluorés, poussières de travaux. Les cuves et les dépotages demandent une rétention, un kit antipollution et une consigne. En cas d'incendie, les eaux d'extinction peuvent transporter des polluants : il faut savoir où elles vont, repérer les vannes ou obturateurs et le décider à l'avance avec les personnes compétentes. La protection des personnes reste première."
+   },
+   {
+    "t": "h",
+    "x": "Énergie"
+   },
+   {
+    "t": "p",
+    "x": "Mesure avant d'agir. La consommation surfacique se calcule en kWh divisés par les mètres carrés. Campus : 1 104 000 kWh pour 9 600 m², soit 115 kWh par m² et par an. Pour comparer des années, corrige les effets du climat et de l'occupation avec une méthode écrite."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Action",
+     "Garde-fou"
+    ],
+    "lignes": [
+     [
+      "Horaires de ventilation",
+      "Ne pas toucher au désenfumage ni à l'asservissement incendie"
+     ],
+     [
+      "Éclairage par détection",
+      "Conserver l'éclairage de sécurité et des issues"
+     ],
+     [
+      "Consignes de chauffage",
+      "Surveiller les locaux sensibles et le gel des réseaux d'eau"
+     ],
+     [
+      "Arrêt de matériels la nuit",
+      "Exclure les équipements de sécurité, lister ce qui reste alimenté"
+     ]
+    ],
+    "legende": "Actions d'économie sans dégrader la sécurité, exemple."
+   },
+   {
+    "t": "h",
+    "x": "L'atelier Python du module"
+   },
+   {
+    "t": "p",
+    "x": "Un petit script lit des relevés mensuels inventés, calcule la consommation par mètre carré et le taux de valorisation des déchets, et signale les mois sans donnée. Une donnée manquante n'est pas un zéro."
+   },
+   {
+    "t": "cas",
+    "titre": "La consommation de nuit",
+    "x": "Entre 1 h et 4 h, le bâtiment B vide consomme 3 m³ d'eau.",
+    "qr": [
+     [
+      "Que vérifies-tu ?",
+      "Les essais programmés, les chasses d'eau, les remplissages de réseaux, puis une relève au compteur à début et fin d'une période sans usage."
+     ],
+     [
+      "Et si la réserve sprinkleur se remplit en continu ?",
+      "Alerter la maintenance : fuite possible et fiabilité de l'installation à vérifier."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "18 tonnes de déchets dont 11,7 valorisées ?",
+      "11,7 ÷ 18 = 65 %."
+     ],
+     [
+      "1 104 000 kWh pour 9 600 m² ?",
+      "115 kWh par m²."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Suivi mensuel environnement",
+    "champs": [
+     "Exemple fictif : un mois"
+    ],
+    "tete": [
+     "Indicateur",
+     "Valeur",
+     "Lecture"
+    ],
+    "lignes": [
+     [
+      "Électricité",
+      "96 000 kWh",
+      "Comparer au même mois corrigé"
+     ],
+     [
+      "Eau",
+      "410 m³",
+      "Débit de nuit à expliquer"
+     ],
+     [
+      "Déchets dangereux",
+      "0,6 t",
+      "Bordereaux complets"
+     ],
+     [
+      "Valorisation",
+      "65 %",
+      "Objectif fixé par la direction"
+     ]
+    ],
+    "fichier": "modeles/livrable-9-3.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Hazardous waste | Déchet dangereux"
+   },
+   {
+    "t": "p",
+    "x": "Energy consumption | Consommation d'énergie"
+   },
+   {
+    "t": "p",
+    "x": "Retention basin | Bac ou bassin de rétention"
+   },
+   {
+    "t": "p",
+    "x": "\"Where does the extinguishing water go?\" | « Où vont les eaux d'extinction ? »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Fais un graphique mensuel avec l'unité affichée et laisse vides les mois non relevés."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "p",
+    "x": "Invente douze relevés, repère une anomalie et écris les trois vérifications à faire."
+   }
+  ]
+ },
+ {
+  "id": "9-4",
+  "titre": "ISO 14001:2026 et cycle de vie",
+  "objectifs": [
+   "Dater la transition",
+   "Lire les évolutions",
+   "Planifier un changement",
+   "Distinguer maîtrise et influence"
+  ],
+  "retenir": [
+   "Publiée le 15 avril 2026.",
+   "Certificats 2015 : fin au 30 avril 2029.",
+   "Contexte environnemental élargi et changements planifiés.",
+   "Un certificat ne prouve pas la conformité de chaque installation."
+  ],
+  "refs": "iso isochg aci afnor",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "ISO, ISO 14001:2026 est publiée",
+    "url": "https://www.iso.org/news/2026/04/iso-14001-2026-published",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "ISO, ce qui change avec ISO 14001:2026",
+    "url": "https://www.iso.org/climate-change/iso-14001-what-has-changed",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Global ACI, exigences de transition ISO 14001:2026",
+    "url": "https://global-aci.org/en/news/global-aci-publishes-transition-requirements-for-iso-140012026/",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "AFNOR Certification, transition ISO 14001 vers 2026",
+    "url": "https://certification.afnor.org/environnement/faq-transition-iso-14001-vers-la-version-2026",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "L'ISO 14001 fixe des exigences pour un système de management environnemental. La quatrième édition a été publiée le 15 avril 2026 ; elle remplace l'édition 2015 et son amendement de 2024. Ce cours reformule les idées sans reproduire la norme, payante et protégée."
+   },
+   {
+    "t": "img",
+    "src": "img/cycledevie.svg",
+    "alt": "Acheter, transporter, installer et exploiter, maintenir, déposer et traiter",
+    "legende": "La maîtrise dépasse la clôture du site."
+   },
+   {
+    "t": "h",
+    "x": "Les dates de la transition"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Repère",
+     "Date"
+    ],
+    "lignes": [
+     [
+      "Publication",
+      "15 avril 2026"
+     ],
+     [
+      "Fin de validité des certificats 2015",
+      "30 avril 2029"
+     ],
+     [
+      "ISO 9001:2026, pour comparer",
+      "30 septembre 2029"
+     ]
+    ],
+    "legende": "Selon Global ACI et AFNOR Certification, à confirmer avec ton certificateur."
+   },
+   {
+    "t": "p",
+    "x": "L'accréditation des certificateurs pour la nouvelle édition s'organise progressivement : vérifie sur quelle base ton certificat serait délivré avant de demander l'audit."
+   },
+   {
+    "t": "h",
+    "x": "La structure"
+   },
+   {
+    "t": "p",
+    "x": "Les articles d'exigences vont de 4 à 10 : contexte, leadership, planification, support, réalisation, évaluation, amélioration. L'annexe A est informative."
+   },
+   {
+    "t": "h",
+    "x": "Les évolutions à travailler"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Évolution",
+     "Question pour le campus"
+    ],
+    "lignes": [
+     [
+      "Conditions environnementales plus larges (4.1 et 4.2)",
+      "Eau, canicule, biodiversité, pollution sont-elles examinées ?"
+     ],
+     [
+      "Risques et opportunités clarifiés (6.1.4)",
+      "La liste se relie-t-elle aux aspects et aux obligations ?"
+     ],
+     [
+      "Planification des changements (6.3)",
+      "Qui évalue un nouveau groupe froid avant l'achat ?"
+     ],
+     [
+      "Processus, produits et services fournis par des tiers",
+      "Quelle maîtrise ou influence sur le mainteneur ?"
+     ],
+     [
+      "Culture, direction, performance",
+      "La direction suit-elle des résultats, pas seulement des documents ?"
+     ]
+    ],
+    "legende": "Synthèse de présentations publiques de l'ISO et d'AFNOR."
+   },
+   {
+    "t": "p",
+    "x": "La formule « externalisation » évolue vers les processus, produits et services fournis en externe. AFNOR Certification présente la révision comme une clarification plutôt que l'ajout d'exigences nouvelles ; cela ne dispense pas d'une analyse d'écarts."
+   },
+   {
+    "t": "h",
+    "x": "Maîtriser ou influencer"
+   },
+   {
+    "t": "p",
+    "x": "On maîtrise ce qu'on fait et ce qu'on peut imposer par contrat ; on influence le reste. Au mainteneur SSI : reprise des détecteurs, bordereaux, emballages. Au fournisseur : réparabilité, pièces disponibles, fin de vie."
+   },
+   {
+    "t": "h",
+    "x": "Planifier un changement"
+   },
+   {
+    "t": "p",
+    "x": "Avant de remplacer un matériel : aspects nouveaux, obligations, compétences, déchets de dépose, essais, protection incendie pendant les travaux, retour arrière."
+   },
+   {
+    "t": "h",
+    "x": "Urgences environnementales"
+   },
+   {
+    "t": "p",
+    "x": "Préparer, essayer, corriger : fuite de gazole, fuite de fluide, eaux d'extinction, batterie endommagée. La consigne dit qui alerte, comment isoler sans danger, quand appeler les secours et qui informer."
+   },
+   {
+    "t": "h",
+    "x": "Évaluer"
+   },
+   {
+    "t": "p",
+    "x": "Surveillance et mesure, évaluation de la conformité, audit interne avec objectifs, revue de direction qui décide. L'ISO 19011:2026 guide l'audit."
+   },
+   {
+    "t": "cas",
+    "titre": "Le remplacement d'un groupe froid",
+    "x": "La direction signe l'achat d'un groupe avec un fluide à fort potentiel de réchauffement, moins cher de 8 000 euros.",
+    "qr": [
+     [
+      "Que présentes-tu ?",
+      "Charge en tonnes équivalent CO2, contrôles imposés, restrictions et disponibilité future du fluide, énergie, coût sur la durée et solution de reprise."
+     ],
+     [
+      "À quel moment aurait-il fallu intervenir ?",
+      "Avant la commande, par une planification du changement avec critères environnementaux."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "Un certificat ISO 14001 prouve-t-il la conformité de toutes les installations ?",
+      "Non ; il atteste d'un système sur un périmètre, après audit."
+     ],
+     [
+      "Fin des certificats ISO 14001:2015 ?",
+      "30 avril 2029."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Analyse d'écarts 2015 vers 2026",
+    "champs": [
+     "Exemple fictif : campus"
+    ],
+    "tete": [
+     "Thème",
+     "Écart",
+     "Action et responsable"
+    ],
+    "lignes": [
+     [
+      "Contexte",
+      "Eau et canicule non examinées",
+      "Atelier, coordinateur, mars"
+     ],
+     [
+      "Changements",
+      "Achats sans critère",
+      "Fiche de changement, direction, avril"
+     ],
+     [
+      "Prestataires",
+      "Déchets non tracés au contrat",
+      "Avenant, achats, juin"
+     ]
+    ],
+    "fichier": "modeles/livrable-9-4.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Environmental management system | Système de management environnemental"
+   },
+   {
+    "t": "p",
+    "x": "Planning of changes | Planification des changements"
+   },
+   {
+    "t": "p",
+    "x": "Externally provided services | Services fournis par des tiers"
+   },
+   {
+    "t": "p",
+    "x": "\"Do we control this or only influence it?\" | « Le maîtrise-t-on ou l'influence-t-on seulement ? »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Fais une matrice d'écarts avec état (à faire, en cours, prouvé) et un filtre par responsable."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "p",
+    "x": "Rédige la fiche de changement d'un éclairage remplacé dans un parking inventé."
+   }
+  ]
+ },
+ {
+  "id": "9-5",
+  "titre": "RSE, climat et durabilité",
+  "objectifs": [
+   "Situer ISO 26000 et CSRD",
+   "Classer des émissions",
+   "Distinguer atténuation et adaptation",
+   "Éviter l’écoblanchiment"
+  ],
+  "retenir": [
+   "ISO 26000 : lignes directrices, pas de certification.",
+   "CSRD : plus de 1 000 salariés et 450 M€.",
+   "Toute affirmation a une preuve, une date, un périmètre."
+  ],
+  "refs": "iso26000 civil csrd",
+  "duree": "2 h 30",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "45 min"
+   ],
+   [
+    "Livrable à refaire",
+    "20 min"
+   ],
+   [
+    "Production personnelle",
+    "25 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "ISO 26000, responsabilité sociétale",
+    "url": "https://www.iso.org/iso-26000-social-responsibility.html",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Code civil (Légifrance), article 1833",
+    "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721/",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Directive (UE) 2026/470, dite Omnibus I",
+    "url": "https://eur-lex.europa.eu/eli/dir/2026/470/oj",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "La RSE, responsabilité sociétale des entreprises, est la façon dont une organisation répond des effets de ses décisions sur la société et l'environnement. Elle est plus large que l'ISO 14001 et se prête à l'affichage sans preuve : ce cours apprend à distinguer."
+   },
+   {
+    "t": "img",
+    "src": "img/rse.svg",
+    "alt": "ISO 14001, ISO 26000 et CSRD",
+    "legende": "Une exigence, des lignes directrices, une obligation de rapport."
+   },
+   {
+    "t": "h",
+    "x": "Les repères"
+   },
+   {
+    "t": "p",
+    "x": "L'ISO 26000 donne des lignes directrices autour de sept questions centrales : gouvernance, droits de l'homme, relations et conditions de travail, environnement, loyauté des pratiques, consommateurs, communautés et développement local. Elle n'est pas destinée à la certification."
+   },
+   {
+    "t": "p",
+    "x": "En droit français, la société est gérée dans son intérêt social en prenant en considération les enjeux sociaux et environnementaux de son activité (article 1833 du Code civil)."
+   },
+   {
+    "t": "h",
+    "x": "La durabilité en Europe"
+   },
+   {
+    "t": "p",
+    "x": "La directive CSRD organise un rapport de durabilité. La directive (UE) 2026/470, dite Omnibus I, a relevé les seuils : plus de 1 000 salariés et plus de 450 millions d'euros de chiffre d'affaires net, les deux ensemble. Vérifie la transposition française et le calendrier qui concernent l'entreprise. Les autres peuvent publier volontairement, par exemple avec le référentiel VSME, et reçoivent souvent des demandes de leurs grands clients."
+   },
+   {
+    "t": "h",
+    "x": "Climat"
+   },
+   {
+    "t": "p",
+    "x": "Les émissions se comptent en équivalent CO2, en distinguant les émissions directes (gazole, fuites de fluides), indirectes liées à l'énergie achetée, et les autres émissions indirectes (achats, déplacements, déchets). Calcul : donnée d'activité × facteur d'émission, avec la source et l'année du facteur. Exemple avec un facteur fictif de 3 kg par litre : 400 litres de gazole donnent 1 200 kg."
+   },
+   {
+    "t": "p",
+    "x": "Atténuer, c'est réduire les émissions ; s'adapter, c'est se préparer aux effets : chaleur dans les locaux techniques, inondation d'un sous-sol, tension sur l'eau."
+   },
+   {
+    "t": "h",
+    "x": "Éviter l'écoblanchiment"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Affirmation floue",
+     "Version prouvable"
+    ],
+    "lignes": [
+     [
+      "Bâtiment vert",
+      "Consommation de 115 kWh par m² en 2026, méthode jointe"
+     ],
+     [
+      "Zéro déchet",
+      "65 % valorisés sur 18 tonnes, bordereaux à l'appui"
+     ],
+     [
+      "Neutre en carbone",
+      "Périmètre, réductions réelles et compensation séparés"
+     ]
+    ],
+    "legende": "Rendre une affirmation vérifiable."
+   },
+   {
+    "t": "h",
+    "x": "Le social compte aussi"
+   },
+   {
+    "t": "p",
+    "x": "Conditions de travail des prestataires, horaires de nuit, formation, achats responsables. Une action environnementale qui fait peser un risque sur les agents n'est pas une réussite."
+   },
+   {
+    "t": "h",
+    "x": "La sécurité incendie dans la durabilité"
+   },
+   {
+    "t": "p",
+    "x": "Une protection incendie fiable évite des destructions, des fumées et des eaux polluées. Elle se défend comme un sujet de durabilité, sans maquiller une obligation réglementaire en action volontaire."
+   },
+   {
+    "t": "cas",
+    "titre": "La brochure du campus",
+    "x": "Le service communication veut écrire « campus neutre en carbone » grâce à l'achat de crédits.",
+    "qr": [
+     [
+      "Que demandes-tu ?",
+      "Le périmètre, les émissions mesurées, les réductions réalisées, la nature des crédits et le droit de formuler cette allégation."
+     ],
+     [
+      "Que proposes-tu à la place ?",
+      "Une phrase précise et datée sur les réductions mesurées, sans mot absolu."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "Fuite de fluide d'un groupe froid : quelle catégorie d'émission ?",
+      "Une émission directe."
+     ],
+     [
+      "Une entreprise de 1 200 salariés et 200 millions d'euros de chiffre d'affaires est-elle au-dessus des deux seuils ?",
+      "Non : les salariés dépassent 1 000, le chiffre d'affaires reste sous 450 millions."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Fiche d'action RSE",
+    "champs": [
+     "Exemple fictif : éclairage des parkings"
+    ],
+    "tete": [
+     "Rubrique",
+     "Contenu",
+     "Preuve"
+    ],
+    "lignes": [
+     [
+      "Objectif",
+      "−25 % sur l'éclairage en un an",
+      "Sous-compteur"
+     ],
+     [
+      "Garde-fou",
+      "Niveaux d'éclairement et sécurité maintenus",
+      "Mesures et visite de nuit"
+     ],
+     [
+      "Parties associées",
+      "Agents, locataires, mainteneur",
+      "Compte rendu"
+     ],
+     [
+      "Limite",
+      "Occupation variable",
+      "Note de méthode"
+     ]
+    ],
+    "fichier": "modeles/livrable-9-5.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Corporate social responsibility | Responsabilité sociétale des entreprises"
+   },
+   {
+    "t": "p",
+    "x": "Greenwashing | Écoblanchiment"
+   },
+   {
+    "t": "p",
+    "x": "Climate change adaptation | Adaptation au changement climatique"
+   },
+   {
+    "t": "p",
+    "x": "\"What evidence supports this claim?\" | « Quelle preuve appuie cette affirmation ? »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Fais un tableau d'indicateurs avec unité, source, année et personne responsable sur chaque ligne."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (25 min)"
+   },
+   {
+    "t": "p",
+    "x": "Réécris trois slogans environnementaux inventés en affirmations vérifiables."
+   }
+  ]
+ }
+]

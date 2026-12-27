@@ -322,3 +322,31 @@ for n in range(2, 14):
     t[f'E{n}'] = f'=IF(OR(N(B{n})<=0,C{n}=""),"",ROUND(C{n}*1000000/B{n},1))'; t[f'F{n}'] = f'=IF(OR(N(B{n})<=0,D{n}=""),"",ROUND(D{n}*1000/B{n},2))'
 libre(t, 'A2:D13'); positif(t, 'B2:D13'); proteger(t)
 w8.save(OUT / 'tableau-sst.xlsx')
+
+# Module 9 : copie de l'épreuve et registre environnemental.
+e9 = json.loads((ROOT / 'data/m09/epreuve.json').read_text())
+d = document(e9['titre'], True)
+d.add_paragraph(f"Nom ou pseudonyme :        Date :        Durée : {e9['duree']}"); d.add_paragraph(e9['contexte'])
+for o in e9['observations']: d.add_paragraph(o, style='List Number 2')
+d.add_heading('1. Tout de suite', 1); tableau(d, ['Action', 'Personne alertée', 'Trace'], [['', '', '']] * 3)
+d.add_heading('2. Fluide frigorigène', 1); tableau(d, ['Calcul', 'Tonnes éq. CO2', 'Périodicité'], [['', '', '']])
+d.add_heading('3. Écarts', 1); tableau(d, ['Écart', 'Obligation ou système', 'Preuve'], [['', '', '']] * 5)
+d.add_heading('4. Plan d’action', 1); tableau(d, ['Action', 'Responsable', 'Échéance', 'Preuve'], [[''] * 4] * 6)
+d.add_heading('5. Ventilation et brochure', 1); d.add_paragraph(); d.add_paragraph()
+d.save(OUT / 'epreuve-9.docx')
+w9 = Workbook(); a = w9.active; a.title = 'Aspects'
+feuille(a, ['Activité', 'Aspect', 'Impact', 'Condition', 'Gravité (1-4)', 'Fréquence (1-4)', 'Maîtrise (1-3)', 'Note', 'Obligation mal maîtrisée', 'Significatif'], [30, 30, 26, 14, 14, 16, 16, 10, 24, 16])
+for r in range(2, 62):
+    a[f'H{r}'] = f'=IF(COUNT(E{r}:G{r})<3,"",E{r}*F{r}*G{r})'
+    a[f'J{r}'] = f'=IF(B{r}="","",IF(I{r}="Oui","Oui",IF(H{r}="","À coter",IF(H{r}>=$B$64,"Oui","Non"))))'
+a['A63'] = MENTION; a['A64'] = 'Seuil de la note (convention à fixer)'; a['B64'] = 18
+liste_choix(a, 'D2:D61', '"Normale,Anormale,Urgence"'); liste_choix(a, 'I2:I61', '"Oui,Non"'); positif(a, 'E2:F61', 1, 4); positif(a, 'G2:G61', 1, 3); positif(a, 'B64', 1, 48)
+verrouiller(a, 61, 'HJ'); a['B64'].protection = Protection(locked=False)
+g = w9.create_sheet('Fluides')
+feuille(g, ['Équipement', 'Charge (kg)', 'Potentiel (PRP)', 'Tonnes éq. CO2', 'Contrôle sans détection (gaz annexe I)'], [26, 16, 18, 18, 44], 20)
+for r in range(2, 22):
+    g[f'D{r}'] = f'=IF(COUNT(B{r}:C{r})<2,"",ROUND(B{r}*C{r}/1000,1))'
+    g[f'E{r}'] = f'=IF(D{r}="","",IF(D{r}>=500,"Tous les 3 mois",IF(D{r}>=50,"Tous les 6 mois",IF(D{r}>=5,"Tous les 12 mois","Sous le seuil de 5 t"))))'
+libre(g, 'A2:C21'); positif(g, 'B2:C21', 0, 100000); proteger(g)
+g['A23'] = 'Gaz de l’annexe I du règlement (UE) 2024/573 ; équipements hermétiques et autres gaz : relire le texte.'
+w9.save(OUT / 'suivi-environnement.xlsx')

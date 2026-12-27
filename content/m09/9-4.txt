@@ -1,0 +1,71 @@
+L'ISO 14001 fixe des exigences pour un système de management environnemental. La quatrième édition a été publiée le 15 avril 2026 ; elle remplace l'édition 2015 et son amendement de 2024. Ce cours reformule les idées sans reproduire la norme, payante et protégée.
+
+@img cycledevie | Acheter, transporter, installer et exploiter, maintenir, déposer et traiter | La maîtrise dépasse la clôture du site.
+
+## Les dates de la transition
+@tab Selon Global ACI et AFNOR Certification, à confirmer avec ton certificateur.
+Repère | Date
+Publication | 15 avril 2026
+Fin de validité des certificats 2015 | 30 avril 2029
+ISO 9001:2026, pour comparer | 30 septembre 2029
+
+L'accréditation des certificateurs pour la nouvelle édition s'organise progressivement : vérifie sur quelle base ton certificat serait délivré avant de demander l'audit.
+
+## La structure
+Les articles d'exigences vont de 4 à 10 : contexte, leadership, planification, support, réalisation, évaluation, amélioration. L'annexe A est informative.
+
+## Les évolutions à travailler
+@tab Synthèse de présentations publiques de l'ISO et d'AFNOR.
+Évolution | Question pour le campus
+Conditions environnementales plus larges (4.1 et 4.2) | Eau, canicule, biodiversité, pollution sont-elles examinées ?
+Risques et opportunités clarifiés (6.1.4) | La liste se relie-t-elle aux aspects et aux obligations ?
+Planification des changements (6.3) | Qui évalue un nouveau groupe froid avant l'achat ?
+Processus, produits et services fournis par des tiers | Quelle maîtrise ou influence sur le mainteneur ?
+Culture, direction, performance | La direction suit-elle des résultats, pas seulement des documents ?
+
+La formule « externalisation » évolue vers les processus, produits et services fournis en externe. AFNOR Certification présente la révision comme une clarification plutôt que l'ajout d'exigences nouvelles ; cela ne dispense pas d'une analyse d'écarts.
+
+## Maîtriser ou influencer
+On maîtrise ce qu'on fait et ce qu'on peut imposer par contrat ; on influence le reste. Au mainteneur SSI : reprise des détecteurs, bordereaux, emballages. Au fournisseur : réparabilité, pièces disponibles, fin de vie.
+
+## Planifier un changement
+Avant de remplacer un matériel : aspects nouveaux, obligations, compétences, déchets de dépose, essais, protection incendie pendant les travaux, retour arrière.
+
+## Urgences environnementales
+Préparer, essayer, corriger : fuite de gazole, fuite de fluide, eaux d'extinction, batterie endommagée. La consigne dit qui alerte, comment isoler sans danger, quand appeler les secours et qui informer.
+
+## Évaluer
+Surveillance et mesure, évaluation de la conformité, audit interne avec objectifs, revue de direction qui décide. L'ISO 19011:2026 guide l'audit.
+
+@cas Le remplacement d'un groupe froid
+La direction signe l'achat d'un groupe avec un fluide à fort potentiel de réchauffement, moins cher de 8 000 euros.
+? Que présentes-tu ?
+= Charge en tonnes équivalent CO2, contrôles imposés, restrictions et disponibilité future du fluide, énergie, coût sur la durée et solution de reprise.
+? À quel moment aurait-il fallu intervenir ?
+= Avant la commande, par une planification du changement avec critères environnementaux.
+
+@exo S'entraîner
+? Un certificat ISO 14001 prouve-t-il la conformité de toutes les installations ?
+= Non ; il atteste d'un système sur un périmètre, après audit.
+? Fin des certificats ISO 14001:2015 ?
+= 30 avril 2029.
+
+@liv Analyse d'écarts 2015 vers 2026
+Exemple fictif : campus
+Thème | Écart | Action et responsable
+Contexte | Eau et canicule non examinées | Atelier, coordinateur, mars
+Changements | Achats sans critère | Fiche de changement, direction, avril
+Prestataires | Déchets non tracés au contrat | Avenant, achats, juin
+@fin
+
+## Professional English
+Environmental management system | Système de management environnemental
+Planning of changes | Planification des changements
+Externally provided services | Services fournis par des tiers
+"Do we control this or only influence it?" | « Le maîtrise-t-on ou l'influence-t-on seulement ? »
+
+## Bureautique
+Fais une matrice d'écarts avec état (à faire, en cours, prouvé) et un filtre par responsable.
+
+## Production personnelle (25 min)
+Rédige la fiche de changement d'un éclairage remplacé dans un parking inventé.

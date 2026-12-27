@@ -43,6 +43,12 @@ Créer `data/m02/` sur le modèle de `data/m01/`, puis adapter le chargement dan
 
 Créé par Abdelalim Rmili — tous droits réservés
 
+## Version 1.15
+
+- Module 9 : environnement, ISO 14001:2026 et RSE (5 cours, 3 TP, atelier Python, 2 scénarios, épreuve, registre XLSX).
+- Module 8 : article L4132-1, accident mortel (R4121-5), travail isolé de nuit (R4512-13), plan de prévention (R4512-6 et R4512-7).
+- Module 7 : définition de la certification harmonisée entre cours et QCM.
+
 ## Version 1.14
 
 - Module 8 : santé et sécurité au travail, ISO 45001:2018 amendée (5 cours, 3 TP, 2 scénarios, épreuve, tableau de bord).

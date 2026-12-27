@@ -8,6 +8,9 @@ Alerter les secours, protéger sans s'exposer, préserver les éléments utiles 
 ## Les délais de déclaration
 La victime informe l'employeur dans la journée ou au plus tard dans les vingt-quatre heures, sauf motif prévu (article R441-2 du Code de la sécurité sociale). L'employeur déclare à la caisse dans les quarante-huit heures, dimanches et jours fériés non compris (article R441-3). L'analyse interne ne retarde pas la déclaration, et déclarer n'est pas reconnaître une faute.
 
+## En cas d'accident mortel
+L'employeur informe l'agent de contrôle de l'inspection du travail compétent pour le lieu de l'accident, immédiatement et au plus tard dans les douze heures qui suivent le décès (article R4121-5). S'il établit n'avoir pu connaître le décès qu'après ce délai, les douze heures courent à partir du moment où il en a connaissance. L'information est transmise par un moyen permettant de lui donner date certaine et précise l'entreprise, la victime, la date, l'heure, le lieu, les circonstances et les témoins. Elle s'ajoute à la déclaration à la caisse sous quarante-huit heures, elle ne la remplace pas. Relis l'article avant d'agir.
+
 ## Recueillir des faits
 Un fait est observable et vérifiable. « Il était imprudent » est un jugement. « Il portait le carton à deux mains » est un fait. Visite le lieu dans les conditions réelles, interroge séparément, note les divergences.
 

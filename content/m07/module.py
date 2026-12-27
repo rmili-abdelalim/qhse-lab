@@ -72,7 +72,7 @@ lot('7-2', [
  ('Jusqu’à quand court la transition des certificats 2015 ?', 'Le 30 septembre 2029', ['Le 30 septembre 2027', 'Le 31 décembre 2026', 'Sans limite'], 'Période de trois ans.'),
  ('Quels articles portent les exigences ?', 'Les articles 4 à 10', ['Les articles 1 à 3', 'La seule annexe A', 'Les articles 1 à 12'], 'Les premiers articles cadrent la norme.'),
  ('Quelle évolution figure dans l’édition 2026 ?', 'Culture qualité et comportement éthique', ['Suppression de l’approche processus', 'Fin de la revue de direction', 'Obligation d’un logiciel unique'], 'La direction les promeut.'),
- ('Que prouve un certificat ISO 9001 ?', 'Qu’un système a été audité sur un périmètre donné', ['Que le bâtiment est conforme à la réglementation', 'Que le désenfumage fonctionne', 'Que tous les agents sont habilités'], 'Il ne remplace aucune vérification.'),
+ ('Que prouve un certificat ISO 9001 ?', 'Qu’après audit, un tiers atteste que le système satisfait aux exigences sur ce périmètre', ['Que le bâtiment est conforme à la réglementation', 'Que le désenfumage fonctionne', 'Que tous les agents sont habilités'], 'Il ne remplace aucune vérification.'),
  ('Qui accrédite les certificateurs en France ?', 'Le Cofrac', ['L’INRS', 'La commission de sécurité', 'Le CSE'], 'On vérifie l’accréditation du certificateur.'),
  ('Exclure une exigence parce qu’elle est difficile ?', 'Non, seulement si elle ne s’applique pas, avec justification', ['Oui, librement', 'Oui, si le client l’ignore', 'Oui, la première année'], 'L’exclusion ne doit pas affecter la conformité du service.'),
  ('Un objectif utile comporte ?', 'Départ, cible, échéance, responsable et moyens', ['Un slogan', 'Une date seule', 'Le nom de la norme'], 'Sinon il ne se pilote pas.'),

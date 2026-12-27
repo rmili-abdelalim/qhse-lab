@@ -1,7 +1,7 @@
 C = 'consulté le 27/12/2026'
 def R(t, u): return {'titre': t, 'url': u, 'date': C}
 CT = lambda a: R(f'Code du travail, article {a}', 'https://code.travail.gouv.fr/code-du-travail/' + a.lower())
-REF = {a.lower(): CT(a) for a in 'L4121-1 L4121-2 L4121-3 L4131-1 L4131-3 L4644-1 L2311-2 L2312-5 L2312-13 R4121-1 R4121-2 R4227-39 R4511-5 R4511-6 R4512-2 R4512-7'.split()}
+REF = {a.lower(): CT(a) for a in 'L4121-1 L4121-2 L4121-3 L4131-1 L4131-3 L4132-1 R4121-5 R4512-6 R4512-13 L4644-1 L2311-2 L2312-5 L2312-13 R4121-1 R4121-2 R4227-39 R4511-5 R4511-6 R4512-2 R4512-7'.split()}
 REF.update({
  'i45': R('ISO 45001:2018, fiche officielle ISO', 'https://www.iso.org/standard/63787.html'),
  'amd': R('ISO 45001:2018/Amd 1:2024, fiche officielle ISO', 'https://www.iso.org/standard/88428.html'),
@@ -15,10 +15,10 @@ TEMPS = [['Lecture et prise de notes', '1 h'], ['Exercices et cas, réponses éc
 def K(i, titre, obj, retenir, refs): return {'id': i, 'titre': titre, 'objectifs': obj, 'retenir': retenir, 'refs': refs}
 COURS = [
  K('8-1', 'Structure commune et contexte', ['Distinguer édition en vigueur et projet', 'Situer la norme par rapport à la loi', 'Analyser le contexte d’un service de sécurité', 'Définir un périmètre'], ['En vigueur : ISO 45001:2018 et amendement 2024.', 'La révision attendue en 2027 n’est pas applicable.', 'La certification ne remplace aucune obligation légale.', 'La nuit et les intervenants entrent dans le périmètre.'], 'i45 amd dis l4121-1 l4121-2 l4121-3'),
- K('8-2', 'Leadership et participation', ['Reconnaître un engagement réel', 'Distinguer consultation et participation', 'Situer le CSE et le droit de retrait', 'Faire remonter les signalements'], ['La direction reste redevable.', 'On consulte avant de décider.', 'Le CSE est consulté sur le document unique.', 'Danger grave et imminent : alerte et droit de retrait.', 'Zéro signalement n’est pas une bonne nouvelle en soi.'], 'l4644-1 l2311-2 l2312-5 l2312-13 l4121-3 l4131-1 l4131-3'),
+ K('8-2', 'Leadership et participation', ['Reconnaître un engagement réel', 'Distinguer consultation et participation', 'Situer le CSE et le droit de retrait', 'Faire remonter les signalements'], ['La direction reste redevable.', 'On consulte avant de décider.', 'Le CSE est consulté sur le document unique.', 'Danger grave et imminent : alerte et droit de retrait, sans créer un tel danger pour autrui.', 'Zéro signalement n’est pas une bonne nouvelle en soi.'], 'l4132-1 l4644-1 l2311-2 l2312-5 l2312-13 l4121-3 l4131-1 l4131-3'),
  K('8-3', 'Planification et exigences légales', ['Identifier dangers et risques', 'Relier système et document unique', 'Tenir un registre d’obligations', 'Appliquer la hiérarchie des mesures'], ['Le danger peut nuire ; le risque combine exposition et gravité.', 'Mise à jour annuelle du document unique dès onze salariés, et lors des changements.', 'Évaluer la conformité avec preuve et date.', 'Supprimer avant d’équiper.'], 'r4121-1 r4121-2 r4227-39 l4121-2 p9'),
- K('8-4', 'Maîtrise opérationnelle et sous-traitance', ['Maîtriser les changements', 'Coordonner les entreprises extérieures', 'Cadrer permis et consignation', 'Préparer les urgences'], ['L’entreprise utilisatrice coordonne, chaque employeur protège son personnel.', 'Inspection commune préalable.', 'Plan écrit : 400 heures sur douze mois ou travaux dangereux listés.', 'Un permis ne couvre pas une situation qui a changé.'], 'r4511-5 r4511-6 r4512-2 r4512-7'),
- K('8-5', 'Analyse des accidents', ['Agir dans les premières heures', 'Respecter les délais de déclaration', 'Construire un arbre des causes', 'Choisir et vérifier les mesures'], ['Secourir et protéger d’abord.', 'Salarié : 24 h ; employeur : 48 h hors dimanches et jours fériés.', 'Des faits, pas des jugements.', 'Plusieurs causes donnent plusieurs points d’action.', 'Fréquence et gravité varient fort sur de petits effectifs.'], 'r441-3 at ed6163'),
+ K('8-4', 'Maîtrise opérationnelle et sous-traitance', ['Maîtriser les changements', 'Coordonner les entreprises extérieures', 'Cadrer permis et consignation', 'Préparer les urgences'], ['L’entreprise utilisatrice coordonne, chaque employeur protège son personnel.', 'Inspection commune préalable.', 'Plan requis si des risques d’interférence existent ; écrit obligatoire à 400 heures ou pour travaux dangereux.', 'De nuit : personne sans secours possible à bref délai.', 'Un permis ne couvre pas une situation qui a changé.'], 'r4511-5 r4511-6 r4512-2 r4512-6 r4512-7 r4512-13'),
+ K('8-5', 'Analyse des accidents', ['Agir dans les premières heures', 'Respecter les délais de déclaration', 'Construire un arbre des causes', 'Choisir et vérifier les mesures'], ['Secourir et protéger d’abord.', 'Salarié : 24 h ; employeur : 48 h hors dimanches et jours fériés.', 'Accident mortel : inspection du travail immédiatement, au plus tard sous 12 h.', 'Des faits, pas des jugements.', 'Plusieurs causes donnent plusieurs points d’action.', 'Fréquence et gravité varient fort sur de petits effectifs.'], 'r441-3 r4121-5 at ed6163'),
 ]
 def tab(legende, tete, lignes): return {'legende': legende, 'tete': tete, 'lignes': [l.split('|') for l in lignes]}
 def TPx(i, titre, duree, livrable, contexte, consignes, corrige, grille, tableaux, **plus): return {'id': i, 'titre': titre, 'duree': duree, 'livrable': livrable, 'contexte': contexte, 'consignes': consignes, 'corrige': corrige, 'grille': grille, 'tableaux': tableaux, **plus}
@@ -40,7 +40,7 @@ TP = [
  TPx('m8tp3', 'TP 3 : autoriser ou arrêter une intervention', '1 h 20', 'Une décision écrite et ses conditions de reprise',
   'Fictif. Un mainteneur et un sous-traitant non annoncé arrivent à 22 h pour changer un moteur de désenfumage en toiture.',
   ['Joue le scénario d’intervention.', 'Liste les points bloquants.', 'Écris la décision et qui la prend.', 'Définis les conditions de reprise.'],
-  ['Bloquant : sous-traitant non coordonné, pas d’inspection commune ni d’information, habilitations et travail en hauteur non vérifiés, désenfumage perdu sans compensation.', 'Décision : démarrage suspendu par la personne désignée ; protection provisoire selon l’analyse.', 'Reprise : entreprises identifiées, inspection, plan si requis, habilitations, consignation, compensation, essai après travaux.'],
+  ['Bloquant : sous-traitant non coordonné, pas d’inspection commune ni d’information, habilitations et travail en hauteur non vérifiés, désenfumage perdu sans compensation.', 'Décision : démarrage suspendu par la personne désignée ; protection provisoire selon l’analyse.', 'Travail isolé de nuit : aucun travailleur en un point où il ne pourrait être secouru à bref délai (R4512-13).', 'Reprise : entreprises identifiées, inspection, plan si requis, habilitations, consignation, compensation, essai après travaux.'],
   ['L’urgence ne valide pas seule le démarrage', 'La protection incendie perdue est traitée', 'Le décideur est nommé', 'La reprise inclut un essai'],
   [tab('Décision', ['Rubrique', 'Contenu'], ['Décision|Suspendu à 22 h 15', 'Qui|Cadre d’astreinte désigné', 'Protection|Mesures pour la circulation concernée', 'Reprise|Dossier complet et essai final'])],
   simulateur='#/scenario/intervention', libelle='Lancer le scénario d’intervention', fichier=X),
@@ -68,7 +68,7 @@ lot('8-2', [
  ('12 réponses sous 7 jours pour 18 signalements ?', '66,7 %', ['150 %', '60 %', '33,3 %'], '12 ÷ 18.'),
  ('Aucun signalement pendant un an : que conclure ?', 'Vérifier si les personnes osent et savent signaler', ['Le risque a disparu', 'Le système est parfait', 'On supprime le formulaire'], 'Un silence peut être un symptôme.'),
  ('Moyen d’alerte qui ne passe pas au sous-sol ?', 'Protection provisoire immédiate puis correction', ['Attendre la revue annuelle', 'Demander plus de prudence', 'Noter sans agir'], 'Le risque existe maintenant.'),
- ('Quel article traite de l’aide par des salariés compétents ?', 'L4644-1', ['R4227-39', 'L4131-3', 'R4512-2'], 'Désignation par l’employeur.'),
+ ('Quelle limite le droit de retrait a-t-il envers autrui ?', 'Ne pas créer pour autrui un nouveau danger grave et imminent', ['Attendre l’accord du chef', 'Rester seul sur place', 'Aucune limite'], 'Article L4132-1.'),
 ])
 lot('8-3', [
  ('Qu’est-ce qu’un danger ?', 'Ce qui peut blesser ou altérer la santé', ['Une note de cotation', 'Un accident déjà survenu', 'Une obligation légale'], 'Le risque ajoute exposition et gravité.'),
@@ -87,8 +87,8 @@ lot('8-4', [
  ('Seuil d’heures du plan de prévention écrit ?', '400 heures sur douze mois au plus', ['40 heures', '1 600 heures', '400 jours'], 'Ou travaux dangereux listés.'),
  ('150 + 180 + 90 heures pour la même opération ?', '420 heures, seuil dépassé', ['180 heures, seuil non atteint', '330 heures', '150 heures'], 'On raisonne sur l’opération.'),
  ('La situation change après la signature du permis ?', 'On arrête et on réévalue', ['Le permis reste valable', 'On continue prudemment', 'On signe après'], 'Le permis décrit des conditions.'),
- ('Sous-traitant non annoncé de nuit ?', 'Ne pas démarrer sans coordination et vérifications', ['Laisser faire', 'Lui prêter un badge et continuer', 'Signer le permis en blanc'], 'La coordination précède le travail.'),
- ('Information sur un matériau dangereux inconnue ?', 'La dire inconnue et faire vérifier avant', ['La supposer absente', 'Commencer par un petit trou', 'Attendre un symptôme'], 'Pas d’hypothèse favorable.'),
+ ('Sous-traitant non annoncé de nuit ?', 'Ne pas démarrer sans coordination, vérifications et secours organisé', ['Laisser faire', 'Lui prêter un badge et continuer', 'Signer le permis en blanc'], 'La coordination précède le travail.'),
+ ('Des risques d’interférence existent, l’opération dure 3 heures sans travaux dangereux listés ?', 'Un plan de prévention est requis, l’écrit n’est pas imposé', ['Aucun plan n’est requis', 'L’écrit est obligatoire', 'Seul le permis de feu compte'], 'R4512-6 et R4512-7 répondent à deux questions.'),
 ])
 lot('8-5', [
  ('Première priorité après un accident ?', 'Secourir et protéger', ['Remplir l’arbre', 'Chercher un responsable', 'Appeler le journaliste'], 'L’analyse vient après.'),
@@ -98,14 +98,14 @@ lot('8-5', [
  ('2 accidents avec arrêt, 38 000 heures : taux de fréquence ?', '52,6', ['5,3', '19', '0,79'], '2 × 1 000 000 ÷ 38 000.'),
  ('30 journées perdues, 38 000 heures : taux de gravité ?', '0,79', ['7,9', '1,27', '52,6'], '30 × 1 000 ÷ 38 000.'),
  ('Presque-accident grave en puissance ?', 'On l’analyse', ['On l’ignore', 'On attend un blessé', 'On sanctionne le témoin'], 'Le potentiel justifie l’analyse.'),
- ('L’analyse interne suspend-elle la déclaration ?', 'Non', ['Oui jusqu’à l’arbre', 'Oui si doute', 'Oui la nuit'], 'Les délais courent.'),
+ ('Accident mortel : quand informer l’inspection du travail ?', 'Immédiatement, au plus tard dans les 12 heures', ['Sous 48 heures', 'Après l’analyse interne', 'Sous un mois'], 'Article R4121-5, en plus de la déclaration à la caisse.'),
 ])
 qr = [
  [['Édition en vigueur ?', '2018 et amendement 2024.'], ['Révision ?', 'Projet, attendue en 2027, non applicable.'], ['Certification et loi ?', 'La première ne remplace pas la seconde.']],
- [['Consulter quand ?', 'Avant de décider.'], ['Retrait ?', 'Danger grave et imminent, sans créer un nouveau danger.'], ['Rôle de la direction ?', 'Redevable, moyens, arbitrage.']],
+ [['Consulter quand ?', 'Avant de décider.'], ['Retrait ?', 'Danger grave et imminent, sans créer pour autrui un nouveau danger grave et imminent.'], ['Rôle de la direction ?', 'Redevable, moyens, arbitrage.']],
  [['Danger ou risque ?', 'Source de dommage ; probabilité et gravité.'], ['Document unique dès 11 salariés ?', 'Au moins annuel.'], ['Premier niveau ?', 'Éliminer.']],
- [['Qui coordonne ?', 'L’entreprise utilisatrice.'], ['Plan écrit ?', '400 h ou travaux dangereux.'], ['Après travaux ?', 'Essai et remise en service.']],
- [['Délais ?', '24 h salarié, 48 h employeur.'], ['Arbre : départ ?', 'Le dommage.'], ['Fréquence ?', 'AT avec arrêt × 1 000 000 ÷ heures.']],
+ [['Qui coordonne ?', 'L’entreprise utilisatrice.'], ['Plan ou écrit ?', 'Plan si interférence ; écrit à 400 h ou travaux dangereux.'], ['Après travaux ?', 'Essai et remise en service.']],
+ [['Délais ?', '24 h salarié, 48 h employeur ; décès : inspection sous 12 h.'], ['Arbre : départ ?', 'Le dommage.'], ['Fréquence ?', 'AT avec arrêt × 1 000 000 ÷ heures.']],
 ]
 def F(cours, titre, points, questions): return {'cours': cours, 'titre': titre, 'points': points, 'questions': questions}
 FICHES = [F(k['id'], k['titre'], k['retenir'], q) for k, q in zip(COURS, qr)]

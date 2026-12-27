@@ -1,0 +1,482 @@
+[
+ {
+  "cours": "9-1",
+  "q": "Qu’est-ce qu’un aspect environnemental ?",
+  "options": [
+   "Un élément d’une activité qui interagit avec l’environnement",
+   "La modification du milieu",
+   "Une amende",
+   "Un certificat"
+  ],
+  "bonne": 0,
+  "explication": "L’impact est la modification."
+ },
+ {
+  "cours": "9-1",
+  "q": "La pollution d’un cours d’eau est ?",
+  "options": [
+   "Un aspect",
+   "Un impact",
+   "Une obligation",
+   "Un indicateur de direction"
+  ],
+  "bonne": 1,
+  "explication": "Le déversement est l’aspect."
+ },
+ {
+  "cours": "9-1",
+  "q": "Quelles conditions examiner ?",
+  "options": [
+   "Normales seulement",
+   "Celles de jour",
+   "Normales, anormales et urgences",
+   "Celles auditées"
+  ],
+  "bonne": 2,
+  "explication": "Les cas graves sont souvent hors routine."
+ },
+ {
+  "cours": "9-1",
+  "q": "Qui définit les critères de significativité ?",
+  "options": [
+   "L’ISO avec une formule",
+   "Le prestataire seul",
+   "Personne",
+   "L’organisme, et il les écrit"
+  ],
+  "bonne": 3,
+  "explication": "La norme n’impose pas de formule."
+ },
+ {
+  "cours": "9-1",
+  "q": "Gravité 3 × fréquence 2 × maîtrise 3 ?",
+  "options": [
+   "18",
+   "8",
+   "11",
+   "36"
+  ],
+  "bonne": 0,
+  "explication": "Produit des trois."
+ },
+ {
+  "cours": "9-1",
+  "q": "Obligation mal maîtrisée avec note basse ?",
+  "options": [
+   "On l’ignore",
+   "L’aspect reste à traiter comme significatif",
+   "On baisse encore la note",
+   "On attend l’audit"
+  ],
+  "bonne": 1,
+  "explication": "La loi ne se cote pas."
+ },
+ {
+  "cours": "9-1",
+  "q": "La perspective de cycle de vie demande ?",
+  "options": [
+   "Une analyse complète obligatoire",
+   "Le seul tri",
+   "Regarder l’amont et l’aval",
+   "Rien hors du site"
+  ],
+  "bonne": 2,
+  "explication": "Sans imposer une ACV complète."
+ },
+ {
+  "cours": "9-1",
+  "q": "Quel aspect concerne l’incendie ?",
+  "options": [
+   "Le tri du carton seul",
+   "La paie",
+   "Le badge",
+   "Fumées et eaux d’extinction"
+  ],
+  "bonne": 3,
+  "explication": "À prévoir en urgence."
+ },
+ {
+  "cours": "9-2",
+  "q": "Trois régimes ICPE ?",
+  "options": [
+   "Déclaration, enregistrement, autorisation",
+   "Contrôle, sanction, fermeture",
+   "A, B, C",
+   "Mairie, région, État"
+  ],
+  "bonne": 0,
+  "explication": "Selon les seuils de la nomenclature."
+ },
+ {
+  "cours": "9-2",
+  "q": "Avant de dire « pas ICPE » ?",
+  "options": [
+   "Demander à un collègue",
+   "Relever puissances, quantités et rubriques",
+   "Regarder la surface seule",
+   "Attendre un accident"
+  ],
+  "bonne": 1,
+  "explication": "La nomenclature fait foi."
+ },
+ {
+  "cours": "9-2",
+  "q": "12 kg à potentiel 2 088 ?",
+  "options": [
+   "2,5 tonnes",
+   "251 tonnes",
+   "25,1 tonnes équivalent CO2",
+   "12 tonnes"
+  ],
+  "bonne": 2,
+  "explication": "12 × 2 088 ÷ 1 000."
+ },
+ {
+  "cours": "9-2",
+  "q": "Gaz de l’annexe I, 25 t éq. CO2, sans détection ?",
+  "options": [
+   "Tous les 3 mois",
+   "Jamais",
+   "Tous les 5 ans",
+   "Contrôle tous les 12 mois en principe"
+  ],
+  "bonne": 3,
+  "explication": "De 5 à moins de 50 tonnes."
+ },
+ {
+  "cours": "9-2",
+  "q": "Texte européen sur les PFAS des mousses ?",
+  "options": [
+   "Règlement (UE) 2025/1988",
+   "Directive 2026/470",
+   "Règlement 2024/573",
+   "ISO 26000"
+  ],
+  "bonne": 0,
+  "explication": "Restriction par étapes."
+ },
+ {
+  "cours": "9-2",
+  "q": "Surface visée par Éco Énergie Tertiaire ?",
+  "options": [
+   "100 m²",
+   "Au moins 1 000 m² tertiaires",
+   "10 000 m² seulement",
+   "Les logements"
+  ],
+  "bonne": 1,
+  "explication": "Objectifs 2030, 2040, 2050."
+ },
+ {
+  "cours": "9-2",
+  "q": "Échéance annuelle OPERAT ?",
+  "options": [
+   "Le 1er janvier",
+   "Le 31 mars",
+   "Au plus tard le 30 septembre",
+   "Tous les cinq ans"
+  ],
+  "bonne": 2,
+  "explication": "Consommations de l’année précédente."
+ },
+ {
+  "cours": "9-2",
+  "q": "800 MWh de référence, objectif −40 % ?",
+  "options": [
+   "320 MWh",
+   "760 MWh",
+   "400 MWh",
+   "480 MWh"
+  ],
+  "bonne": 3,
+  "explication": "800 × 0,60."
+ },
+ {
+  "cours": "9-3",
+  "q": "Priorité de gestion des déchets ?",
+  "options": [
+   "Éviter avant tout",
+   "Éliminer",
+   "Incinérer",
+   "Stocker"
+  ],
+  "bonne": 0,
+  "explication": "Hiérarchie des modes de traitement."
+ },
+ {
+  "cours": "9-3",
+  "q": "Le prestataire enlève les bacs : responsabilité ?",
+  "options": [
+   "Elle disparaît",
+   "Le producteur reste responsable jusqu’au traitement final",
+   "Elle passe à la mairie",
+   "Elle passe à l’agent"
+  ],
+  "bonne": 1,
+  "explication": "Article L541-2."
+ },
+ {
+  "cours": "9-3",
+  "q": "Où suivre les bordereaux de déchets dangereux ?",
+  "options": [
+   "OPERAT",
+   "Le registre de sécurité seul",
+   "Trackdéchets",
+   "Un tableur privé seul"
+  ],
+  "bonne": 2,
+  "explication": "Plateforme réglementaire."
+ },
+ {
+  "cours": "9-3",
+  "q": "Détecteur ionique ancien ?",
+  "options": [
+   "Benne métaux",
+   "Poubelle de bureau",
+   "Démontage sur place",
+   "Entreprise habilitée"
+  ],
+  "bonne": 3,
+  "explication": "Source radioactive."
+ },
+ {
+  "cours": "9-3",
+  "q": "11,7 t valorisées sur 18 t ?",
+  "options": [
+   "65 %",
+   "35 %",
+   "154 %",
+   "11,7 %"
+  ],
+  "bonne": 0,
+  "explication": "11,7 ÷ 18."
+ },
+ {
+  "cours": "9-3",
+  "q": "1 104 000 kWh sur 9 600 m² ?",
+  "options": [
+   "11,5",
+   "115 kWh par m²",
+   "1 150",
+   "87"
+  ],
+  "bonne": 1,
+  "explication": "Division."
+ },
+ {
+  "cours": "9-3",
+  "q": "Économiser l’eau des essais sprinkleurs ?",
+  "options": [
+   "On supprime l’essai",
+   "On essaie tous les cinq ans",
+   "On mesure, on ne supprime pas l’essai",
+   "On coupe la réserve"
+  ],
+  "bonne": 2,
+  "explication": "La sécurité prime."
+ },
+ {
+  "cours": "9-3",
+  "q": "Un mois non relevé ?",
+  "options": [
+   "Saisir zéro",
+   "Copier une économie",
+   "Supprimer l’année",
+   "Le signaler, pas le mettre à zéro"
+  ],
+  "bonne": 3,
+  "explication": "Un zéro fausse le total."
+ },
+ {
+  "cours": "9-4",
+  "q": "Date de publication d’ISO 14001:2026 ?",
+  "options": [
+   "15 avril 2026",
+   "16 septembre 2026",
+   "30 avril 2029",
+   "2015"
+  ],
+  "bonne": 0,
+  "explication": "Quatrième édition."
+ },
+ {
+  "cours": "9-4",
+  "q": "Fin de validité des certificats 2015 ?",
+  "options": [
+   "30 septembre 2029",
+   "30 avril 2029",
+   "31 décembre 2026",
+   "Jamais"
+  ],
+  "bonne": 1,
+  "explication": "Règles de transition Global ACI."
+ },
+ {
+  "cours": "9-4",
+  "q": "Que remplace l’édition 2026 ?",
+  "options": [
+   "L’ISO 45001",
+   "Le Code de l’environnement",
+   "L’édition 2015 et son amendement 2024",
+   "L’ISO 26000"
+  ],
+  "bonne": 2,
+  "explication": "Nouvelle édition unique."
+ },
+ {
+  "cours": "9-4",
+  "q": "Articles d’exigences ?",
+  "options": [
+   "1 à 3",
+   "L’annexe A",
+   "11 à 20",
+   "4 à 10"
+  ],
+  "bonne": 3,
+  "explication": "L’annexe A est informative."
+ },
+ {
+  "cours": "9-4",
+  "q": "Qu’élargit le contexte en 2026 ?",
+  "options": [
+   "Pollution, ressources, climat, biodiversité",
+   "Les salaires",
+   "La paie",
+   "La classification des ERP"
+  ],
+  "bonne": 0,
+  "explication": "Articles 4.1 et 4.2."
+ },
+ {
+  "cours": "9-4",
+  "q": "Quand évaluer un changement de groupe froid ?",
+  "options": [
+   "Après la pose",
+   "Avant la commande",
+   "À l’audit",
+   "En cas de fuite"
+  ],
+  "bonne": 1,
+  "explication": "Planification des changements."
+ },
+ {
+  "cours": "9-4",
+  "q": "Sur un prestataire ?",
+  "options": [
+   "Ne rien demander",
+   "Décider à sa place de tout",
+   "Maîtriser ou influencer selon ce qu’on peut",
+   "Ignorer ses déchets"
+  ],
+  "bonne": 2,
+  "explication": "Contrat et dialogue."
+ },
+ {
+  "cours": "9-4",
+  "q": "Que prouve un certificat ISO 14001 ?",
+  "options": [
+   "La conformité de chaque installation",
+   "Zéro pollution",
+   "La neutralité carbone",
+   "Après audit, un tiers atteste que le système satisfait aux exigences sur ce périmètre"
+  ],
+  "bonne": 3,
+  "explication": "Certification et conformité diffèrent."
+ },
+ {
+  "cours": "9-5",
+  "q": "ISO 26000 est ?",
+  "options": [
+   "Des lignes directrices non certifiables",
+   "Une loi",
+   "Une norme certifiable",
+   "Un rapport obligatoire"
+  ],
+  "bonne": 0,
+  "explication": "Responsabilité sociétale."
+ },
+ {
+  "cours": "9-5",
+  "q": "Seuils CSRD après Omnibus I ?",
+  "options": [
+   "250 salariés ou 50 M€",
+   "Plus de 1 000 salariés et plus de 450 M€",
+   "11 salariés",
+   "500 salariés seuls"
+  ],
+  "bonne": 1,
+  "explication": "Les deux ensemble."
+ },
+ {
+  "cours": "9-5",
+  "q": "1 200 salariés et 200 M€ ?",
+  "options": [
+   "Les deux dépassés",
+   "Aucun dépassé",
+   "Un seul seuil dépassé",
+   "Seuils sans objet"
+  ],
+  "bonne": 2,
+  "explication": "200 est sous 450."
+ },
+ {
+  "cours": "9-5",
+  "q": "Fuite de fluide frigorigène ?",
+  "options": [
+   "Indirecte liée à l’énergie",
+   "Déplacement",
+   "Hors climat",
+   "Émission directe"
+  ],
+  "bonne": 3,
+  "explication": "Source détenue ou exploitée."
+ },
+ {
+  "cours": "9-5",
+  "q": "400 litres × 3 kg (facteur fictif) ?",
+  "options": [
+   "1 200 kg équivalent CO2",
+   "133 kg",
+   "403 kg",
+   "12 000 kg"
+  ],
+  "bonne": 0,
+  "explication": "Activité × facteur."
+ },
+ {
+  "cours": "9-5",
+  "q": "Adaptation signifie ?",
+  "options": [
+   "Réduire les émissions",
+   "Se préparer aux effets du climat",
+   "Compenser",
+   "Communiquer"
+  ],
+  "bonne": 1,
+  "explication": "L’atténuation réduit les émissions."
+ },
+ {
+  "cours": "9-5",
+  "q": "« Bâtiment vert » sans chiffre ?",
+  "options": [
+   "Suffisante",
+   "Obligatoire",
+   "Affirmation à remplacer par une donnée prouvée",
+   "Certifiée"
+  ],
+  "bonne": 2,
+  "explication": "Risque d’écoblanchiment."
+ },
+ {
+  "cours": "9-5",
+  "q": "Article du Code civil sur l’intérêt social et les enjeux ?",
+  "options": [
+   "1240",
+   "4121-1",
+   "541-2",
+   "1833"
+  ],
+  "bonne": 3,
+  "explication": "Modifié par la loi Pacte."
+ }
+]

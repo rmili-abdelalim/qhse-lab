@@ -1,0 +1,71 @@
+Un déchet mal géré, une fuite d'eau non vue ou un groupe froid déréglé coûtent de l'argent et abîment l'environnement. Ce cours va du tri aux kilowattheures.
+
+@img dechets | Éviter, réemployer, recycler, valoriser, éliminer | L'élimination vient en dernier.
+
+## Qui est responsable du déchet ?
+Le producteur ou le détenteur reste responsable de la gestion de ses déchets jusqu'à leur élimination ou valorisation finale (article L541-2). Confier un bac à un prestataire ne transfère pas cette responsabilité. Précise au contrat qui est producteur des déchets de maintenance et qui établit les bordereaux.
+
+## Les déchets techniques
+@tab Exemples à qualifier avec la fiche du produit et la filière.
+Déchet | Point d'attention
+Batteries des blocs de secours et onduleurs | Courts-circuits, métaux, acide : bac adapté et couvert
+Lampes et équipements électriques | Filière des déchets d'équipements électriques
+Extincteurs réformés | Sous pression, agent à identifier
+Huiles, filtres, chiffons souillés | Dangereux, pas avec les ordures
+Détecteurs ioniques anciens | Source radioactive : entreprise habilitée seulement
+
+## Tri, registre et bordereaux
+Les entreprises trient à la source plusieurs flux (papier et carton, métal, plastique, verre, bois, textile, fraction minérale, plâtre) et les biodéchets, selon les règles en vigueur. Les déchets dangereux se suivent avec un bordereau électronique sur Trackdéchets. Un registre chronologique des déchets est tenu ; vérifie ce que la plateforme couvre déjà et ce qui reste à consigner.
+
+## Eau
+Relève les compteurs, compare la nuit et le jour : un débit nocturne sans occupant signale une fuite possible. Les essais de sprinkleurs et de robinets d'incendie armés consomment de l'eau : on la mesure, on ne supprime jamais l'essai pour économiser.
+
+## Air et sols
+Fumées des groupes, fluides fluorés, poussières de travaux. Les cuves et les dépotages demandent une rétention, un kit antipollution et une consigne. En cas d'incendie, les eaux d'extinction peuvent transporter des polluants : il faut savoir où elles vont, repérer les vannes ou obturateurs et le décider à l'avance avec les personnes compétentes. La protection des personnes reste première.
+
+## Énergie
+Mesure avant d'agir. La consommation surfacique se calcule en kWh divisés par les mètres carrés. Campus : 1 104 000 kWh pour 9 600 m², soit 115 kWh par m² et par an. Pour comparer des années, corrige les effets du climat et de l'occupation avec une méthode écrite.
+
+@tab Actions d'économie sans dégrader la sécurité, exemple.
+Action | Garde-fou
+Horaires de ventilation | Ne pas toucher au désenfumage ni à l'asservissement incendie
+Éclairage par détection | Conserver l'éclairage de sécurité et des issues
+Consignes de chauffage | Surveiller les locaux sensibles et le gel des réseaux d'eau
+Arrêt de matériels la nuit | Exclure les équipements de sécurité, lister ce qui reste alimenté
+
+## L'atelier Python du module
+Un petit script lit des relevés mensuels inventés, calcule la consommation par mètre carré et le taux de valorisation des déchets, et signale les mois sans donnée. Une donnée manquante n'est pas un zéro.
+
+@cas La consommation de nuit
+Entre 1 h et 4 h, le bâtiment B vide consomme 3 m³ d'eau.
+? Que vérifies-tu ?
+= Les essais programmés, les chasses d'eau, les remplissages de réseaux, puis une relève au compteur à début et fin d'une période sans usage.
+? Et si la réserve sprinkleur se remplit en continu ?
+= Alerter la maintenance : fuite possible et fiabilité de l'installation à vérifier.
+
+@exo S'entraîner
+? 18 tonnes de déchets dont 11,7 valorisées ?
+= 11,7 ÷ 18 = 65 %.
+? 1 104 000 kWh pour 9 600 m² ?
+= 115 kWh par m².
+
+@liv Suivi mensuel environnement
+Exemple fictif : un mois
+Indicateur | Valeur | Lecture
+Électricité | 96 000 kWh | Comparer au même mois corrigé
+Eau | 410 m³ | Débit de nuit à expliquer
+Déchets dangereux | 0,6 t | Bordereaux complets
+Valorisation | 65 % | Objectif fixé par la direction
+@fin
+
+## Professional English
+Hazardous waste | Déchet dangereux
+Energy consumption | Consommation d'énergie
+Retention basin | Bac ou bassin de rétention
+"Where does the extinguishing water go?" | « Où vont les eaux d'extinction ? »
+
+## Bureautique
+Fais un graphique mensuel avec l'unité affichée et laisse vides les mois non relevés.
+
+## Production personnelle (25 min)
+Invente douze relevés, repère une anomalie et écris les trois vérifications à faire.

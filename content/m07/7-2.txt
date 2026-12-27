@@ -3,7 +3,7 @@ L'ISO 9001 fixe des exigences pour un système de management de la qualité. L'�
 @img iso9001 | Les articles 4 à 10 : contexte, direction, planification, support, réalisation, évaluation, amélioration | La numérotation est commune à d'autres normes de management.
 
 ## Norme, loi, certification
-Une norme est d'application volontaire sauf si un texte ou un contrat la rend obligatoire. Être certifié signifie qu'un organisme a audité le système sur un périmètre donné ; cela ne prouve ni la conformité réglementaire d'un bâtiment ni la qualité de chaque prestation. En France, on vérifie que le certificateur est accrédité, par exemple par le Cofrac.
+Une norme est d'application volontaire sauf si un texte ou un contrat la rend obligatoire. La certification est une attestation par une tierce partie indépendante, après audit, qu'un objet défini (ici un système de management, sur un périmètre donné) satisfait à des exigences spécifiées. Elle ne prouve ni la conformité réglementaire d'un bâtiment ni la qualité de chaque prestation. En France, on vérifie que le certificateur est accrédité, par exemple par le Cofrac.
 
 @tab Les articles d'exigences, en questions de terrain.
 Article | Question | Preuve possible au campus

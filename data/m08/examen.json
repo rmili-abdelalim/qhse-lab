@@ -181,15 +181,15 @@
  },
  {
   "cours": "8-2",
-  "q": "Quel article traite de l’aide par des salariés compétents ?",
+  "q": "Quelle limite le droit de retrait a-t-il envers autrui ?",
   "options": [
-   "R4227-39",
-   "L4131-3",
-   "R4512-2",
-   "L4644-1"
+   "Attendre l’accord du chef",
+   "Rester seul sur place",
+   "Aucune limite",
+   "Ne pas créer pour autrui un nouveau danger grave et imminent"
   ],
   "bonne": 3,
-  "explication": "Désignation par l’employeur."
+  "explication": "Article L4132-1."
  },
  {
   "cours": "8-3",
@@ -365,7 +365,7 @@
   "options": [
    "Laisser faire",
    "Lui prêter un badge et continuer",
-   "Ne pas démarrer sans coordination et vérifications",
+   "Ne pas démarrer sans coordination, vérifications et secours organisé",
    "Signer le permis en blanc"
   ],
   "bonne": 2,
@@ -373,15 +373,15 @@
  },
  {
   "cours": "8-4",
-  "q": "Information sur un matériau dangereux inconnue ?",
+  "q": "Des risques d’interférence existent, l’opération dure 3 heures sans travaux dangereux listés ?",
   "options": [
-   "La supposer absente",
-   "Commencer par un petit trou",
-   "Attendre un symptôme",
-   "La dire inconnue et faire vérifier avant"
+   "Aucun plan n’est requis",
+   "L’écrit est obligatoire",
+   "Seul le permis de feu compte",
+   "Un plan de prévention est requis, l’écrit n’est pas imposé"
   ],
   "bonne": 3,
-  "explication": "Pas d’hypothèse favorable."
+  "explication": "R4512-6 et R4512-7 répondent à deux questions."
  },
  {
   "cours": "8-5",
@@ -469,14 +469,14 @@
  },
  {
   "cours": "8-5",
-  "q": "L’analyse interne suspend-elle la déclaration ?",
+  "q": "Accident mortel : quand informer l’inspection du travail ?",
   "options": [
-   "Oui jusqu’à l’arbre",
-   "Oui si doute",
-   "Oui la nuit",
-   "Non"
+   "Sous 48 heures",
+   "Après l’analyse interne",
+   "Sous un mois",
+   "Immédiatement, au plus tard dans les 12 heures"
   ],
   "bonne": 3,
-  "explication": "Les délais courent."
+  "explication": "Article R4121-5, en plus de la déclaration à la caisse."
  }
 ]

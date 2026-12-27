@@ -6,7 +6,28 @@ Un bâtiment vit avec des entreprises extérieures : SSI, désenfumage, extincte
 Pour les activités à risque : critères écrits, personnes compétentes, matériel, autorisations, contrôle. Un changement (nouveau matériel, horaires, produit, organisation) s'analyse avant d'être appliqué.
 
 ## Achats et intervenants extérieurs
-L'entreprise utilisatrice assure la coordination générale des mesures de prévention (article R4511-5) ; chaque chef d'entreprise reste responsable de la protection de son personnel (article R4511-6). Une inspection commune préalable des lieux a lieu (article R4512-2). Le plan de prévention est écrit quand l'opération représente au moins 400 heures sur douze mois au plus, ou comporte des travaux dangereux figurant sur la liste réglementaire, quelle que soit sa durée (article R4512-7).
+L'entreprise utilisatrice assure la coordination générale des mesures de prévention (article R4511-5) ; chaque chef d'entreprise reste responsable de la protection de son personnel (article R4511-6). Une inspection commune préalable des lieux a lieu (article R4512-2). 
+
+## Plan de prévention : deux questions différentes
+@tab À ne pas confondre.
+Question | Règle | Article
+Faut-il un plan de prévention ? | Après l'inspection commune, les chefs d'entreprise analysent ensemble les risques d'interférence ; s'ils existent, un plan est arrêté d'un commun accord avant les travaux | R4512-6
+Doit-il être écrit ? | Oui si l'opération atteint au moins 400 heures sur douze mois au plus, ou comporte des travaux dangereux de la liste réglementaire, quelle que soit sa durée | R4512-7
+
+Une intervention courte peut donc exiger un plan sans que l'écrit soit imposé. L'écrire reste une bonne pratique : on peut prouver ce qui a été décidé.
+
+## Travail isolé de nuit des entreprises extérieures
+Quand l'opération est réalisée de nuit, dans un lieu isolé ou pendant que l'activité de l'entreprise utilisatrice est interrompue, le chef de l'entreprise extérieure concernée prend les mesures nécessaires pour qu'aucun travailleur ne travaille isolément en un point où il ne pourrait être secouru à bref délai (article R4512-13). Le poste de sécurité ne remplace pas cette obligation, même s'il peut faire partie de l'organisation convenue.
+
+@tab Organiser un secours réellement possible, exemple fictif en toiture à 2 h.
+Point à régler | Question à poser | Preuve
+Isolement | Qui voit ou entend l'intervenant ? | Binôme ou moyen retenu au plan
+Alerte | L'appareil fonctionne-t-il à cet endroit précis, même sans mouvement ou parole ? | Essai sur place
+Délai | Combien de temps pour atteindre la victime ? | Temps mesuré, accès et clés
+Secours | Qui appelle, qui guide, qui ouvre ? | Rôles nommés
+Panne | Que fait-on si le moyen d'alerte tombe en panne ? | Arrêt de l'intervention
+
+Un appel toutes les heures peut laisser une personne inconsciente trop longtemps : la fréquence et le moyen se choisissent selon le risque.
 
 @tab Avant, pendant, après.
 Moment | À vérifier | Preuve

@@ -1,0 +1,218 @@
+[
+ {
+  "id": "m9tp1",
+  "titre": "TP 1 : registre des aspects des locaux techniques",
+  "duree": "1 h 20",
+  "livrable": "Un registre coté et trois actions",
+  "contexte": "Campus fictif : pompe diesel, deux groupes froids, local de charge, stock de batteries au sol, registre actuel limité au papier.",
+  "consignes": [
+   "Liste au moins huit aspects dans les trois conditions.",
+   "Cote-les avec la convention gravité × fréquence × maîtrise.",
+   "Repère les obligations liées.",
+   "Propose trois actions datées."
+  ],
+  "corrige": [
+   "Aspects attendus : gazole et fumées, déversement au dépotage, fluides, batteries, lampes, eaux d’extinction, électricité, eau des essais.",
+   "Une obligation mal maîtrisée reste significative quelle que soit la note.",
+   "Actions : rétention et kit, registre des fluides, bac à batteries et bordereaux."
+  ],
+  "grille": [
+   "Les trois conditions sont présentes",
+   "Aspect et impact ne sont pas confondus",
+   "La convention est écrite",
+   "Chaque action a un responsable et une date"
+  ],
+  "tableaux": [
+   {
+    "legende": "Extrait",
+    "tete": [
+     "Aspect",
+     "Note et action"
+    ],
+    "lignes": [
+     [
+      "Gazole au dépotage",
+      "4 × 2 × 3 = 24, rétention"
+     ],
+     [
+      "Batteries au sol",
+      "3 × 3 × 3 = 27, bac et enlèvement"
+     ],
+     [
+      "Fuite de fluide",
+      "3 × 2 × 2 = 12, registre"
+     ]
+    ]
+   }
+  ],
+  "fichier": [
+   "modeles/suivi-environnement.xlsx",
+   "Registre des aspects et suivi (XLSX)"
+  ]
+ },
+ {
+  "id": "m9tp2",
+  "titre": "TP 2 : fuite de gazole au local de la pompe",
+  "duree": "1 h 20",
+  "livrable": "Une consigne d’urgence et un retour d’expérience",
+  "contexte": "Fictif. À 6 h, pendant un essai, un agent voit du gazole au sol près d’un avaloir relié au réseau pluvial.",
+  "consignes": [
+   "Joue le scénario.",
+   "Écris la consigne en dix lignes.",
+   "Dis qui informer.",
+   "Propose la prévention."
+  ],
+  "corrige": [
+   "Alerter, écarter les sources d’inflammation, ne pas s’exposer.",
+   "Protéger l’avaloir avec le matériel prévu si c’est sans danger ; arrêter la source si la personne est formée.",
+   "Informer le responsable désigné, la maintenance, et les autorités selon l’ampleur et le rejet.",
+   "La pompe indisponible est une anomalie de la protection incendie : mesures compensatoires.",
+   "Déchets d’absorption suivis comme dangereux."
+  ],
+  "grille": [
+   "Les personnes avant le milieu",
+   "L’avaloir est traité",
+   "La protection incendie n’est pas oubliée",
+   "Les absorbants souillés ont une filière"
+  ],
+  "tableaux": [
+   {
+    "legende": "Ordre d’action",
+    "tete": [
+     "Rang",
+     "Action"
+    ],
+    "lignes": [
+     [
+      "1",
+      "Alerter et sécuriser"
+     ],
+     [
+      "2",
+      "Contenir sans s’exposer"
+     ],
+     [
+      "3",
+      "Traiter la disponibilité de la pompe"
+     ],
+     [
+      "4",
+      "Évacuer les déchets et analyser"
+     ]
+    ]
+   }
+  ],
+  "simulateur": "#/scenario/deversement",
+  "libelle": "Lancer le scénario de fuite",
+  "fichier": [
+   "modeles/suivi-environnement.xlsx",
+   "Registre des aspects et suivi (XLSX)"
+  ]
+ },
+ {
+  "id": "m9tp3",
+  "titre": "TP 3 : sortir des déchets techniques",
+  "duree": "1 h 20",
+  "livrable": "Un plan d’enlèvement traçable",
+  "contexte": "Fictif. Après des travaux : 40 batteries de blocs, 12 extincteurs réformés, des lampes et deux détecteurs ioniques anciens.",
+  "consignes": [
+   "Joue le scénario d’enlèvement.",
+   "Classe les déchets et leurs filières.",
+   "Liste les preuves à conserver.",
+   "Dis ce que tu refuses."
+  ],
+  "corrige": [
+   "Batteries et extincteurs : filières adaptées, stockage sûr, agent identifié.",
+   "Lampes : filière des équipements électriques.",
+   "Détecteurs ioniques : entreprise habilitée, jamais en benne.",
+   "Preuves : bordereaux Trackdéchets quand ils sont requis, registre, certificats de traitement."
+  ],
+  "grille": [
+   "Aucun déchet technique en benne ordinaire",
+   "Le producteur est identifié",
+   "La traçabilité va jusqu’au traitement",
+   "Les détecteurs ioniques sont isolés"
+  ],
+  "tableaux": [
+   {
+    "legende": "Plan",
+    "tete": [
+     "Flux",
+     "Preuve"
+    ],
+    "lignes": [
+     [
+      "Batteries",
+      "Bordereau et certificat"
+     ],
+     [
+      "Extincteurs",
+      "Liste, agent, filière"
+     ],
+     [
+      "Lampes",
+      "Bon de reprise"
+     ],
+     [
+      "Détecteurs ioniques",
+      "Attestation de l’entreprise habilitée"
+     ]
+    ]
+   }
+  ],
+  "simulateur": "#/scenario/dechets",
+  "libelle": "Lancer le scénario des déchets",
+  "fichier": [
+   "modeles/suivi-environnement.xlsx",
+   "Registre des aspects et suivi (XLSX)"
+  ]
+ },
+ {
+  "id": "m9tp4",
+  "titre": "Atelier Python : consommations et déchets",
+  "duree": "2 h",
+  "livrable": "Un script exécuté et commenté",
+  "contexte": "Relevés mensuels entièrement fictifs du campus. Un mois n’a pas été relevé. Les données sont dans le script : télécharge-le, puis lance : python3 suivi_environnement.py",
+  "consignes": [
+   "Exécute le script et lis les résultats.",
+   "Explique pourquoi un mois vide n’est pas compté comme zéro.",
+   "Ajoute l’alerte sur l’eau au-delà de 450 m³.",
+   "Ajoute le total annuel uniquement si les douze mois sont présents."
+  ],
+  "corrige": [
+   "Le script ignore le mois vide et le signale.",
+   "Un zéro ferait croire à une économie.",
+   "Alerte : if eau is not None and eau > 450.",
+   "Total : vérifier len(valeurs) == 12 avant d’afficher."
+  ],
+  "grille": [
+   "Le script tourne sans erreur",
+   "Le mois manquant est signalé",
+   "L’unité est affichée",
+   "Les modifications sont commentées"
+  ],
+  "tableaux": [
+   {
+    "legende": "Résultats attendus",
+    "tete": [
+     "Mesure",
+     "Valeur"
+    ],
+    "lignes": [
+     [
+      "Mois relevés",
+      "11 sur 12"
+     ],
+     [
+      "Valorisation",
+      "environ 65 %"
+     ]
+    ]
+   }
+  ],
+  "fichier": [
+   "modeles/suivi_environnement.py",
+   "Script Python"
+  ]
+ }
+]

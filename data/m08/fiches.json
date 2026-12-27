@@ -30,7 +30,7 @@
    "La direction reste redevable.",
    "On consulte avant de décider.",
    "Le CSE est consulté sur le document unique.",
-   "Danger grave et imminent : alerte et droit de retrait.",
+   "Danger grave et imminent : alerte et droit de retrait, sans créer un tel danger pour autrui.",
    "Zéro signalement n’est pas une bonne nouvelle en soi."
   ],
   "questions": [
@@ -40,7 +40,7 @@
    ],
    [
     "Retrait ?",
-    "Danger grave et imminent, sans créer un nouveau danger."
+    "Danger grave et imminent, sans créer pour autrui un nouveau danger grave et imminent."
    ],
    [
     "Rôle de la direction ?",
@@ -78,7 +78,8 @@
   "points": [
    "L’entreprise utilisatrice coordonne, chaque employeur protège son personnel.",
    "Inspection commune préalable.",
-   "Plan écrit : 400 heures sur douze mois ou travaux dangereux listés.",
+   "Plan requis si des risques d’interférence existent ; écrit obligatoire à 400 heures ou pour travaux dangereux.",
+   "De nuit : personne sans secours possible à bref délai.",
    "Un permis ne couvre pas une situation qui a changé."
   ],
   "questions": [
@@ -87,8 +88,8 @@
     "L’entreprise utilisatrice."
    ],
    [
-    "Plan écrit ?",
-    "400 h ou travaux dangereux."
+    "Plan ou écrit ?",
+    "Plan si interférence ; écrit à 400 h ou travaux dangereux."
    ],
    [
     "Après travaux ?",
@@ -102,6 +103,7 @@
   "points": [
    "Secourir et protéger d’abord.",
    "Salarié : 24 h ; employeur : 48 h hors dimanches et jours fériés.",
+   "Accident mortel : inspection du travail immédiatement, au plus tard sous 12 h.",
    "Des faits, pas des jugements.",
    "Plusieurs causes donnent plusieurs points d’action.",
    "Fréquence et gravité varient fort sur de petits effectifs."
@@ -109,7 +111,7 @@
   "questions": [
    [
     "Délais ?",
-    "24 h salarié, 48 h employeur."
+    "24 h salarié, 48 h employeur ; décès : inspection sous 12 h."
    ],
    [
     "Arbre : départ ?",

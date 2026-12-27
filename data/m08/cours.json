@@ -313,10 +313,10 @@
    "La direction reste redevable.",
    "On consulte avant de décider.",
    "Le CSE est consulté sur le document unique.",
-   "Danger grave et imminent : alerte et droit de retrait.",
+   "Danger grave et imminent : alerte et droit de retrait, sans créer un tel danger pour autrui.",
    "Zéro signalement n’est pas une bonne nouvelle en soi."
   ],
-  "refs": "l4644-1 l2311-2 l2312-5 l2312-13 l4121-3 l4131-1 l4131-3",
+  "refs": "l4132-1 l4644-1 l2311-2 l2312-5 l2312-13 l4121-3 l4131-1 l4131-3",
   "duree": "2 h 30",
   "temps": [
    [
@@ -337,6 +337,11 @@
    ]
   ],
   "references": [
+   {
+    "titre": "Code du travail, article L4132-1",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l4132-1",
+    "date": "consulté le 27/12/2026"
+   },
    {
     "titre": "Code du travail, article L4644-1",
     "url": "https://code.travail.gouv.fr/code-du-travail/l4644-1",
@@ -440,7 +445,7 @@
    },
    {
     "t": "p",
-    "x": "Un travailleur alerte immédiatement quand une situation de travail présente un danger grave et imminent ; il peut se retirer (article L4131-1). Aucune sanction ni retenue ne peut viser un retrait exercé pour un motif raisonnable (article L4131-3). Le retrait ne doit pas créer pour autrui un nouveau danger. Pour un agent de sécurité, les consignes d'urgence et l'équipement doivent dire clairement ce qu'on attend de lui et ce qu'il ne doit pas tenter."
+    "x": "Un travailleur alerte immédiatement quand une situation de travail présente un danger grave et imminent ; il peut se retirer (article L4131-1). Aucune sanction ni retenue ne peut viser un retrait exercé pour un motif raisonnable (article L4131-3). Le droit de retrait s'exerce de telle manière qu'il ne crée pas pour autrui une nouvelle situation de danger grave et imminent (article L4132-1). Exemple fictif : se retirer d'un local enfumé, oui ; partir en laissant une issue verrouillée derrière soi, non, si on peut la libérer sans s'exposer : on alerte aussitôt. Pour un agent de sécurité, les consignes d'urgence et l'équipement doivent dire clairement ce qu'on attend de lui et ce qu'il ne doit pas tenter."
    },
    {
     "t": "h",
@@ -906,10 +911,11 @@
   "retenir": [
    "L’entreprise utilisatrice coordonne, chaque employeur protège son personnel.",
    "Inspection commune préalable.",
-   "Plan écrit : 400 heures sur douze mois ou travaux dangereux listés.",
+   "Plan requis si des risques d’interférence existent ; écrit obligatoire à 400 heures ou pour travaux dangereux.",
+   "De nuit : personne sans secours possible à bref délai.",
    "Un permis ne couvre pas une situation qui a changé."
   ],
-  "refs": "r4511-5 r4511-6 r4512-2 r4512-7",
+  "refs": "r4511-5 r4511-6 r4512-2 r4512-6 r4512-7 r4512-13",
   "duree": "2 h 30",
   "temps": [
    [
@@ -946,8 +952,18 @@
     "date": "consulté le 27/12/2026"
    },
    {
+    "titre": "Code du travail, article R4512-6",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4512-6",
+    "date": "consulté le 27/12/2026"
+   },
+   {
     "titre": "Code du travail, article R4512-7",
     "url": "https://code.travail.gouv.fr/code-du-travail/r4512-7",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4512-13",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4512-13",
     "date": "consulté le 27/12/2026"
    }
   ],
@@ -976,7 +992,84 @@
    },
    {
     "t": "p",
-    "x": "L'entreprise utilisatrice assure la coordination générale des mesures de prévention (article R4511-5) ; chaque chef d'entreprise reste responsable de la protection de son personnel (article R4511-6). Une inspection commune préalable des lieux a lieu (article R4512-2). Le plan de prévention est écrit quand l'opération représente au moins 400 heures sur douze mois au plus, ou comporte des travaux dangereux figurant sur la liste réglementaire, quelle que soit sa durée (article R4512-7)."
+    "x": "L'entreprise utilisatrice assure la coordination générale des mesures de prévention (article R4511-5) ; chaque chef d'entreprise reste responsable de la protection de son personnel (article R4511-6). Une inspection commune préalable des lieux a lieu (article R4512-2). "
+   },
+   {
+    "t": "h",
+    "x": "Plan de prévention : deux questions différentes"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Question",
+     "Règle",
+     "Article"
+    ],
+    "lignes": [
+     [
+      "Faut-il un plan de prévention ?",
+      "Après l'inspection commune, les chefs d'entreprise analysent ensemble les risques d'interférence ; s'ils existent, un plan est arrêté d'un commun accord avant les travaux",
+      "R4512-6"
+     ],
+     [
+      "Doit-il être écrit ?",
+      "Oui si l'opération atteint au moins 400 heures sur douze mois au plus, ou comporte des travaux dangereux de la liste réglementaire, quelle que soit sa durée",
+      "R4512-7"
+     ]
+    ],
+    "legende": "À ne pas confondre."
+   },
+   {
+    "t": "p",
+    "x": "Une intervention courte peut donc exiger un plan sans que l'écrit soit imposé. L'écrire reste une bonne pratique : on peut prouver ce qui a été décidé."
+   },
+   {
+    "t": "h",
+    "x": "Travail isolé de nuit des entreprises extérieures"
+   },
+   {
+    "t": "p",
+    "x": "Quand l'opération est réalisée de nuit, dans un lieu isolé ou pendant que l'activité de l'entreprise utilisatrice est interrompue, le chef de l'entreprise extérieure concernée prend les mesures nécessaires pour qu'aucun travailleur ne travaille isolément en un point où il ne pourrait être secouru à bref délai (article R4512-13). Le poste de sécurité ne remplace pas cette obligation, même s'il peut faire partie de l'organisation convenue."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Point à régler",
+     "Question à poser",
+     "Preuve"
+    ],
+    "lignes": [
+     [
+      "Isolement",
+      "Qui voit ou entend l'intervenant ?",
+      "Binôme ou moyen retenu au plan"
+     ],
+     [
+      "Alerte",
+      "L'appareil fonctionne-t-il à cet endroit précis, même sans mouvement ou parole ?",
+      "Essai sur place"
+     ],
+     [
+      "Délai",
+      "Combien de temps pour atteindre la victime ?",
+      "Temps mesuré, accès et clés"
+     ],
+     [
+      "Secours",
+      "Qui appelle, qui guide, qui ouvre ?",
+      "Rôles nommés"
+     ],
+     [
+      "Panne",
+      "Que fait-on si le moyen d'alerte tombe en panne ?",
+      "Arrêt de l'intervention"
+     ]
+    ],
+    "legende": "Organiser un secours réellement possible, exemple fictif en toiture à 2 h."
+   },
+   {
+    "t": "p",
+    "x": "Un appel toutes les heures peut laisser une personne inconsciente trop longtemps : la fréquence et le moyen se choisissent selon le risque."
    },
    {
     "t": "tableau",
@@ -1189,11 +1282,12 @@
   "retenir": [
    "Secourir et protéger d’abord.",
    "Salarié : 24 h ; employeur : 48 h hors dimanches et jours fériés.",
+   "Accident mortel : inspection du travail immédiatement, au plus tard sous 12 h.",
    "Des faits, pas des jugements.",
    "Plusieurs causes donnent plusieurs points d’action.",
    "Fréquence et gravité varient fort sur de petits effectifs."
   ],
-  "refs": "r441-3 at ed6163",
+  "refs": "r441-3 r4121-5 at ed6163",
   "duree": "2 h 30",
   "temps": [
    [
@@ -1217,6 +1311,11 @@
    {
     "titre": "Code de la sécurité sociale, article R441-3 (Légifrance)",
     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038423383",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Code du travail, article R4121-5",
+    "url": "https://code.travail.gouv.fr/code-du-travail/r4121-5",
     "date": "consulté le 27/12/2026"
    },
    {
@@ -1256,6 +1355,14 @@
    {
     "t": "p",
     "x": "La victime informe l'employeur dans la journée ou au plus tard dans les vingt-quatre heures, sauf motif prévu (article R441-2 du Code de la sécurité sociale). L'employeur déclare à la caisse dans les quarante-huit heures, dimanches et jours fériés non compris (article R441-3). L'analyse interne ne retarde pas la déclaration, et déclarer n'est pas reconnaître une faute."
+   },
+   {
+    "t": "h",
+    "x": "En cas d'accident mortel"
+   },
+   {
+    "t": "p",
+    "x": "L'employeur informe l'agent de contrôle de l'inspection du travail compétent pour le lieu de l'accident, immédiatement et au plus tard dans les douze heures qui suivent le décès (article R4121-5). S'il établit n'avoir pu connaître le décès qu'après ce délai, les douze heures courent à partir du moment où il en a connaissance. L'information est transmise par un moyen permettant de lui donner date certaine et précise l'entreprise, la victime, la date, l'heure, le lieu, les circonstances et les témoins. Elle s'ajoute à la déclaration à la caisse sous quarante-huit heures, elle ne la remplace pas. Relis l'article avant d'agir."
    },
    {
     "t": "h",
