@@ -44,7 +44,7 @@ export function vueVerifications() {
 }
 
 export function vueScenario(scenarios, id) {
-  const n = ['ecart', 'audit'].includes(id) ? 7 : 6;
+  const n = ['ecart', 'audit'].includes(id) ? 7 : ['accident', 'intervention'].includes(id) ? 8 : 6;
   const s = scenarios.find((x) => x.id === id);
   if (!s) return null;
   const zone = el('div');
@@ -76,5 +76,5 @@ export function vueScenario(scenarios, id) {
     if (nouveau) zone.querySelector('.feuillet').focus();
   };
   dessiner();
-  return [retour(), el('h1', {}, s.titre), el('p', {}, s.contexte), zone];
+  return [retour(n), el('h1', {}, s.titre), el('p', {}, s.contexte), zone];
 }

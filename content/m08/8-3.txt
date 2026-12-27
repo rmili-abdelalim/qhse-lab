@@ -1,0 +1,72 @@
+Planifier, c'est passer de « il faudrait faire attention » à une liste de dangers, de risques, d'obligations et d'actions avec une date. Ce cours relie la norme au document unique sans les confondre.
+
+@img hierarchie | Supprimer, substituer, protéger collectivement, organiser, équiper | On remonte la liste avant de distribuer un équipement.
+
+## Danger, risque, opportunité
+Le danger est ce qui peut blesser ou altérer la santé ; le risque combine la probabilité d'une exposition dangereuse et la gravité du dommage. Une opportunité améliore la performance santé-sécurité : profiter d'une rénovation pour supprimer un travail en hauteur, par exemple.
+
+## Identifier les dangers
+Observe le travail réel, de jour et de nuit, les situations normales, inhabituelles et d'urgence, les changements, les intervenants, les incidents passés et les facteurs organisationnels et psychosociaux.
+
+@tab Extrait fictif pour le service de sécurité incendie.
+Situation | Danger | Mesure existante | Action
+Ronde en local électrique | Contact électrique | Accès limité | Vérifier habilitation et consignes
+Levée de doute de nuit | Fumées, isolement | Consigne | Moyen d'alerte fiable, pas d'entrée dans les fumées
+Relamping d'un bloc de secours | Chute | Escabeau | Perche ou nacelle selon analyse
+Conflit avec un visiteur | Violence, stress | Aucune | Consigne, renfort, soutien après incident
+
+## Le document unique
+Le résultat de l'évaluation est transcrit et mis à jour dans le document unique (article R4121-1). La mise à jour intervient au moins chaque année dans les entreprises d'au moins onze salariés, lors d'une décision d'aménagement important et quand une information nouvelle intéressant l'évaluation est recueillie (article R4121-2). Le système de management s'appuie sur ce document ; il ne crée pas une seconde évaluation contradictoire.
+
+## La veille des exigences légales
+La norme demande de connaître les exigences applicables et d'évaluer leur respect. Un tableau utile dit : texte, ce qu'il impose ici, preuve, responsable, dernière évaluation, résultat. « Conforme » sans preuve ni date n'est pas une évaluation.
+
+@tab Registre d'obligations, extraits.
+Exigence | Application | Preuve attendue
+L4121-1 et L4121-2 | Protéger et appliquer les principes de prévention | Programme d'actions
+R4121-1 et R4121-2 | Document unique et mise à jour | Version datée, historique
+L4644-1 | Salarié compétent désigné | Désignation et formation
+R4512-7 | Plan de prévention écrit dans les cas prévus | Plan signé
+R4227-39 | Exercices, établissements soumis à la consigne | Registre daté
+
+## La hiérarchie des mesures
+La norme classe les mesures : éliminer, substituer, agir par des moyens techniques et l'organisation du travail, puis mesures administratives dont la formation, enfin équipements de protection individuelle. Le Code du travail pose neuf principes généraux (article L4121-2), qui donnent notamment priorité à la protection collective.
+
+## Objectifs
+Un objectif est mesurable quand c'est possible, suivi, communiqué et relié à un risque. « Zéro accident » seul pousse parfois à sous-déclarer. Ajoute des objectifs sur les moyens de prévention.
+
+## Coter et comparer sans s'illusionner
+Avec gravité de 1 à 4 et fréquence de 1 à 4, chute au relamping : 4 × 2 = 8. Après suppression du travail en hauteur par une perche, la situation change réellement ; après un simple rappel, la note ne doit pas baisser par confort. Cette cotation est une convention d'entreprise, pas une exigence de la norme.
+
+@cas Le budget des nacelles refusé
+La direction refuse la location d'une nacelle et propose un « rappel à la prudence » sur escabeau.
+? Que présentes-tu ?
+= Le danger, la gravité possible, l'exposition, les principes de prévention, des options chiffrées (perche, déplacement du bloc, nacelle) et la mesure provisoire : ne pas faire l'intervention dans des conditions dangereuses.
+? Le rappel est-il une mesure suffisante ?
+= Il est en bas de la hiérarchie et ne supprime pas le risque de chute.
+
+@exo S'entraîner
+? Effectif de 24 salariés : mise à jour minimale du document unique ?
+= Au moins chaque année, et aussi lors d'un aménagement important ou d'une information nouvelle.
+? Gravité 3, fréquence 4 : note ?
+= 12, à comparer avec les autres situations selon la méthode retenue.
+
+@liv Programme d'actions
+Exemple fictif : année 2027
+Risque | Mesure et niveau | Responsable et date | Indicateur
+Chute au relamping | Perche, élimination du travail en hauteur | Technique, mars | Interventions sur escabeau : 0
+Isolement de nuit | Moyen d'alerte, technique | Direction, février | Zones essayées : 100 %
+Violence | Consigne et soutien, organisation | RH, avril | Agents formés
+@fin
+
+## Professional English
+Hazard identification | Identification des dangers
+Legal requirements | Exigences légales
+Hierarchy of controls | Hiérarchie des mesures
+"Can we remove the hazard altogether?" | « Peut-on supprimer le danger ? »
+
+## Bureautique
+Ajoute à un tableau d'obligations une date de prochaine évaluation et une mise en forme qui signale les retards, sans écraser la preuve précédente.
+
+## Production personnelle (25 min)
+Choisis une tâche fictive de maintenance incendie, identifie trois dangers et propose une mesure à deux niveaux différents de la hiérarchie.

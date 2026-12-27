@@ -51,7 +51,7 @@ export function nettoyer(d) {
     cout: entier(x.cout, 0, 10000000) ? x.cout : null, indicateur: texte(x.indicateur, 300), immediat: x.immediat === true }));
   const vf = d.verifs || {};
   e.verifs = { ref: jourValide(vf.ref) ? vf.ref : '', dates: Object.fromEntries(VERIFS.filter((v) => jourValide(vf.dates?.[v.id])).map((v) => [v.id, vf.dates[v.id]])) };
-  for (const k of ['panne', 'crise', 'commission', 'ecart', 'audit']) {
+  for (const k of ['panne', 'crise', 'commission', 'ecart', 'audit', 'accident', 'intervention']) {
     const c = d.scenarios?.[k];
     if (Array.isArray(c)) e.scenarios[k] = c.slice(0, 10).filter((i) => entier(i, 0, 2));
   }

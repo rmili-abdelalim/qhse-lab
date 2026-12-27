@@ -54,7 +54,7 @@ try {
   const mods = {};
   await Promise.all(modules.filter((x) => x.disponible).map(async (info) => {
     const lus = await Promise.all(noms.map((f) => json(`data/m${String(info.n).padStart(2, '0')}/${f}.json`)));
-    const scenarios = [6, 7].includes(info.n) ? await json(`data/m0${info.n}/scenarios.json`) : [];
+    const scenarios = [6, 7, 8].includes(info.n) ? await json(`data/m0${info.n}/scenarios.json`) : [];
     mods[info.n] = { scenarios, info, ...Object.fromEntries(noms.map((f, i) => [f, lus[i]])) };
   }));
   const ordre = Object.values(mods).sort((a, b) => a.info.n - b.info.n);

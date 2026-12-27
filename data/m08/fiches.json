@@ -1,0 +1,124 @@
+[
+ {
+  "cours": "8-1",
+  "titre": "Structure commune et contexte",
+  "points": [
+   "En vigueur : ISO 45001:2018 et amendement 2024.",
+   "La révision attendue en 2027 n’est pas applicable.",
+   "La certification ne remplace aucune obligation légale.",
+   "La nuit et les intervenants entrent dans le périmètre."
+  ],
+  "questions": [
+   [
+    "Édition en vigueur ?",
+    "2018 et amendement 2024."
+   ],
+   [
+    "Révision ?",
+    "Projet, attendue en 2027, non applicable."
+   ],
+   [
+    "Certification et loi ?",
+    "La première ne remplace pas la seconde."
+   ]
+  ]
+ },
+ {
+  "cours": "8-2",
+  "titre": "Leadership et participation",
+  "points": [
+   "La direction reste redevable.",
+   "On consulte avant de décider.",
+   "Le CSE est consulté sur le document unique.",
+   "Danger grave et imminent : alerte et droit de retrait.",
+   "Zéro signalement n’est pas une bonne nouvelle en soi."
+  ],
+  "questions": [
+   [
+    "Consulter quand ?",
+    "Avant de décider."
+   ],
+   [
+    "Retrait ?",
+    "Danger grave et imminent, sans créer un nouveau danger."
+   ],
+   [
+    "Rôle de la direction ?",
+    "Redevable, moyens, arbitrage."
+   ]
+  ]
+ },
+ {
+  "cours": "8-3",
+  "titre": "Planification et exigences légales",
+  "points": [
+   "Le danger peut nuire ; le risque combine exposition et gravité.",
+   "Mise à jour annuelle du document unique dès onze salariés, et lors des changements.",
+   "Évaluer la conformité avec preuve et date.",
+   "Supprimer avant d’équiper."
+  ],
+  "questions": [
+   [
+    "Danger ou risque ?",
+    "Source de dommage ; probabilité et gravité."
+   ],
+   [
+    "Document unique dès 11 salariés ?",
+    "Au moins annuel."
+   ],
+   [
+    "Premier niveau ?",
+    "Éliminer."
+   ]
+  ]
+ },
+ {
+  "cours": "8-4",
+  "titre": "Maîtrise opérationnelle et sous-traitance",
+  "points": [
+   "L’entreprise utilisatrice coordonne, chaque employeur protège son personnel.",
+   "Inspection commune préalable.",
+   "Plan écrit : 400 heures sur douze mois ou travaux dangereux listés.",
+   "Un permis ne couvre pas une situation qui a changé."
+  ],
+  "questions": [
+   [
+    "Qui coordonne ?",
+    "L’entreprise utilisatrice."
+   ],
+   [
+    "Plan écrit ?",
+    "400 h ou travaux dangereux."
+   ],
+   [
+    "Après travaux ?",
+    "Essai et remise en service."
+   ]
+  ]
+ },
+ {
+  "cours": "8-5",
+  "titre": "Analyse des accidents",
+  "points": [
+   "Secourir et protéger d’abord.",
+   "Salarié : 24 h ; employeur : 48 h hors dimanches et jours fériés.",
+   "Des faits, pas des jugements.",
+   "Plusieurs causes donnent plusieurs points d’action.",
+   "Fréquence et gravité varient fort sur de petits effectifs."
+  ],
+  "questions": [
+   [
+    "Délais ?",
+    "24 h salarié, 48 h employeur."
+   ],
+   [
+    "Arbre : départ ?",
+    "Le dommage."
+   ],
+   [
+    "Fréquence ?",
+    "AT avec arrêt × 1 000 000 ÷ heures."
+   ]
+  ]
+ }
+]

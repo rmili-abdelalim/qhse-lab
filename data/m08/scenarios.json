@@ -1,0 +1,184 @@
+[
+ {
+  "id": "accident",
+  "titre": "Chute dans l’escalier B",
+  "contexte": "Service de nuit fictif.",
+  "etapes": [
+   {
+    "heure": "3 h 05",
+    "situation": "L’agent appelle : il est au sol dans l’escalier, douleur à la cheville.",
+    "choix": [
+     {
+      "texte": "Faire porter secours selon la consigne sans exposer d’autres personnes",
+      "points": 2,
+      "retour": "La personne d’abord."
+     },
+     {
+      "texte": "Demander d’abord comment il est tombé",
+      "points": 0,
+      "retour": "Le secours passe avant l’enquête."
+     },
+     {
+      "texte": "Lui dire de finir la ronde et de voir demain",
+      "points": 0,
+      "retour": "Aggravation possible."
+     }
+    ]
+   },
+   {
+    "heure": "3 h 30",
+    "situation": "L’agent est pris en charge.",
+    "choix": [
+     {
+      "texte": "Sécuriser l’escalier, photographier sans personne, noter les faits",
+      "points": 2,
+      "retour": "Le danger est écarté et les éléments préservés."
+     },
+     {
+      "texte": "Ranger le câble sans rien noter",
+      "points": 1,
+      "retour": "Le danger est levé mais l’information est perdue."
+     },
+     {
+      "texte": "Attendre la réunion mensuelle",
+      "points": 0,
+      "retour": "Le danger demeure."
+     }
+    ]
+   },
+   {
+    "heure": "9 h 00",
+    "situation": "Tu prépares la suite.",
+    "choix": [
+     {
+      "texte": "Faire déclarer dans les délais et lancer l’analyse en parallèle",
+      "points": 2,
+      "retour": "Déclaration et analyse sont distinctes."
+     },
+     {
+      "texte": "Attendre la fin de l’arbre pour déclarer",
+      "points": 0,
+      "retour": "Le délai court."
+     },
+     {
+      "texte": "Ne pas déclarer pour préserver les taux",
+      "points": 0,
+      "retour": "Manquement grave."
+     }
+    ]
+   },
+   {
+    "heure": "J + 3",
+    "situation": "La direction conclut « inattention ».",
+    "choix": [
+     {
+      "texte": "Présenter les faits : câble, éclairage, défaut signalé, charge",
+      "points": 2,
+      "retour": "Plusieurs points d’action apparaissent."
+     },
+     {
+      "texte": "Accepter pour clore vite",
+      "points": 0,
+      "retour": "Rien ne change."
+     },
+     {
+      "texte": "Accuser l’entreprise du chantier sans vérifier",
+      "points": 0,
+      "retour": "Jugement avant les faits."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "intervention",
+  "titre": "Intervention de nuit en toiture",
+  "contexte": "Campus fictif.",
+  "etapes": [
+   {
+    "heure": "22 h 00",
+    "situation": "Le mainteneur arrive avec un sous-traitant non annoncé.",
+    "choix": [
+     {
+      "texte": "Ne pas donner accès au travail avant d’avoir joint la personne désignée",
+      "points": 2,
+      "retour": "La coordination précède l’intervention."
+     },
+     {
+      "texte": "Remettre les clés de la toiture",
+      "points": 0,
+      "retour": "Aucune maîtrise."
+     },
+     {
+      "texte": "Renvoyer tout le monde sans informer personne",
+      "points": 0,
+      "retour": "La protection défaillante reste sans suite."
+     }
+    ]
+   },
+   {
+    "heure": "22 h 15",
+    "situation": "Le moteur est hors service : la circulation n’est plus désenfumée.",
+    "choix": [
+     {
+      "texte": "Qualifier l’anomalie critique, compenser et alerter",
+      "points": 2,
+      "retour": "La protection perdue est traitée."
+     },
+     {
+      "texte": "Attendre le matin",
+      "points": 0,
+      "retour": "Exposition prolongée."
+     },
+     {
+      "texte": "Bloquer les volets ouverts sans analyse",
+      "points": 0,
+      "retour": "Modification non validée."
+     }
+    ]
+   },
+   {
+    "heure": "22 h 40",
+    "situation": "Le mainteneur propose de monter seul, sans vérification.",
+    "choix": [
+     {
+      "texte": "Refuser tant que hauteur, électricité et informations ne sont pas maîtrisées",
+      "points": 2,
+      "retour": "L’urgence ne supprime pas les conditions."
+     },
+     {
+      "texte": "Accepter s’il signe une décharge",
+      "points": 0,
+      "retour": "Une décharge ne protège personne."
+     },
+     {
+      "texte": "L’accompagner sans habilitation",
+      "points": 0,
+      "retour": "Deux personnes exposées."
+     }
+    ]
+   },
+   {
+    "heure": "J + 1",
+    "situation": "Le dossier est complet et les travaux réalisés.",
+    "choix": [
+     {
+      "texte": "Faire essayer le désenfumage, inscrire au registre et lever la compensation",
+      "points": 2,
+      "retour": "La remise en service est démontrée."
+     },
+     {
+      "texte": "Lever la compensation sur parole",
+      "points": 0,
+      "retour": "Pas de preuve."
+     },
+     {
+      "texte": "Classer la facture",
+      "points": 0,
+      "retour": "Une facture n’est pas un essai."
+     }
+    ]
+   }
+  ]
+ }
+]

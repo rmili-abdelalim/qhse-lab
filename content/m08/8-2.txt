@@ -1,0 +1,68 @@
+La prévention échoue quand la direction signe une politique et délègue tout le reste, ou quand les agents se taisent parce que signaler leur coûte. Le système demande un engagement visible et une participation réelle.
+
+@img participation | Informer, consulter, faire participer, décider, rendre compte | Consulter avant de décider, puis expliquer la décision.
+
+## Le rôle de la direction
+La direction reste redevable : elle fixe la politique, donne les moyens, arbitre, protège ceux qui signalent et examine les résultats. Nommer un coordinateur prévention ne transfère pas cette responsabilité. L'employeur désigne un ou plusieurs salariés compétents pour l'aider (article L4644-1), ou recourt à un appui extérieur dans les conditions prévues.
+
+@tab Des preuves d'engagement, et leurs imitations.
+Preuve | Imitation
+Budget et échéance décidés sur une réserve | Une affiche de politique
+Visite de terrain de nuit avec suites écrites | Une visite annoncée en journée
+Travaux arrêtés quand un risque grave apparaît | « Faites attention »
+Signalement suivi d'une réponse datée | Boîte à idées jamais ouverte
+
+## Consulter et participer
+Consulter, c'est demander un avis avant de décider. Faire participer, c'est associer à la recherche des dangers, à l'analyse et au choix des mesures. Prévois le temps, l'information compréhensible et la levée des obstacles : horaires de nuit, langue, peur des représailles.
+
+## Le CSE et les obligations françaises
+Le comité social et économique existe à partir du seuil légal d'effectif (article L2311-2). Il est consulté sur le document unique et ses mises à jour (article L4121-3) et réalise des enquêtes en matière d'accidents du travail et de maladies professionnelles (article L2312-5 de 11 à 49 salariés, article L2312-13 à partir de 50). Ses attributions varient selon l'effectif : vérifie celles qui s'appliquent. La participation voulue par la norme ne remplace pas ces consultations, et inversement.
+
+## Droit d'alerte et de retrait
+Un travailleur alerte immédiatement quand une situation de travail présente un danger grave et imminent ; il peut se retirer (article L4131-1). Aucune sanction ni retenue ne peut viser un retrait exercé pour un motif raisonnable (article L4131-3). Le retrait ne doit pas créer pour autrui un nouveau danger. Pour un agent de sécurité, les consignes d'urgence et l'équipement doivent dire clairement ce qu'on attend de lui et ce qu'il ne doit pas tenter.
+
+## Obtenir des signalements
+Un système sain voit d'abord monter le nombre de signalements. Un taux nul peut vouloir dire que personne n'ose.
+
+@tab Indicateurs de participation, exemple fictif sur un trimestre.
+Indicateur | Valeur | Lecture
+Signalements reçus | 18 | La parole circule
+Signalements avec réponse sous 7 jours | 12 sur 18, soit 67 % | Six personnes attendent
+Actions proposées par les agents et retenues | 5 | La participation produit
+Agents de nuit associés à l'évaluation | 3 sur 10, soit 30 % | La nuit est sous-représentée
+
+## Parler d'un écart sans accuser
+Commence par les faits et la situation de travail : « Qu'est-ce qui rend la consigne difficile à suivre à 3 heures ? » La recherche des causes n'efface pas les responsabilités définies par la loi, mais elle ne se confond pas avec la recherche d'une faute.
+
+@cas La ronde seul au sous-sol
+Une agente de nuit signale que son moyen d'alerte ne passe pas au niveau -2. Elle a continué ses rondes pendant trois semaines.
+? Première mesure ?
+= Organiser immédiatement une protection provisoire (binôme, autre moyen fiable, appels programmés ou zone adaptée) et le tracer.
+? Et ensuite ?
+= Rechercher la cause, corriger la couverture, essayer au point exact, mettre à jour l'évaluation et informer l'équipe et les représentants.
+
+@exo S'entraîner
+? 12 réponses sous 7 jours pour 18 signalements : taux ?
+= 12 ÷ 18 × 100 = 66,7 %.
+? Une direction impose une nouvelle organisation de nuit puis « consulte » : problème ?
+= La consultation vient après la décision ; elle ne permet pas d'influencer.
+
+@liv Plan de participation
+Exemple fictif : service de nuit
+Sujet | Qui est associé | Comment | Retour prévu
+Parcours de ronde | Agents de nuit | Visite commune à 2 h | Sous 15 jours
+Choix des équipements | Utilisateurs et représentants | Essai sur poste | Décision motivée
+Analyse d'un incident | Témoins et CSE selon ses attributions | Entretiens et arbre | Restitution
+@fin
+
+## Professional English
+Leadership | Leadership, rôle de la direction
+Consultation and participation | Consultation et participation
+Near miss | Presque-accident
+"What makes this hard to do at night?" | « Qu'est-ce qui rend cela difficile de nuit ? »
+
+## Bureautique
+Prépare un formulaire de signalement court (lieu, fait, danger, mesure prise) sans champ obligatoire inutile ni donnée de santé.
+
+## Production personnelle (25 min)
+Rédige la réponse écrite à un signalement fictif : accusé, mesure immédiate, suite, date de retour.

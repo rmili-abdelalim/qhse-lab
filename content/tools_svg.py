@@ -155,3 +155,8 @@ etapes('iso9001', ['4 Contexte', '5 Direction', '6 Planification', '7 Support', 
 etapes('processus', ['Entrées', 'Activités', 'Sorties', 'Contrôle et preuve'], 'Un pilote, un indicateur')
 etapes('nc', ['Détecter', 'Contenir', 'Chercher la cause', 'Agir', 'Vérifier l’efficacité'], 'Clore sur preuve')
 colonnes('qse', 'Un seul système', [('Qualité', 'ISO 9001 : conformité et client'), ('Sécurité', 'ISO 45001 : santé au travail'), ('Environnement', 'ISO 14001 : impacts')], 'Exigences communes, risques distincts')
+colonnes('sst-versions', 'Quelle édition ?', [('En vigueur', 'ISO 45001:2018 et amendement 2024'), ('En projet', 'ISO/DIS 45001, texte non final'), ('Attendue', 'Nouvelle édition prévue en 2027')], 'On applique l’édition publiée')
+etapes('participation', ['Informer', 'Consulter', 'Faire participer', 'Décider', 'Rendre compte'], 'Sans crainte de représailles')
+etapes('hierarchie', ['Supprimer le danger', 'Substituer', 'Protections collectives', 'Organisation et consignes', 'Équipements individuels'], 'Du plus efficace au moins efficace')
+etapes('soustraitance', ['Choisir', 'Informer', 'Inspection commune', 'Coordonner', 'Contrôler et réceptionner'], 'Un plan quand il est requis')
+etapes('arbre', ['Secourir et préserver', 'Recueillir les faits', 'Construire l’arbre', 'Choisir les mesures', 'Vérifier et partager'], 'Des faits, pas des fautes')

@@ -43,6 +43,11 @@ Créer `data/m02/` sur le modèle de `data/m01/`, puis adapter le chargement dan
 
 Créé par Abdelalim Rmili — tous droits réservés
 
+## Version 1.14
+
+- Module 8 : santé et sécurité au travail, ISO 45001:2018 amendée (5 cours, 3 TP, 2 scénarios, épreuve, tableau de bord).
+- Module 7 : continuité, résilience, connaissances, parties intéressées, IA, certification, liens officiels, clôture Excel renforcée.
+
 ## Version 1.13
 
 - Module 7 : management de la qualité et ISO 9001:2026 (5 cours, 3 TP, 2 scénarios, épreuve, registre qualité).

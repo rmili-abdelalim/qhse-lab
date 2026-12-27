@@ -1,0 +1,70 @@
+Un bâtiment vit avec des entreprises extérieures : SSI, désenfumage, extincteurs, ascenseurs, électricité, nettoyage. La coactivité crée des risques qu'aucune entreprise ne voit seule.
+
+@img soustraitance | Choisir, informer, inspecter en commun, coordonner, réceptionner | La coordination commence avant l'arrivée.
+
+## Maîtriser les opérations
+Pour les activités à risque : critères écrits, personnes compétentes, matériel, autorisations, contrôle. Un changement (nouveau matériel, horaires, produit, organisation) s'analyse avant d'être appliqué.
+
+## Achats et intervenants extérieurs
+L'entreprise utilisatrice assure la coordination générale des mesures de prévention (article R4511-5) ; chaque chef d'entreprise reste responsable de la protection de son personnel (article R4511-6). Une inspection commune préalable des lieux a lieu (article R4512-2). Le plan de prévention est écrit quand l'opération représente au moins 400 heures sur douze mois au plus, ou comporte des travaux dangereux figurant sur la liste réglementaire, quelle que soit sa durée (article R4512-7).
+
+@tab Avant, pendant, après.
+Moment | À vérifier | Preuve
+Avant | Compétences, habilitations, risques réciproques, consignes, secours | Dossier, inspection commune, plan si requis
+Pendant | Conditions réelles, permis, protections maintenues, changements | Permis, visites, main courante
+Après | Lieu rendu sûr, protections remises en service, réserves | Essai, réception, clôture
+
+## Suivre un intervenant sur la durée
+La coordination ne s'arrête pas à la signature. Compare chaque mois ce qui était prévu et ce qui a été fait : interventions sans dossier, permis non clos, protections non remises en service, écarts signalés par le poste.
+
+@tab Indicateurs d'intervention, exemple fictif.
+Indicateur | Calcul | Valeur | Décision
+Dossiers complets avant démarrage | 46 sur 50 | 92 % | Refuser les quatre cas suivants non complets
+Permis clos le jour même | 27 sur 30 | 90 % | Revoir la relève de fin de journée
+Protections remises en service avec essai | 30 sur 30 | 100 % | Maintenir
+
+## Les bâtiments : informations à transmettre
+Plans à jour, repérage des coupures, documents sur les matériaux dangereux connus (dont le repérage de l'amiante quand il est exigé), zones à risque d'explosion, accès en hauteur et consignes d'évacuation. Une information inconnue se dit inconnue : on ne commence pas en la supposant favorable.
+
+## Permis et consignation
+Le permis de feu et les autorisations de travail cadrent une tâche, un lieu et une durée. L'intervention sur une installation électrique demande les habilitations adaptées et, le cas échéant, une consignation réalisée par la personne habilitée. Un permis signé ne rend pas sûre une situation qui a changé.
+
+## Isolement et travail de nuit
+Organise l'alerte, les contacts, l'accès des secours et la présence exigée par les textes ou l'analyse. Certaines tâches sont à interdire à une personne seule.
+
+## Préparer les urgences
+La norme demande de prévoir les situations d'urgence, de former, d'essayer et de corriger. Cela recoupe les consignes incendie, les premiers secours et l'accueil des intervenants, qui doivent connaître l'alarme et le point de rassemblement.
+
+@cas Remplacement d'un moteur de désenfumage
+Un mainteneur arrive de nuit avec un sous-traitant non annoncé. Accès en toiture, alimentation à couper, désenfumage d'une circulation indisponible.
+? Quels points bloquent le démarrage ?
+= Entreprise non connue et non coordonnée, inspection commune et informations absentes, travail en hauteur et électrique sans vérification des habilitations, protection incendie perdue sans compensation.
+? Qui décide de la suite ?
+= La personne désignée par l'entreprise utilisatrice avec les compétences requises ; le poste ne valide pas seul au nom de l'urgence. On reporte ou on encadre par écrit.
+
+@exo S'entraîner
+? 3 entreprises, 150, 180 et 90 heures pour la même opération : seuil atteint ?
+= 420 heures au total pour l'opération : le seuil de 400 heures est dépassé, sous réserve qu'il s'agisse bien de la même opération sur douze mois au plus.
+? Une intervention de 2 heures avec travaux dangereux listés ?
+= Le plan de prévention écrit est requis quelle que soit la durée.
+
+@liv Fiche d'accueil sécurité d'une entreprise
+Exemple fictif : intervention SSI
+Point | Information donnée ou reçue | Visa
+Risques du site | Locaux techniques, circulation du public | Coordinateur
+Risques de l'entreprise | Poussière, escabeau, coupure de zone | Intervenant
+Urgence | Alarme, point de rassemblement, numéro du poste | Les deux
+Fin | Zone essayée, clés rendues, registre | Poste
+@fin
+
+## Professional English
+Contractor | Entreprise extérieure, prestataire
+Permit to work | Permis de travail
+Joint inspection | Inspection commune
+"Has anything changed since the permit was issued?" | « Quelque chose a-t-il changé depuis le permis ? »
+
+## Bureautique
+Fais un planning d'interventions avec alerte quand deux opérations incompatibles sont prévues au même lieu et au même créneau.
+
+## Production personnelle (25 min)
+Rédige les cinq informations qu'un intervenant fictif doit recevoir avant d'entrer dans un local technique.

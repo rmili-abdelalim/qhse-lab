@@ -26,6 +26,32 @@ Changements | Planification renforcée | Que prépare-t-on avant de changer de m
 Climat | L'ajout de 2024 sur le changement climatique est intégré | La chaleur affecte-t-elle les locaux techniques ou les agents ?
 Amélioration | Texte regroupé et annexe d'explications développée | Les actions viennent-elles aussi des analyses, pas seulement des réclamations ?
 
+## Cinq sujets à travailler en profondeur
+@tab Reformulation pédagogique, à confronter au texte officiel de la norme.
+Sujet | Ce qu'on cherche | Au campus (fictif)
+Alignement stratégique | Le système sert l'orientation de l'organisme et se relie à ses objectifs | La priorité « sécurité des occupants » se traduit en objectifs de réserves closes et de délais
+Parties intéressées | Écouter leurs attentes pertinentes, les revoir quand elles changent | Point trimestriel avec l'exploitant, retour des agents, demandes des locataires
+Continuité d'activité | Continuer à fournir le service conforme quand un risque se réalise | Panne de la main courante informatique : registre papier prêt et essayé
+Résilience | Encaisser une perturbation, s'adapter, apprendre | Deux agents absents et un mainteneur défaillant le même mois : organisation de repli
+Connaissances de l'organisme | Identifier, conserver, appliquer et partager ce qu'il faut savoir | Le seul agent qui connaît la coupure du désenfumage forme un binôme et écrit la fiche
+
+Les connaissances vivent dans les personnes, les méthodes, les documents et les outils numériques. Une connaissance détenue par une seule personne est un risque. L'ISO 22301 traite de la continuité d'activité en détail ; l'ISO 9001 n'en fait pas un système de continuité.
+
+## Technologies émergentes et intelligence artificielle
+Distingue deux niveaux. Les exigences, aux articles 4 à 10, sont ce qu'un audit de certification vérifie. L'annexe A est informative : elle explique et n'ajoute aucune obligation. Selon les analyses publiques consultées, l'édition 2026 ne crée pas d'exigence propre à l'intelligence artificielle ; les technologies émergentes y sont surtout une source d'opportunités à examiner, avec des explications en annexe.
+
+@tab Utiliser un outil d'IA au poste, exemple fictif.
+Question | Exigence du système ou bonne pratique ?
+La prestation reste-t-elle conforme avec cet outil ? | Exigence : maîtriser la réalisation et les changements
+Les informations utilisées sont-elles fiables et protégées ? | Exigence sur les informations documentées ; la protection des données relève aussi du droit
+Qui vérifie une réponse de l'outil avant d'agir ? | Choix de maîtrise à justifier, vivement recommandé
+Faut-il une politique d'IA ? | Bonne pratique, pas une exigence ISO 9001
+
+Un outil ne valide jamais seul un essai, une levée de réserve ou une alarme. D'autres textes peuvent s'appliquer à l'IA : ils se vérifient à part.
+
+## La certification, précisément
+La certification est une attestation délivrée par une tierce partie indépendante, l'organisme certificateur, selon laquelle un objet défini (ici un système de management, sur un périmètre et des sites donnés) satisfait à des exigences spécifiées, après audit. Elle a une durée de validité et fait l'objet d'audits de surveillance ; elle peut être suspendue ou retirée. L'accréditation est différente : elle reconnaît la compétence du certificateur. La certification n'est ni une garantie de résultat ni une preuve de conformité réglementaire.
+
 ## Déterminer le périmètre
 Le périmètre dit quels services, quels sites et quelles activités sont couverts. « Sécurité incendie et suivi technique des bâtiments du campus des Trois Quais » est clair. Exclure le pilotage des mainteneurs parce qu'il est difficile serait trompeur : une exigence ne s'écarte que si elle ne s'applique réellement pas, avec justification, et sans affecter la conformité du service.
 

@@ -290,9 +290,11 @@
    "Publiée le 16 septembre 2026 ; transition jusqu’au 30 septembre 2029.",
    "Articles d’exigences : 4 à 10.",
    "Culture qualité et éthique, risques et opportunités distincts, changements planifiés.",
-   "Un certificat ne prouve pas qu’une installation fonctionne."
+   "Un certificat ne prouve pas qu’une installation fonctionne.",
+   "Annexe A : informative, sans exigence supplémentaire.",
+   "L’IA n’est pas une exigence propre de la norme."
   ],
-  "refs": "i9 afnor cofrac",
+  "refs": "i9 aci afnor afnorint cofrac",
   "duree": "2 h 30",
   "temps": [
    [
@@ -319,8 +321,18 @@
     "date": "consulté le 27/12/2026"
    },
    {
+    "titre": "Global ACI, exigences de transition ISO 9001:2026 (TECH-3-TR)",
+    "url": "https://global-aci.org/en/news/global-aci-publishes-transition-requirements-for-iso-90012026/",
+    "date": "consulté le 27/12/2026"
+   },
+   {
     "titre": "AFNOR, les évolutions de l’ISO 9001:2026",
     "url": "https://www.afnor.org/decryptages/protection-environnement/iso-9001-et-iso-14001-le-point-sur-la-derniere-version/",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "AFNOR International, ISO 9001:2026 est publiée",
+    "url": "https://international.afnor.com/actualites-internationales/iso-90012026-un-nouveau-chapitre-pour-la-qualite-et-la-resilience-des-organisations/",
     "date": "consulté le 27/12/2026"
    },
    {
@@ -437,6 +449,96 @@
      ]
     ],
     "legende": "Principales évolutions à préparer."
+   },
+   {
+    "t": "h",
+    "x": "Cinq sujets à travailler en profondeur"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Sujet",
+     "Ce qu'on cherche",
+     "Au campus (fictif)"
+    ],
+    "lignes": [
+     [
+      "Alignement stratégique",
+      "Le système sert l'orientation de l'organisme et se relie à ses objectifs",
+      "La priorité « sécurité des occupants » se traduit en objectifs de réserves closes et de délais"
+     ],
+     [
+      "Parties intéressées",
+      "Écouter leurs attentes pertinentes, les revoir quand elles changent",
+      "Point trimestriel avec l'exploitant, retour des agents, demandes des locataires"
+     ],
+     [
+      "Continuité d'activité",
+      "Continuer à fournir le service conforme quand un risque se réalise",
+      "Panne de la main courante informatique : registre papier prêt et essayé"
+     ],
+     [
+      "Résilience",
+      "Encaisser une perturbation, s'adapter, apprendre",
+      "Deux agents absents et un mainteneur défaillant le même mois : organisation de repli"
+     ],
+     [
+      "Connaissances de l'organisme",
+      "Identifier, conserver, appliquer et partager ce qu'il faut savoir",
+      "Le seul agent qui connaît la coupure du désenfumage forme un binôme et écrit la fiche"
+     ]
+    ],
+    "legende": "Reformulation pédagogique, à confronter au texte officiel de la norme."
+   },
+   {
+    "t": "p",
+    "x": "Les connaissances vivent dans les personnes, les méthodes, les documents et les outils numériques. Une connaissance détenue par une seule personne est un risque. L'ISO 22301 traite de la continuité d'activité en détail ; l'ISO 9001 n'en fait pas un système de continuité."
+   },
+   {
+    "t": "h",
+    "x": "Technologies émergentes et intelligence artificielle"
+   },
+   {
+    "t": "p",
+    "x": "Distingue deux niveaux. Les exigences, aux articles 4 à 10, sont ce qu'un audit de certification vérifie. L'annexe A est informative : elle explique et n'ajoute aucune obligation. Selon les analyses publiques consultées, l'édition 2026 ne crée pas d'exigence propre à l'intelligence artificielle ; les technologies émergentes y sont surtout une source d'opportunités à examiner, avec des explications en annexe."
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Question",
+     "Exigence du système ou bonne pratique ?"
+    ],
+    "lignes": [
+     [
+      "La prestation reste-t-elle conforme avec cet outil ?",
+      "Exigence : maîtriser la réalisation et les changements"
+     ],
+     [
+      "Les informations utilisées sont-elles fiables et protégées ?",
+      "Exigence sur les informations documentées ; la protection des données relève aussi du droit"
+     ],
+     [
+      "Qui vérifie une réponse de l'outil avant d'agir ?",
+      "Choix de maîtrise à justifier, vivement recommandé"
+     ],
+     [
+      "Faut-il une politique d'IA ?",
+      "Bonne pratique, pas une exigence ISO 9001"
+     ]
+    ],
+    "legende": "Utiliser un outil d'IA au poste, exemple fictif."
+   },
+   {
+    "t": "p",
+    "x": "Un outil ne valide jamais seul un essai, une levée de réserve ou une alarme. D'autres textes peuvent s'appliquer à l'IA : ils se vérifient à part."
+   },
+   {
+    "t": "h",
+    "x": "La certification, précisément"
+   },
+   {
+    "t": "p",
+    "x": "La certification est une attestation délivrée par une tierce partie indépendante, l'organisme certificateur, selon laquelle un objet défini (ici un système de management, sur un périmètre et des sites donnés) satisfait à des exigences spécifiées, après audit. Elle a une durée de validité et fait l'objet d'audits de surveillance ; elle peut être suspendue ou retirée. L'accréditation est différente : elle reconnaît la compétence du certificateur. La certification n'est ni une garantie de résultat ni une preuve de conformité réglementaire."
    },
    {
     "t": "h",

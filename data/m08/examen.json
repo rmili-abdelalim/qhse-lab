@@ -1,0 +1,482 @@
+[
+ {
+  "cours": "8-1",
+  "q": "Quel texte ISO s’applique fin décembre 2026 ?",
+  "options": [
+   "ISO 45001:2018 avec l’amendement 1:2024",
+   "ISO 45001:2027",
+   "ISO/DIS 45001",
+   "L’OHSAS 18001 seule"
+  ],
+  "bonne": 0,
+  "explication": "La révision n’est pas publiée."
+ },
+ {
+  "cours": "8-1",
+  "q": "Que peut-on faire d’un projet DIS ?",
+  "options": [
+   "Le certifier",
+   "Une veille, sans affirmer de conformité",
+   "L’imposer aux prestataires comme norme",
+   "Le substituer à la loi"
+  ],
+  "bonne": 1,
+  "explication": "Le texte peut changer."
+ },
+ {
+  "cours": "8-1",
+  "q": "Sur quoi porte l’amendement de 2024 ?",
+  "options": [
+   "L’intelligence artificielle",
+   "Le document unique",
+   "Le changement climatique dans le contexte",
+   "Le bruit"
+  ],
+  "bonne": 2,
+  "explication": "Il ajoute une prise en compte du climat."
+ },
+ {
+  "cours": "8-1",
+  "q": "La certification ISO 45001 est-elle obligatoire par la loi ?",
+  "options": [
+   "Oui pour tous",
+   "Oui dès onze salariés",
+   "Oui pour les ERP",
+   "Non, elle est volontaire"
+  ],
+  "bonne": 3,
+  "explication": "Un contrat peut néanmoins la demander."
+ },
+ {
+  "cours": "8-1",
+  "q": "Quel article pose l’obligation de protéger la santé physique et mentale ?",
+  "options": [
+   "L4121-1",
+   "L2311-2",
+   "R4512-7",
+   "R441-3"
+  ],
+  "bonne": 0,
+  "explication": "Obligation de l’employeur."
+ },
+ {
+  "cours": "8-1",
+  "q": "38 000 heures dont 40 % de nuit : heures de nuit ?",
+  "options": [
+   "13 300",
+   "15 200",
+   "22 800",
+   "1 520"
+  ],
+  "bonne": 1,
+  "explication": "38 000 × 0,40."
+ },
+ {
+  "cours": "8-1",
+  "q": "Le périmètre peut-il écarter les rondes de nuit à risque ?",
+  "options": [
+   "Oui pour simplifier",
+   "Oui si aucune plainte",
+   "Non, elles relèvent de l’activité couverte",
+   "Oui la première année"
+  ],
+  "bonne": 2,
+  "explication": "Le périmètre doit être sincère."
+ },
+ {
+  "cours": "8-1",
+  "q": "Les obligations légales s’appliquent-elles sans certification ?",
+  "options": [
+   "Non",
+   "Seulement après audit",
+   "Seulement aux grandes entreprises",
+   "Oui"
+  ],
+  "bonne": 3,
+  "explication": "La loi ne dépend pas de la norme."
+ },
+ {
+  "cours": "8-2",
+  "q": "Consulter signifie ?",
+  "options": [
+   "Demander un avis avant de décider",
+   "Informer après coup",
+   "Afficher la décision",
+   "Voter à la place de la direction"
+  ],
+  "bonne": 0,
+  "explication": "L’avis doit pouvoir influencer."
+ },
+ {
+  "cours": "8-2",
+  "q": "Nommer un préventeur transfère-t-il la redevabilité de la direction ?",
+  "options": [
+   "Oui totalement",
+   "Non",
+   "Oui pour les accidents",
+   "Oui si écrit"
+  ],
+  "bonne": 1,
+  "explication": "La direction reste redevable."
+ },
+ {
+  "cours": "8-2",
+  "q": "Sur quoi le CSE est-il consulté ?",
+  "options": [
+   "Les salaires individuels seuls",
+   "Le choix du logo",
+   "Le document unique et ses mises à jour",
+   "Les dossiers médicaux"
+  ],
+  "bonne": 2,
+  "explication": "Article L4121-3."
+ },
+ {
+  "cours": "8-2",
+  "q": "Quand peut-on se retirer d’une situation ?",
+  "options": [
+   "Pour tout désaccord",
+   "Après accord écrit du chef",
+   "Jamais de nuit",
+   "Face à un danger grave et imminent, motif raisonnable"
+  ],
+  "bonne": 3,
+  "explication": "Articles L4131-1 et L4131-3."
+ },
+ {
+  "cours": "8-2",
+  "q": "12 réponses sous 7 jours pour 18 signalements ?",
+  "options": [
+   "66,7 %",
+   "150 %",
+   "60 %",
+   "33,3 %"
+  ],
+  "bonne": 0,
+  "explication": "12 ÷ 18."
+ },
+ {
+  "cours": "8-2",
+  "q": "Aucun signalement pendant un an : que conclure ?",
+  "options": [
+   "Le risque a disparu",
+   "Vérifier si les personnes osent et savent signaler",
+   "Le système est parfait",
+   "On supprime le formulaire"
+  ],
+  "bonne": 1,
+  "explication": "Un silence peut être un symptôme."
+ },
+ {
+  "cours": "8-2",
+  "q": "Moyen d’alerte qui ne passe pas au sous-sol ?",
+  "options": [
+   "Attendre la revue annuelle",
+   "Demander plus de prudence",
+   "Protection provisoire immédiate puis correction",
+   "Noter sans agir"
+  ],
+  "bonne": 2,
+  "explication": "Le risque existe maintenant."
+ },
+ {
+  "cours": "8-2",
+  "q": "Quel article traite de l’aide par des salariés compétents ?",
+  "options": [
+   "R4227-39",
+   "L4131-3",
+   "R4512-2",
+   "L4644-1"
+  ],
+  "bonne": 3,
+  "explication": "Désignation par l’employeur."
+ },
+ {
+  "cours": "8-3",
+  "q": "Qu’est-ce qu’un danger ?",
+  "options": [
+   "Ce qui peut blesser ou altérer la santé",
+   "Une note de cotation",
+   "Un accident déjà survenu",
+   "Une obligation légale"
+  ],
+  "bonne": 0,
+  "explication": "Le risque ajoute exposition et gravité."
+ },
+ {
+  "cours": "8-3",
+  "q": "Mise à jour minimale du document unique à 24 salariés ?",
+  "options": [
+   "Tous les cinq ans",
+   "Au moins chaque année, et lors des changements",
+   "Seulement après un accident",
+   "Tous les deux ans"
+  ],
+  "bonne": 1,
+  "explication": "Article R4121-2."
+ },
+ {
+  "cours": "8-3",
+  "q": "Première mesure dans la hiérarchie ?",
+  "options": [
+   "Distribuer un équipement",
+   "Afficher une consigne",
+   "Éliminer le danger",
+   "Former"
+  ],
+  "bonne": 2,
+  "explication": "On remonte la liste."
+ },
+ {
+  "cours": "8-3",
+  "q": "Que doit montrer une évaluation de conformité ?",
+  "options": [
+   "La mention conforme seule",
+   "Un avis oral",
+   "Le certificat du fournisseur",
+   "Une preuve, une date et un résultat"
+  ],
+  "bonne": 3,
+  "explication": "Sinon rien n’est évalué."
+ },
+ {
+  "cours": "8-3",
+  "q": "Gravité 3 et fréquence 4 ?",
+  "options": [
+   "12",
+   "7",
+   "34",
+   "1"
+  ],
+  "bonne": 0,
+  "explication": "Produit des deux, convention d’entreprise."
+ },
+ {
+  "cours": "8-3",
+  "q": "Remplacer un escabeau par une perche, c’est ?",
+  "options": [
+   "Une protection individuelle",
+   "Supprimer le travail en hauteur",
+   "Une consigne",
+   "Une formation"
+  ],
+  "bonne": 1,
+  "explication": "Haut de la hiérarchie."
+ },
+ {
+  "cours": "8-3",
+  "q": "Le système de management remplace-t-il le document unique ?",
+  "options": [
+   "Oui",
+   "Oui après certification",
+   "Non, il s’appuie dessus",
+   "Oui pour les bureaux"
+  ],
+  "bonne": 2,
+  "explication": "Une seule évaluation cohérente."
+ },
+ {
+  "cours": "8-3",
+  "q": "Pourquoi ne pas fixer le seul objectif zéro accident ?",
+  "options": [
+   "Il est illégal",
+   "Il est trop facile",
+   "Il coûte trop cher",
+   "Il peut pousser à sous-déclarer"
+  ],
+  "bonne": 3,
+  "explication": "Ajouter des objectifs de moyens."
+ },
+ {
+  "cours": "8-4",
+  "q": "Qui assure la coordination générale ?",
+  "options": [
+   "L’entreprise utilisatrice",
+   "Le sous-traitant le plus gros",
+   "La commission de sécurité",
+   "L’assureur"
+  ],
+  "bonne": 0,
+  "explication": "Article R4511-5."
+ },
+ {
+  "cours": "8-4",
+  "q": "Qui protège le personnel du prestataire ?",
+  "options": [
+   "Uniquement l’entreprise utilisatrice",
+   "Son employeur reste responsable",
+   "Le CSE du client",
+   "Personne"
+  ],
+  "bonne": 1,
+  "explication": "Article R4511-6."
+ },
+ {
+  "cours": "8-4",
+  "q": "Quand a lieu l’inspection commune ?",
+  "options": [
+   "Après la réception",
+   "En cas d’accident",
+   "Avant le début des travaux",
+   "Une fois par an"
+  ],
+  "bonne": 2,
+  "explication": "Article R4512-2."
+ },
+ {
+  "cours": "8-4",
+  "q": "Seuil d’heures du plan de prévention écrit ?",
+  "options": [
+   "40 heures",
+   "1 600 heures",
+   "400 jours",
+   "400 heures sur douze mois au plus"
+  ],
+  "bonne": 3,
+  "explication": "Ou travaux dangereux listés."
+ },
+ {
+  "cours": "8-4",
+  "q": "150 + 180 + 90 heures pour la même opération ?",
+  "options": [
+   "420 heures, seuil dépassé",
+   "180 heures, seuil non atteint",
+   "330 heures",
+   "150 heures"
+  ],
+  "bonne": 0,
+  "explication": "On raisonne sur l’opération."
+ },
+ {
+  "cours": "8-4",
+  "q": "La situation change après la signature du permis ?",
+  "options": [
+   "Le permis reste valable",
+   "On arrête et on réévalue",
+   "On continue prudemment",
+   "On signe après"
+  ],
+  "bonne": 1,
+  "explication": "Le permis décrit des conditions."
+ },
+ {
+  "cours": "8-4",
+  "q": "Sous-traitant non annoncé de nuit ?",
+  "options": [
+   "Laisser faire",
+   "Lui prêter un badge et continuer",
+   "Ne pas démarrer sans coordination et vérifications",
+   "Signer le permis en blanc"
+  ],
+  "bonne": 2,
+  "explication": "La coordination précède le travail."
+ },
+ {
+  "cours": "8-4",
+  "q": "Information sur un matériau dangereux inconnue ?",
+  "options": [
+   "La supposer absente",
+   "Commencer par un petit trou",
+   "Attendre un symptôme",
+   "La dire inconnue et faire vérifier avant"
+  ],
+  "bonne": 3,
+  "explication": "Pas d’hypothèse favorable."
+ },
+ {
+  "cours": "8-5",
+  "q": "Première priorité après un accident ?",
+  "options": [
+   "Secourir et protéger",
+   "Remplir l’arbre",
+   "Chercher un responsable",
+   "Appeler le journaliste"
+  ],
+  "bonne": 0,
+  "explication": "L’analyse vient après."
+ },
+ {
+  "cours": "8-5",
+  "q": "Délai de déclaration par l’employeur ?",
+  "options": [
+   "24 heures calendaires",
+   "48 heures hors dimanches et jours fériés",
+   "7 jours",
+   "1 mois"
+  ],
+  "bonne": 1,
+  "explication": "Article R441-3."
+ },
+ {
+  "cours": "8-5",
+  "q": "Lequel est un fait ?",
+  "options": [
+   "Il était négligent",
+   "L’escalier est mal conçu par nature",
+   "Deux luminaires étaient éteints",
+   "Il aurait dû faire attention"
+  ],
+  "bonne": 2,
+  "explication": "Un fait s’observe."
+ },
+ {
+  "cours": "8-5",
+  "q": "Conjonction dans un arbre ?",
+  "options": [
+   "Une seule cause",
+   "Une sanction",
+   "Un indicateur",
+   "Plusieurs faits nécessaires ensemble pour en produire un"
+  ],
+  "bonne": 3,
+  "explication": "Câble et marche peu visible."
+ },
+ {
+  "cours": "8-5",
+  "q": "2 accidents avec arrêt, 38 000 heures : taux de fréquence ?",
+  "options": [
+   "52,6",
+   "5,3",
+   "19",
+   "0,79"
+  ],
+  "bonne": 0,
+  "explication": "2 × 1 000 000 ÷ 38 000."
+ },
+ {
+  "cours": "8-5",
+  "q": "30 journées perdues, 38 000 heures : taux de gravité ?",
+  "options": [
+   "7,9",
+   "0,79",
+   "1,27",
+   "52,6"
+  ],
+  "bonne": 1,
+  "explication": "30 × 1 000 ÷ 38 000."
+ },
+ {
+  "cours": "8-5",
+  "q": "Presque-accident grave en puissance ?",
+  "options": [
+   "On l’ignore",
+   "On attend un blessé",
+   "On l’analyse",
+   "On sanctionne le témoin"
+  ],
+  "bonne": 2,
+  "explication": "Le potentiel justifie l’analyse."
+ },
+ {
+  "cours": "8-5",
+  "q": "L’analyse interne suspend-elle la déclaration ?",
+  "options": [
+   "Oui jusqu’à l’arbre",
+   "Oui si doute",
+   "Oui la nuit",
+   "Non"
+  ],
+  "bonne": 3,
+  "explication": "Les délais courent."
+ }
+]

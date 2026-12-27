@@ -1,0 +1,65 @@
+Après un accident, la première question n'est pas « qui a fauté ? » mais « la personne est-elle secourue et le danger écarté ? ». Vient ensuite l'analyse, pour que cela ne se reproduise pas.
+
+@img arbre | Secourir, recueillir les faits, construire l'arbre, choisir les mesures, vérifier | L'arbre relie des faits, sans jugement.
+
+## Dans les premières heures
+Alerter les secours, protéger sans s'exposer, préserver les éléments utiles sans retarder les soins, informer, recueillir les premiers témoignages avec tact. Ne note pas de détails médicaux dont l'analyse n'a pas besoin.
+
+## Les délais de déclaration
+La victime informe l'employeur dans la journée ou au plus tard dans les vingt-quatre heures, sauf motif prévu (article R441-2 du Code de la sécurité sociale). L'employeur déclare à la caisse dans les quarante-huit heures, dimanches et jours fériés non compris (article R441-3). L'analyse interne ne retarde pas la déclaration, et déclarer n'est pas reconnaître une faute.
+
+## Recueillir des faits
+Un fait est observable et vérifiable. « Il était imprudent » est un jugement. « Il portait le carton à deux mains » est un fait. Visite le lieu dans les conditions réelles, interroge séparément, note les divergences.
+
+## L'arbre des causes
+On part du dommage et on remonte. Pour chaque fait, trois questions : qu'a-t-il fallu pour qu'il se produise ? Est-ce nécessaire ? Est-ce suffisant ? On obtient des enchaînements (un fait en produit un autre), des conjonctions (plusieurs faits nécessaires ensemble) et des disjonctions (un fait en produit plusieurs).
+
+@tab Accident fictif : un agent chute dans un escalier pendant une ronde.
+Fait | Il a fallu
+Entorse | Une chute dans l'escalier B
+Chute | Pied sur un câble ET marche peu visible
+Câble au sol | Alimentation provisoire d'un chantier ET passage non protégé
+Marche peu visible | Deux luminaires éteints
+Luminaires éteints | Défaut signalé il y a douze jours ET aucune intervention programmée
+
+Sans le câble, ou avec l'éclairage, la chute pouvait être évitée : il y a plusieurs points d'action. S'arrêter à « inattention » les ferait tous disparaître.
+
+## Choisir les mesures
+Classe les actions selon la hiérarchie de prévention, leur portée (ce cas seulement ou toutes les situations semblables), leur délai et leur stabilité. Chaque action a un responsable, une échéance et une vérification d'efficacité. Mets à jour le document unique.
+
+## Presque-accidents et indicateurs
+Les événements sans blessure sont analysés quand leur potentiel est grave. Taux de fréquence = accidents avec arrêt × 1 000 000 ÷ heures travaillées. Taux de gravité = journées perdues × 1 000 ÷ heures travaillées. Avec 2 accidents, 30 journées et 38 000 heures : fréquence 52,6, gravité 0,79. Sur de petits effectifs, ces taux varient fortement : lis aussi les faits.
+
+@cas L'extincteur tombé
+Un extincteur mal fixé tombe à quelques centimètres d'un visiteur. Personne n'est blessé.
+? Faut-il analyser ?
+= Oui, le potentiel de blessure est réel et la cause peut concerner d'autres appareils.
+? Quelles vérifications immédiates ?
+= Sécuriser et remplacer si l'appareil est endommagé, contrôler les fixations semblables, faire vérifier l'appareil tombé par une personne compétente.
+
+@exo S'entraîner
+? 1 accident avec arrêt pour 25 000 heures : taux de fréquence ?
+= 1 × 1 000 000 ÷ 25 000 = 40.
+? « L'agent a manqué de vigilance » : à reformuler.
+= Chercher les faits : éclairage, charge, câble, interruption, horaire, puis les relier.
+
+@liv Compte rendu d'analyse
+Exemple fictif : chute escalier B
+Rubrique | Contenu | Responsable et échéance
+Faits | Câble, deux luminaires éteints, ronde à 3 h | Analyse commune
+Mesure immédiate | Câble retiré, éclairage provisoire | Technique, le jour même
+Action de fond | Délai maximal de dépannage d'éclairage des circulations | Direction, sous 30 jours
+Vérification | Contrôle de nuit des escaliers | Coordinateur, à 2 mois
+@fin
+
+## Professional English
+Incident investigation | Analyse d'un événement
+Causal tree | Arbre des causes
+Lost time injury | Accident avec arrêt
+"What had to happen for this to occur?" | « Qu'a-t-il fallu pour que cela arrive ? »
+
+## Bureautique
+Calcule fréquence et gravité dans un tableur, avec une cellule vide tant que les heures ne sont pas saisies.
+
+## Production personnelle (25 min)
+Construis sur papier l'arbre d'un presque-accident inventé avec au moins une conjonction.

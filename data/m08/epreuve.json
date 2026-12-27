@@ -1,0 +1,88 @@
+{
+ "titre": "Épreuve pratique de fin de module 8",
+ "duree": "1 h 15",
+ "seuil": 14,
+ "contexte": "Trois Quais Services (entièrement fictif), 24 salariés. Audit ISO 45001 annoncé. Tu prépares la synthèse pour la direction.",
+ "observations": [
+  "Cette nuit, un agent est envoyé seul en levée de doute au niveau -2 avec un moyen d’alerte qui ne passe pas.",
+  "Le document unique date de 20 mois.",
+  "Un accident avec arrêt d’il y a six jours n’a pas été déclaré.",
+  "Un mainteneur travaille en toiture sans inspection commune.",
+  "La direction veut annoncer la conformité à ISO 45001:2027.",
+  "Le CSE n’a pas été consulté."
+ ],
+ "consignes": [
+  "Dis ce que tu fais immédiatement.",
+  "Classe les écarts entre obligations légales et exigences du système.",
+  "Fais un plan d’action.",
+  "Esquisse l’analyse de l’accident.",
+  "Réponds à l’annonce envisagée."
+ ],
+ "criteres": [
+  {
+   "bloc": "BC07",
+   "points": 4,
+   "texte": "L’agent isolé est protégé immédiatement",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC07",
+   "points": 3,
+   "texte": "Le travail en toiture est arrêté ou sécurisé immédiatement",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC06",
+   "points": 3,
+   "texte": "La déclaration en retard est faite sans attendre",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC06",
+   "points": 3,
+   "texte": "Obligations légales et exigences du système sont distinguées",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC07",
+   "points": 3,
+   "texte": "L’analyse part de faits sans désigner de fautif",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC08",
+   "points": 2,
+   "texte": "Le plan d’action a responsables, dates et preuves",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC08",
+   "points": 2,
+   "texte": "L’annonce de conformité 2027 est refusée",
+   "eliminatoire": false
+  }
+ ],
+ "competences": {
+  "BC06": "Mettre en place une démarche QHSSE",
+  "BC07": "Analyser les risques et dysfonctionnements",
+  "BC08": "Évaluer et améliorer un système QHSSE"
+ },
+ "corrige": [
+  "Immédiat : protéger l’agent isolé (binôme ou autre moyen fiable, ou pas de mission seul) ; arrêter le travail en toiture tant que la coordination et la protection ne sont pas assurées.",
+  "Déclaration en retard : la faire sans attendre et informer la direction.",
+  "Obligations : déclaration, document unique, consultation du CSE, coordination de l’entreprise extérieure. Système : participation, audit, suivi des actions.",
+  "Analyse : faits, entretiens, arbre, mesures, vérification.",
+  "Annonce : refuser la mention 2027, édition non publiée."
+ ],
+ "modeles": [
+  [
+   "modeles/epreuve-8.docx",
+   "Copie à remplir (DOCX)"
+  ],
+  [
+   "modeles/tableau-sst.xlsx",
+   "Tableau de bord santé-sécurité (XLSX)"
+  ]
+ ],
+ "simulateur": "#/scenario/accident"
+}

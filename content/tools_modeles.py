@@ -281,12 +281,12 @@ d.add_heading('4. Indicateurs', 1); tableau(d, ['Indicateur', 'Calcul', 'Cible',
 d.add_heading('5. Réponse à la demande d’antidater', 1); d.add_paragraph(); d.add_paragraph()
 d.save(OUT / 'epreuve-7.docx')
 w7 = Workbook(); q = w7.active; q.title = 'Non-conformités'
-feuille(q, ['N°', 'Ouverte le', 'Exigence', 'Constat et preuve', 'Correction', 'Cause vérifiée', 'Action corrective', 'Échéance', 'Efficacité vérifiée le', 'Preuve d’efficacité', 'État'], [8, 14, 28, 40, 28, 28, 32, 14, 20, 32, 22])
+feuille(q, ['N°', 'Ouverte le', 'Exigence', 'Constat et preuve', 'Correction', 'Cause documentée ou justification', 'Action corrective (ou « sans objet » justifié)', 'Échéance', 'Efficacité vérifiée le', 'Preuve d’efficacité', 'État'], [8, 14, 28, 40, 28, 34, 34, 14, 20, 32, 30])
 for r in range(2, 62):
-    q[f'K{r}'] = f'=IF(D{r}="","",IF(AND(I{r}<>"",J{r}<>"",G{r}<>""),"Close",IF(I{r}<>"","Preuve manquante",IF(H{r}="","À planifier",IF(H{r}<TODAY(),"En retard","Ouverte")))))'
+    q[f'K{r}'] = f'=IF(D{r}="","",IF(I{r}<>"",IF(NOT(ISNUMBER(I{r})),"Date invalide",IF(I{r}>TODAY(),"Date de vérification future",IF(TRIM(F{r})="","Cause ou justification manquante",IF(TRIM(G{r})="","Action manquante",IF(TRIM(J{r})="","Preuve manquante","Close"))))),IF(H{r}="","À planifier",IF(H{r}<TODAY(),"En retard","Ouverte"))))'
     for k in 'BHI': q[f'{k}{r}'].number_format = 'dd/mm/yyyy'
-[dates(q, p) for p in ('B2:B61', 'H2:H61', 'I2:I61')]; verrouiller(q, 61, 'K'); rouge(q, 'K2:K61', 'OR(K2="En retard",K2="Preuve manquante")')
-q['C63'] = 'Close seulement avec action, date de vérification ET preuve d’efficacité. ' + MENTION
+[dates(q, p) for p in ('B2:B61', 'H2:H61', 'I2:I61')]; verrouiller(q, 61, 'K'); rouge(q, 'K2:K61', 'AND(K2<>"",K2<>"Close",K2<>"Ouverte",K2<>"À planifier")')
+q['C63'] = 'Close seulement avec cause ou justification, action, preuve d’efficacité et date de vérification non future. ' + MENTION
 c = w7.create_sheet('Coût de non-qualité')
 feuille(c, ['Catégorie', 'Montant (€)'], [52, 20], 4)
 for r, t in enumerate(['Prévention', 'Évaluation', 'Défaillances internes', 'Défaillances externes'], 2): c[f'A{r}'] = t
@@ -297,3 +297,28 @@ c['A9'] = 'Chiffre d’affaires (à saisir)'; c['B9'].protection = Protection(lo
 c['A10'] = 'Part de la non-qualité'; c['B10'] = '=IF(OR(N(B9)<=0,B7=""),"",B7/B9)'; c['B10'].number_format = '0.00%'
 c['A12'] = 'Saisis B2 à B5 et B9. Données fictives uniquement.'; proteger(c)
 w7.save(OUT / 'pilotage-qualite.xlsx')
+
+# Module 8 : copie de l'épreuve et tableau de bord santé-sécurité.
+e8 = json.loads((ROOT / 'data/m08/epreuve.json').read_text())
+d = document(e8['titre'], True)
+d.add_paragraph(f"Nom ou pseudonyme :        Date :        Durée : {e8['duree']}"); d.add_paragraph(e8['contexte'])
+for o in e8['observations']: d.add_paragraph(o, style='List Number 2')
+d.add_heading('1. Tout de suite', 1); tableau(d, ['Action', 'Personne alertée', 'Trace'], [['', '', '']] * 3)
+d.add_heading('2. Écarts', 1); tableau(d, ['Écart', 'Obligation légale ou système', 'Preuve'], [['', '', '']] * 6)
+d.add_heading('3. Plan d’action', 1); tableau(d, ['Action', 'Responsable', 'Échéance', 'Preuve'], [[''] * 4] * 6)
+d.add_heading('4. Analyse de l’accident', 1); tableau(d, ['Fait', 'Il a fallu', 'Mesure possible'], [['', '', '']] * 5)
+d.add_heading('5. Réponse à l’annonce envisagée', 1); d.add_paragraph(); d.add_paragraph()
+d.save(OUT / 'epreuve-8.docx')
+w8 = Workbook(); a = w8.active; a.title = 'Actions'
+feuille(a, ['Risque ou écart', 'Action', 'Niveau de prévention', 'Responsable', 'Échéance', 'Efficacité vérifiée le', 'Preuve d’efficacité', 'État'], [40, 40, 26, 20, 14, 20, 34, 30])
+for r in range(2, 62):
+    a[f'H{r}'] = f'=IF(A{r}="","",IF(F{r}<>"",IF(NOT(ISNUMBER(F{r})),"Date invalide",IF(F{r}>TODAY(),"Date de vérification future",IF(TRIM(B{r})="","Action manquante",IF(TRIM(G{r})="","Preuve manquante","Close")))),IF(E{r}="","À planifier",IF(E{r}<TODAY(),"En retard","Ouverte"))))'
+    for k in 'EF': a[f'{k}{r}'].number_format = 'dd/mm/yyyy'
+liste_choix(a, 'C2:C61', '"Élimination,Substitution,Protection collective,Organisation,Formation et consignes,Équipement individuel"'); [dates(a, p) for p in ('E2:E61', 'F2:F61')]; verrouiller(a, 61, 'H'); rouge(a, 'H2:H61', 'AND(H2<>"",H2<>"Close",H2<>"Ouverte",H2<>"À planifier")')
+a['A63'] = MENTION
+t = w8.create_sheet('Indicateurs')
+feuille(t, ['Période', 'Heures travaillées', 'Accidents avec arrêt', 'Journées perdues', 'Taux de fréquence', 'Taux de gravité'], [20, 20, 22, 20, 20, 18], 12)
+for n in range(2, 14):
+    t[f'E{n}'] = f'=IF(OR(N(B{n})<=0,C{n}=""),"",ROUND(C{n}*1000000/B{n},1))'; t[f'F{n}'] = f'=IF(OR(N(B{n})<=0,D{n}=""),"",ROUND(D{n}*1000/B{n},2))'
+libre(t, 'A2:D13'); positif(t, 'B2:D13'); proteger(t)
+w8.save(OUT / 'tableau-sst.xlsx')

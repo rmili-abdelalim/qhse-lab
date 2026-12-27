@@ -1,0 +1,72 @@
+Un système de management de la santé et de la sécurité au travail organise la prévention : qui identifie les dangers, qui décide, comment on vérifie que les mesures tiennent. Dans ce module, il s'applique à ceux qui veillent sur le bâtiment : agents de sécurité incendie, techniciens, intervenants extérieurs.
+
+@img sst-versions | Édition en vigueur, projet et édition attendue | Un projet de norme n'est pas une exigence.
+
+## Le service fictif du module
+Trois Quais Services, organisme entièrement inventé, emploie au campus des agents de sécurité incendie de jour et de nuit et fait intervenir des mainteneurs. Tu coordonnes la prévention, avec la direction et les représentants du personnel.
+
+## Quelle édition appliquer ?
+@tab État au 27 décembre 2026.
+Texte | Statut | Ce qu'on en fait
+ISO 45001:2018 | En vigueur | Base des exigences et de la certification
+Amendement 1:2024 | En vigueur | Intègre le changement climatique à l'analyse du contexte et des parties intéressées
+ISO/DIS 45001 | Projet, vote clos en septembre 2026 | Veille seulement : le texte peut changer
+Nouvelle édition | Attendue en 2027, date non garantie | Transition à préparer quand elle sera publiée et ses modalités connues
+
+Les thèmes annoncés pour la révision (diversité des travailleurs, santé psychique, nouvelles formes de travail, maîtrise des intervenants) sont des pistes. N'écris pas « exigé par l'ISO 45001 » à leur sujet. Plusieurs peuvent déjà relever d'obligations légales françaises, qui s'appliquent indépendamment de la norme.
+
+## La norme et la loi
+La certification est volontaire. L'obligation de protéger la santé physique et mentale des travailleurs vient de la loi (article L4121-1), avec les principes généraux de prévention (article L4121-2), l'évaluation des risques (article L4121-3) et le document unique. Un certificat ne remplace aucune de ces obligations et un organisme non certifié y reste soumis.
+
+## La structure commune
+@tab Les rubriques partagées avec l'ISO 9001 et l'ISO 14001, lues côté santé-sécurité.
+Rubrique | Question
+Contexte | Qu'est-ce qui agit sur la santé et la sécurité : horaires de nuit, coactivité, chaleur, sous-traitance ?
+Direction et participation | Qui décide et comment les travailleurs pèsent-ils ?
+Planification | Quels dangers, risques, exigences légales, objectifs ?
+Support | Compétences, communication, informations documentées
+Réalisation | Maîtrise, changements, achats, intervenants, urgences
+Évaluation | Indicateurs, conformité, audit, revue de direction
+Amélioration | Incidents, non-conformités, actions
+
+## Travailleurs et parties intéressées
+Le travailleur au sens du système comprend plus que les salariés : intérimaires, intervenants sous contrôle de l'organisme, stagiaires selon le cas. Recueille aussi les attentes du CSE, du service de prévention et de santé au travail, de l'exploitant, des prestataires, de l'inspection du travail et de l'assurance maladie (Carsat, en Île-de-France la Cramif).
+
+## Périmètre
+Il dit quels sites, activités et personnes sont couverts, y compris la nuit, les rondes dans les locaux techniques et les interventions isolées. Sortir du périmètre l'activité la plus dangereuse viderait le système de son sens.
+
+## Lire le contexte avec des chiffres
+Sur une année fictive : 24 agents, 38 000 heures travaillées, 40 % de nuit, 110 interventions d'entreprises extérieures. Heures de nuit : 38 000 × 0,40 = 15 200. Ces chiffres orientent l'analyse : isolement, fatigue, coordination avec les intervenants.
+
+@cas La proposition commerciale
+Une société propose de rendre le service « conforme à ISO 45001:2027 » dès maintenant.
+? Que réponds-tu ?
+= L'édition 2027 n'est pas publiée : on peut étudier le projet, mais aucune conformité à ce texte ne peut être affirmée. On consolide d'abord l'édition 2018 amendée.
+? Que demandes-tu au vendeur ?
+= La référence exacte du texte utilisé, la distinction entre exigences actuelles et pistes, et ce qui sera revu après publication.
+
+@exo S'entraîner
+? La chaleur dans un local de sécurité sans ventilation : quel rapport avec l'amendement de 2024 ?
+= C'est un enjeu climatique du contexte à examiner ; le risque lié à l'ambiance thermique s'évalue et se traite dans le document unique.
+? 38 000 heures dont 40 % de nuit ?
+= 15 200 heures de nuit.
+
+@liv Analyse de contexte santé-sécurité
+Exemple fictif : service de sécurité incendie
+Enjeu ou partie | Effet possible | Attente | Suite
+Travail de nuit | Fatigue, isolement | Rondes sûres, moyen d'alerte | Évaluer et équiper
+Mainteneurs | Coactivité | Informations avant intervention | Procédure d'accueil
+Épisodes de chaleur | Malaise | Local tempéré, eau | Plan saisonnier
+@fin
+
+## Professional English
+Occupational health and safety | Santé et sécurité au travail
+Worker | Travailleur
+Draft standard | Projet de norme
+"Which edition are we audited against?" | « Sur quelle édition sommes-nous audités ? »
+
+## Bureautique
+Construis un tableau parties intéressées avec une colonne « obligatoire ou souhaité » en liste déroulante et un filtre.
+
+## Production personnelle (25 min)
+Liste cinq éléments de contexte d'un poste de nuit fictif et l'effet possible de chacun sur la santé ou la sécurité.

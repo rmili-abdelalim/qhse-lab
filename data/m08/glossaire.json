@@ -1,0 +1,50 @@
+[
+ {
+  "terme": "SMSST",
+  "definition": "Système de management de la santé et de la sécurité au travail."
+ },
+ {
+  "terme": "Travailleur (ISO 45001)",
+  "definition": "Personne qui travaille sous le contrôle de l’organisme."
+ },
+ {
+  "terme": "DIS",
+  "definition": "Projet de norme internationale, soumis au vote, non applicable."
+ },
+ {
+  "terme": "Participation",
+  "definition": "Association des travailleurs à la prise de décision."
+ },
+ {
+  "terme": "Droit de retrait",
+  "definition": "Droit de quitter une situation de danger grave et imminent."
+ },
+ {
+  "terme": "Hiérarchie des mesures",
+  "definition": "Ordre de préférence, de l’élimination à l’équipement individuel."
+ },
+ {
+  "terme": "Presque-accident",
+  "definition": "Événement qui aurait pu blesser."
+ },
+ {
+  "terme": "Arbre des causes",
+  "definition": "Représentation des faits qui ont conduit au dommage."
+ },
+ {
+  "terme": "Taux de fréquence",
+  "definition": "Accidents avec arrêt × 1 000 000 ÷ heures travaillées."
+ },
+ {
+  "terme": "Taux de gravité",
+  "definition": "Journées perdues × 1 000 ÷ heures travaillées."
+ },
+ {
+  "terme": "Inspection commune",
+  "definition": "Visite préalable des lieux avec les entreprises extérieures."
+ },
+ {
+  "terme": "Consignation",
+  "definition": "Mise hors énergie sécurisée et maintenue par des personnes habilitées."
+ }
+]

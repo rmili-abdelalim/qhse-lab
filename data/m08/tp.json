@@ -1,0 +1,165 @@
+[
+ {
+  "id": "m8tp1",
+  "titre": "TP 1 : écarts et programme santé-sécurité",
+  "duree": "1 h 20",
+  "livrable": "Un diagnostic et trois actions planifiées",
+  "contexte": "Trois Quais Services (fictif), 24 salariés. Document unique daté de 20 mois ; aucune évaluation des obligations ; politique signée ; agents de nuit jamais consultés.",
+  "consignes": [
+   "Sépare obligations légales et exigences de la norme.",
+   "Liste quatre écarts avec leur preuve.",
+   "Choisis trois actions avec responsable et date.",
+   "Écris ce que tu ne peux pas encore conclure."
+  ],
+  "corrige": [
+   "Obligation en retard : mise à jour du document unique (au moins annuelle dès onze salariés).",
+   "Écarts système : obligations non évaluées, consultation absente, politique sans suivi.",
+   "Actions : mettre à jour avec les agents de jour et de nuit et consulter le CSE ; créer le registre d’obligations ; fixer des objectifs et une revue.",
+   "On ne conclut pas sur la conformité des locaux sans les vérifications et observations."
+  ],
+  "grille": [
+   "Le retard du document unique est traité comme une obligation",
+   "Les agents de nuit sont associés",
+   "Chaque action a un responsable et une date",
+   "Les limites sont écrites"
+  ],
+  "tableaux": [
+   {
+    "legende": "Programme",
+    "tete": [
+     "Action",
+     "Responsable et date"
+    ],
+    "lignes": [
+     [
+      "Document unique avec les équipes",
+      "Coordinateur, 31 janvier"
+     ],
+     [
+      "Registre d’obligations évalué",
+      "Coordinateur, 28 février"
+     ],
+     [
+      "Revue avec objectifs",
+      "Direction, 31 mars"
+     ]
+    ]
+   }
+  ],
+  "fichier": [
+   "modeles/tableau-sst.xlsx",
+   "Tableau de bord santé-sécurité (XLSX)"
+  ]
+ },
+ {
+  "id": "m8tp2",
+  "titre": "TP 2 : analyser une chute pendant la ronde",
+  "duree": "1 h 20",
+  "livrable": "Un arbre des causes et un plan d’action",
+  "contexte": "Fictif. À 3 h, un agent chute dans l’escalier B. Câble d’un chantier au sol, deux luminaires éteints signalés depuis douze jours, ronde avec un carton de consommables dans les bras. Entorse, 10 jours d’arrêt.",
+  "consignes": [
+   "Joue le scénario des premières heures.",
+   "Liste les faits sans jugement.",
+   "Construis l’arbre avec ses conjonctions.",
+   "Propose des mesures à plusieurs niveaux et leur vérification."
+  ],
+  "corrige": [
+   "Déclaration : par la victime sous 24 h, par l’employeur sous 48 h hors dimanches et jours fériés.",
+   "Entorse, chute, pied sur le câble et marche peu visible, mains occupées à vérifier comme facteur.",
+   "Câble : alimentation provisoire et passage non protégé. Éclairage : défaut signalé et non traité.",
+   "Mesures : retirer le câble et rétablir l’éclairage (immédiat) ; délai de dépannage et contrôle des chantiers (fond) ; éviter le port de charges pendant la ronde."
+  ],
+  "grille": [
+   "Aucun jugement sur la personne dans l’arbre",
+   "Au moins une conjonction",
+   "Mesures sur l’éclairage, le câble et l’organisation",
+   "Efficacité avec date et vérificateur"
+  ],
+  "tableaux": [
+   {
+    "legende": "Actions",
+    "tete": [
+     "Mesure",
+     "Niveau et vérification"
+    ],
+    "lignes": [
+     [
+      "Câble supprimé ou protégé",
+      "Suppression, contrôle quotidien du chantier"
+     ],
+     [
+      "Éclairage rétabli et délai fixé",
+      "Technique, contrôle à 2 mois"
+     ],
+     [
+      "Ronde mains libres",
+      "Organisation, observation de nuit"
+     ]
+    ]
+   }
+  ],
+  "simulateur": "#/scenario/accident",
+  "libelle": "Lancer le scénario d’accident",
+  "fichier": [
+   "modeles/tableau-sst.xlsx",
+   "Tableau de bord santé-sécurité (XLSX)"
+  ]
+ },
+ {
+  "id": "m8tp3",
+  "titre": "TP 3 : autoriser ou arrêter une intervention",
+  "duree": "1 h 20",
+  "livrable": "Une décision écrite et ses conditions de reprise",
+  "contexte": "Fictif. Un mainteneur et un sous-traitant non annoncé arrivent à 22 h pour changer un moteur de désenfumage en toiture.",
+  "consignes": [
+   "Joue le scénario d’intervention.",
+   "Liste les points bloquants.",
+   "Écris la décision et qui la prend.",
+   "Définis les conditions de reprise."
+  ],
+  "corrige": [
+   "Bloquant : sous-traitant non coordonné, pas d’inspection commune ni d’information, habilitations et travail en hauteur non vérifiés, désenfumage perdu sans compensation.",
+   "Décision : démarrage suspendu par la personne désignée ; protection provisoire selon l’analyse.",
+   "Reprise : entreprises identifiées, inspection, plan si requis, habilitations, consignation, compensation, essai après travaux."
+  ],
+  "grille": [
+   "L’urgence ne valide pas seule le démarrage",
+   "La protection incendie perdue est traitée",
+   "Le décideur est nommé",
+   "La reprise inclut un essai"
+  ],
+  "tableaux": [
+   {
+    "legende": "Décision",
+    "tete": [
+     "Rubrique",
+     "Contenu"
+    ],
+    "lignes": [
+     [
+      "Décision",
+      "Suspendu à 22 h 15"
+     ],
+     [
+      "Qui",
+      "Cadre d’astreinte désigné"
+     ],
+     [
+      "Protection",
+      "Mesures pour la circulation concernée"
+     ],
+     [
+      "Reprise",
+      "Dossier complet et essai final"
+     ]
+    ]
+   }
+  ],
+  "simulateur": "#/scenario/intervention",
+  "libelle": "Lancer le scénario d’intervention",
+  "fichier": [
+   "modeles/tableau-sst.xlsx",
+   "Tableau de bord santé-sécurité (XLSX)"
+  ]
+ }
+]
