@@ -458,7 +458,7 @@
       "23 avril 2027"
      ],
      [
-      "Services d'incendie publics et privés",
+      "Services d'incendie publics, et privés exerçant la fonction d'un service public (hors exception Seveso)",
       "23 octobre 2030",
       "23 avril 2027"
      ],
@@ -478,6 +478,14 @@
    {
     "t": "p",
     "x": "L'aviation civile n'a pas la dérogation de 2035. Celle des navires civils vise les mousses déjà à bord avant le 23 octobre 2025. Les services d'incendie intervenant sur des feux industriels de sites Seveso ont un régime à part : relis le texte."
+   },
+   {
+    "t": "h3",
+    "x": "Quels services privés d'incendie ?"
+   },
+   {
+    "t": "p",
+    "x": "La dérogation au 23 avril 2027 ne vise pas tout service privé. Elle cite les services d'incendie publics et les services privés qui exercent la fonction d'un service d'incendie public. Elle les exclut quand ils interviennent sur des feux industriels dans des établissements Seveso (directive 2012/18/UE) et utilisent la mousse et le matériel uniquement pour cela. Un service de sécurité incendie SSIAP d'ERP ou d'IGH n'entre pas automatiquement dans cette catégorie : fais qualifier la situation par écrit avant de retenir une date."
    },
    {
     "t": "h3",

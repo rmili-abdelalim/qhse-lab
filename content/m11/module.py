@@ -50,7 +50,7 @@ TP = [
  TPx('m11tp4', 'Atelier Python : indicateurs et Pareto', '2 h', 'Un script exécuté, complété et deux fichiers de résultats',
   'Données entièrement fictives écrites dans le script, dont des valeurs manquantes, négatives et illisibles. Télécharge-le puis lance : python3 indicateurs_qhse.py',
   ['Exécute le script et lis les lignes refusées.', 'Explique la différence entre la moyenne et la médiane obtenues.', 'Ajoute le pourcentage de levées de doute en 5 minutes au plus.', 'Ouvre pareto.csv dans un tableur et trace le graphique.'],
-  ['Neuf délais valides, trois lignes refusées : vide, négative et texte.', 'La valeur de 30 minutes tire la moyenne à 8 ; la médiane reste 5.', 'Ajout : part = sum(v <= 5 for v in valeurs) / len(valeurs), soit 56 % ; prévoir le cas d’une liste vide.', 'Un indicateur à dénominateur nul affiche « non calculable ».'],
+  ['Neuf délais retenus, cinq lignes refusées : vide, négative, texte, infinie et sans identifiant.', 'La valeur de 30 minutes tire la moyenne à 8 ; la médiane reste 5.', 'Ajout : part = sum(v <= 5 for v in valeurs) / len(valeurs), soit 56 % ; prévoir le cas d’une liste vide.', 'Un indicateur à dénominateur nul affiche « non calculable ».'],
   ['Le script tourne sans erreur', 'Les refus sont expliqués', 'La liste vide est prévue', 'La modification est commentée'],
   [tab('Résultats attendus', ['Mesure', 'Valeur'], ['Délais valides|9', 'Moyenne|8,0', 'Médiane|5', 'Alarmes du Pareto|60'])],
   fichier=['modeles/indicateurs_qhse.py', 'Script Python']),

@@ -1,0 +1,42 @@
+[
+ {
+  "terme": "Donnée personnelle",
+  "definition": "Information se rapportant à une personne identifiée ou identifiable."
+ },
+ {
+  "terme": "Pseudonymisation",
+  "definition": "Remplacement de l’identité par un code, avec une table gardée à part."
+ },
+ {
+  "terme": "Registre des traitements",
+  "definition": "Description des usages de données d’un organisme."
+ },
+ {
+  "terme": "AIPD",
+  "definition": "Analyse d’impact relative à la protection des données."
+ },
+ {
+  "terme": "CSV",
+  "definition": "Fichier texte dont les colonnes sont séparées par un caractère."
+ },
+ {
+  "terme": "Journal d’exécution",
+  "definition": "Trace de ce qu’un traitement a fait, et quand."
+ },
+ {
+  "terme": "Hallucination",
+  "definition": "Affirmation inventée par un modèle, présentée comme vraie."
+ },
+ {
+  "terme": "Contrôle humain",
+  "definition": "Possibilité réelle pour une personne de vérifier et de refuser."
+ },
+ {
+  "terme": "Déclencheur",
+  "definition": "Événement ou heure qui lance une automatisation."
+ },
+ {
+  "terme": "Procédure de repli",
+  "definition": "Méthode prévue quand l’outil ne fonctionne pas."
+ }
+]

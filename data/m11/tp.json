@@ -176,7 +176,7 @@
    "Ouvre pareto.csv dans un tableur et trace le graphique."
   ],
   "corrige": [
-   "Neuf délais valides, trois lignes refusées : vide, négative et texte.",
+   "Neuf délais retenus, cinq lignes refusées : vide, négative, texte, infinie et sans identifiant.",
    "La valeur de 30 minutes tire la moyenne à 8 ; la médiane reste 5.",
    "Ajout : part = sum(v <= 5 for v in valeurs) / len(valeurs), soit 56 % ; prévoir le cas d’une liste vide.",
    "Un indicateur à dénominateur nul affiche « non calculable »."

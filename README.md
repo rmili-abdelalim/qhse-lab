@@ -100,6 +100,13 @@ Module 2 (droit du travail) ajouté, bouton mode nuit en icône. Reconstruire : 
 - `modeles/` : modèles DOCX et XLSX, régénérés par `python3 content/tools_modeles.py` (nécessite python-docx et openpyxl).
 - `data/m01/epreuve.json` : épreuve pratique et barème. `data/referentiel.json` : correspondance RNCP40331 et Cnam.
 
+## Version 1.18
+
+- Module 12 : données et RGPD, tableaux de bord, Python, IA et automatisation (5 cours, 4 TP, projet final, 2 scénarios, 40 questions, épreuve). Les 12 modules sont rédigés (264 h prévues).
+- Suivi d'audit : reports chronologiques, constats non soldés en retard comptés quel que soit leur état, « validation incomplète » identique dans Excel et Python.
+- Tableaux de bord : geste observé distinct de la compétence confirmée, projet incomplet non calculé, délais négatifs ou sans identifiant exclus, effectifs fractionnaires refusés.
+- PFAS : champ des services privés d'incendie précisé. IGH : conditions de mutualisation de GH 62 §4.
+
 ## Version 1.17
 
 - Module 11 : statistiques, indicateurs, résolution de problèmes, formation, communication et projet (5 cours, 3 TP, atelier Python, 2 scénarios, 40 questions, épreuve, tableaux de bord Excel).

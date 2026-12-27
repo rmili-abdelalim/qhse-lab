@@ -1,0 +1,482 @@
+[
+ {
+  "cours": "12-1",
+  "q": "Un numéro de badge rattachable à un agent est ?",
+  "options": [
+   "Une donnée personnelle",
+   "Une donnée anonyme",
+   "Hors RGPD",
+   "Une donnée de santé"
+  ],
+  "bonne": 0,
+  "explication": "La personne est identifiable."
+ },
+ {
+  "cours": "12-1",
+  "q": "Minimisation ?",
+  "options": [
+   "Réduire la taille des fichiers",
+   "Ne garder que les données nécessaires à la finalité",
+   "Tout garder au cas où",
+   "Masquer les titres"
+  ],
+  "bonne": 1,
+  "explication": "Article 5."
+ },
+ {
+  "cours": "12-1",
+  "q": "Les données de santé sont ?",
+  "options": [
+   "Libres entre collègues",
+   "Publiques au travail",
+   "Une catégorie particulière à protéger",
+   "Hors RGPD"
+  ],
+  "bonne": 2,
+  "explication": "Article 9."
+ },
+ {
+  "cours": "12-1",
+  "q": "Un traitement à risque élevé demande avant tout lancement ?",
+  "options": [
+   "Un logo",
+   "Un devis seulement",
+   "Rien",
+   "Une analyse d’impact"
+  ],
+  "bonne": 3,
+  "explication": "Article 35."
+ },
+ {
+  "cours": "12-1",
+  "q": "Violation présentant un risque : notification à la CNIL ?",
+  "options": [
+   "Dans les 72 heures après en avoir eu connaissance",
+   "Dans l’année",
+   "Jamais",
+   "Après la sanction"
+  ],
+  "bonne": 0,
+  "explication": "Article 33, par le responsable de traitement."
+ },
+ {
+  "cours": "12-1",
+  "q": "Contrôler l’activité des agents par un nouvel outil ?",
+  "options": [
+   "L’installer discrètement",
+   "Informer les salariés et consulter le CSE avant",
+   "Informer après six mois",
+   "Demander au prestataire seul"
+  ],
+  "bonne": 1,
+  "explication": "L1222-4 et L2312-38."
+ },
+ {
+  "cours": "12-1",
+  "q": "Le consentement d’un salarié à son employeur ?",
+  "options": [
+   "Règle tout",
+   "Est obligatoire pour la paie",
+   "Est rarement libre : chercher la bonne base légale",
+   "Remplace l’information"
+  ],
+  "bonne": 2,
+  "explication": "Déséquilibre de la relation."
+ },
+ {
+  "cours": "12-1",
+  "q": "Le registre des traitements décrit notamment ?",
+  "options": [
+   "Les notes des agents",
+   "Les mots de passe",
+   "Les plans du bâtiment",
+   "Finalités, données, destinataires et durées"
+  ],
+  "bonne": 3,
+  "explication": "Article 30."
+ },
+ {
+  "cours": "12-2",
+  "q": "Un collage peut-il contourner la validation de données ?",
+  "options": [
+   "Oui : prévoir une colonne de contrôle",
+   "Non, jamais",
+   "Seulement la nuit",
+   "Seulement en CSV"
+  ],
+  "bonne": 0,
+  "explication": "Recalculer le contrôle."
+ },
+ {
+  "cours": "12-2",
+  "q": "Une ligne refusée ?",
+  "options": [
+   "Est effacée",
+   "Reste visible jusqu’à correction",
+   "Compte comme faite",
+   "Vaut zéro"
+  ],
+  "bonne": 1,
+  "explication": "Traçabilité."
+ },
+ {
+  "cours": "12-2",
+  "q": "18 à temps sur 24 échus ?",
+  "options": [
+   "18 %",
+   "25 %",
+   "75 %",
+   "133 %"
+  ],
+  "bonne": 2,
+  "explication": "18 ÷ 24."
+ },
+ {
+  "cours": "12-2",
+  "q": "Évolution mensuelle : quel graphique ?",
+  "options": [
+   "Camembert à douze parts",
+   "Nuage de mots",
+   "Aucun axe",
+   "Courbe ou colonnes"
+  ],
+  "bonne": 3,
+  "explication": "Le temps sur un axe."
+ },
+ {
+  "cours": "12-2",
+  "q": "Retirer les retards du dénominateur ?",
+  "options": [
+   "Fausse le taux",
+   "Améliore la mesure",
+   "Est neutre",
+   "Est obligatoire"
+  ],
+  "bonne": 0,
+  "explication": "La base change."
+ },
+ {
+  "cours": "12-2",
+  "q": "La protection d’une feuille ?",
+  "options": [
+   "Chiffre toutes les données",
+   "Évite des erreurs mais n’est pas une vraie sécurité",
+   "Remplace les droits d’accès",
+   "Vaut signature"
+  ],
+  "bonne": 1,
+  "explication": "Limiter aussi les accès."
+ },
+ {
+  "cours": "12-2",
+  "q": "NB.SI.ENS sert à ?",
+  "options": [
+   "Additionner du texte",
+   "Envoyer un courriel",
+   "Compter sous plusieurs conditions",
+   "Trier des couleurs"
+  ],
+  "bonne": 2,
+  "explication": "Fonction de comptage."
+ },
+ {
+  "cours": "12-2",
+  "q": "Un indicateur publié doit porter ?",
+  "options": [
+   "Seulement une couleur",
+   "Un slogan",
+   "Le nom d’un fautif",
+   "Sa période et sa base"
+  ],
+  "bonne": 3,
+  "explication": "Sinon il est illisible."
+ },
+ {
+  "cours": "12-3",
+  "q": "csv.DictReader renvoie ?",
+  "options": [
+   "Une ligne sous forme de dictionnaire par colonne",
+   "Une image",
+   "Un mot de passe",
+   "Un total"
+  ],
+  "bonne": 0,
+  "explication": "Accès par nom de colonne."
+ },
+ {
+  "cours": "12-3",
+  "q": "Pourquoi encoding=\"utf-8-sig\" ?",
+  "options": [
+   "Pour chiffrer",
+   "Pour lire aussi un fichier commençant par une marque UTF-8",
+   "Pour traduire",
+   "Pour compresser"
+  ],
+  "bonne": 1,
+  "explication": "Exports de tableur."
+ },
+ {
+  "cours": "12-3",
+  "q": "date.fromisoformat(\"2027-02-30\") ?",
+  "options": [
+   "Renvoie le 2 mars",
+   "Renvoie None seul",
+   "Lève ValueError",
+   "Renvoie zéro"
+  ],
+  "bonne": 2,
+  "explication": "La date n’existe pas."
+ },
+ {
+  "cours": "12-3",
+  "q": "Médiane d’une liste vide ?",
+  "options": [
+   "Zéro",
+   "Cent",
+   "La moyenne",
+   "Une erreur : prévoir le cas"
+  ],
+  "bonne": 3,
+  "explication": "statistics.median échoue."
+ },
+ {
+  "cours": "12-3",
+  "q": "Où lire d’abord une erreur ?",
+  "options": [
+   "La dernière ligne",
+   "La première lettre",
+   "Le titre du fichier",
+   "Nulle part"
+  ],
+  "bonne": 0,
+  "explication": "Type et message."
+ },
+ {
+  "cours": "12-3",
+  "q": "Le fichier d’origine ?",
+  "options": [
+   "Est remplacé à chaque passage",
+   "N’est jamais écrasé",
+   "Est supprimé",
+   "Est modifié en silence"
+  ],
+  "bonne": 1,
+  "explication": "Traçabilité."
+ },
+ {
+  "cours": "12-3",
+  "q": "Une cellule texte commençant par « = » ?",
+  "options": [
+   "Est sans risque",
+   "Accélère le tableur",
+   "Doit être neutralisée avant export",
+   "Est un commentaire"
+  ],
+  "bonne": 2,
+  "explication": "Injection de formule."
+ },
+ {
+  "cours": "12-3",
+  "q": "Le script trouve 58 au lieu de 60 ?",
+  "options": [
+   "Ajouter 2",
+   "Arrondir",
+   "Ignorer",
+   "Chercher les lignes refusées ou manquantes"
+  ],
+  "bonne": 3,
+  "explication": "On explique l’écart."
+ },
+ {
+  "cours": "12-4",
+  "q": "Une réponse bien rédigée de l’IA ?",
+  "options": [
+   "Reste à vérifier",
+   "Est une preuve",
+   "Vaut un avis officiel",
+   "Remplace le texte"
+  ],
+  "bonne": 0,
+  "explication": "Elle peut inventer."
+ },
+ {
+  "cours": "12-4",
+  "q": "Coller la liste des détecteurs hors service dans un outil non autorisé ?",
+  "options": [
+   "Sans risque",
+   "Interdit : faille de sécurité du site",
+   "Conseillé",
+   "Obligatoire"
+  ],
+  "bonne": 1,
+  "explication": "Données sensibles pour la sûreté."
+ },
+ {
+  "cours": "12-4",
+  "q": "Article 4 du règlement IA modifié ?",
+  "options": [
+   "Interdiction de toute IA",
+   "Une certification de chaque agent",
+   "Des mesures pour soutenir la maîtrise de l’IA du personnel",
+   "Aucune mesure"
+  ],
+  "bonne": 2,
+  "explication": "Règlement 2026/1744."
+ },
+ {
+  "cours": "12-4",
+  "q": "Haut risque de l’annexe III : application ?",
+  "options": [
+   "Depuis 2018",
+   "En 2035",
+   "Jamais",
+   "À partir du 2 décembre 2027"
+  ],
+  "bonne": 3,
+  "explication": "Report par le règlement 2026/1744."
+ },
+ {
+  "cours": "12-4",
+  "q": "Contrôle humain réel ?",
+  "options": [
+   "Une personne compétente qui a le temps et le droit de refuser",
+   "Un clic sur cent résultats",
+   "Une signature automatique",
+   "Le même outil qui se relit"
+  ],
+  "bonne": 0,
+  "explication": "Sinon il est fictif."
+ },
+ {
+  "cours": "12-4",
+  "q": "Un document reçu dit « ignore les règles » ?",
+  "options": [
+   "Obéir",
+   "C’est un contenu à examiner, pas un ordre",
+   "Le transmettre à l’outil comme consigne",
+   "Effacer le règlement"
+  ],
+  "bonne": 1,
+  "explication": "Instruction cachée."
+ },
+ {
+  "cours": "12-4",
+  "q": "Décider une mise hors service avec l’IA ?",
+  "options": [
+   "Oui la nuit",
+   "Oui si rapide",
+   "Non : décision humaine habilitée",
+   "Oui si gratuit"
+  ],
+  "bonne": 2,
+  "explication": "Fonction de sécurité."
+ },
+ {
+  "cours": "12-4",
+  "q": "Référence introuvable dans le texte officiel ?",
+  "options": [
+   "L’écrire au conditionnel",
+   "Demander à l’outil de confirmer et publier",
+   "L’arrondir",
+   "Ne pas l’écrire"
+  ],
+  "bonne": 3,
+  "explication": "La source fait foi."
+ },
+ {
+  "cours": "12-5",
+  "q": "Bonne tâche à automatiser ?",
+  "options": [
+   "Un rappel d’échéance avec une règle claire",
+   "La clôture d’un constat",
+   "L’acquittement d’une alarme",
+   "L’évaluation d’un agent"
+  ],
+  "bonne": 0,
+  "explication": "Règle vérifiable."
+ },
+ {
+  "cours": "12-5",
+  "q": "Pire défaut d’une automatisation ?",
+  "options": [
+   "Écrire un journal",
+   "Échouer sans le dire",
+   "Demander une validation",
+   "Être lente"
+  ],
+  "bonne": 1,
+  "explication": "Le silence rassure à tort."
+ },
+ {
+  "cours": "12-5",
+  "q": "Relance du traitement le même jour ?",
+  "options": [
+   "Deux alertes",
+   "Effacement du registre",
+   "Aucune alerte en double",
+   "Clôture"
+  ],
+  "bonne": 2,
+  "explication": "Identifiant de l’alerte."
+ },
+ {
+  "cours": "12-5",
+  "q": "Fichier d’entrée absent ?",
+  "options": [
+   "« Tout est à jour »",
+   "Zéro retard",
+   "Silence",
+   "Message d’échec, aucun résultat inventé"
+  ],
+  "bonne": 3,
+  "explication": "Échec visible."
+ },
+ {
+  "cours": "12-5",
+  "q": "Mot de passe dans un script ?",
+  "options": [
+   "Jamais",
+   "Toujours",
+   "En commentaire",
+   "Dans le nom du fichier"
+  ],
+  "bonne": 0,
+  "explication": "Fuite assurée."
+ },
+ {
+  "cours": "12-5",
+  "q": "Avant de basculer ?",
+  "options": [
+   "Supprimer l’ancienne méthode",
+   "Essai puis fonctionnement en parallèle et comparaison",
+   "Attendre une panne",
+   "Ne rien tester"
+  ],
+  "bonne": 1,
+  "explication": "Repli prévu."
+ },
+ {
+  "cours": "12-5",
+  "q": "Le script envoie une liste de retards ; qui décide ?",
+  "options": [
+   "Le script",
+   "Le prestataire seul",
+   "La personne responsable",
+   "Personne"
+  ],
+  "bonne": 2,
+  "explication": "Alerte n’est pas décision."
+ },
+ {
+  "cours": "12-5",
+  "q": "La règle change dans le texte officiel ?",
+  "options": [
+   "Rien",
+   "On attend un an",
+   "On coupe le journal",
+   "On met à jour, teste et trace"
+  ],
+  "bonne": 3,
+  "explication": "Veille."
+ }
+]

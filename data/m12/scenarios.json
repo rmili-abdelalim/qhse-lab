@@ -1,0 +1,184 @@
+[
+ {
+  "id": "assistant",
+  "titre": "L’assistant est très sûr de lui",
+  "contexte": "Tu prépares une consigne avec un assistant d’IA. Données fictives.",
+  "etapes": [
+   {
+    "heure": "Étape 1",
+    "situation": "Pour aller vite, un collègue veut coller la main courante de la semaine.",
+    "choix": [
+     {
+      "texte": "Refuser et décrire un cas inventé",
+      "points": 2,
+      "retour": "Aucune donnée réelle dans un outil non autorisé."
+     },
+     {
+      "texte": "Coller en retirant seulement les noms",
+      "points": 0,
+      "retour": "Les personnes et les failles restent identifiables."
+     },
+     {
+      "texte": "Coller tout",
+      "points": 0,
+      "retour": "Divulgation."
+     }
+    ]
+   },
+   {
+    "heure": "Étape 2",
+    "situation": "L’assistant cite un article qui impose un contrôle quotidien.",
+    "choix": [
+     {
+      "texte": "Ouvrir le texte officiel avant d’écrire quoi que ce soit",
+      "points": 2,
+      "retour": "La source fait foi."
+     },
+     {
+      "texte": "Lui demander s’il est sûr et le croire",
+      "points": 0,
+      "retour": "Il peut confirmer une erreur."
+     },
+     {
+      "texte": "L’écrire avec « il semble que »",
+      "points": 0,
+      "retour": "Une consigne ne contient pas de rumeur."
+     }
+    ]
+   },
+   {
+    "heure": "Étape 3",
+    "situation": "Le texte ne dit pas ce que l’assistant affirme.",
+    "choix": [
+     {
+      "texte": "Corriger, tracer et garder la référence lue",
+      "points": 2,
+      "retour": "La correction est justifiée."
+     },
+     {
+      "texte": "Garder la version de l’assistant, plus stricte",
+      "points": 0,
+      "retour": "Une obligation inventée reste fausse."
+     },
+     {
+      "texte": "Supprimer toute référence",
+      "points": 1,
+      "retour": "Évite l’erreur mais prive le lecteur de source."
+     }
+    ]
+   },
+   {
+    "heure": "Étape 4",
+    "situation": "La consigne est prête.",
+    "choix": [
+     {
+      "texte": "La faire valider par la personne habilitée avant diffusion",
+      "points": 2,
+      "retour": "Quelqu’un assume."
+     },
+     {
+      "texte": "La diffuser automatiquement",
+      "points": 0,
+      "retour": "Aucun contrôle."
+     },
+     {
+      "texte": "La poser au poste sans date",
+      "points": 0,
+      "retour": "Version inconnue."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "relance",
+  "titre": "Lundi, aucun rappel",
+  "contexte": "Le rappel hebdomadaire des vérifications n’a rien signalé depuis trois semaines.",
+  "etapes": [
+   {
+    "heure": "07 h 05",
+    "situation": "La liste est vide.",
+    "choix": [
+     {
+      "texte": "Lire le journal et la date du fichier d’entrée",
+      "points": 2,
+      "retour": "Le silence se vérifie."
+     },
+     {
+      "texte": "Conclure que tout est à jour",
+      "points": 0,
+      "retour": "Faux sentiment de sécurité."
+     },
+     {
+      "texte": "Attendre la semaine suivante",
+      "points": 0,
+      "retour": "Le risque s’allonge."
+     }
+    ]
+   },
+   {
+    "heure": "07 h 20",
+    "situation": "Le fichier lu date de trois semaines.",
+    "choix": [
+     {
+      "texte": "Contrôler à la main les échéances et informer le responsable",
+      "points": 2,
+      "retour": "Le repli protège d’abord."
+     },
+     {
+      "texte": "Corriger le script sans rien dire",
+      "points": 0,
+      "retour": "Les retards possibles restent inconnus."
+     },
+     {
+      "texte": "Désactiver le rappel",
+      "points": 0,
+      "retour": "Plus aucun filet."
+     }
+    ]
+   },
+   {
+    "heure": "09 h 00",
+    "situation": "Deux vérifications sont dépassées.",
+    "choix": [
+     {
+      "texte": "Les signaler, organiser les mesures et le passage du prestataire",
+      "points": 2,
+      "retour": "La décision revient aux responsables."
+     },
+     {
+      "texte": "Changer les dates dans le registre",
+      "points": 0,
+      "retour": "Falsification."
+     },
+     {
+      "texte": "Les noter pour plus tard",
+      "points": 0,
+      "retour": "Aucune protection."
+     }
+    ]
+   },
+   {
+    "heure": "Semaine suivante",
+    "situation": "Le script est corrigé.",
+    "choix": [
+     {
+      "texte": "Ajouter l’alerte « fichier ancien », tester et garder un contrôle manuel",
+      "points": 2,
+      "retour": "La panne devient visible."
+     },
+     {
+      "texte": "Faire confiance sans essai",
+      "points": 0,
+      "retour": "Non vérifié."
+     },
+     {
+      "texte": "Cacher l’incident",
+      "points": 0,
+      "retour": "Rien n’est appris."
+     }
+    ]
+   }
+  ]
+ }
+]

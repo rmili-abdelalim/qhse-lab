@@ -3,37 +3,44 @@ import csv
 import math
 from statistics import mean, median
 
-# délais de levée de doute en minutes, tels que saisis (certaines saisies sont volontairement mauvaises)
-DELAIS = ["3", "4", "4", "5", "5", "6", "7", "8", "30", "", "-2", "cinq"]
+# (identifiant de l'alarme, délai de levée de doute en minutes tel que saisi) ; certaines saisies sont volontairement mauvaises
+DELAIS = [("A01", "3"), ("A02", "4"), ("A03", "4"), ("A04", "5"), ("A05", "5"), ("A06", "6"), ("A07", "7"), ("A08", "8"), ("A09", "30"),
+          ("A10", ""), ("A11", "-2"), ("A12", "cinq"), ("A13", "inf"), ("", "4")]
 ALARMES = {"Poussière de travaux": 24, "Vapeur d'office": 15, "Détecteur encrassé": 9,
            "Erreur d'un prestataire": 6, "Malveillance": 3, "Cause inconnue": 3}
 # nom : (numérateur, dénominateur)
 TAUX = {"Vérifications à temps": (45, 50), "Observations levées à temps": (6, 10), "Exercices réalisés": (0, 0)}
 
 def lire_delais(saisies):
-    """Sépare les délais valides des saisies refusées (vide, texte, négatif, infini)."""
-    valides, refus = [], []
-    for ligne, texte in enumerate(saisies, 1):
+    """Sépare les délais retenus des saisies refusées (sans identifiant, en double, vide, texte, négatif, infini)."""
+    valides, refus, vus = [], [], set()
+    for ligne, (ident, texte) in enumerate(saisies, 1):
+        ident = ident.strip()
         try:
+            if not ident or ident in vus:
+                raise ValueError
+            vus.add(ident)
             valeur = float(texte.replace(",", "."))
-            if not math.isfinite(valeur) or valeur < 0:
+            if not math.isfinite(valeur) or not 0 <= valeur <= 1440:
                 raise ValueError
         except ValueError:
-            refus.append((ligne, texte or "(vide)"))
+            refus.append((ligne, ident or "(sans identifiant)", texte or "(vide)"))
         else:
             valides.append(valeur)
     return valides, refus
 
 def taux(numerateur, denominateur):
-    """Retourne un pourcentage, ou None quand il n'est pas calculable."""
-    if denominateur is None or denominateur <= 0 or numerateur is None or not 0 <= numerateur <= denominateur:
+    """Retourne un pourcentage, ou None quand il n'est pas calculable (absent, infini, incohérent)."""
+    if numerateur is None or denominateur is None or not (math.isfinite(numerateur) and math.isfinite(denominateur)):
+        return None
+    if denominateur <= 0 or not 0 <= numerateur <= denominateur:
         return None
     return 100 * numerateur / denominateur
 
 def pareto(effectifs):
     """Lignes (catégorie, nombre, part, cumul), de la plus fréquente à la moins fréquente."""
-    if any(n < 0 for n in effectifs.values()):
-        raise ValueError("un effectif ne peut pas être négatif")
+    if any(type(n) is not int or n < 0 for n in effectifs.values()):
+        raise ValueError("un effectif doit être un nombre entier positif ou nul")
     total, cumul, lignes = sum(effectifs.values()), 0, []
     if total == 0:
         return lignes
@@ -52,8 +59,8 @@ def ecrire(nom, entete, lignes):
 def main():
     valides, refus = lire_delais(DELAIS)
     print(f"Délais valides : {len(valides)} sur {len(DELAIS)}")
-    for ligne, texte in refus:
-        print(f"  ligne {ligne} refusée : {texte}")
+    for ligne, ident, texte in refus:
+        print(f"  ligne {ligne} refusée : {ident} : {texte}")
     if valides:
         print(f"Moyenne : {mean(valides):.1f} min | Médiane : {median(valides):g} min | Maximum : {max(valides):g} min")
     else:

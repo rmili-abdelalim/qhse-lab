@@ -174,3 +174,10 @@ etapes('probleme', ['Décrire', 'Trier', 'Chercher les causes', 'Agir', 'Vérifi
 etapes('pedagogie', ['Besoin', 'Objectif', 'Séance', 'Évaluation', 'Suivi sur le terrain'], 'Ce que la personne sait faire ensuite')
 etapes('changement', ['Expliquer', 'Écouter', 'Tester', 'Accompagner', 'Ancrer'], 'Avec ceux qui le vivent')
 etapes('projet', ['Cadrer', 'Découper', 'Planifier', 'Piloter', 'Réceptionner'], 'Définir « terminé » dès le début')
+
+# Module 12
+etapes('donnees', ['Finalité', 'Données utiles', 'Accès limité', 'Durée', 'Suppression'], 'Ne collecter que l’utile')
+etapes('tableaubord', ['Saisie', 'Contrôle', 'Calcul', 'Affichage', 'Décision'], 'On ne saisit jamais un résultat')
+etapes('python', ['Lire', 'Contrôler', 'Calculer', 'Écrire', 'Vérifier'], 'L’original reste intact')
+etapes('ia', ['Demander', 'Vérifier', 'Corriger', 'Assumer', 'Tracer'], 'Une personne répond du contenu')
+etapes('automatisation', ['Règle', 'Déclencheur', 'Contrôle', 'Alerte', 'Décision'], 'L’alerte prépare, la personne décide')

@@ -1,0 +1,284 @@
+[
+ {
+  "id": "m12tp1",
+  "titre": "TP 1 : mettre un fichier en conformité de principe",
+  "duree": "2 h",
+  "livrable": "Une fiche de traitement et un tableau allégé",
+  "contexte": "Fictif. Un tableur du service contient : nom, prénom, date de naissance, adresse, numéro de badge, qualification, échéance de recyclage, motif d’absence, commentaire libre « comportement ». Douze personnes ont accès par un lien ouvert.",
+  "consignes": [
+   "Écris la finalité du suivi des recyclages.",
+   "Garde, supprime ou déplace chaque colonne en justifiant.",
+   "Fixe qui lit, qui modifie et la règle de durée à faire valider.",
+   "Dis quoi faire du lien ouvert."
+  ],
+  "corrige": [
+   "Finalité : anticiper les recyclages et organiser les remplacements.",
+   "Utiles : identifiant ou nom, qualification, échéance. Inutiles ici : naissance, adresse, badge.",
+   "Motif d’absence et commentaire de comportement : à retirer ; la santé est une donnée sensible.",
+   "Lien ouvert : le fermer, accès nominatifs, signaler au référent qui évalue la violation.",
+   "La durée se décide et s’écrit avec le responsable de traitement et le DPO : elle ne s’invente pas."
+  ],
+  "grille": [
+   "Chaque colonne gardée a une raison",
+   "Les données sensibles sont traitées",
+   "Les accès sont nominatifs",
+   "La durée est à valider, pas inventée"
+  ],
+  "tableaux": [
+   {
+    "legende": "Tri des colonnes",
+    "tete": [
+     "Colonne",
+     "Décision"
+    ],
+    "lignes": [
+     [
+      "Qualification",
+      "Garder"
+     ],
+     [
+      "Échéance",
+      "Garder"
+     ],
+     [
+      "Adresse",
+      "Retirer"
+     ],
+     [
+      "Motif d’absence",
+      "Retirer"
+     ]
+    ]
+   }
+  ],
+  "fichier": [
+   "modeles/pilotage-digital.xlsx",
+   "Registre de traitement, événements et tableau de bord (XLSX)"
+  ]
+ },
+ {
+  "id": "m12tp2",
+  "titre": "TP 2 : un tableau de bord qui ne ment pas",
+  "duree": "2 h",
+  "livrable": "Une page de synthèse et la liste des lignes refusées",
+  "contexte": "Fictif, trois bâtiments. Le jeu d’essai contient 20 événements, dont des doublons, des dates impossibles ou futures, des bâtiments inconnus et des délais refusés.",
+  "consignes": [
+   "Ouvre l’onglet Événements et repère chaque refus.",
+   "Explique pourquoi une ligne refusée reste visible.",
+   "Lis la synthèse par bâtiment et compare avec un comptage à la main.",
+   "Écris trois phrases pour la direction, avec la base et les lignes exclues."
+  ],
+  "corrige": [
+   "20 lignes saisies : 14 retenues, 6 refusées.",
+   "Retenues par bâtiment : A 6, B 5, C 3.",
+   "Alarmes intempestives retenues : 8 ; délai médian mesuré : 5 minutes.",
+   "La synthèse doit dire que 6 lignes sur 20 sont à corriger avant de conclure à une tendance."
+  ],
+  "grille": [
+   "Les refus sont expliqués",
+   "La base est donnée",
+   "Aucune ligne n’est supprimée",
+   "La conclusion reste prudente"
+  ],
+  "tableaux": [
+   {
+    "legende": "Résultats attendus",
+    "tete": [
+     "Mesure",
+     "Valeur"
+    ],
+    "lignes": [
+     [
+      "Lignes retenues",
+      "14"
+     ],
+     [
+      "Lignes refusées",
+      "6"
+     ],
+     [
+      "Alarmes intempestives",
+      "8"
+     ],
+     [
+      "Délai médian",
+      "5 min"
+     ]
+    ]
+   }
+  ],
+  "fichier": [
+   "modeles/pilotage-digital.xlsx",
+   "Registre de traitement, événements et tableau de bord (XLSX)"
+  ]
+ },
+ {
+  "id": "m12tp3",
+  "titre": "TP 3 : préparer un support avec l’IA et le vérifier",
+  "duree": "2 h",
+  "livrable": "Un support d’une page et sa fiche de vérification",
+  "contexte": "Fictif. Tu prépares une causerie de 15 minutes sur les vérifications des moyens de secours. Un assistant propose : « tous les équipements de tous les ERP se vérifient chaque mois ; le registre est facultatif ; l’article MS 73 traite des vérifications. »",
+  "consignes": [
+   "Découpe la réponse en affirmations.",
+   "Vérifie chacune dans un texte officiel.",
+   "Corrige le support sans affirmer ce que tu n’as pas vérifié.",
+   "Remplis la fiche : outil, demande, contrôles, décideur."
+  ],
+  "corrige": [
+   "« Tous les équipements chaque mois » : généralisation fausse à rejeter ; les périodicités dépendent des installations et des textes.",
+   "« Registre facultatif » : faux, le registre de sécurité est obligatoire en ERP.",
+   "MS 73 porte bien sur les vérifications : ouvrir le texte pour son contenu et son champ.",
+   "Le support renvoie aux périodicités du registre du site et nomme la personne qui a vérifié."
+  ],
+  "grille": [
+   "Chaque affirmation a une source ou disparaît",
+   "Aucune donnée réelle n’est saisie",
+   "La généralisation est corrigée",
+   "Un nom assume le support"
+  ],
+  "tableaux": [
+   {
+    "legende": "Vérification",
+    "tete": [
+     "Affirmation",
+     "Sort"
+    ],
+    "lignes": [
+     [
+      "Vérification mensuelle de tout",
+      "Rejetée"
+     ],
+     [
+      "Registre facultatif",
+      "Rejetée"
+     ],
+     [
+      "MS 73 et vérifications",
+      "À lire puis citer"
+     ]
+    ]
+   }
+  ],
+  "simulateur": "#/scenario/assistant",
+  "libelle": "Lancer le scénario de l’assistant"
+ },
+ {
+  "id": "m12tp4",
+  "titre": "Atelier Python : analyser et relancer sans doublon",
+  "duree": "3 h",
+  "livrable": "Un script exécuté, modifié, et trois fichiers de résultats",
+  "contexte": "Données entièrement fictives. Place le script et le fichier evenements.csv dans le même dossier, puis lance : python3 analyse_qhse.py",
+  "consignes": [
+   "Exécute et lis les six refus.",
+   "Relance : vérifie que les rappels ne sont pas répétés.",
+   "Renomme le fichier d’entrée et observe le message.",
+   "Ajoute le nombre d’événements par type, puis un cas d’essai."
+  ],
+  "corrige": [
+   "14 lignes retenues et 6 refusées, motif affiché pour chacune.",
+   "Au premier passage, les rappels sont écrits ; au second, 0 nouveau rappel.",
+   "Fichier absent : le script le dit et s’arrête sans écrire de faux résultat.",
+   "Ajout : Counter(l[\"type\"] for l in retenues).",
+   "Le journal garde date, lues, retenues, refusées."
+  ],
+  "grille": [
+   "Le script tourne sans erreur",
+   "Le second passage ne double rien",
+   "L’absence de fichier est signalée",
+   "La modification est testée"
+  ],
+  "tableaux": [
+   {
+    "legende": "Résultats attendus",
+    "tete": [
+     "Mesure",
+     "Valeur"
+    ],
+    "lignes": [
+     [
+      "Lues",
+      "20"
+     ],
+     [
+      "Retenues",
+      "14"
+     ],
+     [
+      "Refusées",
+      "6"
+     ],
+     [
+      "Rappels au second passage",
+      "0"
+     ]
+    ]
+   }
+  ],
+  "fichier": [
+   "modeles/analyse_qhse.py",
+   "Script Python"
+  ]
+ },
+ {
+  "id": "m12tp5",
+  "titre": "Projet final : le campus des Trois Quais",
+  "duree": "3 h",
+  "livrable": "Un dossier de cinq pages à présenter à la direction",
+  "contexte": "Entreprise tertiaire entièrement fictive : bâtiment A (bureaux, ERP de type W), bâtiment B (salle de conférences ouverte au public), tour C classée IGH. Trois prestataires, une équipe de sécurité de jour et de nuit. La direction constate des retards de vérification, des alarmes intempestives et des formations suivies sur papier.",
+  "consignes": [
+   "Situe les régimes applicables à chaque bâtiment et ce qui reste à confirmer.",
+   "Évalue trois risques prioritaires avec mesures dans l’ordre de prévention.",
+   "Construis cinq indicateurs avec base, cible et responsable.",
+   "Planifie un projet de six tâches avec chemin critique, budget nul en logiciel et repli.",
+   "Prévois audit, formation de nuit, données personnelles et usage de l’IA."
+  ],
+  "corrige": [
+   "Régimes : Code du travail partout ; règlement ERP pour A et B selon type et catégorie à confirmer ; règlement IGH pour C.",
+   "Risques attendus : travaux par point chaud, détection neutralisée, travailleur ou agent isolé de nuit, à justifier par des faits.",
+   "Indicateurs avec numérateur, dénominateur et lignes exclues ; compétence confirmée distincte du geste observé.",
+   "Projet : ancien suivi maintenu jusqu’à réception ; permis de feu et plan de prévention avant intervention.",
+   "Une personne nommée valide conformité, clôture et mise en service."
+  ],
+  "grille": [
+   "Les régimes ne sont pas affirmés sans les données",
+   "La sécurité est assurée pendant le projet",
+   "Les chiffres ont une base",
+   "Les décisions ont un responsable et une date"
+  ],
+  "tableaux": [
+   {
+    "legende": "Plan du dossier",
+    "tete": [
+     "Page",
+     "Contenu"
+    ],
+    "lignes": [
+     [
+      "1",
+      "Contexte et régimes"
+     ],
+     [
+      "2",
+      "Risques et mesures"
+     ],
+     [
+      "3",
+      "Indicateurs"
+     ],
+     [
+      "4",
+      "Projet"
+     ],
+     [
+      "5",
+      "Audit, formation, données, IA"
+     ]
+    ]
+   }
+  ],
+  "fichier": [
+   "modeles/pilotage-digital.xlsx",
+   "Registre de traitement, événements et tableau de bord (XLSX)"
+  ]
+ }
+]

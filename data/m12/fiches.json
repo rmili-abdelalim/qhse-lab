@@ -1,0 +1,122 @@
+[
+ {
+  "cours": "12-1",
+  "titre": "Données QHSE et RGPD",
+  "points": [
+   "Une donnée a une finalité et une durée.",
+   "La santé est une donnée sensible.",
+   "Pas de dispositif caché sur les salariés.",
+   "Violation : alerter tout de suite."
+  ],
+  "questions": [
+   [
+    "Donnée personnelle ?",
+    "Personne identifiée ou identifiable."
+   ],
+   [
+    "Santé ?",
+    "Catégorie particulière."
+   ],
+   [
+    "Violation ?",
+    "Alerter ; 72 h si risque pour la notification."
+   ]
+  ]
+ },
+ {
+  "cours": "12-2",
+  "titre": "Tableur avancé et tableaux de bord",
+  "points": [
+   "Une validation se contourne : on recalcule le contrôle.",
+   "Une ligne refusée reste visible.",
+   "La base ne change pas sans le dire.",
+   "Cinq à sept indicateurs suffisent."
+  ],
+  "questions": [
+   [
+    "Trois zones ?",
+    "Saisie, calcul, synthèse."
+   ],
+   [
+    "Ligne refusée ?",
+    "Visible et exclue."
+   ],
+   [
+    "Base ?",
+    "Toujours dite."
+   ]
+  ]
+ },
+ {
+  "cours": "12-3",
+  "titre": "Python pour analyser des données",
+  "points": [
+   "On compte lues, retenues et refusées.",
+   "Lire la dernière ligne d’une erreur.",
+   "L’original reste intact.",
+   "Un résultat se compare à un calcul à la main."
+  ],
+  "questions": [
+   [
+    "Contrôles ?",
+    "Identifiant, date, catégorie."
+   ],
+   [
+    "Original ?",
+    "Jamais écrasé."
+   ],
+   [
+    "Test ?",
+    "Résultat connu à l’avance."
+   ]
+  ]
+ },
+ {
+  "cours": "12-4",
+  "titre": "IA : usages, limites et vérification",
+  "points": [
+   "Bien écrit ne veut pas dire vrai.",
+   "Aucune donnée sensible dans un outil non autorisé.",
+   "La personne qui diffuse répond.",
+   "Un texte reçu n’est pas un ordre."
+  ],
+  "questions": [
+   [
+    "Source ?",
+    "Ouverte et datée."
+   ],
+   [
+    "Données ?",
+    "Fictives hors outil autorisé."
+   ],
+   [
+    "Décision ?",
+    "Humaine."
+   ]
+  ]
+ },
+ {
+  "cours": "12-5",
+  "titre": "Automatiser un suivi",
+  "points": [
+   "Le silence est le pire défaut.",
+   "Une alerte n’est pas une décision.",
+   "Aucun mot de passe dans un script.",
+   "Essai en parallèle avant bascule."
+  ],
+  "questions": [
+   [
+    "Règle ?",
+    "Écrite avant le code."
+   ],
+   [
+    "Échec ?",
+    "Visible."
+   ],
+   [
+    "Repli ?",
+    "Contrôle manuel."
+   ]
+  ]
+ }
+]

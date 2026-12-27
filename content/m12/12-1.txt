@@ -1,0 +1,69 @@
+Un service de sécurité incendie manipule chaque nuit des données sur des personnes : plannings, qualifications, main courante, badges, images, appels. Ce cours apprend à collecter ce qui est utile, à le protéger et à savoir le supprimer.
+
+@img donnees | Finalité, données utiles, accès limité, durée, suppression | Une donnée sans usage ne devrait pas être collectée.
+
+## Donnée personnelle
+C'est toute information qui se rapporte à une personne identifiée ou identifiable : un nom, mais aussi un matricule, un numéro de badge, une voix, une image ou une combinaison « agent de nuit, poste 2, mardi ». Retirer le nom ne suffit pas toujours à rendre une donnée anonyme.
+
+## Les principes du RGPD
+@tab Article 5 du RGPD appliqué à un service de sécurité (exemples fictifs).
+Principe | Question à poser | Exemple
+Finalité | Pourquoi ce fichier ? | Suivre les recyclages
+Minimisation | Ai-je besoin de ce champ ? | Date d'échéance, pas le dossier médical
+Exactitude | Qui corrige une erreur ? | Chef d'équipe, avec trace
+Durée limitée | Quand supprime-t-on ? | Règle écrite et appliquée
+Sécurité | Qui peut lire et modifier ? | Accès nominatif
+Loyauté et transparence | La personne est-elle informée ? | Notice remise à l'agent
+
+Il faut aussi une base légale : obligation légale, contrat, intérêt légitime… Le consentement d'un salarié est rarement libre face à son employeur.
+
+## Données sensibles
+La santé est une catégorie particulière (article 9). Un service de sécurité voit passer des secours à personnes : note les faits utiles à l'intervention, pas un diagnostic, et limite l'accès. Une aptitude peut se suivre sans connaître la raison médicale.
+
+## Le registre et l'analyse d'impact
+Le registre des activités de traitement (article 30) décrit chaque traitement : finalité, personnes, données, destinataires, durée, mesures de sécurité. Quand un traitement risque d'être élevé pour les personnes, une analyse d'impact (AIPD, article 35) est requise avant de le lancer. Le délégué à la protection des données, s'il existe, est à associer tôt.
+
+## Les droits des personnes
+Chaque personne peut demander l'accès à ses données, leur rectification, et selon les cas leur effacement ou la limitation du traitement. Prévois qui reçoit la demande et comment on retrouve les données : la réponse est due en principe dans le mois. Ne réponds pas seul depuis ta messagerie : transmets au référent le jour même.
+
+## Prestataires et hébergement
+Quand une société de sûreté ou un éditeur de logiciel traite les données pour le compte de l'organisme, un contrat de sous-traitance fixe ce qu'il peut faire, la sécurité attendue et le sort des données à la fin (article 28). Vérifie aussi où les données sont hébergées avant d'utiliser un service en ligne gratuit : gratuit ne veut pas dire autorisé.
+
+## Surveiller le travail
+Un outil qui permet de contrôler l'activité des salariés ne s'installe pas en silence. Aucune information sur un salarié ne peut être collectée par un dispositif non porté à sa connaissance (article L1222-4), et le CSE est informé et consulté avant la décision (article L2312-38). Le contrôle doit rester proportionné.
+
+## Violation de données
+Fichier envoyé au mauvais destinataire, clé USB perdue, accès non autorisé : on prévient immédiatement le responsable désigné. Le responsable de traitement notifie la CNIL dans les 72 heures après en avoir pris connaissance quand la violation présente un risque pour les personnes (article 33). Ne cherche pas à réparer seul en silence.
+
+@cas La liste dans la messagerie
+Fictif. Un agent envoie au groupe de messagerie personnel de l'équipe la photo d'un tableau avec les noms, numéros et absences pour maladie.
+? Quels problèmes ?
+= Canal non maîtrisé, données de santé, destinataires trop larges, copie sur des téléphones personnels.
+? Que fais-tu ?
+= Faire retirer le message, alerter le responsable et le délégué à la protection des données, évaluer la violation, fournir un canal prévu et un planning sans motif d'absence.
+
+@exo S'entraîner
+? Un badge de ronde horodaté est-il une donnée personnelle ?
+= Oui s'il peut être rattaché à un agent.
+? Faut-il écrire le motif médical d'une inaptitude au tableau des recyclages ?
+= Non : l'état d'aptitude et la date suffisent à la finalité.
+
+@liv Fiche de traitement
+Exemple fictif : suivi des recyclages SSIAP
+Rubrique | Contenu | À vérifier par
+Finalité | Anticiper les échéances | Chef de service
+Données | Matricule, qualification, date | Référent données
+Accès et durée | Encadrement ; durée écrite dans le registre | DPO
+@fin
+
+## Professional English
+Personal data | Données à caractère personnel
+Data breach | Violation de données
+Retention period | Durée de conservation
+"Who has access to this file?" | « Qui a accès à ce fichier ? »
+
+## Bureautique
+Crée des versions pseudonymisées : un matricule fictif à la place du nom, la table de correspondance rangée ailleurs.
+
+## Production personnelle (30 min)
+Remplis la fiche de traitement d'un fichier inventé, puis barre deux champs inutiles.

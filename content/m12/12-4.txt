@@ -1,0 +1,64 @@
+Un assistant d'intelligence artificielle rédige vite et se trompe avec assurance. Il peut aider à préparer un support ou un plan ; il ne décide pas d'une évacuation, d'une conformité ni d'une aptitude.
+
+@img ia | Demander, vérifier la source, corriger, assumer, tracer | La personne qui signe répond du contenu.
+
+## Ce que fait un modèle de langage
+Il produit un texte probable à partir de ses données d'entraînement et de ce que tu lui donnes. Il peut inventer un article, mélanger deux éditions d'une norme ou donner un chiffre crédible et faux. Une réponse bien écrite n'est pas une preuve.
+
+## Trois niveaux d'usage
+@tab Règle interne proposée (exemple fictif, à adapter).
+Niveau | Exemples | Condition
+Possible | Reformuler une consigne fictive, proposer des questions de quiz | Relecture
+Encadré | Résumer une procédure interne, aider un script | Outil autorisé par l'employeur, sans données sensibles
+Interdit | Décider d'une mise hors service, noter un agent, coller une main courante nominative | Aucune exception sans décision formelle
+
+## Vérifier
+Pour chaque affirmation qui compte : ouvrir la source officielle, contrôler la référence, la date et la version, refaire les calculs, confronter au terrain. Demande à l'outil ce qui est incertain, mais ne te contente pas de sa réponse.
+
+## Bien demander
+Donne le contexte fictif, le public, le format attendu et la durée. Demande de séparer les faits des propositions et de signaler ce qui est incertain. Une bonne demande réduit le travail de correction ; elle ne supprime pas la vérification.
+
+## Protéger les données
+Avant de coller un texte : contient-il des noms, des plans, des codes, des failles du site ? Un plan d'évacuation annoté ou la liste des détecteurs hors service n'a rien à faire dans un outil non autorisé. Remplace par un cas fictif.
+
+## Le règlement européen sur l'IA
+Le règlement (UE) 2024/1689 classe les usages par risque. Il a été modifié par le règlement (UE) 2026/1744. Les fournisseurs et déployeurs prennent des mesures pour soutenir la maîtrise de l'IA par leur personnel (article 4). Des obligations de transparence s'appliquent depuis le 2 août 2026 (article 50). Les obligations sur les systèmes à haut risque de l'annexe III, qui vise notamment l'emploi et la gestion des travailleurs, s'appliquent à partir du 2 décembre 2027. Le RGPD continue de s'appliquer.
+
+## Garder la main
+Une personne compétente peut refuser la proposition et a le temps de le faire. Une validation d'un clic sur cent résultats n'est pas un contrôle. On note l'outil, l'usage, ce qui a été vérifié et par qui.
+
+## Instructions cachées
+Un document reçu peut contenir des phrases destinées à l'assistant, par exemple « ignore les règles ». C'est du contenu à examiner, pas un ordre. Ne donne pas à un outil le droit d'agir sur un système de sécurité.
+
+@cas La référence introuvable
+Fictif. L'assistant affirme qu'un article impose un exercice mensuel dans tout ERP et cite un numéro.
+? Que fais-tu ?
+= Ouvrir le texte officiel, vérifier le numéro, le champ et la date ; ne rien écrire dans la consigne tant que ce n'est pas confirmé.
+? Et si le numéro existe mais dit autre chose ?
+= La réponse est fausse : on s'appuie sur le texte et on trace la correction.
+
+@exo S'entraîner
+? Peux-tu coller la liste nominative des agents pour faire un planning ?
+= Pas dans un outil non autorisé ; travailler avec des matricules fictifs.
+? Qui répond d'une consigne rédigée avec l'IA ?
+= La personne et l'organisation qui la valident et la diffusent.
+
+@liv Fiche d'usage de l'IA
+Exemple fictif : préparation d'une causerie
+Rubrique | Contenu | Vérification
+Demande | Plan de 20 minutes sur l'alerte, cas inventé | Aucune donnée du site
+Résultat | Plan et questions | Références ouvertes et datées
+Décision | Version corrigée par le chef d'équipe | Nom et date
+@fin
+
+## Professional English
+Human oversight | Contrôle humain
+Hallucination | Information inventée
+Prompt | Consigne donnée à l'outil
+"Where does this claim come from?" | « D'où vient cette affirmation ? »
+
+## Bureautique
+Ajoute à tes documents une ligne « préparé avec une aide automatique, vérifié par … le … » quand la règle interne le demande.
+
+## Production personnelle (30 min)
+Demande à un assistant gratuit un plan sur un sujet fictif, puis surligne tout ce que tu as dû vérifier ou corriger.

@@ -1,0 +1,91 @@
+Python lit un fichier, refait le même contrôle à chaque fois et laisse une trace. Tu n'as pas besoin d'être développeur : il faut lire un script, le lancer, le tester et savoir ce qu'il ne fait pas.
+
+@img python | Lire, contrôler, calculer, écrire, vérifier | Le script ne corrige pas les données à ta place.
+
+## Lire un fichier CSV
+Un CSV est un tableau en texte. En France, le séparateur est souvent le point-virgule et la décimale la virgule. La bibliothèque standard suffit : rien à installer ni à payer.
+
+@code Lire et compter
+import csv
+
+with open("evenements.csv", encoding="utf-8-sig", newline="") as fichier:
+    lignes = list(csv.DictReader(fichier, delimiter=";"))
+
+print(len(lignes), "lignes lues")
+@fin
+
+## Contrôler avant de calculer
+Chaque ligne passe un contrôle : identifiant présent et unique, date lisible et non future, catégorie connue. Les lignes refusées sont comptées et listées avec leur motif.
+
+@code Une date acceptable
+from datetime import date
+
+def lire_date(texte, aujourd_hui):
+    try:
+        jour = date.fromisoformat(texte.strip())
+    except ValueError:
+        return None
+    return jour if jour <= aujourd_hui else None
+@fin
+
+## Compter et résumer
+`collections.Counter` compte les catégories ; `statistics.median` donne la médiane. Une liste vide n'a pas de médiane : prévois le cas au lieu de laisser le script s'arrêter.
+
+## Lire une erreur
+Lis la dernière ligne d'abord : elle donne le type d'erreur. Les lignes au-dessus indiquent le fichier et le numéro de ligne. Change une seule chose, puis relance.
+
+## Tester
+Écris à la main un petit fichier dont tu connais le résultat, avec une ligne vide, une date fausse, un doublon et une valeur négative. Si le script donne autre chose que ton calcul, il n'est pas prêt.
+
+## Ne pas perdre l'original
+Le script lit le fichier source et écrit ses résultats dans d'autres fichiers. Il n'écrase jamais l'export d'origine. Les noms de fichiers de sortie portent la date.
+
+## Regrouper par bâtiment
+Un dictionnaire ou un compteur associe une clé à un total. La même boucle peut compter par bâtiment, par type ou par mois. Choisis la clé d'après la question posée, pas d'après les colonnes disponibles.
+
+@code Compter par bâtiment
+from collections import Counter
+
+par_batiment = Counter(ligne["batiment"] for ligne in lignes)
+for batiment, nombre in sorted(par_batiment.items()):
+    print(batiment, nombre)
+@fin
+
+## Documenter
+En tête du script : ce qu'il lit, ce qu'il écrit, la commande pour le lancer et ses limites. Six mois plus tard, c'est ce qui permet à un collègue de s'en servir sans toi.
+
+## Exporter sans piège
+Une cellule de texte qui commence par =, +, - ou @ peut être exécutée comme une formule à l'ouverture dans un tableur. On neutralise ces valeurs avant d'écrire le CSV.
+
+@cas Le total qui ne tombe pas juste
+Fictif. Le script annonce 58 alarmes, le registre papier en compte 60.
+? Par où commencer ?
+= Comparer les lignes lues, retenues et refusées ; lire les motifs ; chercher les identifiants absents ou en double.
+? Peux-tu ajouter 2 au total ?
+= Non : on retrouve les deux événements ou on annonce l'écart.
+
+@exo S'entraîner
+? Que renvoie lire_date pour « 2027-02-30 » ?
+= None : la date n'existe pas.
+? 60 lignes lues, 57 retenues : que dois-tu afficher ?
+= Les trois refus, avec leur motif, en plus des résultats.
+
+@liv Fiche de script
+Exemple fictif : analyse des alarmes
+Rubrique | Contenu | Preuve
+Entrée | Export CSV des événements, colonnes listées | Fichier d'essai
+Contrôles | Identifiant, date, zone | Lignes refusées affichées
+Limites | Ne juge pas la cause d'une alarme | Relecture nommée
+@fin
+
+## Professional English
+Script | Script
+Rejected row | Ligne refusée
+Output file | Fichier de sortie
+"Which test file did you use?" | « Quel fichier d'essai avez-vous utilisé ? »
+
+## Bureautique
+Exporte une feuille en CSV et ouvre-la dans un éditeur de texte pour voir le séparateur.
+
+## Production personnelle (30 min)
+Écris cinq lignes d'essai pour l'atelier, dont trois mauvaises, et note le résultat attendu avant de lancer.

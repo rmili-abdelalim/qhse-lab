@@ -1,0 +1,67 @@
+Un bon tableau de bord répond à une question, montre la qualité des données et déclenche une décision. Ce cours passe du tableau rempli à la main au classeur contrôlé, sans acheter de logiciel.
+
+@img tableaubord | Saisie, contrôle, calcul, affichage, décision | Les calculs ne se saisissent jamais à la main.
+
+## Trois zones séparées
+Une feuille de saisie (une ligne par fait), une feuille de calcul, une feuille de synthèse. On ne fusionne pas les cellules des données et on n'écrit pas deux informations dans la même case. Chaque colonne a un nom, un type et une règle.
+
+## Contrôler à la saisie, puis à nouveau
+La validation de données limite les listes et les dates. Elle ne suffit pas : un collage la contourne. Une colonne « Alerte » recalcule donc le contrôle et les indicateurs n'utilisent que les lignes retenues. Une ligne refusée se corrige ; elle ne disparaît pas.
+
+## Les fonctions utiles
+@tab Fonctions courantes (noms français, séparateur point-virgule).
+Besoin | Fonction | Exemple d'usage
+Compter sous conditions | NB.SI.ENS | Observations ouvertes d'un bâtiment
+Additionner sous conditions | SOMME.SI.ENS | Heures de formation de nuit
+Décider | SI, ET, OU | Signaler une date manquante
+Chercher | INDEX et EQUIV | Retrouver le responsable d'un équipement
+Dates | AUJOURDHUI, MOIS.DECALER | Prochaine échéance
+
+Le croisé dynamique résume vite, mais il faut l'actualiser et vérifier sa source.
+
+## Construire un contrôle
+Une formule de contrôle lit la ligne et renvoie soit rien, soit le motif : identifiant manquant, date future, catégorie inconnue, valeur hors limites. La colonne « Retenue » vaut 1 seulement si le motif est vide. La synthèse compte uniquement les 1, et affiche à côté le nombre de refus.
+
+## Tester le classeur
+Avant de diffuser, saisis exprès une date impossible, un nombre négatif, un doublon et une ligne à moitié vide. Compare le total à un comptage à la main sur dix lignes. Note la version testée et la date.
+
+## Choisir le graphique
+Évolution dans le temps : courbe ou colonnes. Comparaison entre catégories : barres. Parts d'un tout : barres cumulées plutôt que camembert à huit parts. Un axe des colonnes commence à zéro. Chaque graphique porte une période, une unité et une source.
+
+## Le tableau de bord d'un service
+Cinq à sept indicateurs suffisent : vérifications à temps, observations en retard, alarmes intempestives, délai médian de levée de doute, compétences confirmées, prestations en attente. Pour chacun : valeur, base, cible, tendance, commentaire, responsable.
+
+## Protéger et partager
+On verrouille les formules, on garde les versions, on limite les accès et on exporte une copie sans données personnelles pour la diffusion. La protection d'une feuille évite les erreurs ; ce n'est pas une mesure de sécurité contre quelqu'un de déterminé.
+
+@cas Le taux qui monte tout seul
+Fictif. Le taux de vérifications à temps passe de 82 à 100 %. Les équipements en retard ont été déplacés dans un onglet « à traiter » non compté.
+? Quel est le problème ?
+= La base a changé : le dénominateur ne contient plus les retards. Le taux n'est plus comparable ni honnête.
+? Que fais-tu ?
+= Réintégrer les lignes, recalculer, expliquer la correction et fixer la définition de la base par écrit.
+
+@exo S'entraîner
+? Une date saisie « 31/02 » reste en texte. L'indicateur doit-il la compter comme faite ?
+= Non : ligne refusée et signalée.
+? 18 équipements à temps sur 24 échus ?
+= 75 %, avec la période et la base 24.
+
+@liv Cahier des charges d'un tableau de bord
+Exemple fictif : service de sécurité d'un ERP
+Question | Indicateur et base | Décision possible
+Les vérifications tiennent-elles ? | À temps sur échues | Relancer le prestataire
+Les écarts se résorbent-ils ? | En retard sur ouvertes | Arbitrer des moyens
+@fin
+
+## Professional English
+Dashboard | Tableau de bord
+Data validation | Validation des données
+Overdue items | Éléments en retard
+"Which rows are excluded from this figure?" | « Quelles lignes sont exclues de ce chiffre ? »
+
+## Bureautique
+Ouvre le classeur du module, saisis une ligne volontairement fausse et vérifie qu'elle est signalée puis exclue.
+
+## Production personnelle (30 min)
+Dessine sur papier un tableau de bord d'une page avec cinq indicateurs et leur base.

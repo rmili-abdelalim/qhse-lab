@@ -26,6 +26,9 @@ Les adultes retiennent mieux ce qui part de leur travail et ce qu'ils pratiquent
 ## Évaluer à quatre niveaux
 La réaction : la séance a-t-elle été jugée utile ? L'acquis : test avant et après, ou geste observé. Le transfert : le geste est-il appliqué un mois après ? Le résultat : l'indicateur visé a-t-il bougé, sans oublier les autres causes ? Une bonne note de satisfaction ne prouve pas un apprentissage.
 
+## Geste observé ou compétence acquise ?
+Un geste réussi en fin de séance montre ce que la personne sait faire à ce moment-là, avec le souvenir frais et le formateur à côté. La compétence se confirme plus tard, en situation de travail ou en mise en situation non annoncée dans ses détails, avec le même critère et un observateur nommé. Le tableau de formation distingue les deux. Le délai d'au moins 30 jours qu'il demande est une convention pédagogique, pas une règle.
+
 ## Tracer sans surveiller
 On note la date, le contenu, les présents, l'évaluation et les rappels à prévoir. Les résultats individuels sont des données personnelles : accès limité, durée définie, usage annoncé. Une feuille d'émargement prouve la présence, pas la compétence.
 
@@ -63,7 +66,7 @@ Refresher course | Recyclage
 "Can you show me how you would raise the alarm?" | « Pouvez-vous me montrer comment vous donneriez l'alerte ? »
 
 ## Bureautique
-Suis les présences et les notes dans un tableau avec la date de rappel calculée.
+Suis les présences, les gestes observés et les compétences confirmées dans l'onglet Formation du tableau de bord.
 
 ## Production personnelle (25 min)
 Écris un objectif observable et le déroulé d'une séance de 20 minutes pour un sujet inventé.

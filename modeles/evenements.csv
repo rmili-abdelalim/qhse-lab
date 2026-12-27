@@ -1,0 +1,21 @@
+﻿identifiant;date;batiment;type;delai_min;echeance;equipement
+E01;2026-10-02;A;Alarme intempestive;4;;
+E02;2026-10-05;B;Alarme intempestive;5;;
+E03;2026-10-09;C;Alarme intempestive;7;;
+E04;2026-10-12;A;Vérification due;;2026-10-30;Extincteurs A
+E05;2026-10-15;B;Alarme intempestive;3;;
+E06;2026-10-19;A;Observation;;2026-11-15;Porte coupe-feu A2
+E07;2026-10-22;C;Alarme intempestive;9;;
+E08;2026-11-03;A;Alarme intempestive;5;;
+E09;2026-11-08;B;Vérification due;;2027-01-15;Désenfumage B
+E10;2026-11-12;A;Alarme intempestive;6;;
+E11;2026-11-20;B;Observation;;2026-12-10;Issue B1
+E12;2026-11-25;C;Vérification due;;2027-03-01;Colonne sèche C
+E13;2026-12-02;A;Alarme intempestive;4;;
+E14;2026-12-09;B;Observation;;;Signalétique B
+E14;2026-12-09;B;Observation;;;Doublon
+E15;2026-02-30;A;Observation;;;Date impossible
+E16;2027-06-01;A;Alarme intempestive;4;;
+E17;2026-12-10;Z;Alarme intempestive;4;;
+E18;2026-12-11;C;Alarme intempestive;-3;;
+;2026-12-12;A;Alarme intempestive;4;;

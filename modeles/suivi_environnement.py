@@ -1,5 +1,6 @@
 """Atelier QHSE Lab : relevés FICTIFS. Lancer : python3 suivi_environnement.py"""
 import csv
+import math
 
 SURFACE_M2 = 9600
 # Relevés fictifs. Le mois 08 n'a pas été relevé.
@@ -21,7 +22,12 @@ DONNEES = """mois;electricite_kwh;eau_m3;dechets_t;valorises_t
 def nombre(texte):
     """Une case vide reste inconnue (None), elle ne devient jamais zéro."""
     texte = texte.strip().replace(',', '.')
-    return float(texte) if texte else None
+    if not texte:
+        return None
+    valeur = float(texte)
+    if not math.isfinite(valeur) or valeur < 0:
+        raise ValueError(f"valeur refusée (infinie, non numérique ou négative) : {texte}")
+    return valeur
 
 lignes = list(csv.DictReader(DONNEES.splitlines(), delimiter=';'))
 

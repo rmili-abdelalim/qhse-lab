@@ -25,23 +25,30 @@ def lire_date(texte):
     """Retourne la date, None si vide, ou lève ValueError si le texte n'est pas une date AAAA-MM-JJ."""
     return date.fromisoformat(texte) if texte else None
 
-def historique(numero, initiale):
+def historique(numero, initiale, constat, faite):
     """Liste des échéances successives ; la première est toujours l'échéance initiale."""
-    dates = [initiale]
+    dates, derniere_decision = [initiale], constat
     for n, nouvelle, motif, qui, decide in REPORTS:
         if n != numero:
             continue
         nouvelle_d, decide_d = lire_date(nouvelle), lire_date(decide)
-        if not (motif.strip() and qui.strip() and nouvelle_d and decide_d and decide_d <= AUJOURDHUI and nouvelle_d > dates[-1]):
-            raise ValueError("report incomplet ou incohérent")
+        if not (motif.strip() and qui.strip() and nouvelle_d and decide_d):
+            raise ValueError("report incomplet")
+        if not (derniere_decision and derniere_decision <= decide_d <= AUJOURDHUI):
+            raise ValueError("décision de report future, antérieure au constat ou au report précédent")
+        if not (nouvelle_d > dates[-1] and nouvelle_d > decide_d):
+            raise ValueError("la nouvelle échéance doit suivre l'ancienne et la décision")
+        if faite and decide_d > faite:
+            raise ValueError("report décidé après l'action faite")
         dates.append(nouvelle_d)
+        derniere_decision = decide_d
     return dates
 
 def analyser(c):
     """Retourne (état, alertes, échéances). Le script alerte, une personne nommée décide."""
     try:
         constat, initiale, faite, verifie, valide_le = (lire_date(c[k]) for k in ("date_constat", "echeance", "faite", "verifie", "valide_le"))
-        echeances = historique(c["numero"], initiale) if initiale else []
+        echeances = historique(c["numero"], initiale, constat, faite) if initiale else []
     except ValueError as erreur:
         return "Date invalide", [str(erreur)], []
     if not constat or constat > AUJOURDHUI:
@@ -64,21 +71,35 @@ def analyser(c):
         alertes.append("efficacité non vérifiée")
     if alertes:
         return "À vérifier", alertes, echeances
-    if not (c["validateur"].strip() and valide_le):
+    if not c["validateur"].strip() and not valide_le:
         return "Prêt à solder", ["validation nominative attendue"], echeances
+    if not (c["validateur"].strip() and valide_le):
+        return "Validation incomplète", ["nom ou date du validateur manquant"], echeances
     return "Soldé", [], echeances
+
+def en_retard(c, etat, echeances):
+    """Non soldé et échéance en vigueur dépassée, quel que soit l'état. None si l'échéance est inexploitable."""
+    if etat == "Soldé":
+        return False
+    try:
+        echeance = echeances[-1] if echeances else lire_date(c["echeance"])
+    except ValueError:
+        return None
+    return None if echeance is None else echeance < AUJOURDHUI
 
 def main():
     lignes = []
     for valeurs in CONSTATS:
         c = dict(zip(CLES, valeurs))
         etat, alertes, echeances = analyser(c)
-        lignes.append({**c, "historique_echeances": " -> ".join(d.isoformat() for d in echeances), "etat": etat, "alertes": ", ".join(alertes)})
+        retard = {True: "Oui", False: "Non", None: "Échéance à corriger"}[en_retard(c, etat, echeances)]
+        lignes.append({**c, "historique_echeances": " -> ".join(d.isoformat() for d in echeances), "etat": etat, "retard": retard, "alertes": ", ".join(alertes)})
         print(f'{c["numero"]} | {c["classe"]:11} | {etat:13} | {", ".join(alertes) or "aucune alerte"}')
     print()
     print("Constats :", len(lignes))
-    for etat in ("Soldé", "Prêt à solder", "En retard", "Date invalide"):
+    for etat in ("Soldé", "Prêt à solder", "Validation incomplète", "En retard", "Date invalide"):
         print(f"{etat} :", sum(l["etat"] == etat for l in lignes))
+    print("Non soldés en retard (tous états) :", sum(l["retard"] == "Oui" for l in lignes))
     with open("synthese_constats.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=list(lignes[0]), delimiter=";")
         w.writeheader()

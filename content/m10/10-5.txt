@@ -29,7 +29,9 @@ Fictif. Tour Belvédère, immeuble de bureaux de grande hauteur. Audit à 22 h d
 ? Que dire du désenfumage ?
 = Le contrat prouve l'entretien prévu (GH 59), pas la levée des observations : demander les preuves de levée, à défaut constat.
 ? Et le chef de service ?
-= GH 62 limite sa responsabilité à un seul poste central. Une mutualisation entre tours n'est possible qu'aux conditions du même article, avec avis de la commission : demander ces preuves avant de conclure.
+= GH 62 limite sa responsabilité à un seul poste central. Une mutualisation entre tours n'est possible qu'aux conditions du paragraphe 4 : demander les preuves avant de conclure.
+? Quelles conditions du paragraphe 4 vérifies-tu ?
+= Un service commun installé dans un poste central de sécurité incendie, sous une direction unique ; le poste de chaque immeuble à 100 mètres au plus du poste commun par des cheminements piétons praticables ; la possibilité d'activer le poste de chaque immeuble quand les secours publics interviennent ; l'emplacement, la surface, les liaisons, les installations, la composition du service et les reports d'alarmes fixés au cas par cas ; l'avis de la commission de sécurité.
 
 ## La revue de direction
 La direction examine à intervalles planifiés si le système reste adapté, suffisant et efficace. Elle regarde notamment les actions des revues précédentes, les changements, les résultats (objectifs, indicateurs, audits, conformité, accidents), les retours des parties intéressées, les risques et les ressources. Elle en tire des décisions : priorités, moyens, changements, responsables. Une réunion qui ne décide rien est une présentation, pas une revue. Vérifie les rubriques exactes dans la norme de chaque système, car elles diffèrent.

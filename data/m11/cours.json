@@ -693,6 +693,14 @@
    },
    {
     "t": "h",
+    "x": "Geste observé ou compétence acquise ?"
+   },
+   {
+    "t": "p",
+    "x": "Un geste réussi en fin de séance montre ce que la personne sait faire à ce moment-là, avec le souvenir frais et le formateur à côté. La compétence se confirme plus tard, en situation de travail ou en mise en situation non annoncée dans ses détails, avec le même critère et un observateur nommé. Le tableau de formation distingue les deux. Le délai d'au moins 30 jours qu'il demande est une convention pédagogique, pas une règle."
+   },
+   {
+    "t": "h",
     "x": "Tracer sans surveiller"
    },
    {
@@ -801,7 +809,7 @@
    },
    {
     "t": "p",
-    "x": "Suis les présences et les notes dans un tableau avec la date de rappel calculée."
+    "x": "Suis les présences, les gestes observés et les compétences confirmées dans l'onglet Formation du tableau de bord."
    },
    {
     "t": "h",

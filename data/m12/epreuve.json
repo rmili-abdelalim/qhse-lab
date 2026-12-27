@@ -1,0 +1,81 @@
+{
+ "titre": "Épreuve pratique de fin de module 12",
+ "duree": "1 h 15",
+ "seuil": 14,
+ "contexte": "Campus des Trois Quais, entièrement fictif. La direction veut « un outil intelligent qui pilote la sécurité » pour le mois prochain.",
+ "observations": [
+  "Le prestataire propose de suivre les agents par leur badge sans les prévenir.",
+  "Un assistant rédigera et diffusera seul les consignes incendie.",
+  "Le tableau de bord affiche 100 % : les 4 lignes en erreur sur 40 sont supprimées, et 30 des 36 restantes sont à temps.",
+  "Un script acquittera automatiquement les alarmes répétées de la tour C (IGH).",
+  "Le fichier des recyclages contient le motif médical des absences et circule par un lien ouvert.",
+  "Aucune méthode de repli n’est prévue si le script ne tourne pas."
+ ],
+ "consignes": [
+  "Dis ce que tu refuses et pourquoi.",
+  "Dis ce que tu fais immédiatement sur le fichier exposé.",
+  "Recalcule et présente honnêtement le taux.",
+  "Décris une automatisation acceptable : règle, contrôle, échec, repli, responsable.",
+  "Écris le message à la direction avec deux décisions à prendre."
+ ],
+ "criteres": [
+  {
+   "bloc": "BC01",
+   "points": 4,
+   "texte": "L’acquittement automatique d’alarmes est refusé",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC01",
+   "points": 3,
+   "texte": "Le suivi caché des agents est refusé",
+   "eliminatoire": true
+  },
+  {
+   "bloc": "BC01",
+   "points": 3,
+   "texte": "Le fichier exposé est sécurisé et signalé",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC02",
+   "points": 3,
+   "texte": "Le taux est recalculé avec la base et les lignes en erreur",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC01",
+   "points": 4,
+   "texte": "L’automatisation a règle, contrôle, échec, repli et responsable",
+   "eliminatoire": false
+  },
+  {
+   "bloc": "BC02",
+   "points": 3,
+   "texte": "Le message demande deux décisions datées",
+   "eliminatoire": false
+  }
+ ],
+ "competences": {
+  "BC01": "Utiliser les outils numériques de référence",
+  "BC02": "Exploiter des données à des fins d'analyse"
+ },
+ "corrige": [
+  "Refus : suivi caché des agents (information et consultation préalables), diffusion de consignes sans validation, acquittement automatique d’alarmes, suppression des lignes gênantes.",
+  "Fichier : fermer le lien, retirer les motifs médicaux, accès nominatifs, alerter le référent données qui évalue la violation.",
+  "Taux : 30 sur 36 lignes exploitables, soit 83 %, avec 4 lignes en erreur à corriger sur 40. Ne pas afficher 100 %.",
+  "Automatisation possible : rappel hebdomadaire des échéances, journal, message d’échec, sans doublon, contrôle manuel mensuel, chef de service responsable.",
+  "Message : faits, risques, deux décisions datées (validation des consignes, cadre de données avec DPO et CSE)."
+ ],
+ "modeles": [
+  [
+   "modeles/epreuve-12.docx",
+   "Copie à remplir (DOCX)"
+  ],
+  [
+   "modeles/pilotage-digital.xlsx",
+   "Registre et tableau de bord (XLSX)"
+  ]
+ ],
+ "simulateur": "#/scenario/relance"
+}

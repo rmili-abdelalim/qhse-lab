@@ -55,7 +55,7 @@ TP = [
   ['Exécute le script et lis les alertes.', 'Explique la différence entre « Prêt à solder » et « Soldé », puis retrouve l’échéance initiale de C1.', 'Ajoute une alerte pour une non-conformité majeure ouverte.', 'Ouvre le fichier synthese_constats.csv dans un tableur.'],
   ['Le script signale cause manquante, retard, preuve absente, efficacité non vérifiée et date invalide (C8 : date future).', 'C7 est prêt à solder : il manque le nom et la date de la personne qui valide.', 'C1 garde son échéance initiale (15/02) et son report (20/03) : il reste en retard.', 'L’action faite ne prouve pas que l’écart a disparu.', 'Ajout : if c["classe"] == "NC majeure" and etat != "Soldé": alertes.append("NC majeure ouverte").', 'Le CSV ne contient que des données fictives.'],
   ['Le script tourne sans erreur', 'Les alertes et la validation nominative sont comprises', 'La modification est commentée', 'Aucune clôture n’est automatique'],
-  [tab('Résultats attendus', ['Mesure', 'Valeur'], ['Constats|8', 'Soldés|1', 'Prêts à solder|1', 'En retard|2', 'Date invalide|1'])],
+  [tab('Résultats attendus', ['Mesure', 'Valeur'], ['Constats|8', 'Soldés|1', 'Prêts à solder|1', 'En retard (état)|2', 'Date invalide|1', 'Non soldés en retard, tous états|6'])],
   fichier=['modeles/suivi_constats.py', 'Script Python']),
 ]
 EXAMEN = []

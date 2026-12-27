@@ -1,0 +1,1267 @@
+[
+ {
+  "id": "12-1",
+  "titre": "Données QHSE et RGPD",
+  "objectifs": [
+   "Reconnaître une donnée personnelle",
+   "Limiter la collecte et la durée",
+   "Informer avant de contrôler",
+   "Réagir à une violation"
+  ],
+  "retenir": [
+   "Une donnée a une finalité et une durée.",
+   "La santé est une donnée sensible.",
+   "Pas de dispositif caché sur les salariés.",
+   "Violation : alerter tout de suite."
+  ],
+  "refs": "rgpd durees l1222 l2312",
+  "duree": "3 h",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h 15"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "50 min"
+   ],
+   [
+    "Livrable à refaire",
+    "25 min"
+   ],
+   [
+    "Production personnelle",
+    "30 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Règlement (UE) 2016/679 (RGPD), EUR-Lex",
+    "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "CNIL, guide pratique : les durées de conservation",
+    "url": "https://www.cnil.fr/sites/cnil/files/atoms/files/guide_durees_de_conservation.pdf",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Légifrance, Code du travail, article L1222-4 (dispositif porté à la connaissance du salarié)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900861",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Légifrance, Code du travail, article L2312-38 (consultation du CSE)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035610275/",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Un service de sécurité incendie manipule chaque nuit des données sur des personnes : plannings, qualifications, main courante, badges, images, appels. Ce cours apprend à collecter ce qui est utile, à le protéger et à savoir le supprimer."
+   },
+   {
+    "t": "img",
+    "src": "img/donnees.svg",
+    "alt": "Finalité, données utiles, accès limité, durée, suppression",
+    "legende": "Une donnée sans usage ne devrait pas être collectée."
+   },
+   {
+    "t": "h",
+    "x": "Donnée personnelle"
+   },
+   {
+    "t": "p",
+    "x": "C'est toute information qui se rapporte à une personne identifiée ou identifiable : un nom, mais aussi un matricule, un numéro de badge, une voix, une image ou une combinaison « agent de nuit, poste 2, mardi ». Retirer le nom ne suffit pas toujours à rendre une donnée anonyme."
+   },
+   {
+    "t": "h",
+    "x": "Les principes du RGPD"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Principe",
+     "Question à poser",
+     "Exemple"
+    ],
+    "lignes": [
+     [
+      "Finalité",
+      "Pourquoi ce fichier ?",
+      "Suivre les recyclages"
+     ],
+     [
+      "Minimisation",
+      "Ai-je besoin de ce champ ?",
+      "Date d'échéance, pas le dossier médical"
+     ],
+     [
+      "Exactitude",
+      "Qui corrige une erreur ?",
+      "Chef d'équipe, avec trace"
+     ],
+     [
+      "Durée limitée",
+      "Quand supprime-t-on ?",
+      "Règle écrite et appliquée"
+     ],
+     [
+      "Sécurité",
+      "Qui peut lire et modifier ?",
+      "Accès nominatif"
+     ],
+     [
+      "Loyauté et transparence",
+      "La personne est-elle informée ?",
+      "Notice remise à l'agent"
+     ]
+    ],
+    "legende": "Article 5 du RGPD appliqué à un service de sécurité (exemples fictifs)."
+   },
+   {
+    "t": "p",
+    "x": "Il faut aussi une base légale : obligation légale, contrat, intérêt légitime… Le consentement d'un salarié est rarement libre face à son employeur."
+   },
+   {
+    "t": "h",
+    "x": "Données sensibles"
+   },
+   {
+    "t": "p",
+    "x": "La santé est une catégorie particulière (article 9). Un service de sécurité voit passer des secours à personnes : note les faits utiles à l'intervention, pas un diagnostic, et limite l'accès. Une aptitude peut se suivre sans connaître la raison médicale."
+   },
+   {
+    "t": "h",
+    "x": "Le registre et l'analyse d'impact"
+   },
+   {
+    "t": "p",
+    "x": "Le registre des activités de traitement (article 30) décrit chaque traitement : finalité, personnes, données, destinataires, durée, mesures de sécurité. Quand un traitement risque d'être élevé pour les personnes, une analyse d'impact (AIPD, article 35) est requise avant de le lancer. Le délégué à la protection des données, s'il existe, est à associer tôt."
+   },
+   {
+    "t": "h",
+    "x": "Les droits des personnes"
+   },
+   {
+    "t": "p",
+    "x": "Chaque personne peut demander l'accès à ses données, leur rectification, et selon les cas leur effacement ou la limitation du traitement. Prévois qui reçoit la demande et comment on retrouve les données : la réponse est due en principe dans le mois. Ne réponds pas seul depuis ta messagerie : transmets au référent le jour même."
+   },
+   {
+    "t": "h",
+    "x": "Prestataires et hébergement"
+   },
+   {
+    "t": "p",
+    "x": "Quand une société de sûreté ou un éditeur de logiciel traite les données pour le compte de l'organisme, un contrat de sous-traitance fixe ce qu'il peut faire, la sécurité attendue et le sort des données à la fin (article 28). Vérifie aussi où les données sont hébergées avant d'utiliser un service en ligne gratuit : gratuit ne veut pas dire autorisé."
+   },
+   {
+    "t": "h",
+    "x": "Surveiller le travail"
+   },
+   {
+    "t": "p",
+    "x": "Un outil qui permet de contrôler l'activité des salariés ne s'installe pas en silence. Aucune information sur un salarié ne peut être collectée par un dispositif non porté à sa connaissance (article L1222-4), et le CSE est informé et consulté avant la décision (article L2312-38). Le contrôle doit rester proportionné."
+   },
+   {
+    "t": "h",
+    "x": "Violation de données"
+   },
+   {
+    "t": "p",
+    "x": "Fichier envoyé au mauvais destinataire, clé USB perdue, accès non autorisé : on prévient immédiatement le responsable désigné. Le responsable de traitement notifie la CNIL dans les 72 heures après en avoir pris connaissance quand la violation présente un risque pour les personnes (article 33). Ne cherche pas à réparer seul en silence."
+   },
+   {
+    "t": "cas",
+    "titre": "La liste dans la messagerie",
+    "x": "Fictif. Un agent envoie au groupe de messagerie personnel de l'équipe la photo d'un tableau avec les noms, numéros et absences pour maladie.",
+    "qr": [
+     [
+      "Quels problèmes ?",
+      "Canal non maîtrisé, données de santé, destinataires trop larges, copie sur des téléphones personnels."
+     ],
+     [
+      "Que fais-tu ?",
+      "Faire retirer le message, alerter le responsable et le délégué à la protection des données, évaluer la violation, fournir un canal prévu et un planning sans motif d'absence."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "Un badge de ronde horodaté est-il une donnée personnelle ?",
+      "Oui s'il peut être rattaché à un agent."
+     ],
+     [
+      "Faut-il écrire le motif médical d'une inaptitude au tableau des recyclages ?",
+      "Non : l'état d'aptitude et la date suffisent à la finalité."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Fiche de traitement",
+    "champs": [
+     "Exemple fictif : suivi des recyclages SSIAP"
+    ],
+    "tete": [
+     "Rubrique",
+     "Contenu",
+     "À vérifier par"
+    ],
+    "lignes": [
+     [
+      "Finalité",
+      "Anticiper les échéances",
+      "Chef de service"
+     ],
+     [
+      "Données",
+      "Matricule, qualification, date",
+      "Référent données"
+     ],
+     [
+      "Accès et durée",
+      "Encadrement ; durée écrite dans le registre",
+      "DPO"
+     ]
+    ],
+    "fichier": "modeles/livrable-12-1.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Personal data | Données à caractère personnel"
+   },
+   {
+    "t": "p",
+    "x": "Data breach | Violation de données"
+   },
+   {
+    "t": "p",
+    "x": "Retention period | Durée de conservation"
+   },
+   {
+    "t": "p",
+    "x": "\"Who has access to this file?\" | « Qui a accès à ce fichier ? »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Crée des versions pseudonymisées : un matricule fictif à la place du nom, la table de correspondance rangée ailleurs."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (30 min)"
+   },
+   {
+    "t": "p",
+    "x": "Remplis la fiche de traitement d'un fichier inventé, puis barre deux champs inutiles."
+   }
+  ]
+ },
+ {
+  "id": "12-2",
+  "titre": "Tableur avancé et tableaux de bord",
+  "objectifs": [
+   "Séparer saisie, calcul et synthèse",
+   "Contrôler les données",
+   "Choisir un graphique",
+   "Publier un chiffre avec sa base"
+  ],
+  "retenir": [
+   "Une validation se contourne : on recalcule le contrôle.",
+   "Une ligne refusée reste visible.",
+   "La base ne change pas sans le dire.",
+   "Cinq à sept indicateurs suffisent."
+  ],
+  "refs": "ms73 rgpd",
+  "duree": "3 h",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h 15"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "50 min"
+   ],
+   [
+    "Livrable à refaire",
+    "25 min"
+   ],
+   [
+    "Production personnelle",
+    "30 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Légifrance, arrêté du 25 juin 1980, article MS 73 (vérifications)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020317755",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Règlement (UE) 2016/679 (RGPD), EUR-Lex",
+    "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Un bon tableau de bord répond à une question, montre la qualité des données et déclenche une décision. Ce cours passe du tableau rempli à la main au classeur contrôlé, sans acheter de logiciel."
+   },
+   {
+    "t": "img",
+    "src": "img/tableaubord.svg",
+    "alt": "Saisie, contrôle, calcul, affichage, décision",
+    "legende": "Les calculs ne se saisissent jamais à la main."
+   },
+   {
+    "t": "h",
+    "x": "Trois zones séparées"
+   },
+   {
+    "t": "p",
+    "x": "Une feuille de saisie (une ligne par fait), une feuille de calcul, une feuille de synthèse. On ne fusionne pas les cellules des données et on n'écrit pas deux informations dans la même case. Chaque colonne a un nom, un type et une règle."
+   },
+   {
+    "t": "h",
+    "x": "Contrôler à la saisie, puis à nouveau"
+   },
+   {
+    "t": "p",
+    "x": "La validation de données limite les listes et les dates. Elle ne suffit pas : un collage la contourne. Une colonne « Alerte » recalcule donc le contrôle et les indicateurs n'utilisent que les lignes retenues. Une ligne refusée se corrige ; elle ne disparaît pas."
+   },
+   {
+    "t": "h",
+    "x": "Les fonctions utiles"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Besoin",
+     "Fonction",
+     "Exemple d'usage"
+    ],
+    "lignes": [
+     [
+      "Compter sous conditions",
+      "NB.SI.ENS",
+      "Observations ouvertes d'un bâtiment"
+     ],
+     [
+      "Additionner sous conditions",
+      "SOMME.SI.ENS",
+      "Heures de formation de nuit"
+     ],
+     [
+      "Décider",
+      "SI, ET, OU",
+      "Signaler une date manquante"
+     ],
+     [
+      "Chercher",
+      "INDEX et EQUIV",
+      "Retrouver le responsable d'un équipement"
+     ],
+     [
+      "Dates",
+      "AUJOURDHUI, MOIS.DECALER",
+      "Prochaine échéance"
+     ]
+    ],
+    "legende": "Fonctions courantes (noms français, séparateur point-virgule)."
+   },
+   {
+    "t": "p",
+    "x": "Le croisé dynamique résume vite, mais il faut l'actualiser et vérifier sa source."
+   },
+   {
+    "t": "h",
+    "x": "Construire un contrôle"
+   },
+   {
+    "t": "p",
+    "x": "Une formule de contrôle lit la ligne et renvoie soit rien, soit le motif : identifiant manquant, date future, catégorie inconnue, valeur hors limites. La colonne « Retenue » vaut 1 seulement si le motif est vide. La synthèse compte uniquement les 1, et affiche à côté le nombre de refus."
+   },
+   {
+    "t": "h",
+    "x": "Tester le classeur"
+   },
+   {
+    "t": "p",
+    "x": "Avant de diffuser, saisis exprès une date impossible, un nombre négatif, un doublon et une ligne à moitié vide. Compare le total à un comptage à la main sur dix lignes. Note la version testée et la date."
+   },
+   {
+    "t": "h",
+    "x": "Choisir le graphique"
+   },
+   {
+    "t": "p",
+    "x": "Évolution dans le temps : courbe ou colonnes. Comparaison entre catégories : barres. Parts d'un tout : barres cumulées plutôt que camembert à huit parts. Un axe des colonnes commence à zéro. Chaque graphique porte une période, une unité et une source."
+   },
+   {
+    "t": "h",
+    "x": "Le tableau de bord d'un service"
+   },
+   {
+    "t": "p",
+    "x": "Cinq à sept indicateurs suffisent : vérifications à temps, observations en retard, alarmes intempestives, délai médian de levée de doute, compétences confirmées, prestations en attente. Pour chacun : valeur, base, cible, tendance, commentaire, responsable."
+   },
+   {
+    "t": "h",
+    "x": "Protéger et partager"
+   },
+   {
+    "t": "p",
+    "x": "On verrouille les formules, on garde les versions, on limite les accès et on exporte une copie sans données personnelles pour la diffusion. La protection d'une feuille évite les erreurs ; ce n'est pas une mesure de sécurité contre quelqu'un de déterminé."
+   },
+   {
+    "t": "cas",
+    "titre": "Le taux qui monte tout seul",
+    "x": "Fictif. Le taux de vérifications à temps passe de 82 à 100 %. Les équipements en retard ont été déplacés dans un onglet « à traiter » non compté.",
+    "qr": [
+     [
+      "Quel est le problème ?",
+      "La base a changé : le dénominateur ne contient plus les retards. Le taux n'est plus comparable ni honnête."
+     ],
+     [
+      "Que fais-tu ?",
+      "Réintégrer les lignes, recalculer, expliquer la correction et fixer la définition de la base par écrit."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "Une date saisie « 31/02 » reste en texte. L'indicateur doit-il la compter comme faite ?",
+      "Non : ligne refusée et signalée."
+     ],
+     [
+      "18 équipements à temps sur 24 échus ?",
+      "75 %, avec la période et la base 24."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Cahier des charges d'un tableau de bord",
+    "champs": [
+     "Exemple fictif : service de sécurité d'un ERP"
+    ],
+    "tete": [
+     "Question",
+     "Indicateur et base",
+     "Décision possible"
+    ],
+    "lignes": [
+     [
+      "Les vérifications tiennent-elles ?",
+      "À temps sur échues",
+      "Relancer le prestataire"
+     ],
+     [
+      "Les écarts se résorbent-ils ?",
+      "En retard sur ouvertes",
+      "Arbitrer des moyens"
+     ]
+    ],
+    "fichier": "modeles/livrable-12-2.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Dashboard | Tableau de bord"
+   },
+   {
+    "t": "p",
+    "x": "Data validation | Validation des données"
+   },
+   {
+    "t": "p",
+    "x": "Overdue items | Éléments en retard"
+   },
+   {
+    "t": "p",
+    "x": "\"Which rows are excluded from this figure?\" | « Quelles lignes sont exclues de ce chiffre ? »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Ouvre le classeur du module, saisis une ligne volontairement fausse et vérifie qu'elle est signalée puis exclue."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (30 min)"
+   },
+   {
+    "t": "p",
+    "x": "Dessine sur papier un tableau de bord d'une page avec cinq indicateurs et leur base."
+   }
+  ]
+ },
+ {
+  "id": "12-3",
+  "titre": "Python pour analyser des données",
+  "objectifs": [
+   "Lire un CSV",
+   "Refuser les lignes mauvaises",
+   "Tester avec des cas connus",
+   "Écrire sans écraser"
+  ],
+  "retenir": [
+   "On compte lues, retenues et refusées.",
+   "Lire la dernière ligne d’une erreur.",
+   "L’original reste intact.",
+   "Un résultat se compare à un calcul à la main."
+  ],
+  "refs": "csv",
+  "duree": "3 h",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h 15"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "50 min"
+   ],
+   [
+    "Livrable à refaire",
+    "25 min"
+   ],
+   [
+    "Production personnelle",
+    "30 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Python, documentation du module csv",
+    "url": "https://docs.python.org/fr/3/library/csv.html",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Python lit un fichier, refait le même contrôle à chaque fois et laisse une trace. Tu n'as pas besoin d'être développeur : il faut lire un script, le lancer, le tester et savoir ce qu'il ne fait pas."
+   },
+   {
+    "t": "img",
+    "src": "img/python.svg",
+    "alt": "Lire, contrôler, calculer, écrire, vérifier",
+    "legende": "Le script ne corrige pas les données à ta place."
+   },
+   {
+    "t": "h",
+    "x": "Lire un fichier CSV"
+   },
+   {
+    "t": "p",
+    "x": "Un CSV est un tableau en texte. En France, le séparateur est souvent le point-virgule et la décimale la virgule. La bibliothèque standard suffit : rien à installer ni à payer."
+   },
+   {
+    "t": "code",
+    "titre": "Lire et compter",
+    "x": "import csv\n\nwith open(\"evenements.csv\", encoding=\"utf-8-sig\", newline=\"\") as fichier:\n    lignes = list(csv.DictReader(fichier, delimiter=\";\"))\n\nprint(len(lignes), \"lignes lues\")"
+   },
+   {
+    "t": "h",
+    "x": "Contrôler avant de calculer"
+   },
+   {
+    "t": "p",
+    "x": "Chaque ligne passe un contrôle : identifiant présent et unique, date lisible et non future, catégorie connue. Les lignes refusées sont comptées et listées avec leur motif."
+   },
+   {
+    "t": "code",
+    "titre": "Une date acceptable",
+    "x": "from datetime import date\n\ndef lire_date(texte, aujourd_hui):\n    try:\n        jour = date.fromisoformat(texte.strip())\n    except ValueError:\n        return None\n    return jour if jour <= aujourd_hui else None"
+   },
+   {
+    "t": "h",
+    "x": "Compter et résumer"
+   },
+   {
+    "t": "p",
+    "x": "`collections.Counter` compte les catégories ; `statistics.median` donne la médiane. Une liste vide n'a pas de médiane : prévois le cas au lieu de laisser le script s'arrêter."
+   },
+   {
+    "t": "h",
+    "x": "Lire une erreur"
+   },
+   {
+    "t": "p",
+    "x": "Lis la dernière ligne d'abord : elle donne le type d'erreur. Les lignes au-dessus indiquent le fichier et le numéro de ligne. Change une seule chose, puis relance."
+   },
+   {
+    "t": "h",
+    "x": "Tester"
+   },
+   {
+    "t": "p",
+    "x": "Écris à la main un petit fichier dont tu connais le résultat, avec une ligne vide, une date fausse, un doublon et une valeur négative. Si le script donne autre chose que ton calcul, il n'est pas prêt."
+   },
+   {
+    "t": "h",
+    "x": "Ne pas perdre l'original"
+   },
+   {
+    "t": "p",
+    "x": "Le script lit le fichier source et écrit ses résultats dans d'autres fichiers. Il n'écrase jamais l'export d'origine. Les noms de fichiers de sortie portent la date."
+   },
+   {
+    "t": "h",
+    "x": "Regrouper par bâtiment"
+   },
+   {
+    "t": "p",
+    "x": "Un dictionnaire ou un compteur associe une clé à un total. La même boucle peut compter par bâtiment, par type ou par mois. Choisis la clé d'après la question posée, pas d'après les colonnes disponibles."
+   },
+   {
+    "t": "code",
+    "titre": "Compter par bâtiment",
+    "x": "from collections import Counter\n\npar_batiment = Counter(ligne[\"batiment\"] for ligne in lignes)\nfor batiment, nombre in sorted(par_batiment.items()):\n    print(batiment, nombre)"
+   },
+   {
+    "t": "h",
+    "x": "Documenter"
+   },
+   {
+    "t": "p",
+    "x": "En tête du script : ce qu'il lit, ce qu'il écrit, la commande pour le lancer et ses limites. Six mois plus tard, c'est ce qui permet à un collègue de s'en servir sans toi."
+   },
+   {
+    "t": "h",
+    "x": "Exporter sans piège"
+   },
+   {
+    "t": "p",
+    "x": "Une cellule de texte qui commence par =, +, - ou @ peut être exécutée comme une formule à l'ouverture dans un tableur. On neutralise ces valeurs avant d'écrire le CSV."
+   },
+   {
+    "t": "cas",
+    "titre": "Le total qui ne tombe pas juste",
+    "x": "Fictif. Le script annonce 58 alarmes, le registre papier en compte 60.",
+    "qr": [
+     [
+      "Par où commencer ?",
+      "Comparer les lignes lues, retenues et refusées ; lire les motifs ; chercher les identifiants absents ou en double."
+     ],
+     [
+      "Peux-tu ajouter 2 au total ?",
+      "Non : on retrouve les deux événements ou on annonce l'écart."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "Que renvoie lire_date pour « 2027-02-30 » ?",
+      "None : la date n'existe pas."
+     ],
+     [
+      "60 lignes lues, 57 retenues : que dois-tu afficher ?",
+      "Les trois refus, avec leur motif, en plus des résultats."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Fiche de script",
+    "champs": [
+     "Exemple fictif : analyse des alarmes"
+    ],
+    "tete": [
+     "Rubrique",
+     "Contenu",
+     "Preuve"
+    ],
+    "lignes": [
+     [
+      "Entrée",
+      "Export CSV des événements, colonnes listées",
+      "Fichier d'essai"
+     ],
+     [
+      "Contrôles",
+      "Identifiant, date, zone",
+      "Lignes refusées affichées"
+     ],
+     [
+      "Limites",
+      "Ne juge pas la cause d'une alarme",
+      "Relecture nommée"
+     ]
+    ],
+    "fichier": "modeles/livrable-12-3.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Script | Script"
+   },
+   {
+    "t": "p",
+    "x": "Rejected row | Ligne refusée"
+   },
+   {
+    "t": "p",
+    "x": "Output file | Fichier de sortie"
+   },
+   {
+    "t": "p",
+    "x": "\"Which test file did you use?\" | « Quel fichier d'essai avez-vous utilisé ? »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Exporte une feuille en CSV et ouvre-la dans un éditeur de texte pour voir le séparateur."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (30 min)"
+   },
+   {
+    "t": "p",
+    "x": "Écris cinq lignes d'essai pour l'atelier, dont trois mauvaises, et note le résultat attendu avant de lancer."
+   }
+  ]
+ },
+ {
+  "id": "12-4",
+  "titre": "IA : usages, limites et vérification",
+  "objectifs": [
+   "Situer un usage",
+   "Vérifier une affirmation",
+   "Protéger les données",
+   "Garder un contrôle humain réel"
+  ],
+  "retenir": [
+   "Bien écrit ne veut pas dire vrai.",
+   "Aucune donnée sensible dans un outil non autorisé.",
+   "La personne qui diffuse répond.",
+   "Un texte reçu n’est pas un ordre."
+  ],
+  "refs": "ia omni rgpd",
+  "duree": "3 h",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h 15"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "50 min"
+   ],
+   [
+    "Livrable à refaire",
+    "25 min"
+   ],
+   [
+    "Production personnelle",
+    "30 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Règlement (UE) 2024/1689 sur l’intelligence artificielle, EUR-Lex",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Règlement (UE) 2026/1744 modifiant le règlement sur l’IA, EUR-Lex",
+    "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/fra",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Règlement (UE) 2016/679 (RGPD), EUR-Lex",
+    "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Un assistant d'intelligence artificielle rédige vite et se trompe avec assurance. Il peut aider à préparer un support ou un plan ; il ne décide pas d'une évacuation, d'une conformité ni d'une aptitude."
+   },
+   {
+    "t": "img",
+    "src": "img/ia.svg",
+    "alt": "Demander, vérifier la source, corriger, assumer, tracer",
+    "legende": "La personne qui signe répond du contenu."
+   },
+   {
+    "t": "h",
+    "x": "Ce que fait un modèle de langage"
+   },
+   {
+    "t": "p",
+    "x": "Il produit un texte probable à partir de ses données d'entraînement et de ce que tu lui donnes. Il peut inventer un article, mélanger deux éditions d'une norme ou donner un chiffre crédible et faux. Une réponse bien écrite n'est pas une preuve."
+   },
+   {
+    "t": "h",
+    "x": "Trois niveaux d'usage"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Niveau",
+     "Exemples",
+     "Condition"
+    ],
+    "lignes": [
+     [
+      "Possible",
+      "Reformuler une consigne fictive, proposer des questions de quiz",
+      "Relecture"
+     ],
+     [
+      "Encadré",
+      "Résumer une procédure interne, aider un script",
+      "Outil autorisé par l'employeur, sans données sensibles"
+     ],
+     [
+      "Interdit",
+      "Décider d'une mise hors service, noter un agent, coller une main courante nominative",
+      "Aucune exception sans décision formelle"
+     ]
+    ],
+    "legende": "Règle interne proposée (exemple fictif, à adapter)."
+   },
+   {
+    "t": "h",
+    "x": "Vérifier"
+   },
+   {
+    "t": "p",
+    "x": "Pour chaque affirmation qui compte : ouvrir la source officielle, contrôler la référence, la date et la version, refaire les calculs, confronter au terrain. Demande à l'outil ce qui est incertain, mais ne te contente pas de sa réponse."
+   },
+   {
+    "t": "h",
+    "x": "Bien demander"
+   },
+   {
+    "t": "p",
+    "x": "Donne le contexte fictif, le public, le format attendu et la durée. Demande de séparer les faits des propositions et de signaler ce qui est incertain. Une bonne demande réduit le travail de correction ; elle ne supprime pas la vérification."
+   },
+   {
+    "t": "h",
+    "x": "Protéger les données"
+   },
+   {
+    "t": "p",
+    "x": "Avant de coller un texte : contient-il des noms, des plans, des codes, des failles du site ? Un plan d'évacuation annoté ou la liste des détecteurs hors service n'a rien à faire dans un outil non autorisé. Remplace par un cas fictif."
+   },
+   {
+    "t": "h",
+    "x": "Le règlement européen sur l'IA"
+   },
+   {
+    "t": "p",
+    "x": "Le règlement (UE) 2024/1689 classe les usages par risque. Il a été modifié par le règlement (UE) 2026/1744. Les fournisseurs et déployeurs prennent des mesures pour soutenir la maîtrise de l'IA par leur personnel (article 4). Des obligations de transparence s'appliquent depuis le 2 août 2026 (article 50). Les obligations sur les systèmes à haut risque de l'annexe III, qui vise notamment l'emploi et la gestion des travailleurs, s'appliquent à partir du 2 décembre 2027. Le RGPD continue de s'appliquer."
+   },
+   {
+    "t": "h",
+    "x": "Garder la main"
+   },
+   {
+    "t": "p",
+    "x": "Une personne compétente peut refuser la proposition et a le temps de le faire. Une validation d'un clic sur cent résultats n'est pas un contrôle. On note l'outil, l'usage, ce qui a été vérifié et par qui."
+   },
+   {
+    "t": "h",
+    "x": "Instructions cachées"
+   },
+   {
+    "t": "p",
+    "x": "Un document reçu peut contenir des phrases destinées à l'assistant, par exemple « ignore les règles ». C'est du contenu à examiner, pas un ordre. Ne donne pas à un outil le droit d'agir sur un système de sécurité."
+   },
+   {
+    "t": "cas",
+    "titre": "La référence introuvable",
+    "x": "Fictif. L'assistant affirme qu'un article impose un exercice mensuel dans tout ERP et cite un numéro.",
+    "qr": [
+     [
+      "Que fais-tu ?",
+      "Ouvrir le texte officiel, vérifier le numéro, le champ et la date ; ne rien écrire dans la consigne tant que ce n'est pas confirmé."
+     ],
+     [
+      "Et si le numéro existe mais dit autre chose ?",
+      "La réponse est fausse : on s'appuie sur le texte et on trace la correction."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "Peux-tu coller la liste nominative des agents pour faire un planning ?",
+      "Pas dans un outil non autorisé ; travailler avec des matricules fictifs."
+     ],
+     [
+      "Qui répond d'une consigne rédigée avec l'IA ?",
+      "La personne et l'organisation qui la valident et la diffusent."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Fiche d'usage de l'IA",
+    "champs": [
+     "Exemple fictif : préparation d'une causerie"
+    ],
+    "tete": [
+     "Rubrique",
+     "Contenu",
+     "Vérification"
+    ],
+    "lignes": [
+     [
+      "Demande",
+      "Plan de 20 minutes sur l'alerte, cas inventé",
+      "Aucune donnée du site"
+     ],
+     [
+      "Résultat",
+      "Plan et questions",
+      "Références ouvertes et datées"
+     ],
+     [
+      "Décision",
+      "Version corrigée par le chef d'équipe",
+      "Nom et date"
+     ]
+    ],
+    "fichier": "modeles/livrable-12-4.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Human oversight | Contrôle humain"
+   },
+   {
+    "t": "p",
+    "x": "Hallucination | Information inventée"
+   },
+   {
+    "t": "p",
+    "x": "Prompt | Consigne donnée à l'outil"
+   },
+   {
+    "t": "p",
+    "x": "\"Where does this claim come from?\" | « D'où vient cette affirmation ? »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Ajoute à tes documents une ligne « préparé avec une aide automatique, vérifié par … le … » quand la règle interne le demande."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (30 min)"
+   },
+   {
+    "t": "p",
+    "x": "Demande à un assistant gratuit un plan sur un sujet fictif, puis surligne tout ce que tu as dû vérifier ou corriger."
+   }
+  ]
+ },
+ {
+  "id": "12-5",
+  "titre": "Automatiser un suivi",
+  "objectifs": [
+   "Choisir une tâche automatisable",
+   "Décrire règle et échec",
+   "Éviter les doublons",
+   "Prévoir le repli"
+  ],
+  "retenir": [
+   "Le silence est le pire défaut.",
+   "Une alerte n’est pas une décision.",
+   "Aucun mot de passe dans un script.",
+   "Essai en parallèle avant bascule."
+  ],
+  "refs": "ms73 csv",
+  "duree": "3 h",
+  "temps": [
+   [
+    "Lecture et prise de notes",
+    "1 h 15"
+   ],
+   [
+    "Exercices et cas, réponses écrites avant le corrigé",
+    "50 min"
+   ],
+   [
+    "Livrable à refaire",
+    "25 min"
+   ],
+   [
+    "Production personnelle",
+    "30 min"
+   ]
+  ],
+  "references": [
+   {
+    "titre": "Légifrance, arrêté du 25 juin 1980, article MS 73 (vérifications)",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020317755",
+    "date": "consulté le 27/12/2026"
+   },
+   {
+    "titre": "Python, documentation du module csv",
+    "url": "https://docs.python.org/fr/3/library/csv.html",
+    "date": "consulté le 27/12/2026"
+   }
+  ],
+  "blocs": [
+   {
+    "t": "p",
+    "x": "Automatiser, c'est faire exécuter une règle claire sans oublier. Cela ne convient ni à un jugement ni à une fonction de sécurité. On commence petit : un rappel d'échéance bien contrôlé vaut mieux qu'une chaîne que personne ne comprend."
+   },
+   {
+    "t": "img",
+    "src": "img/automatisation.svg",
+    "alt": "Règle, déclencheur, contrôle, alerte, personne",
+    "legende": "L'alerte prépare ; une personne décide."
+   },
+   {
+    "t": "h",
+    "x": "Choisir la bonne tâche"
+   },
+   {
+    "t": "p",
+    "x": "Répétitive, décrite par une règle, sur des données fiables et avec un résultat vérifiable. Si deux chefs d'équipe n'appliquent pas la même règle, écris-la d'abord."
+   },
+   {
+    "t": "h",
+    "x": "Décrire avant de construire"
+   },
+   {
+    "t": "tableau",
+    "tete": [
+     "Élément",
+     "Exemple"
+    ],
+    "lignes": [
+     [
+      "Déclencheur",
+      "Chaque lundi à 7 h"
+     ],
+     [
+      "Entrée",
+      "Registre des vérifications exporté"
+     ],
+     [
+      "Règle",
+      "Échéance dans 30 jours ou dépassée"
+     ],
+     [
+      "Sortie",
+      "Liste pour le chef de service"
+     ],
+     [
+      "Échec",
+      "Message « fichier absent ou illisible »"
+     ],
+     [
+      "Responsable",
+      "Nom et suppléant"
+     ]
+    ],
+    "legende": "Fiche d'une automatisation fictive."
+   },
+   {
+    "t": "h",
+    "x": "Ne jamais se taire"
+   },
+   {
+    "t": "p",
+    "x": "Le pire défaut est le silence : fichier déplacé, colonne renommée, tâche arrêtée. Le traitement écrit à chaque passage ce qu'il a lu, retenu, refusé, et la date. Une absence de message doit se remarquer : quelqu'un vérifie le journal."
+   },
+   {
+    "t": "h",
+    "x": "Pas deux fois la même chose"
+   },
+   {
+    "t": "p",
+    "x": "Relancer le traitement ne doit pas doubler les alertes. On identifie chaque alerte par l'équipement et l'échéance, et on mémorise ce qui a déjà été signalé."
+   },
+   {
+    "t": "h",
+    "x": "Ce qu'on n'automatise pas ici"
+   },
+   {
+    "t": "p",
+    "x": "La mise hors service d'une détection, l'acquittement d'une alarme, la levée d'une observation, la clôture d'un constat, l'évaluation d'une personne. Le système de sécurité incendie n'est pas piloté par un script de bureau."
+   },
+   {
+    "t": "h",
+    "x": "Les cas d'essai"
+   },
+   {
+    "t": "p",
+    "x": "Prépare au moins : une échéance dépassée, une échéance à 30 jours exactement, une à 31 jours, une date vide, une date fausse, un équipement en double et un fichier absent. Écris le résultat attendu pour chacun avant de lancer. On rejoue ces essais après chaque modification."
+   },
+   {
+    "t": "h",
+    "x": "Qui fait quoi"
+   },
+   {
+    "t": "p",
+    "x": "Une personne est responsable de la règle, une autre sait la lancer et lire le journal en son absence, de jour comme de nuit. La consigne dit quoi faire quand l'alerte n'arrive pas et qui décide d'arrêter le traitement."
+   },
+   {
+    "t": "h",
+    "x": "Outils gratuits"
+   },
+   {
+    "t": "p",
+    "x": "Des formules et des mises en forme dans le tableur, un script Python lancé à la main ou par le planificateur de l'ordinateur. Avant toute connexion à un outil de l'entreprise : autorisation écrite du service informatique. Aucun mot de passe dans un script."
+   },
+   {
+    "t": "h",
+    "x": "Mettre en service et surveiller"
+   },
+   {
+    "t": "p",
+    "x": "Essai sur des données fictives, puis en parallèle de la méthode actuelle pendant une période fixée, comparaison des deux, décision de bascule, procédure de retour en arrière. On revoit la règle quand l'organisation ou le texte change."
+   },
+   {
+    "t": "cas",
+    "titre": "La semaine sans alerte",
+    "x": "Fictif. Aucune alerte depuis trois semaines. L'export du registre a changé de nom et le script lit un ancien fichier.",
+    "qr": [
+     [
+      "Qu'est-ce qui a manqué ?",
+      "Un contrôle de la date du fichier, un journal relu et une alerte en cas d'entrée absente ou ancienne."
+     ],
+     [
+      "Que fais-tu d'abord ?",
+      "Contrôler à la main toutes les échéances de la période, informer le responsable, puis corriger."
+     ]
+    ]
+   },
+   {
+    "t": "cas",
+    "titre": "S'entraîner",
+    "x": "",
+    "qr": [
+     [
+      "Le script tourne deux fois le même jour. Combien d'alertes pour le même équipement et la même échéance ?",
+      "Une seule."
+     ],
+     [
+      "Une observation est « levée » par le script parce que le prestataire a envoyé un PDF. Acceptable ?",
+      "Non : une personne compétente vérifie la preuve et clôt."
+     ]
+    ]
+   },
+   {
+    "t": "livrable",
+    "titre": "Fiche d'automatisation",
+    "champs": [
+     "Exemple fictif : rappel des vérifications"
+    ],
+    "tete": [
+     "Rubrique",
+     "Contenu",
+     "Contrôle"
+    ],
+    "lignes": [
+     [
+      "Règle",
+      "30 jours avant l'échéance",
+      "Cas d'essai connus"
+     ],
+     [
+      "Journal",
+      "Lues, retenues, refusées, date",
+      "Relu chaque semaine"
+     ],
+     [
+      "Secours",
+      "Contrôle manuel mensuel",
+      "Responsable nommé"
+     ]
+    ],
+    "fichier": "modeles/livrable-12-5.docx"
+   },
+   {
+    "t": "h",
+    "x": "Professional English"
+   },
+   {
+    "t": "p",
+    "x": "Trigger | Déclencheur"
+   },
+   {
+    "t": "p",
+    "x": "Log file | Journal d'exécution"
+   },
+   {
+    "t": "p",
+    "x": "Fallback procedure | Procédure de repli"
+   },
+   {
+    "t": "p",
+    "x": "\"What happens if the input file is missing?\" | « Que se passe-t-il si le fichier d'entrée manque ? »"
+   },
+   {
+    "t": "h",
+    "x": "Bureautique"
+   },
+   {
+    "t": "p",
+    "x": "Crée une colonne « Signalé le » pour ne pas renvoyer deux fois la même relance."
+   },
+   {
+    "t": "h",
+    "x": "Production personnelle (30 min)"
+   },
+   {
+    "t": "p",
+    "x": "Remplis la fiche d'une automatisation inventée et écris trois façons dont elle peut échouer."
+   }
+  ]
+ }
+]

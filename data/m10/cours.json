@@ -915,6 +915,14 @@
    },
    {
     "t": "h",
+    "x": "Compter tous les retards"
+   },
+   {
+    "t": "p",
+    "x": "Un constat à vérifier, avec une preuve absente ou une date fausse peut aussi avoir dépassé son échéance. Le suivi compte donc à part les constats non soldés en retard, quel que soit leur état. Sinon, le tableau montre peu de retards alors que beaucoup d'actions traînent."
+   },
+   {
+    "t": "h",
     "x": "Prêt à solder n'est pas soldé"
    },
    {
@@ -1214,7 +1222,11 @@
      ],
      [
       "Et le chef de service ?",
-      "GH 62 limite sa responsabilité à un seul poste central. Une mutualisation entre tours n'est possible qu'aux conditions du même article, avec avis de la commission : demander ces preuves avant de conclure."
+      "GH 62 limite sa responsabilité à un seul poste central. Une mutualisation entre tours n'est possible qu'aux conditions du paragraphe 4 : demander les preuves avant de conclure."
+     ],
+     [
+      "Quelles conditions du paragraphe 4 vérifies-tu ?",
+      "Un service commun installé dans un poste central de sécurité incendie, sous une direction unique ; le poste de chaque immeuble à 100 mètres au plus du poste commun par des cheminements piétons praticables ; la possibilité d'activer le poste de chaque immeuble quand les secours publics interviennent ; l'emplacement, la surface, les liaisons, les installations, la composition du service et les reports d'alarmes fixés au cas par cas ; l'avis de la commission de sécurité."
      ]
     ]
    },

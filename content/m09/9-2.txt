@@ -33,11 +33,14 @@ Usage | Mise sur le marché jusqu'au | Utilisation jusqu'au
 Extincteurs portatifs | 23 octobre 2026 | 31 décembre 2030
 Extincteurs portatifs, mousse résistante aux alcools | 23 avril 2027 | 31 décembre 2030
 Formation et essais (hors essais fonctionnels avec rejets contenus) | 23 octobre 2030 | 23 avril 2027
-Services d'incendie publics et privés | 23 octobre 2030 | 23 avril 2027
+Services d'incendie publics, et privés exerçant la fonction d'un service public (hors exception Seveso) | 23 octobre 2030 | 23 avril 2027
 Établissements Seveso, pétrole et gaz en mer, navires (conditions) | 23 octobre 2035 | 23 octobre 2035
 Autres usages | 23 octobre 2030 | 23 octobre 2030
 
 L'aviation civile n'a pas la dérogation de 2035. Celle des navires civils vise les mousses déjà à bord avant le 23 octobre 2025. Les services d'incendie intervenant sur des feux industriels de sites Seveso ont un régime à part : relis le texte.
+
+### Quels services privés d'incendie ?
+La dérogation au 23 avril 2027 ne vise pas tout service privé. Elle cite les services d'incendie publics et les services privés qui exercent la fonction d'un service d'incendie public. Elle les exclut quand ils interviennent sur des feux industriels dans des établissements Seveso (directive 2012/18/UE) et utilisent la mousse et le matériel uniquement pour cela. Un service de sécurité incendie SSIAP d'ERP ou d'IGH n'entre pas automatiquement dans cette catégorie : fais qualifier la situation par écrit avant de retenir une date.
 
 ### Le champ du paragraphe 7
 Depuis le 23 octobre 2026, le paragraphe 7 pose des conditions aux usages couverts par le paragraphe 1 et par le paragraphe 6, point c). Le point c) vise notamment les sites Seveso, les installations en mer et les navires jusqu'en 2035. La formation, les essais, les services d'incendie (point a) et les extincteurs portatifs (point b) ne sont pas cités dans ce renvoi : ne leur applique pas le paragraphe 7 sans avoir relu le texte.

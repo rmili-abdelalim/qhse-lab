@@ -164,6 +164,7 @@
    "IA : usages, limites et vérification",
    "Automatiser un suivi"
   ],
-  "disponible": false
+  "disponible": true,
+  "resume": "Protéger les données, construire un tableau de bord fiable, analyser avec Python, utiliser l’IA avec contrôle et automatiser un suivi."
  }
 ]

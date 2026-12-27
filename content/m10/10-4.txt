@@ -34,6 +34,9 @@ Chaque non-conformité a un responsable, une échéance, une cause, une action e
 ## Automatiser sans déléguer le jugement
 Un tableur ou un script peut repérer les retards, les constats sans preuve et les clôtures sans vérification d'efficacité, puis préparer une synthèse. Une IA peut reformuler un brouillon fictif. Ni l'un ni l'autre ne décide de la classe d'un constat ou de sa clôture : une personne nommée le fait.
 
+## Compter tous les retards
+Un constat à vérifier, avec une preuve absente ou une date fausse peut aussi avoir dépassé son échéance. Le suivi compte donc à part les constats non soldés en retard, quel que soit leur état. Sinon, le tableau montre peu de retards alors que beaucoup d'actions traînent.
+
 ## Prêt à solder n'est pas soldé
 Quand l'action est faite, prouvée et vérifiée, le constat est « prêt à solder ». Il devient « soldé » seulement lorsqu'une personne nommée le valide et date sa décision. Une date future ou antérieure au constat est refusée. L'échéance initiale reste écrite : chaque report ajoute une ligne avec la nouvelle date, le motif, le décideur et la date de décision.
 

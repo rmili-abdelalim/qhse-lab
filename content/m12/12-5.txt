@@ -1,0 +1,70 @@
+Automatiser, c'est faire exécuter une règle claire sans oublier. Cela ne convient ni à un jugement ni à une fonction de sécurité. On commence petit : un rappel d'échéance bien contrôlé vaut mieux qu'une chaîne que personne ne comprend.
+
+@img automatisation | Règle, déclencheur, contrôle, alerte, personne | L'alerte prépare ; une personne décide.
+
+## Choisir la bonne tâche
+Répétitive, décrite par une règle, sur des données fiables et avec un résultat vérifiable. Si deux chefs d'équipe n'appliquent pas la même règle, écris-la d'abord.
+
+## Décrire avant de construire
+@tab Fiche d'une automatisation fictive.
+Élément | Exemple
+Déclencheur | Chaque lundi à 7 h
+Entrée | Registre des vérifications exporté
+Règle | Échéance dans 30 jours ou dépassée
+Sortie | Liste pour le chef de service
+Échec | Message « fichier absent ou illisible »
+Responsable | Nom et suppléant
+
+## Ne jamais se taire
+Le pire défaut est le silence : fichier déplacé, colonne renommée, tâche arrêtée. Le traitement écrit à chaque passage ce qu'il a lu, retenu, refusé, et la date. Une absence de message doit se remarquer : quelqu'un vérifie le journal.
+
+## Pas deux fois la même chose
+Relancer le traitement ne doit pas doubler les alertes. On identifie chaque alerte par l'équipement et l'échéance, et on mémorise ce qui a déjà été signalé.
+
+## Ce qu'on n'automatise pas ici
+La mise hors service d'une détection, l'acquittement d'une alarme, la levée d'une observation, la clôture d'un constat, l'évaluation d'une personne. Le système de sécurité incendie n'est pas piloté par un script de bureau.
+
+## Les cas d'essai
+Prépare au moins : une échéance dépassée, une échéance à 30 jours exactement, une à 31 jours, une date vide, une date fausse, un équipement en double et un fichier absent. Écris le résultat attendu pour chacun avant de lancer. On rejoue ces essais après chaque modification.
+
+## Qui fait quoi
+Une personne est responsable de la règle, une autre sait la lancer et lire le journal en son absence, de jour comme de nuit. La consigne dit quoi faire quand l'alerte n'arrive pas et qui décide d'arrêter le traitement.
+
+## Outils gratuits
+Des formules et des mises en forme dans le tableur, un script Python lancé à la main ou par le planificateur de l'ordinateur. Avant toute connexion à un outil de l'entreprise : autorisation écrite du service informatique. Aucun mot de passe dans un script.
+
+## Mettre en service et surveiller
+Essai sur des données fictives, puis en parallèle de la méthode actuelle pendant une période fixée, comparaison des deux, décision de bascule, procédure de retour en arrière. On revoit la règle quand l'organisation ou le texte change.
+
+@cas La semaine sans alerte
+Fictif. Aucune alerte depuis trois semaines. L'export du registre a changé de nom et le script lit un ancien fichier.
+? Qu'est-ce qui a manqué ?
+= Un contrôle de la date du fichier, un journal relu et une alerte en cas d'entrée absente ou ancienne.
+? Que fais-tu d'abord ?
+= Contrôler à la main toutes les échéances de la période, informer le responsable, puis corriger.
+
+@exo S'entraîner
+? Le script tourne deux fois le même jour. Combien d'alertes pour le même équipement et la même échéance ?
+= Une seule.
+? Une observation est « levée » par le script parce que le prestataire a envoyé un PDF. Acceptable ?
+= Non : une personne compétente vérifie la preuve et clôt.
+
+@liv Fiche d'automatisation
+Exemple fictif : rappel des vérifications
+Rubrique | Contenu | Contrôle
+Règle | 30 jours avant l'échéance | Cas d'essai connus
+Journal | Lues, retenues, refusées, date | Relu chaque semaine
+Secours | Contrôle manuel mensuel | Responsable nommé
+@fin
+
+## Professional English
+Trigger | Déclencheur
+Log file | Journal d'exécution
+Fallback procedure | Procédure de repli
+"What happens if the input file is missing?" | « Que se passe-t-il si le fichier d'entrée manque ? »
+
+## Bureautique
+Crée une colonne « Signalé le » pour ne pas renvoyer deux fois la même relance.
+
+## Production personnelle (30 min)
+Remplis la fiche d'une automatisation inventée et écris trois façons dont elle peut échouer.
