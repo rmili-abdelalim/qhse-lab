@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="792" viewBox="0 0 720 792" role="img" aria-labelledby="titre description">
+<title id="titre">Cycle de vie d’un équipement</title><desc id="description">Choix et achat → Transport → Usage et maintenance → Reprise → Fin de vie. Distinguer ce que le site maîtrise et ce qu’il influence.</desc>
+<rect width="720" height="792" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Cycle de vie d’un équipement</text>
+<rect x="24" y="103" width="602" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="325.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Choix et achat</text>
+<path d="M325.0 181 L325.0 210" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 195.0 L325.0 210 L334.0 195.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="212" width="602" height="75" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="325.0" y="260.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Transport</text>
+<path d="M325.0 290 L325.0 319" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 304.0 L325.0 319 L334.0 304.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="321" width="602" height="75" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="325.0" y="369.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Usage et maintenance</text>
+<path d="M325.0 399 L325.0 428" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 413.0 L325.0 428 L334.0 413.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="430" width="602" height="75" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="325.0" y="478.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Reprise</text>
+<path d="M325.0 508 L325.0 537" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 522.0 L325.0 537 L334.0 522.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="539" width="602" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="325.0" y="587.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Fin de vie</text>
+<path d="M626 576 H681 V141 H648" fill="none" stroke="#75D1EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M648 141 L626 141" fill="none" stroke="#75D1EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M641.0 132.0 L626 141 L641.0 150.0" fill="none" stroke="#75D1EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="648" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="696.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Distinguer ce que le site maîtrise</text>
+<text x="360.0" y="737.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">et ce qu’il influence.</text>
+</g></svg>

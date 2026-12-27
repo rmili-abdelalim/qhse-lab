@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="944" viewBox="0 0 720 944" role="img" aria-labelledby="titre description">
+<title id="titre">Transition ISO 14001</title><desc id="description">15 avril 2026 : Publication de la nouvelle édition. ; 31 octobre 2027 : À compter de cette date, nouvelles certifications initiales accréditées : édition 2026 uniquement. ; 30 avril 2029 : Date limite de transition de la certification 2015.. Confirmer le calendrier avec son organisme de certification.</desc>
+<rect width="720" height="944" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Transition ISO 14001</text>
+<circle cx="45" cy="148" r="10" fill="#006886"/>
+<path d="M55 148 H77" fill="none" stroke="#006886" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="78" y="103" width="618" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="88" y="113" width="598" height="60" rx="14" fill="#E5F4F8"/>
+<text x="100" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">15 avril 2026</text>
+<text x="100" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Publication de la nouvelle édition.</text>
+<circle cx="45" cy="318" r="10" fill="#6C48A2"/>
+<path d="M55 318 H77" fill="none" stroke="#6C48A2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="78" y="273" width="618" height="230" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="88" y="283" width="598" height="60" rx="14" fill="#F2EBFA"/>
+<text x="100" y="316" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">31 octobre 2027</text>
+<text x="100" y="375" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">À compter de cette date, nouvelles</text>
+<text x="100" y="416" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">certifications initiales accréditées :</text>
+<text x="100" y="457" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">édition 2026 uniquement.</text>
+<circle cx="45" cy="570" r="10" fill="#A34E14"/>
+<path d="M55 570 H77" fill="none" stroke="#A34E14" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="78" y="525" width="618" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="88" y="535" width="598" height="60" rx="14" fill="#FFF0E1"/>
+<text x="100" y="568" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">30 avril 2029</text>
+<text x="100" y="627" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Date limite de transition de la</text>
+<text x="100" y="668" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">certification 2015.</text>
+<path d="M45 148 V570" fill="none" stroke="#465B6C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="740" width="672" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="788.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Confirmer le calendrier avec son</text>
+<text x="360.0" y="829.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">organisme de certification.</text>
+<text x="360" y="904" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">ISO et Global ACI · calendrier publié</text>
+</g></svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="978" viewBox="0 0 720 978" role="img" aria-labelledby="titre description">
+<title id="titre">Quel régime ICPE ?</title><desc id="description">Selon la nomenclature : identifier le régime applicable. Déclaration : Selon rubrique et seuils. ; Enregistrement : Selon rubrique et seuils. ; Autorisation : Selon rubrique et seuils.. Trois régimes possibles, pas trois étapes. En dessous des seuils, d’autres règles peuvent s’appliquer.</desc>
+<rect width="720" height="978" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Quel régime ICPE ?</text>
+<rect x="24" y="103" width="672" height="116" rx="22" fill="#DCECF8"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#142D42">Selon la nomenclature : identifier</text>
+<text x="360.0" y="192.7" font-size="32" font-weight="700" text-anchor="middle" fill="#142D42">le régime applicable</text>
+<path d="M43 320.0 H80" fill="none" stroke="#75D1EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="43" cy="320.0" r="6" fill="#75D1EC"/>
+<rect x="80" y="246" width="616" height="148" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="90" y="256" width="596" height="60" rx="14" fill="#173D4D"/>
+<text x="102" y="289" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Déclaration</text>
+<text x="102" y="348" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Selon rubrique et seuils.</text>
+<path d="M43 486.0 H80" fill="none" stroke="#C3ABFA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="43" cy="486.0" r="6" fill="#C3ABFA"/>
+<rect x="80" y="412" width="616" height="148" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="90" y="422" width="596" height="60" rx="14" fill="#352B50"/>
+<text x="102" y="455" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Enregistrement</text>
+<text x="102" y="514" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Selon rubrique et seuils.</text>
+<path d="M43 652.0 H80" fill="none" stroke="#FFC083" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="43" cy="652.0" r="6" fill="#FFC083"/>
+<rect x="80" y="578" width="616" height="148" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="90" y="588" width="596" height="60" rx="14" fill="#4B3427"/>
+<text x="102" y="621" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Autorisation</text>
+<text x="102" y="680" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Selon rubrique et seuils.</text>
+<path d="M360 219 V233 H43 V652.0" fill="none" stroke="#B9CAD9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="752" width="672" height="198" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="800.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Trois régimes possibles, pas trois</text>
+<text x="360.0" y="841.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">étapes. En dessous des seuils,</text>
+<text x="360.0" y="882.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">d’autres règles peuvent</text>
+<text x="360.0" y="923.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">s’appliquer.</text>
+</g></svg>

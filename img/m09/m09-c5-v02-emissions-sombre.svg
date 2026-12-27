@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="784" viewBox="0 0 720 784" role="img" aria-labelledby="titre description">
+<title id="titre">Trois familles d’émissions</title><desc id="description">Directes : Gazole consommé, fuites de fluides. ; Énergie achetée : Émissions associées à l’électricité ou à la chaleur achetée. ; Autres indirectes : Achats, déplacements, déchets.. Calcul : donnée d’activité × facteur d’émission compatible.</desc>
+<rect width="720" height="784" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Trois familles d’émissions</text>
+<rect x="24" y="103" width="672" height="148" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#4B3427"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Directes</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Gazole consommé, fuites de fluides.</text>
+<rect x="24" y="267" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="277" width="652" height="60" rx="14" fill="#173D4D"/>
+<text x="46" y="310" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Énergie achetée</text>
+<text x="46" y="369" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Émissions associées à l’électricité ou à</text>
+<text x="46" y="410" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">la chaleur achetée.</text>
+<rect x="24" y="472" width="672" height="148" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="482" width="652" height="60" rx="14" fill="#352B50"/>
+<text x="46" y="515" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Autres indirectes</text>
+<text x="46" y="574" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Achats, déplacements, déchets.</text>
+<rect x="24" y="640" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="688.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Calcul : donnée d’activité ×</text>
+<text x="360.0" y="729.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">facteur d’émission compatible.</text>
+</g></svg>

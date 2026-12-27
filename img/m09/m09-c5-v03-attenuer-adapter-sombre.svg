@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="620" viewBox="0 0 720 620" role="img" aria-labelledby="titre description">
+<title id="titre">Atténuer et s’adapter</title><desc id="description">Atténuer : Réduire les émissions : consommation, achats, fuites. ; S’adapter : Anticiper chaleur du local technique, sous-sol inondable, tension sur l’eau.. Deux leviers complémentaires.</desc>
+<rect width="720" height="620" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Atténuer et s’adapter</text>
+<rect x="24" y="103" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#173D4D"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Atténuer</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Réduire les émissions : consommation,</text>
+<text x="46" y="246" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">achats, fuites.</text>
+<rect x="24" y="308" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="318" width="652" height="60" rx="14" fill="#1D433A"/>
+<text x="46" y="351" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">S’adapter</text>
+<text x="46" y="410" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Anticiper chaleur du local technique,</text>
+<text x="46" y="451" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">sous-sol inondable, tension sur l’eau.</text>
+<rect x="24" y="517" width="672" height="75" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="565.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Deux leviers complémentaires.</text>
+</g></svg>

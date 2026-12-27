@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1190" viewBox="0 0 720 1190" role="img" aria-labelledby="titre description">
+<title id="titre">Floue ou prouvable ?</title><desc id="description">Bâtiment vert → Consommation de 115 kWh par m² en 2026, méthode jointe ; Zéro déchet → 65 % valorisés sur 18 tonnes, bordereaux à l'appui ; Neutre en carbone → À retirer si elle repose sur la compensation ; publier les émissions et les réductions mesurées. Preuve, date, périmètre. Ne pas revendiquer une neutralité fondée sur la compensation.</desc>
+<rect width="720" height="1190" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Floue ou prouvable ?</text>
+<rect x="24" y="103" width="322" height="116" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="185.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Affirmation</text>
+<text x="185.0" y="192.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">floue</text>
+<rect x="374" y="103" width="322" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="535.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Version</text>
+<text x="535.0" y="192.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">prouvable</text>
+<rect x="24" y="237" width="322" height="198" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="185.0" y="347.2" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Bâtiment vert</text>
+<rect x="374" y="237" width="322" height="198" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="535.0" y="285.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Consommation</text>
+<text x="535.0" y="326.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">de 115 kWh par</text>
+<text x="535.0" y="367.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">m² en 2026,</text>
+<text x="535.0" y="408.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">méthode jointe</text>
+<path d="M348 336.0 L372 336.0" fill="none" stroke="#465B6C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357.0 345.0 L372 336.0 L357.0 327.0" fill="none" stroke="#465B6C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="450" width="322" height="198" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="185.0" y="560.2" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Zéro déchet</text>
+<rect x="374" y="450" width="322" height="198" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="535.0" y="498.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">65 % valorisés</text>
+<text x="535.0" y="539.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">sur 18 tonnes,</text>
+<text x="535.0" y="580.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">bordereaux à</text>
+<text x="535.0" y="621.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">l'appui</text>
+<path d="M348 549.0 L372 549.0" fill="none" stroke="#465B6C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357.0 558.0 L372 549.0 L357.0 540.0" fill="none" stroke="#465B6C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="663" width="322" height="321" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="185.0" y="814.2" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">Neutre en</text>
+<text x="185.0" y="855.2" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">carbone</text>
+<rect x="374" y="663" width="322" height="321" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="535.0" y="711.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">À retirer si elle</text>
+<text x="535.0" y="752.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">repose sur la</text>
+<text x="535.0" y="793.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">compensation ;</text>
+<text x="535.0" y="834.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">publier les</text>
+<text x="535.0" y="875.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">émissions et les</text>
+<text x="535.0" y="916.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">réductions</text>
+<text x="535.0" y="957.7" font-size="32" font-weight="400" text-anchor="middle" fill="#172F43">mesurées</text>
+<path d="M348 823.5 L372 823.5" fill="none" stroke="#465B6C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357.0 832.5 L372 823.5 L357.0 814.5" fill="none" stroke="#465B6C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="1005" width="672" height="157" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="360.0" y="1053.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Preuve, date, périmètre. Ne pas</text>
+<text x="360.0" y="1094.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">revendiquer une neutralité fondée</text>
+<text x="360.0" y="1135.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">sur la compensation.</text>
+</g></svg>

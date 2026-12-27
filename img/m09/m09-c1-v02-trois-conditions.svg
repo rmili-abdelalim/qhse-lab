@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="825" viewBox="0 0 720 825" role="img" aria-labelledby="titre description">
+<title id="titre">Trois conditions à examiner</title><desc id="description">Normale : Essai de pompe. ; Anormale / non routinière : Dépotage, maintenance de groupes froids selon le contexte. ; Urgence : Incendie en local technique : fumées, eaux d’extinction.. Évaluer selon les conditions réelles du site.</desc>
+<rect width="720" height="825" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Trois conditions à examiner</text>
+<rect x="24" y="103" width="672" height="148" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="60" rx="14" fill="#E5F3EA"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Normale</text>
+<text x="46" y="205" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Essai de pompe.</text>
+<rect x="24" y="267" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="277" width="652" height="60" rx="14" fill="#F2EBFA"/>
+<text x="46" y="310" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Anormale / non routinière</text>
+<text x="46" y="369" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Dépotage, maintenance de groupes</text>
+<text x="46" y="410" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">froids selon le contexte.</text>
+<rect x="24" y="472" width="672" height="189" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="482" width="652" height="60" rx="14" fill="#FFF0E1"/>
+<text x="46" y="515" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Urgence</text>
+<text x="46" y="574" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Incendie en local technique : fumées,</text>
+<text x="46" y="615" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">eaux d’extinction.</text>
+<rect x="24" y="681" width="672" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="729.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Évaluer selon les conditions</text>
+<text x="360.0" y="770.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">réelles du site.</text>
+</g></svg>

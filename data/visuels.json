@@ -1358,5 +1358,165 @@
     }
    ]
   }
+ },
+ "9-1": {
+  "tete": {
+   "l": "img/m09/m09-c1-v01-aspect-impact.svg",
+   "d": "img/m09/m09-c1-v01-aspect-impact-sombre.svg",
+   "w": 720,
+   "h": 791,
+   "alt": "Activité, aspect, impact. Activité : Essai de la pompe diesel. ; Aspect : Gazole, émissions de fumées, bruit. ; Impact : Qualité de l’air, climat, voisinage.. Relier l’activité à ses effets sur l’environnement.",
+   "legende": "L’aspect est la cause, l’impact est l’effet."
+  },
+  "sections": {
+   "Aspect et impact": [
+    {
+     "l": "img/m09/m09-c1-v03-local-technique-800.webp",
+     "d": "img/m09/m09-c1-v03-local-technique-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Local technique fictif avec groupe électrogène, cuve, rétention et matériel antipollution.",
+     "g": "img/m09/m09-c1-v03-local-technique-1600.webp",
+     "legende": "Identifier les aspects environnementaux et vérifier les mesures de prévention réelles."
+    }
+   ],
+   "Trois conditions à examiner": [
+    {
+     "l": "img/m09/m09-c1-v02-trois-conditions.svg",
+     "d": "img/m09/m09-c1-v02-trois-conditions-sombre.svg",
+     "w": 720,
+     "h": 825,
+     "alt": "Trois conditions à examiner. Normale : Essai de pompe. ; Anormale / non routinière : Dépotage, maintenance de groupes froids selon le contexte. ; Urgence : Incendie en local technique : fumées, eaux d’extinction.. Évaluer selon les conditions réelles du site.",
+     "legende": "Le courant, l’inhabituel et l’urgence."
+    }
+   ]
+  }
+ },
+ "9-2": {
+  "tete": {
+   "l": "img/m09/m09-c2-v01-regimes-icpe.svg",
+   "d": "img/m09/m09-c2-v01-regimes-icpe-sombre.svg",
+   "w": 720,
+   "h": 978,
+   "alt": "Quel régime ICPE ?. Selon la nomenclature : identifier le régime applicable. Déclaration : Selon rubrique et seuils. ; Enregistrement : Selon rubrique et seuils. ; Autorisation : Selon rubrique et seuils.. Trois régimes possibles, pas trois étapes. En dessous des seuils, d’autres règles peuvent s’appliquer.",
+   "legende": "Vérifier la rubrique et les quantités réelles."
+  },
+  "sections": {
+   "Gaz fluorés : lire une plaque": [
+    {
+     "l": "img/m09/m09-c2-v02-calcul-fluide.svg",
+     "d": "img/m09/m09-c2-v02-calcul-fluide-sombre.svg",
+     "w": 720,
+     "h": 946,
+     "alt": "Groupe froid : lire la plaque. 12 kg × 2 088 / 1 000 = 25,056 t équivalent CO2. Équipement soumis à contrôle d’étanchéité : 12 mois sans détection, 24 avec.",
+     "legende": "Vérifier aussi le type de fluide, l’équipement et les exceptions."
+    }
+   ],
+   "Mousses anti-incendie et PFAS": [
+    {
+     "l": "img/m09/m09-c2-v03-echeances-pfas.svg",
+     "d": "img/m09/m09-c2-v03-echeances-pfas-sombre.svg",
+     "w": 720,
+     "h": 2039,
+     "alt": "Mousses aux PFAS : échéances. 23 octobre 2026 · Marché : Fin de mise sur le marché des mousses pour extincteurs portatifs, sauf résistance aux alcools. ; 23 octobre 2026 · Usage : Conditions du §7 : usages visés au §1 et §6(c), pas automatiquement les portatifs. Étiquetage : voir §8. ; 23 avril 2027 : Fin de mise sur le marché des mousses résistantes aux alcools pour extincteurs portatifs. Fin des dérogations d’usage pour formation, essais et certains services d’incendie, sauf exceptions. ; 23 octobre 2030 : Interdiction générale de mise sur le marché et d’utilisation, sauf dérogations. ; 31 décembre 2030 : Fin de dérogation d’utilisation dans les extincteurs portatifs. ; 23 octobre 2035 : Fin des dérogations spécifiques (Seveso, offshore, navires sous conditions).. Seuil : ≥ 1 mg/L, somme des PFAS. Les SSIAP privés ne relèvent pas tous du service public d’incendie. Lire les exceptions.",
+     "legende": "La frise ne remplace pas le texte consolidé."
+    }
+   ]
+  }
+ },
+ "9-3": {
+  "tete": {
+   "l": "img/m09/m09-c3-v01-parcours-dechet.svg",
+   "d": "img/m09/m09-c3-v01-parcours-dechet-sombre.svg",
+   "w": 720,
+   "h": 825,
+   "alt": "Parcours d’un déchet. Tri à la source → Collecte et transport → Bordereau si requis · Trackdéchets pour les dangereux concernés → Traitement final. La responsabilité du producteur/détenteur ne s’arrête pas à la remise à un tiers.",
+   "legende": "La responsabilité suit le déchet jusqu’au traitement."
+  },
+  "sections": {
+   "Les déchets techniques": [
+    {
+     "l": "img/m09/m09-c3-v02-dechets-techniques-800.webp",
+     "d": "img/m09/m09-c3-v02-dechets-techniques-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Batterie, lampes, extincteur réformé et chiffons souillés séparés au stockage.",
+     "g": "img/m09/m09-c3-v02-dechets-techniques-1600.webp",
+     "legende": "Trier les déchets techniques et vérifier la filière, les contenants et les justificatifs adaptés."
+    }
+   ],
+   "Énergie": [
+    {
+     "l": "img/m09/m09-c3-v03-kwh-m2.svg",
+     "d": "img/m09/m09-c3-v03-kwh-m2-sombre.svg",
+     "w": 720,
+     "h": 708,
+     "alt": "Consommation par m². Exemple : consommation annuelle 1 104 000 kWh, surface 9 600 m², ratio 115 kWh/m²/an.",
+     "legende": "Exemple fictif."
+    }
+   ]
+  }
+ },
+ "9-4": {
+  "tete": {
+   "l": "img/m09/m09-c4-v01-cycle-de-vie.svg",
+   "d": "img/m09/m09-c4-v01-cycle-de-vie-sombre.svg",
+   "w": 720,
+   "h": 792,
+   "alt": "Cycle de vie d’un équipement. Choix et achat → Transport → Usage et maintenance → Reprise → Fin de vie. Distinguer ce que le site maîtrise et ce qu’il influence.",
+   "legende": "Distinguer ce qu’on maîtrise de ce qu’on influence."
+  },
+  "sections": {
+   "Les dates de la transition": [
+    {
+     "l": "img/m09/m09-c4-v02-transition-14001.svg",
+     "d": "img/m09/m09-c4-v02-transition-14001-sombre.svg",
+     "w": 720,
+     "h": 944,
+     "alt": "Transition ISO 14001. 15 avril 2026 : Publication de la nouvelle édition. ; 31 octobre 2027 : À compter de cette date, nouvelles certifications initiales accréditées : édition 2026 uniquement. ; 30 avril 2029 : Date limite de transition de la certification 2015.. Confirmer le calendrier avec son organisme de certification.",
+     "legende": "Confirmer le calendrier avec l’organisme de certification."
+    }
+   ],
+   "Maîtriser ou influencer": [
+    {
+     "l": "img/m09/m09-c4-v03-maitriser-influencer.svg",
+     "d": "img/m09/m09-c4-v03-maitriser-influencer-sombre.svg",
+     "w": 720,
+     "h": 702,
+     "alt": "Maîtriser ou influencer. Maîtriser : Nos gestes, achats et clauses des contrats. ; Influencer : Réparabilité, fourniture de pièces, reprise et fin de vie chez les fournisseurs.. Définir un levier concret et une preuve.",
+     "legende": "Un levier concret, une preuve."
+    }
+   ]
+  }
+ },
+ "9-5": {
+  "tete": {
+   "l": "img/m09/m09-c5-v01-ecoblanchiment.svg",
+   "d": "img/m09/m09-c5-v01-ecoblanchiment-sombre.svg",
+   "w": 720,
+   "h": 1190,
+   "alt": "Floue ou prouvable ?. Bâtiment vert → Consommation de 115 kWh par m² en 2026, méthode jointe ; Zéro déchet → 65 % valorisés sur 18 tonnes, bordereaux à l'appui ; Neutre en carbone → À retirer si elle repose sur la compensation ; publier les émissions et les réductions mesurées. Preuve, date, périmètre. Ne pas revendiquer une neutralité fondée sur la compensation.",
+   "legende": "Preuve, date et périmètre."
+  },
+  "sections": {
+   "Climat": [
+    {
+     "l": "img/m09/m09-c5-v02-emissions.svg",
+     "d": "img/m09/m09-c5-v02-emissions-sombre.svg",
+     "w": 720,
+     "h": 784,
+     "alt": "Trois familles d’émissions. Directes : Gazole consommé, fuites de fluides. ; Énergie achetée : Émissions associées à l’électricité ou à la chaleur achetée. ; Autres indirectes : Achats, déplacements, déchets.. Calcul : donnée d’activité × facteur d’émission compatible.",
+     "legende": "Donnée d’activité et facteur d’émission compatibles."
+    },
+    {
+     "l": "img/m09/m09-c5-v03-attenuer-adapter.svg",
+     "d": "img/m09/m09-c5-v03-attenuer-adapter-sombre.svg",
+     "w": 720,
+     "h": 620,
+     "alt": "Atténuer et s’adapter. Atténuer : Réduire les émissions : consommation, achats, fuites. ; S’adapter : Anticiper chaleur du local technique, sous-sol inondable, tension sur l’eau.. Deux leviers complémentaires.",
+     "legende": "Deux leviers à mener ensemble."
+    }
+   ]
+  }
  }
 }

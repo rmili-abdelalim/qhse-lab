@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="946" viewBox="0 0 720 946" role="img" aria-labelledby="titre description">
+<title id="titre">Groupe froid : lire la plaque</title><desc id="description">12 kg × 2 088 / 1 000 = 25,056 t équivalent CO2. Équipement soumis à contrôle d’étanchéité : 12 mois sans détection, 24 avec.</desc>
+<rect width="720" height="946" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Groupe froid : lire la plaque</text>
+<rect x="24" y="103" width="672" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Charge fictive : 12 kg</text>
+<path d="M360 179 L360 206" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 191.0 L360 206 L369.0 191.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="208" width="672" height="75" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="256.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">PRG : 2 088</text>
+<path d="M360 284 L360 311" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 296.0 L360 311 L369.0 296.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="313" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="361.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">12 × 2 088 ÷ 1 000 = 25,056 t éq.</text>
+<text x="360.0" y="402.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">CO₂</text>
+<rect x="24" y="453" width="672" height="189" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="463" width="652" height="60" rx="14" fill="#173D4D"/>
+<text x="46" y="496" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Gaz de l’annexe I</text>
+<text x="46" y="555" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">5 à moins de 50 t éq. CO₂ ;</text>
+<text x="46" y="596" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">équipement soumis au contrôle.</text>
+<rect x="24" y="660" width="322" height="116" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="185.0" y="708.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Sans détection</text>
+<text x="185.0" y="749.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">: 12 mois</text>
+<rect x="374" y="660" width="322" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="535.0" y="708.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Avec détection</text>
+<text x="535.0" y="749.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">: 24 mois</text>
+<text x="360" y="824" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">UE 2024/573, art. 5 · intervalles</text>
+<text x="360" y="865" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">maximaux. Vérifier exceptions et</text>
+<text x="360" y="906" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">équipement.</text>
+</g></svg>
