@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="983" viewBox="0 0 720 983" role="img" aria-labelledby="titre description">
+<title id="titre">De la question à la décision</title><desc id="description">Démarche : qui/quoi/durée, groupes d’exposition semblable, mesure par une personne ou un organisme compétent, comparaison compatible, actions et nouvelles mesures.</desc>
+<rect width="720" height="983" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">De la question à la décision</text>
+<rect x="24" y="103" width="602" height="116" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="325.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Qui ? À quoi ? Combien de</text>
+<text x="325.0" y="192.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">temps ?</text>
+<path d="M325.0 222 L325.0 251" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 236.0 L325.0 251 L334.0 236.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="253" width="602" height="116" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="325.0" y="301.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Groupes d’exposition</text>
+<text x="325.0" y="342.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">semblable</text>
+<path d="M325.0 372 L325.0 401" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 386.0 L325.0 401 L334.0 386.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="403" width="602" height="75" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="325.0" y="451.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Mesurage compétent</text>
+<path d="M325.0 481 L325.0 510" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 495.0 L325.0 510 L334.0 495.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="512" width="602" height="75" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="325.0" y="560.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Comparer dans la même unité</text>
+<path d="M325.0 590 L325.0 619" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 604.0 L325.0 619 L334.0 604.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="621" width="602" height="75" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="325.0" y="669.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Agir</text>
+<path d="M325.0 699 L325.0 728" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.0 713.0 L325.0 728 L334.0 713.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="730" width="602" height="75" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="325.0" y="778.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Remesurer</text>
+<path d="M626 767 H681 V141 H648" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M648 141 L626 141" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M641.0 132.0 L626 141 L641.0 150.0" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="839" width="672" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="887.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Vérifier l’efficacité dans le travail</text>
+<text x="360.0" y="928.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">réel.</text>
+</g></svg>

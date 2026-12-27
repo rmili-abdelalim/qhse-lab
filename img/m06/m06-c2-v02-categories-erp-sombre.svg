@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1098" viewBox="0 0 720 1098" role="img" aria-labelledby="titre description">
+<title id="titre">Catégories et groupes ERP</title><desc id="description">Catégories 1 à 4 et cinquième catégorie ; premier groupe catégories 1–4, deuxième groupe catégorie 5, sous le seuil du type.</desc>
+<rect width="720" height="1098" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Catégories et groupes ERP</text>
+<text x="24" y="133" font-size="34" font-weight="700" text-anchor="start" fill="#75D1EC">Premier groupe</text>
+<rect x="24" y="155" width="122" height="112" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="85.0" y="224.3" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">1re</text>
+<rect x="158" y="155" width="538" height="112" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="427.0" y="222.2" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Plus de 1 500 personnes</text>
+<rect x="24" y="279" width="122" height="112" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="85.0" y="348.3" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">2e</text>
+<rect x="158" y="279" width="538" height="112" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="427.0" y="346.2" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">701 à 1 500 personnes</text>
+<rect x="24" y="403" width="122" height="112" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="85.0" y="472.3" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">3e</text>
+<rect x="158" y="403" width="538" height="112" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="427.0" y="470.2" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">301 à 700 personnes</text>
+<rect x="24" y="527" width="122" height="112" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="85.0" y="596.3" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">4e</text>
+<rect x="158" y="527" width="538" height="112" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="427.0" y="573.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">300 ou moins, hors 5e</text>
+<text x="427.0" y="614.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">catégorie</text>
+<text x="24" y="681" font-size="34" font-weight="700" text-anchor="start" fill="#C3ABFA">Deuxième groupe</text>
+<rect x="24" y="703" width="122" height="128" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="85.0" y="780.3" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">5e</text>
+<rect x="158" y="703" width="538" height="128" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="427.0" y="778.2" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Public sous le seuil du type</text>
+<rect x="24" y="853" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="901.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Effectif à calculer selon les règles</text>
+<text x="360.0" y="942.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">du type.</text>
+<text x="360" y="1017" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Principe de classement · R143-19 et GN</text>
+<text x="360" y="1058" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">1</text>
+</g></svg>

@@ -20,6 +20,8 @@ La consigne de sécurité incendie est obligatoire dans les établissements de l
 ## Évacuer tout le monde
 Prévois les personnes à mobilité réduite, malentendantes, malvoyantes, les visiteurs et le travail isolé : guides désignés, espaces d'attente sécurisés connus des secours, recensement. Un exercice sert à découvrir des blocages, pas à obtenir un bon chrono.
 
+Un espace d’attente sécurisé ne compte que s’il est prévu dans la stratégie d’évacuation et vérifié (articles GN 8 et CO 57) : un local fermé ou vitré n’en est pas un par défaut.
+
 ## La cellule de crise
 @tab Fonctions à tenir. Une personne peut en tenir plusieurs sur un petit site.
 Fonction | Mission

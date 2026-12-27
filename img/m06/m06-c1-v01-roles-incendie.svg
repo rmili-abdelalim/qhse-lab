@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1606" viewBox="0 0 720 1606" role="img" aria-labelledby="titre description">
+<title id="titre">Qui fait quoi en incendie</title><desc id="description">Acteurs distincts : employeur, exploitant ERP, mandataire sécurité IGH, SSIAP 1, 2 et 3, chargé de sécurité.</desc>
+<rect width="720" height="1606" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Qui fait quoi en incendie</text>
+<rect x="24" y="103" width="672" height="75" rx="22" fill="#17344B"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">Responsabilités et missions</text>
+<path d="M42 254 H80" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="254" r="7" fill="#006886"/>
+<rect x="80" y="206" width="616" height="147" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="216" width="596" height="59" rx="14" fill="#E5F4F8"/>
+<text x="102" y="249" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Employeur</text>
+<text x="102" y="312" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Prévenir les risques au travail.</text>
+<path d="M42 414 H80" fill="none" stroke="#6C48A2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="414" r="7" fill="#6C48A2"/>
+<rect x="80" y="366" width="616" height="147" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="376" width="596" height="59" rx="14" fill="#F2EBFA"/>
+<text x="102" y="409" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Exploitant ERP</text>
+<text x="102" y="472" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Exploitation et respect des règles.</text>
+<path d="M42 574 H80" fill="none" stroke="#A34E14" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="574" r="7" fill="#A34E14"/>
+<rect x="80" y="526" width="616" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="536" width="596" height="59" rx="14" fill="#FFF0E1"/>
+<text x="102" y="569" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Mandataire sécurité IGH</text>
+<text x="102" y="632" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Interface et missions prévues pour</text>
+<text x="102" y="673" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">l’IGH.</text>
+<path d="M42 775 H80" fill="none" stroke="#206B4B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="775" r="7" fill="#206B4B"/>
+<rect x="80" y="727" width="616" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="737" width="596" height="59" rx="14" fill="#E5F3EA"/>
+<text x="102" y="770" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">SSIAP 1</text>
+<text x="102" y="833" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Agent : prévention et intervention</text>
+<text x="102" y="874" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">dans ses missions.</text>
+<path d="M42 976 H80" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="976" r="7" fill="#006886"/>
+<rect x="80" y="928" width="616" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="938" width="596" height="59" rx="14" fill="#E5F4F8"/>
+<text x="102" y="971" font-size="32" font-weight="700" text-anchor="start" fill="#006886">SSIAP 2</text>
+<text x="102" y="1034" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Chef d’équipe : encadrement du</text>
+<text x="102" y="1075" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">service opérationnel.</text>
+<path d="M42 1177 H80" fill="none" stroke="#6C48A2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="1177" r="7" fill="#6C48A2"/>
+<rect x="80" y="1129" width="616" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="1139" width="596" height="59" rx="14" fill="#F2EBFA"/>
+<text x="102" y="1172" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">SSIAP 3</text>
+<text x="102" y="1235" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Chef de service : management et</text>
+<text x="102" y="1276" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">conseil.</text>
+<path d="M42 1378 H80" fill="none" stroke="#A34E14" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="1378" r="7" fill="#A34E14"/>
+<rect x="80" y="1330" width="616" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="1340" width="596" height="59" rx="14" fill="#FFF0E1"/>
+<text x="102" y="1373" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Chargé de sécurité</text>
+<text x="102" y="1436" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Intitulé d’entreprise, sans</text>
+<text x="102" y="1477" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">prérogatives automatiques SSIAP.</text>
+<path d="M42 178 V1378" fill="none" stroke="#465B6C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="1566" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Principe · arrêté du 2 mai 2005</text>
+</g></svg>

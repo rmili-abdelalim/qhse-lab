@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1156" viewBox="0 0 720 1156" role="img" aria-labelledby="titre description">
+<title id="titre">Contact accidentel avec du sang</title><desc id="description">Conduite immédiate en cas de piqûre, coupure ou projection sur peau lésée ou muqueuse : ne pas faire saigner ; laver, rincer et désinfecter la peau ; rincer abondamment la muqueuse ; avis médical urgent.</desc>
+<rect width="720" height="1156" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Contact accidentel avec du</text>
+<text x="360" y="96" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">sang</text>
+<rect x="24" y="148" width="672" height="75" rx="22" fill="#DCECF8"/>
+<text x="360.0" y="196.7" font-size="32" font-weight="700" text-anchor="middle" fill="#142D42">Selon le type de contact</text>
+<rect x="24" y="251" width="672" height="229" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="261" width="652" height="59" rx="14" fill="#173D4D"/>
+<text x="46" y="294" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Piqûre, coupure ou peau lésée</text>
+<text x="46" y="357" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Ne pas faire saigner. Laver eau +</text>
+<text x="46" y="398" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">savon, rincer, désinfecter selon</text>
+<text x="46" y="439" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">protocole (au moins 5 min).</text>
+<rect x="24" y="495" width="672" height="188" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="505" width="652" height="59" rx="14" fill="#352B50"/>
+<text x="46" y="538" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Œil ou bouche</text>
+<text x="46" y="601" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Rincer abondamment à l’eau ou au</text>
+<text x="46" y="642" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">sérum physiologique (au moins 5 min).</text>
+<path d="M360 683 L360 703" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 688.0 L360 703 L369.0 688.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="705" width="672" height="229" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="715" width="652" height="59" rx="14" fill="#4B3427"/>
+<text x="46" y="748" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Avis médical en urgence</text>
+<text x="46" y="811" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Ne pas attendre ; le médecin évalue le</text>
+<text x="46" y="852" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">risque et décide du traitement</text>
+<text x="46" y="893" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">éventuel.</text>
+<rect x="24" y="952" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="1000.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Signaler l’accident selon la</text>
+<text x="360.0" y="1041.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">procédure du site.</text>
+<text x="360" y="1116" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">INRS · conduite immédiate AES</text>
+</g></svg>

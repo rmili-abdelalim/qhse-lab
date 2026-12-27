@@ -64,14 +64,14 @@ Au gymnase d'entreprise, l'eau chaude des douches est tiède depuis deux semaine
 ## En ERP : secours à personne et liquides biologiques
 L'agent SSIAP porte les premiers secours. La trousse contient des gants à usage unique, une protection des yeux, de quoi ventiler une victime avec une barrière, un désinfectant et un sac pour les déchets souillés.
 
-Après un contact avec du sang (piqûre, coupure, projection) : ne pas faire saigner, nettoyer à l'eau et au savon puis désinfecter la plaie ; rincer abondamment les yeux ou la bouche. Obtenir un avis médical en urgence. Le médecin évalue le risque (VIH, hépatites B et C) et décide d'un traitement post-exposition lorsqu'il est indiqué : idéalement dans les 4 heures, et au plus tard dans les 48 heures pour le VIH. Passé ce délai, on consulte quand même pour le suivi.
+Après un contact avec du sang (piqûre, coupure, projection) : ne pas faire saigner, sur la peau lésée, nettoyer immédiatement à l'eau et au savon, rincer, puis désinfecter selon le protocole pendant au moins 5 minutes ; sur une muqueuse (yeux, bouche), rincer abondamment au sérum physiologique ou à l'eau pendant au moins 5 minutes, sans désinfectant cutané. Obtenir un avis médical en urgence, sans attendre. Le médecin évalue le risque (VIH, hépatites B et C) et décide d'un traitement post-exposition lorsqu'il est indiqué : idéalement dans les 4 heures, et au plus tard dans les 48 heures pour le VIH. Passé ce délai, on consulte quand même pour le suivi.
 
 ## Livrable professionnel
 @liv Conduite à tenir en cas d'exposition au sang, exemple rempli
 Entreprise : Tertiaire du Canal (fictive), poste de sécurité
 À afficher au poste, avec les numéros à jour
 Étape | Geste | Qui | Délai
-Soins immédiats | Sans faire saigner : eau et savon, puis désinfection ; yeux ou bouche : rincer abondamment | La personne exposée | Tout de suite
+Soins immédiats | Sans faire saigner : peau, eau et savon, rinçage, désinfection 5 min au moins ; yeux ou bouche : rinçage 5 min au moins, sans désinfectant cutané | La personne exposée | Tout de suite
 Alerte | Prévenir le chef de poste, appeler le 15 | Personne exposée ou binôme | Tout de suite
 Avis médical urgent | Urgences ou service désigné ; évaluation du risque et traitement post-exposition si indiqué | Personne exposée, aidée du chef de poste | Idéalement dans les 4 h, au plus tard dans les 48 h
 Trace | Déclaration d'accident et information du service de santé | Employeur | 48 heures pour la déclaration

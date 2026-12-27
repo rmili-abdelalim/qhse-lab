@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1024" viewBox="0 0 720 1024" role="img" aria-labelledby="titre description">
+<title id="titre">Exercices semestriels</title><desc id="description">Arbre : plus de 50 personnes réunies habituellement ou manipulation et mise en œuvre de matières inflammables visées ; consigne, essais et exercices au moins semestriels. Sinon instructions d’évacuation. ERP et IGH ont leurs propres règles.</desc>
+<rect width="720" height="1024" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Exercices semestriels</text>
+<rect x="24" y="103" width="672" height="198" rx="22" fill="#17344B"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">Plus de 50 personnes</text>
+<text x="360.0" y="192.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">habituellement ou matières</text>
+<text x="360.0" y="233.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">inflammables visées manipulées et</text>
+<text x="360.0" y="274.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">mises en œuvre ?</text>
+<path d="M360 301 V326 H185 V361" fill="none" stroke="#206B4B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360 326 H535 V361" fill="none" stroke="#A34E14" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="361" width="322" height="75" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="185.0" y="409.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Oui</text>
+<rect x="374" y="361" width="322" height="75" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="535.0" y="409.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Non</text>
+<rect x="24" y="452" width="322" height="309" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="462" width="302" height="98" rx="14" fill="#E5F3EA"/>
+<text x="46" y="495" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Consigne</text>
+<text x="46" y="534" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">incendie</text>
+<text x="46" y="597" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Essais et</text>
+<text x="46" y="638" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">exercices au</text>
+<text x="46" y="679" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">moins tous les 6</text>
+<text x="46" y="720" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">mois.</text>
+<rect x="374" y="452" width="322" height="309" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="384" y="462" width="302" height="59" rx="14" fill="#FFF0E1"/>
+<text x="396" y="495" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Instructions</text>
+<text x="396" y="558" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Évacuation</text>
+<text x="396" y="599" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">organisée ;</text>
+<text x="396" y="640" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">exercices</text>
+<text x="396" y="681" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">conseillés.</text>
+<rect x="24" y="779" width="672" height="116" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<text x="360.0" y="827.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">En ERP / IGH : exigences propres à</text>
+<text x="360.0" y="868.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">vérifier.</text>
+<text x="360" y="943" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Principe · R4227-34, R4227-37 et</text>
+<text x="360" y="984" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">R4227-39</text>
+</g></svg>

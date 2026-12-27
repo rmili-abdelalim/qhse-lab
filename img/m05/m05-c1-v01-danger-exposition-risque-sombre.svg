@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="870" viewBox="0 0 720 870" role="img" aria-labelledby="titre description">
+<title id="titre">Danger, exposition, risque</title><desc id="description">Trois notions et exemple : produit en circuit étanche, exposition faible en fonctionnement normal mais potentiellement forte en maintenance ou fuite.</desc>
+<rect width="720" height="870" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Danger, exposition, risque</text>
+<rect x="24" y="103" width="672" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="59" rx="14" fill="#4B3427"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Danger</text>
+<text x="46" y="209" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Propriété dangereuse du produit.</text>
+<path d="M360 253 L360 280" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 265.0 L360 280 L369.0 265.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="282" width="672" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="292" width="652" height="59" rx="14" fill="#173D4D"/>
+<text x="46" y="325" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Exposition</text>
+<text x="46" y="388" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Inhalation · peau ou yeux · ingestion.</text>
+<path d="M360 432 L360 459" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 444.0 L360 459 L369.0 444.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="461" width="672" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="471" width="652" height="59" rx="14" fill="#352B50"/>
+<text x="46" y="504" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Risque</text>
+<text x="46" y="567" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Danger et exposition combinés.</text>
+<rect x="24" y="644" width="672" height="198" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="692.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Circuit étanche : exposition réduite</text>
+<text x="360.0" y="733.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">en marche normale,</text>
+<text x="360.0" y="774.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">potentiellement forte en fuite ou</text>
+<text x="360.0" y="815.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">maintenance.</text>
+</g></svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="964" viewBox="0 0 720 964" role="img" aria-labelledby="titre description">
+<title id="titre">Incident, urgence, crise</title><desc id="description">Trois niveaux de gestion pouvant se cumuler, déclencheurs d’escalade liés à l’impact humain, essentiel, médiatique, environnemental et à la durée.</desc>
+<rect width="720" height="964" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Incident, urgence, crise</text>
+<rect x="24" y="103" width="672" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="59" rx="14" fill="#E5F4F8"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Incident</text>
+<text x="46" y="209" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Sécurité et technique traitent le</text>
+<text x="46" y="250" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">constat.</text>
+<rect x="24" y="307" width="672" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="317" width="652" height="59" rx="14" fill="#FFF0E1"/>
+<text x="46" y="350" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Urgence</text>
+<text x="46" y="413" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Appliquer la consigne ; alerter sans</text>
+<text x="46" y="454" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">délai les secours si nécessaire.</text>
+<rect x="24" y="511" width="672" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="521" width="652" height="59" rx="14" fill="#F2EBFA"/>
+<text x="46" y="554" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Crise</text>
+<text x="46" y="617" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Mobiliser la cellule de direction et</text>
+<text x="46" y="658" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">coordonner.</text>
+<rect x="24" y="719" width="672" height="157" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="767.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Critères : personnes, activité</text>
+<text x="360.0" y="808.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">essentielle, médias, pollution,</text>
+<text x="360.0" y="849.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">durée.</text>
+<text x="360" y="924" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Principe · niveaux cumulables</text>
+</g></svg>

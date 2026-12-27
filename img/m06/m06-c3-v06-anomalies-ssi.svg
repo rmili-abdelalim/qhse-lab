@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1046" viewBox="0 0 720 1046" role="img" aria-labelledby="titre description">
+<title id="titre">Qualifier une anomalie SSI</title><desc id="description">Grille pédagogique en trois niveaux : critique, majeur, mineur avec réponses adaptées ; en cas de doute, classer au-dessus.</desc>
+<rect width="720" height="1046" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Qualifier une anomalie SSI</text>
+<rect x="24" y="103" width="672" height="229" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="59" rx="14" fill="#FFF0E1"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Critique</text>
+<text x="46" y="209" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Protection majeure perdue : alerter la</text>
+<text x="46" y="250" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">direction ; mesures immédiates ou</text>
+<text x="46" y="291" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">restriction.</text>
+<rect x="24" y="348" width="672" height="229" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="358" width="652" height="59" rx="14" fill="#F2EBFA"/>
+<text x="46" y="391" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Majeur</text>
+<text x="46" y="454" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Protection partielle : mesures</text>
+<text x="46" y="495" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">adaptées sans délai et dépannage</text>
+<text x="46" y="536" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">daté.</text>
+<rect x="24" y="593" width="672" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="603" width="652" height="59" rx="14" fill="#E5F4F8"/>
+<text x="46" y="636" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Mineur</text>
+<text x="46" y="699" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Sans perte de fonction : traitement</text>
+<text x="46" y="740" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">planifié.</text>
+<rect x="24" y="801" width="672" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="849.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">En cas de doute, classer</text>
+<text x="360.0" y="890.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">au-dessus.</text>
+<text x="360" y="965" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Grille pédagogique · pas un classement</text>
+<text x="360" y="1006" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">réglementaire</text>
+</g></svg>

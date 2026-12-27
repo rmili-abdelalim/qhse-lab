@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="747" viewBox="0 0 720 747" role="img" aria-labelledby="titre description">
+<title id="titre">Source, trajet, personne</title><desc id="description">Prévention du bruit : d’abord source, puis propagation, enfin protection individuelle.</desc>
+<rect width="720" height="747" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Source, trajet, personne</text>
+<rect x="24" y="103" width="672" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="59" rx="14" fill="#1D433A"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">Source</text>
+<text x="46" y="209" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Choisir une machine moins bruyante.</text>
+<path d="M360 253 L360 280" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 265.0 L360 280 L369.0 265.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="282" width="672" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="292" width="652" height="59" rx="14" fill="#173D4D"/>
+<text x="46" y="325" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Trajet</text>
+<text x="46" y="388" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Capotage ou traitement acoustique.</text>
+<path d="M360 432 L360 459" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 444.0 L360 459 L369.0 444.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="461" width="672" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="471" width="652" height="59" rx="14" fill="#352B50"/>
+<text x="46" y="504" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">Personne</text>
+<text x="46" y="567" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Protecteurs auditifs adaptés.</text>
+<rect x="24" y="644" width="672" height="75" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="692.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">La protection collective en priorité.</text>
+</g></svg>

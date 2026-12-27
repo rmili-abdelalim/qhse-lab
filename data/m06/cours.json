@@ -546,6 +546,10 @@
     "x": "La classe d'un IGH dépend de l'usage : GHW pour les bureaux, GHA pour l'habitation, GHO pour l'hôtellerie, GHU pour les établissements sanitaires, GHR pour l'enseignement, entre autres. Au-delà de 200 mètres, on parle d'immeuble de très grande hauteur. L'objectif est de contenir le feu et de permettre aux occupants de rester protégés ou d'évacuer par zones : compartiments, dispositifs d'accès des secours et organisation permanente."
    },
    {
+    "t": "p",
+    "x": "La hauteur se mesure depuis le point du sol le plus haut utilisable par les engins des services de secours et de lutte contre l’incendie (article R146-3)."
+   },
+   {
     "t": "h",
     "x": "Bureaux en IGH : GHW1 et GHW2"
    },
@@ -678,6 +682,10 @@
    {
     "t": "p",
     "x": "L'article permet de modifier la fréquence dans certaines conditions, par exemple par arrêté du maire ou du préfet après avis de la commission. Les autres types ont leur propre ligne : consulte le tableau officiel."
+   },
+   {
+    "t": "p",
+    "x": "Trois précisions de l'article GE 4. Paragraphe 2 : pour un ensemble de bâtiments relevant de l'article GN 3, on retient la périodicité la plus courte. Paragraphe 3 : pour un établissement sans hébergement, après deux avis favorables et sous les conditions du texte, la commission peut proposer d'allonger le délai, jusqu'à 5 ans. Paragraphe 4 : le maire ou le préfet peut modifier la fréquence par arrêté, après avis de la commission."
    },
    {
     "t": "h",
@@ -1000,6 +1008,10 @@
     "x": "La détection automatique découpe le bâtiment en zones ; la mise en sécurité en découpe d'autres, pour l'alarme, le compartimentage et le désenfumage. Ces découpages ne coïncident pas toujours : le tableau de corrélation, ou scénario, dit quelle détection commande quoi."
    },
    {
+    "t": "p",
+    "x": "Ces découpages s’emboîtent : une zone de diffusion d’alarme (ZA) englobe une ou plusieurs zones de mise en sécurité (ZS), et une zone de mise en sécurité recouvre une ou plusieurs zones de détection (ZD) (articles MS 54 et MS 55)."
+   },
+   {
     "t": "h",
     "x": "Le désenfumage"
    },
@@ -1033,7 +1045,7 @@
      [
       "Majeur",
       "Une zone de détection en dérangement, une porte asservie qui ne se ferme pas",
-      "Compensation le jour même, dépannage daté",
+      "Compensation sans délai, dépannage daté",
       "Chef de service et mainteneur"
      ],
      [
@@ -1048,6 +1060,10 @@
    {
     "t": "p",
     "x": "En cas de doute, classe au niveau supérieur puis reclasse après constat. Un même défaut mineur qui revient trois fois devient un sujet de pilotage : cause à rechercher avec le mainteneur."
+   },
+   {
+    "t": "p",
+    "x": "Les mesures de protection ne sont jamais retardées en attendant une visite ou une réparation."
    },
    {
     "t": "h",
@@ -1393,6 +1409,10 @@
     "legende": "Exemples de mesures, à adapter à l'analyse."
    },
    {
+    "t": "p",
+    "x": "Si une protection indispensable ne peut pas être compensée, on revoit tout de suite l’activité et les conditions d’ouverture : des rondes ne suffisent pas forcément."
+   },
+   {
     "t": "h",
     "x": "Vérifications réglementaires en ERP"
    },
@@ -1440,6 +1460,10 @@
    {
     "t": "p",
     "x": "Entretien et vérification sont deux choses : le mainteneur répare, le vérificateur constate. En IGH et dans les lieux de travail, d'autres périodicités s'appliquent ; l'électricité d'un lieu de travail est par exemple vérifiée selon ses propres textes."
+   },
+   {
+    "t": "p",
+    "x": "La ligne hebdomadaire (MS 69) porte sur le fonctionnement de l’installation et des alimentations de sécurité ; ce n’est pas un essai un par un de tous les dispositifs."
    },
    {
     "t": "h",
@@ -1771,6 +1795,10 @@
    {
     "t": "p",
     "x": "Prévois les personnes à mobilité réduite, malentendantes, malvoyantes, les visiteurs et le travail isolé : guides désignés, espaces d'attente sécurisés connus des secours, recensement. Un exercice sert à découvrir des blocages, pas à obtenir un bon chrono."
+   },
+   {
+    "t": "p",
+    "x": "Un espace d’attente sécurisé ne compte que s’il est prévu dans la stratégie d’évacuation et vérifié (articles GN 8 et CO 57) : un local fermé ou vitré n’en est pas un par défaut."
    },
    {
     "t": "h",

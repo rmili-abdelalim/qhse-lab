@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="861" viewBox="0 0 720 861" role="img" aria-labelledby="titre description">
+<title id="titre">Quatre familles d’accidents</title><desc id="description">Quatre familles de risque avec mesures : électricité/habilitation, machines/protecteurs, chutes/éviter la hauteur, circulation/séparation.</desc>
+<rect width="720" height="861" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Quatre familles d’accidents</text>
+<rect x="24" y="103" width="672" height="75" rx="22" fill="#17344B"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">Avant d’intervenir</text>
+<path d="M42 254 H80" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="254" r="7" fill="#006886"/>
+<rect x="80" y="206" width="616" height="147" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="216" width="596" height="59" rx="14" fill="#E5F4F8"/>
+<text x="102" y="249" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Électricité</text>
+<text x="102" y="312" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Habilitation adaptée à l’opération.</text>
+<path d="M42 414 H80" fill="none" stroke="#6C48A2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="414" r="7" fill="#6C48A2"/>
+<rect x="80" y="366" width="616" height="147" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="376" width="596" height="59" rx="14" fill="#F2EBFA"/>
+<text x="102" y="409" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Machines</text>
+<text x="102" y="472" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Protecteurs en place.</text>
+<path d="M42 574 H80" fill="none" stroke="#A34E14" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="574" r="7" fill="#A34E14"/>
+<rect x="80" y="526" width="616" height="147" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="536" width="596" height="59" rx="14" fill="#FFF0E1"/>
+<text x="102" y="569" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Chutes</text>
+<text x="102" y="632" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Éviter de monter.</text>
+<path d="M42 734 H80" fill="none" stroke="#206B4B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="734" r="7" fill="#206B4B"/>
+<rect x="80" y="686" width="616" height="147" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="696" width="596" height="59" rx="14" fill="#E5F3EA"/>
+<text x="102" y="729" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Circulation</text>
+<text x="102" y="792" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Séparer piétons et véhicules.</text>
+<path d="M42 178 V734" fill="none" stroke="#465B6C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

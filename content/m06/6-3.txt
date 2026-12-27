@@ -32,6 +32,8 @@ Dispositifs actionnés de sécurité | Agir : portes, clapets, volets | Position
 
 La détection automatique découpe le bâtiment en zones ; la mise en sécurité en découpe d'autres, pour l'alarme, le compartimentage et le désenfumage. Ces découpages ne coïncident pas toujours : le tableau de corrélation, ou scénario, dit quelle détection commande quoi.
 
+Ces découpages s’emboîtent : une zone de diffusion d’alarme (ZA) englobe une ou plusieurs zones de mise en sécurité (ZS), et une zone de mise en sécurité recouvre une ou plusieurs zones de détection (ZD) (articles MS 54 et MS 55).
+
 ## Le désenfumage
 Il extrait une partie des fumées en début d'incendie pour garder les cheminements praticables, limiter la propagation et aider les secours. Il est naturel (amenées d'air et exutoires) ou mécanique (ventilateurs, volets). Une amenée d'air bouchée ou un volet bloqué peuvent suffire à l'inefficacité. En ERP, l'instruction technique n° 246 sert de référence de conception.
 
@@ -41,10 +43,12 @@ Au poste, tous les voyants n'ont pas le même sens. La priorité se juge sur la 
 @tab Grille de qualification, convention pédagogique QHSE Lab.
 Niveau | Exemples | Réaction | Qui sait
 Critique | SSI hors service, alarme générale impossible, désenfumage d'une zone occupée inopérant | Mesures compensatoires immédiates, restriction ou fermeture envisagée | Direction et exploitant tout de suite
-Majeur | Une zone de détection en dérangement, une porte asservie qui ne se ferme pas | Compensation le jour même, dépannage daté | Chef de service et mainteneur
+Majeur | Une zone de détection en dérangement, une porte asservie qui ne se ferme pas | Compensation sans délai, dépannage daté | Chef de service et mainteneur
 Mineur | Voyant de synthèse, étiquette manquante, sans perte de fonction | Traitement planifié | Suivi ordinaire
 
 En cas de doute, classe au niveau supérieur puis reclasse après constat. Un même défaut mineur qui revient trois fois devient un sujet de pilotage : cause à rechercher avec le mainteneur.
+
+Les mesures de protection ne sont jamais retardées en attendant une visite ou une réparation.
 
 ## Désenfumage indisponible
 Identifie la zone, le type (naturel ou mécanique), ce qui manque (amenée d'air, volet, ventilateur, commande, alimentation) et les personnes concernées. Puis décide : réduire l'effectif, fermer la zone, suspendre les travaux à risque. Une commande manuelle qui fonctionne ne prouve pas que le scénario automatique fonctionne, et l'inverse est vrai aussi. La levée exige un essai complet du scénario touché et une mention signée au registre.

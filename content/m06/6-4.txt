@@ -31,6 +31,8 @@ Détection d'une zone | Peut-on encore détecter et alerter à temps ? | Ronde c
 Alarme générale | Comment faire évacuer ? | Moyen de diffusion de remplacement testé, effectif réparti, sinon fermeture
 Désenfumage d'une circulation | Les personnes peuvent-elles encore sortir ? | Réduction d'effectif, fermeture de la zone, réparation urgente
 
+Si une protection indispensable ne peut pas être compensée, on revoit tout de suite l’activité et les conditions d’ouverture : des rondes ne suffisent pas forcément.
+
 ## Vérifications réglementaires en ERP
 @tab Repères pour les quatre premières catégories. Le type d'établissement et les prescriptions peuvent ajouter des obligations.
 Équipement | Fréquence | Texte
@@ -42,6 +44,8 @@ Désenfumage | Chaque année ; tous les 3 ans par organisme agréé si mécaniqu
 Extincteurs | Vérification annuelle, révision tous les 10 ans | MS 38
 
 Entretien et vérification sont deux choses : le mainteneur répare, le vérificateur constate. En IGH et dans les lieux de travail, d'autres périodicités s'appliquent ; l'électricité d'un lieu de travail est par exemple vérifiée selon ses propres textes.
+
+La ligne hebdomadaire (MS 69) porte sur le fonctionnement de l’installation et des alimentations de sécurité ; ce n’est pas un essai un par un de tous les dispositifs.
 
 ## Suivre un prestataire
 Contrat clair (périmètre, délais d'intervention, astreinte), qualification des intervenants, accueil et consignes, rapport après chaque passage, réserves numérotées, preuve de levée. Indicateurs : délai de dépannage, réserves ouvertes, visites faites à la date prévue. Une signature au bas d'un rapport non lu ne vaut pas contrôle.

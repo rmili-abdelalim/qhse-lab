@@ -618,5 +618,404 @@
     }
    ]
   }
+ },
+ "5-1": {
+  "tete": {
+   "l": "img/m05/m05-c1-v01-danger-exposition-risque.svg",
+   "d": "img/m05/m05-c1-v01-danger-exposition-risque-sombre.svg",
+   "w": 720,
+   "h": 870,
+   "alt": "Trois notions et exemple : produit en circuit étanche, exposition faible en fonctionnement normal mais potentiellement forte en maintenance ou fuite.",
+   "legende": "Le danger vient du produit ; le risque dépend aussi de l’exposition."
+  },
+  "sections": {
+   "Lire l'étiquette et la fiche de données de sécurité": [
+    {
+     "l": "img/m05/m05-c1-v02-lire-fds.svg",
+     "d": "img/m05/m05-c1-v02-lire-fds-sombre.svg",
+     "w": 720,
+     "h": 961,
+     "alt": "Fiche de données de sécurité en 16 rubriques ; repères 2, 4, 5, 6, 7, 8 et 10 utiles pour l’action.",
+     "legende": "Format de la FDS : REACH, annexe II. La fiche se lit en entier."
+    }
+   ],
+   "L'ordre des actions": [
+    {
+     "l": "img/m05/m05-c1-v03-ordre-des-actions.svg",
+     "d": "img/m05/m05-c1-v03-ordre-des-actions-sombre.svg",
+     "w": 720,
+     "h": 1110,
+     "alt": "Priorité à suppression et substitution, confinement, captage, limitation de l’exposition, protections individuelles et formation/contrôle.",
+     "legende": "Agir sur le produit et le procédé avant d’équiper la personne."
+    },
+    {
+     "l": "img/m05/m05-c1-v04-captage-source-800.webp",
+     "d": "img/m05/m05-c1-v04-captage-source-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Deux scènes : opérateur près d’un bac ouvert ; bac couvert avec bras d’aspiration et opérateur équipé.",
+     "g": "img/m05/m05-c1-v04-captage-source-1600.webp",
+     "legende": "Capter au plus près de la source ; fermer le procédé si possible. Vapeurs symboliques, parfois invisibles ; EPI adaptés au produit."
+    }
+   ]
+  }
+ },
+ "5-2": {
+  "tete": {
+   "l": "img/m05/m05-c2-v01-source-trajet-personne.svg",
+   "d": "img/m05/m05-c2-v01-source-trajet-personne-sombre.svg",
+   "w": 720,
+   "h": 747,
+   "alt": "Prévention du bruit : d’abord source, puis propagation, enfin protection individuelle.",
+   "legende": "La source d’abord, la personne en dernier."
+  },
+  "sections": {
+   "Le bruit": [
+    {
+     "l": "img/m05/m05-c2-v02-seuils-bruit.svg",
+     "d": "img/m05/m05-c2-v02-seuils-bruit-sombre.svg",
+     "w": 720,
+     "h": 1064,
+     "alt": "Trois valeurs quotidiennes sur huit heures et valeurs de crête : 80/135, 85/137, 87/140. Les protecteurs sont pris en compte uniquement pour la limite.",
+     "legende": "L’atténuation des protecteurs ne compte que pour la valeur limite."
+    }
+   ],
+   "En ERP : surveiller sans s'exposer": [
+    {
+     "l": "img/m05/m05-c2-v03-chaleur-poste-800.webp",
+     "d": "img/m05/m05-c2-v03-chaleur-poste-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Poste de sécurité avec store, ventilation, eau et deux agents pendant une relève.",
+     "g": "img/m05/m05-c2-v03-chaleur-poste-1600.webp",
+     "legende": "Chaleur : protéger le poste, permettre l’accès à l’eau et organiser les relèves selon le risque."
+    }
+   ]
+  }
+ },
+ "5-3": {
+  "tete": {
+   "l": "img/m05/m05-c3-v01-chaine-transmission.svg",
+   "d": "img/m05/m05-c3-v01-chaine-transmission-sombre.svg",
+   "w": 720,
+   "h": 833,
+   "alt": "Cinq maillons : réservoir, porte de sortie, transmission, entrée, personne exposée. Rechercher un maillon à rompre.",
+   "legende": "Rompre un maillon suffit parfois ; on choisit le plus sûr."
+  },
+  "sections": {
+   "En ERP : secours à personne et liquides biologiques": [
+    {
+     "l": "img/m05/m05-c3-v02-contact-sang.svg",
+     "d": "img/m05/m05-c3-v02-contact-sang-sombre.svg",
+     "w": 720,
+     "h": 1156,
+     "alt": "Conduite immédiate en cas de piqûre, coupure ou projection sur peau lésée ou muqueuse : ne pas faire saigner ; laver, rincer et désinfecter la peau ; rincer abondamment la muqueuse ; avis médical urgent.",
+     "legende": "Repère pédagogique : suivre le protocole du site et l’avis médical."
+    },
+    {
+     "l": "img/m05/m05-c3-v03-trousse-secours-800.webp",
+     "d": "img/m05/m05-c3-v03-trousse-secours-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Gants, lunettes, masque de ventilation, flacon de désinfectant et sac pour déchets souillés.",
+     "g": "img/m05/m05-c3-v03-trousse-secours-1600.webp",
+     "legende": "Exemples de protections du secouriste ; trousse adaptée au site, non exhaustive. Les objets piquants nécessitent un collecteur approprié."
+    }
+   ]
+  }
+ },
+ "5-4": {
+  "tete": {
+   "l": "img/m05/m05-c4-v01-quatre-familles.svg",
+   "d": "img/m05/m05-c4-v01-quatre-familles-sombre.svg",
+   "w": 720,
+   "h": 861,
+   "alt": "Quatre familles de risque avec mesures : électricité/habilitation, machines/protecteurs, chutes/éviter la hauteur, circulation/séparation.",
+   "legende": "La prévention se joue avant l’intervention."
+  },
+  "sections": {
+   "La consignation": [
+    {
+     "l": "img/m05/m05-c4-v02-consignation.svg",
+     "d": "img/m05/m05-c4-v02-consignation-sombre.svg",
+     "w": 720,
+     "h": 975,
+     "alt": "Cinq opérations de principe : séparation, condamnation, identification, vérification d’absence de tension, mise à la terre et en court-circuit lorsque requise. Réservé aux personnes habilitées.",
+     "legende": "Réservé aux personnes habilitées. Ce n’est pas un mode opératoire."
+    }
+   ],
+   "Les chutes": [
+    {
+     "l": "img/m05/m05-c4-v03-ordre-hauteur-800.webp",
+     "d": "img/m05/m05-c4-v03-ordre-hauteur-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Trois vignettes : intervention depuis le sol avec perche ; plate-forme munie de garde-corps et plinthe ; escabeau vide barré.",
+     "g": "img/m05/m05-c4-v03-ordre-hauteur-1600.webp",
+     "legende": "Éviter la hauteur ; privilégier la protection collective. Escabeau comme poste de travail interdit sauf exceptions strictes de R4323-63."
+    }
+   ]
+  }
+ },
+ "5-5": {
+  "tete": {
+   "l": "img/m05/m05-c5-v01-question-decision.svg",
+   "d": "img/m05/m05-c5-v01-question-decision-sombre.svg",
+   "w": 720,
+   "h": 983,
+   "alt": "Démarche : qui/quoi/durée, groupes d’exposition semblable, mesure par une personne ou un organisme compétent, comparaison compatible, actions et nouvelles mesures.",
+   "legende": "On mesure pour décider, puis on revérifie."
+  },
+  "sections": {
+   "Les mots de l'épidémiologie": [
+    {
+     "l": "img/m05/m05-c5-v02-prevalence-incidence.svg",
+     "d": "img/m05/m05-c5-v02-prevalence-incidence-sombre.svg",
+     "w": 720,
+     "h": 1144,
+     "alt": "Exemple fictif : parmi 200 personnes, 12 cas présents, soit 6 %. Parmi 188 sans symptôme au départ, 5 nouveaux cas en un an, soit environ 2,7 %.",
+     "legende": "Exemple fictif : cas présents d’un côté, nouveaux cas de l’autre."
+    },
+    {
+     "l": "img/m05/m05-c5-v03-association-cause.svg",
+     "d": "img/m05/m05-c5-v03-association-cause-sombre.svg",
+     "w": 720,
+     "h": 931,
+     "alt": "Exposés : 10 cas pour 100 ; non exposés : 4 cas pour 200 ; risque relatif 5. Autres explications possibles.",
+     "legende": "Exemple fictif : une association ne prouve pas la cause."
+    }
+   ]
+  }
+ },
+ "6-1": {
+  "tete": {
+   "l": "img/m06/m06-c1-v01-roles-incendie.svg",
+   "d": "img/m06/m06-c1-v01-roles-incendie-sombre.svg",
+   "w": 720,
+   "h": 1606,
+   "alt": "Acteurs distincts : employeur, exploitant ERP, mandataire sécurité IGH, SSIAP 1, 2 et 3, chargé de sécurité.",
+   "legende": "Un intitulé d’entreprise ne donne pas les prérogatives d’un emploi SSIAP."
+  },
+  "sections": {
+   "Passer du SSIAP 2 au pilotage": [
+    {
+     "l": "img/m06/m06-c1-v02-reflexe-coordination.svg",
+     "d": "img/m06/m06-c1-v02-reflexe-coordination-sombre.svg",
+     "w": 720,
+     "h": 989,
+     "alt": "Deux exemples : porte coupe-feu calée et détecteur en dérangement ; action selon procédure et traitement de la cause avec suivi.",
+     "legende": "Même situation, deux niveaux de lecture."
+    }
+   ]
+  }
+ },
+ "6-2": {
+  "tete": {
+   "l": "img/m06/m06-c2-v01-quelle-regle.svg",
+   "d": "img/m06/m06-c2-v01-quelle-regle-sombre.svg",
+   "w": 720,
+   "h": 964,
+   "alt": "Trois questions cumulables : présence de travailleurs, admission du public, hauteur d’IGH selon le sol accessible aux secours.",
+   "legende": "Les régimes peuvent se cumuler sur un même site."
+  },
+  "sections": {
+   "Les ERP : type, catégorie, groupe": [
+    {
+     "l": "img/m06/m06-c2-v02-categories-erp.svg",
+     "d": "img/m06/m06-c2-v02-categories-erp-sombre.svg",
+     "w": 720,
+     "h": 1098,
+     "alt": "Catégories 1 à 4 et cinquième catégorie ; premier groupe catégories 1–4, deuxième groupe catégorie 5, sous le seuil du type.",
+     "legende": "Seuils de 5e catégorie : à lire type par type."
+    }
+   ],
+   "Bureaux en IGH : GHW1 et GHW2": [
+    {
+     "l": "img/m06/m06-c2-v03-igh-compartiments.svg",
+     "d": "img/m06/m06-c2-v03-igh-compartiments-sombre.svg",
+     "w": 720,
+     "h": 1212,
+     "alt": "Coupe fictive avec compartiments, évacuation par zones, accès des secours et poste central ; classes GHW1 et GHW2 selon hauteur du plancher bas du dernier niveau.",
+     "legende": "Schéma fictif, sans valeur de plan."
+    }
+   ],
+   "Préparer et suivre une visite": [
+    {
+     "l": "img/m06/m06-c2-v04-commission-levee.svg",
+     "d": "img/m06/m06-c2-v04-commission-levee-sombre.svg",
+     "w": 720,
+     "h": 1002,
+     "alt": "Préparer les pièces ; visite ; avis ; décision de l’autorité compétente ; plan d’action et preuve de levée.",
+     "legende": "La commission donne un avis ; l’autorité décide."
+    }
+   ]
+  }
+ },
+ "6-3": {
+  "tete": {
+   "l": "img/m06/m06-c3-v01-feu-fumees.svg",
+   "d": "img/m06/m06-c3-v01-feu-fumees-sombre.svg",
+   "w": 720,
+   "h": 1081,
+   "alt": "Triangle du feu puis coupe de principe : fumées chaudes montantes se répandant dans un cheminement, avec quatre modes de propagation.",
+   "legende": "En intérieur, les fumées menacent avant les flammes."
+  },
+  "sections": {
+   "Le système de sécurité incendie": [
+    {
+     "l": "img/m06/m06-c3-v02-chaine-ssi.svg",
+     "d": "img/m06/m06-c3-v02-chaine-ssi-sombre.svg",
+     "w": 720,
+     "h": 1151,
+     "alt": "Exemple de SSI complet : détecteurs et déclencheurs manuels alimentent la chaîne de signalisation, de décision et de commandes ; DAS et alarme sont deux fonctions de sortie.",
+     "legende": "Schéma fonctionnel, pas un plan de câblage."
+    },
+    {
+     "l": "img/m06/m06-c3-v03-zones-correlation.svg",
+     "d": "img/m06/m06-c3-v03-zones-correlation-sombre.svg",
+     "w": 720,
+     "h": 1115,
+     "alt": "Exemple fictif d’un étage : trois zones de détection ; une zone de mise en sécurité englobe ZD1 et ZD2, l’autre ZD3 ; une zone de diffusion d’alarme englobe les deux.",
+     "legende": "Scénario fictif, jamais une matrice à appliquer."
+    }
+   ],
+   "Le désenfumage": [
+    {
+     "l": "img/m06/m06-c3-v04-desenfumage.svg",
+     "d": "img/m06/m06-c3-v04-desenfumage-sombre.svg",
+     "w": 720,
+     "h": 1088,
+     "alt": "Coupes illustratives : naturel avec amenée basse et exutoire haut ; mécanique avec amenée d’air, volet et ventilateur d’extraction.",
+     "legende": "Principe seulement, sans dimensionnement."
+    }
+   ],
+   "Le compartimentage": [
+    {
+     "l": "img/m06/m06-c3-v05-compartimentage-800.webp",
+     "d": "img/m06/m06-c3-v05-compartimentage-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Comparaison : porte maintenue ouverte et traversée de câbles non rebouchée ; porte fermée et traversée traitée.",
+     "g": "img/m06/m06-c3-v05-compartimentage-1600.webp",
+     "legende": "Principe : maintenir le compartimentage. Une porte fermée et un rebouchage visible ne prouvent pas à eux seuls leur classement ou conformité."
+    }
+   ],
+   "Anomalies du SSI : qualifier avant d'agir": [
+    {
+     "l": "img/m06/m06-c3-v06-anomalies-ssi.svg",
+     "d": "img/m06/m06-c3-v06-anomalies-ssi-sombre.svg",
+     "w": 720,
+     "h": 1046,
+     "alt": "Grille pédagogique en trois niveaux : critique, majeur, mineur avec réponses adaptées ; en cas de doute, classer au-dessus.",
+     "legende": "Grille pédagogique QHSE Lab, pas un classement réglementaire."
+    }
+   ],
+   "Lire un essai": [
+    {
+     "l": "img/m06/m06-c3-v07-lire-un-essai.svg",
+     "d": "img/m06/m06-c3-v07-lire-un-essai-sombre.svg",
+     "w": 720,
+     "h": 1070,
+     "alt": "Contrôle d’un essai autorisé depuis la sollicitation jusqu’au réarmement ; relever chaque état et noter les éléments non essayés.",
+     "legende": "Un essai partiel ne vaut pas levée."
+    }
+   ]
+  }
+ },
+ "6-4": {
+  "tete": {
+   "l": "img/m06/m06-c4-v01-permis-de-feu.svg",
+   "d": "img/m06/m06-c4-v01-permis-de-feu-sombre.svg",
+   "w": 720,
+   "h": 1176,
+   "alt": "Avant, pendant, après : chercher une alternative sans point chaud ; préparation, surveillance et contrôle après, remise en service et clôture.",
+   "legende": "Deux heures : repère de pratique, pas une durée légale universelle."
+  },
+  "sections": {
+   "Isoler une détection": [
+    {
+     "l": "img/m06/m06-c4-v02-isoler-detection.svg",
+     "d": "img/m06/m06-c4-v02-isoler-detection-sombre.svg",
+     "w": 720,
+     "h": 1043,
+     "alt": "Cadre de gestion d’une indisponibilité autorisée : demande, périmètre strict, durée, surveillance, information et remise en service vérifiée. Aucune manipulation de centrale.",
+     "legende": "Aucune manipulation réelle sans autorisation."
+    }
+   ],
+   "Mesures compensatoires en cas de panne": [
+    {
+     "l": "img/m06/m06-c4-v03-mesures-compensatoires.svg",
+     "d": "img/m06/m06-c4-v03-mesures-compensatoires-sombre.svg",
+     "w": 720,
+     "h": 993,
+     "alt": "Identifier la fonction perdue, évaluer la compensation possible ; si insuffisante, envisager restriction ou fermeture, informer le responsable, tracer et suivre.",
+     "legende": "Si la compensation ne suffit pas, on restreint ou on ferme."
+    }
+   ],
+   "Le permis de feu": [
+    {
+     "l": "img/m06/m06-c4-v04-point-chaud-800.webp",
+     "d": "img/m06/m06-c4-v04-point-chaud-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Soudage protégé par écrans, extincteur accessible et surveillant distinct.",
+     "g": "img/m06/m06-c4-v04-point-chaud-1600.webp",
+     "legende": "Exemple fictif, travaux à risque autorisés et surveillés : permis de feu, protections et contrôle après travaux ; adapter les moyens au risque."
+    }
+   ],
+   "Cycle d'une réserve": [
+    {
+     "l": "img/m06/m06-c4-v05-cycle-reserve.svg",
+     "d": "img/m06/m06-c4-v05-cycle-reserve-sombre.svg",
+     "w": 720,
+     "h": 893,
+     "alt": "Exemple de suivi : ouverte, compensée, commandée, réparée, levée avec contrôle ou essai et validation nominative.",
+     "legende": "Seule la levée prouvée ferme la ligne."
+    }
+   ]
+  }
+ },
+ "6-5": {
+  "tete": {
+   "l": "img/m06/m06-c5-v01-incident-urgence-crise.svg",
+   "d": "img/m06/m06-c5-v01-incident-urgence-crise-sombre.svg",
+   "w": 720,
+   "h": 964,
+   "alt": "Trois niveaux de gestion pouvant se cumuler, déclencheurs d’escalade liés à l’impact humain, essentiel, médiatique, environnemental et à la durée.",
+   "legende": "Les niveaux peuvent se cumuler."
+  },
+  "sections": {
+   "Évacuer tout le monde": [
+    {
+     "l": "img/m06/m06-c5-v02-evacuer-tous-800.webp",
+     "d": "img/m06/m06-c5-v02-evacuer-tous-800.webp",
+     "w": 800,
+     "h": 600,
+     "alt": "Une personne en fauteuil et un agent attendent dans un local avec porte fermée près d’un escalier.",
+     "g": "img/m06/m06-c5-v02-evacuer-tous-1600.webp",
+     "legende": "Principe : rejoindre l’espace protégé prévu lorsque c’est la solution retenue, signaler la présence et la localisation aux secours. La scène ne certifie pas un EAS."
+    }
+   ],
+   "La cellule de crise": [
+    {
+     "l": "img/m06/m06-c5-v03-cellule-de-crise.svg",
+     "d": "img/m06/m06-c5-v03-cellule-de-crise-sombre.svg",
+     "w": 720,
+     "h": 1081,
+     "alt": "Organigramme de principe : direction et coordination, main courante, technique et sécurité, RH, communication, logistique.",
+     "legende": "Une personne peut tenir plusieurs fonctions sur un petit site."
+    }
+   ],
+   "Exercices semestriels : qui est concerné ?": [
+    {
+     "l": "img/m06/m06-c5-v04-exercices-consigne.svg",
+     "d": "img/m06/m06-c5-v04-exercices-consigne-sombre.svg",
+     "w": 720,
+     "h": 1024,
+     "alt": "Arbre : plus de 50 personnes réunies habituellement ou manipulation et mise en œuvre de matières inflammables visées ; consigne, essais et exercices au moins semestriels. Sinon instructions d’évacuation. ERP et IGH ont leurs propres règles.",
+     "legende": "En ERP et IGH, les règles propres s’ajoutent."
+    }
+   ]
+  }
  }
 }

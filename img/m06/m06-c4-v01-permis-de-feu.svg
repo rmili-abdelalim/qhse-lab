@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1176" viewBox="0 0 720 1176" role="img" aria-labelledby="titre description">
+<title id="titre">Permis de feu</title><desc id="description">Avant, pendant, après : chercher une alternative sans point chaud ; préparation, surveillance et contrôle après, remise en service et clôture.</desc>
+<rect width="720" height="1176" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Permis de feu</text>
+<rect x="24" y="103" width="672" height="270" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="113" width="652" height="59" rx="14" fill="#E5F4F8"/>
+<text x="46" y="146" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Avant</text>
+<text x="46" y="209" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Procédé sans point chaud si possible ;</text>
+<text x="46" y="250" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">dégager et protéger ; vérifier le risque</text>
+<text x="46" y="291" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">ATEX ; extincteur adapté, alerte et</text>
+<text x="46" y="332" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">surveillant.</text>
+<path d="M360 376 L360 403" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 388.0 L360 403 L369.0 388.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="405" width="672" height="188" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="415" width="652" height="59" rx="14" fill="#FFF0E1"/>
+<text x="46" y="448" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Pendant</text>
+<text x="46" y="511" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Validité datée ; surveillance ; arrêt si</text>
+<text x="46" y="552" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">conditions modifiées.</text>
+<path d="M360 596 L360 623" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 608.0 L360 623 L369.0 608.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="625" width="672" height="270" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="34" y="635" width="652" height="59" rx="14" fill="#E5F3EA"/>
+<text x="46" y="668" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Après</text>
+<text x="46" y="731" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Inspection immédiate puis</text>
+<text x="46" y="772" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">surveillance, usuellement au moins</text>
+<text x="46" y="813" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">deux heures ; rétablir les protections</text>
+<text x="46" y="854" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">et clôturer signé.</text>
+<rect x="24" y="931" width="672" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="979.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Durée selon risque, procédure et</text>
+<text x="360.0" y="1020.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">textes applicables.</text>
+<text x="360" y="1095" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Principe · INRS ED 6030 · 2 h : repère de</text>
+<text x="360" y="1136" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">pratique</text>
+</g></svg>

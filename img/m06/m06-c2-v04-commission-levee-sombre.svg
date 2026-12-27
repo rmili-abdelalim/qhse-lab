@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1002" viewBox="0 0 720 1002" role="img" aria-labelledby="titre description">
+<title id="titre">De la visite à la levée</title><desc id="description">Préparer les pièces ; visite ; avis ; décision de l’autorité compétente ; plan d’action et preuve de levée.</desc>
+<rect width="720" height="1002" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">De la visite à la levée</text>
+<rect x="24" y="103" width="672" height="116" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Préparer registre, rapports,</text>
+<text x="360.0" y="192.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">preuves</text>
+<path d="M360.0 222 L360.0 251" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 236.0 L360.0 251 L369.0 236.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="253" width="672" height="75" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="301.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Visite de la commission</text>
+<path d="M360.0 331 L360.0 360" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 345.0 L360.0 360 L369.0 345.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="362" width="672" height="75" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="410.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Avis de la commission</text>
+<path d="M360.0 440 L360.0 469" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 454.0 L360.0 469 L369.0 454.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="471" width="672" height="75" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="519.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Décision de l’autorité compétente</text>
+<path d="M360.0 549 L360.0 578" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 563.0 L360.0 578 L369.0 563.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="580" width="672" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="628.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Plan d’action</text>
+<path d="M360.0 658 L360.0 687" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 672.0 L360.0 687 L369.0 672.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="689" width="672" height="75" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="737.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Preuve de levée</text>
+<rect x="24" y="798" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="846.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">La commission donne un avis ; elle</text>
+<text x="360.0" y="887.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">ne décide pas l’ouverture.</text>
+<text x="360" y="962" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Principe · ERP : en général le maire</text>
+</g></svg>

@@ -28,6 +28,8 @@ Les catégories 1 à 4 forment le premier groupe, la 5e le second. Les règles d
 ## Les IGH
 La classe d'un IGH dépend de l'usage : GHW pour les bureaux, GHA pour l'habitation, GHO pour l'hôtellerie, GHU pour les établissements sanitaires, GHR pour l'enseignement, entre autres. Au-delà de 200 mètres, on parle d'immeuble de très grande hauteur. L'objectif est de contenir le feu et de permettre aux occupants de rester protégés ou d'évacuer par zones : compartiments, dispositifs d'accès des secours et organisation permanente.
 
+La hauteur se mesure depuis le point du sol le plus haut utilisable par les engins des services de secours et de lutte contre l’incendie (article R146-3).
+
 ## Bureaux en IGH : GHW1 et GHW2
 La classe GHW se divise selon la hauteur du plancher bas du dernier niveau. La tour C fictive, à 34 mètres, relève de GHW1.
 
@@ -63,6 +65,8 @@ L, salles | 3 ans | 3 ans | 3 ans | 5 ans
 O, hôtels | 3 ans | 3 ans | 3 ans | 3 ans
 
 L'article permet de modifier la fréquence dans certaines conditions, par exemple par arrêté du maire ou du préfet après avis de la commission. Les autres types ont leur propre ligne : consulte le tableau officiel.
+
+Trois précisions de l'article GE 4. Paragraphe 2 : pour un ensemble de bâtiments relevant de l'article GN 3, on retient la périodicité la plus courte. Paragraphe 3 : pour un établissement sans hébergement, après deux avis favorables et sous les conditions du texte, la commission peut proposer d'allonger le délai, jusqu'à 5 ans. Paragraphe 4 : le maire ou le préfet peut modifier la fréquence par arrêté, après avis de la commission.
 
 ## Le registre de sécurité
 En ERP, l'article R143-44 impose un registre : personnel chargé du service d'incendie, consignes (dont l'évacuation des personnes en situation de handicap), dates des contrôles et vérifications avec leurs observations, dates des travaux et aménagements. Un registre utile permet de répondre en deux minutes à trois questions : qu'est-ce qui a été vérifié, qu'est-ce qui reste ouvert, qui doit agir.

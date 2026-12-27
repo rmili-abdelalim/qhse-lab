@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1088" viewBox="0 0 720 1088" role="img" aria-labelledby="titre description">
+<title id="titre">Désenfumage : deux principes</title><desc id="description">Coupes illustratives : naturel avec amenée basse et exutoire haut ; mécanique avec amenée d’air, volet et ventilateur d’extraction.</desc>
+<rect width="720" height="1088" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Désenfumage : deux principes</text>
+<text x="24" y="131" font-size="38" font-weight="700" text-anchor="start" fill="#172F43">Naturel</text>
+<rect x="24" y="151" width="672" height="300" rx="16" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<path d="M92 371 V193 H485 M558 193 H638 V405 H92 V397" fill="none" stroke="#172F43" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92 371 H52 M92 397 H52" fill="none" stroke="#172F43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="108" y="202" width="510" height="73" rx="8" fill="#F2EBFA"/>
+<circle cx="166" cy="243" r="25" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<circle cx="252" cy="243" r="25" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<circle cx="338" cy="243" r="25" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<circle cx="424" cy="243" r="25" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<path d="M53 384 L238 384" fill="none" stroke="#006886" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M223.0 393.0 L238 384 L223.0 375.0" fill="none" stroke="#006886" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350 312 L518 254" fill="none" stroke="#6C48A2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M506.8 267.4 L518 254 L500.9 250.4" fill="none" stroke="#6C48A2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="230" y="351" font-size="32" font-weight="700" text-anchor="middle" fill="#006886">Air neuf</text>
+<text x="300" y="246" font-size="32" font-weight="700" text-anchor="middle" fill="#6C48A2">Fumées</text>
+<path d="M485 193 L554 156" fill="none" stroke="#6C48A2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M522 262 L522 153" fill="none" stroke="#6C48A2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M531.0 168.0 L522 153 L513.0 168.0" fill="none" stroke="#6C48A2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="650" y="436" font-size="32" font-weight="700" text-anchor="end" fill="#6C48A2">Exutoire</text>
+<text x="24" y="501" font-size="38" font-weight="700" text-anchor="start" fill="#172F43">Mécanique</text>
+<rect x="24" y="521" width="672" height="300" rx="16" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<path d="M92 741 V563 H485 M558 563 H638 V775 H92 V767" fill="none" stroke="#172F43" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92 741 H52 M92 767 H52" fill="none" stroke="#172F43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="108" y="572" width="510" height="73" rx="8" fill="#F2EBFA"/>
+<circle cx="166" cy="613" r="25" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<circle cx="252" cy="613" r="25" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<circle cx="338" cy="613" r="25" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<circle cx="424" cy="613" r="25" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<path d="M53 754 L238 754" fill="none" stroke="#006886" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M223.0 763.0 L238 754 L223.0 745.0" fill="none" stroke="#006886" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350 682 L518 624" fill="none" stroke="#6C48A2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M506.8 637.4 L518 624 L500.9 620.4" fill="none" stroke="#6C48A2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="230" y="721" font-size="32" font-weight="700" text-anchor="middle" fill="#006886">Air neuf</text>
+<text x="300" y="616" font-size="32" font-weight="700" text-anchor="middle" fill="#6C48A2">Fumées</text>
+<rect x="486" y="552" width="72" height="22" rx="2" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<path d="M486 552 L558 574" fill="none" stroke="#A34E14" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M522 552 V515 H613" fill="none" stroke="#6C48A2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="613" cy="515" r="31" fill="#FFFFFF" stroke="#6C48A2" stroke-width="4"/>
+<path d="M613 498 L613 532 M596 515 H630" fill="none" stroke="#6C48A2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="660" y="806" font-size="32" font-weight="700" text-anchor="end" fill="#6C48A2">Volet + ventilateur</text>
+<path d="M648 515 L685 515" fill="none" stroke="#6C48A2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M670.0 524.0 L685 515 L670.0 506.0" fill="none" stroke="#6C48A2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="843" width="672" height="116" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="360.0" y="891.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Amenée obstruée ou volet bloqué :</text>
+<text x="360.0" y="932.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">efficacité compromise.</text>
+<text x="360" y="1007" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Principe · IT 246 · aucun</text>
+<text x="360" y="1048" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">dimensionnement</text>
+</g></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1115" viewBox="0 0 720 1115" role="img" aria-labelledby="titre description">
+<title id="titre">Zones et corrélation</title><desc id="description">Exemple fictif d’un étage : trois zones de détection ; une zone de mise en sécurité englobe ZD1 et ZD2, l’autre ZD3 ; une zone de diffusion d’alarme englobe les deux.</desc>
+<rect width="720" height="1115" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Zones et corrélation</text>
+<text x="24" y="133" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Détection (ZD)</text>
+<rect x="24" y="155" width="224" height="112" rx="0" fill="#173D4D" stroke="#75D1EC" stroke-width="4"/>
+<text x="136" y="225" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">ZD1</text>
+<rect x="248" y="155" width="224" height="112" rx="0" fill="#352B50" stroke="#C3ABFA" stroke-width="4"/>
+<text x="360" y="225" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">ZD2</text>
+<rect x="472" y="155" width="224" height="112" rx="0" fill="#4B3427" stroke="#FFC083" stroke-width="4"/>
+<text x="584" y="225" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">ZD3</text>
+<text x="24" y="330" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Mise en sécurité (ZS)</text>
+<rect x="24" y="352" width="448" height="112" rx="0" fill="#173D4D" stroke="#75D1EC" stroke-width="4"/>
+<rect x="472" y="352" width="224" height="112" rx="0" fill="#4B3427" stroke="#FFC083" stroke-width="4"/>
+<text x="248" y="421" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">ZS A</text>
+<text x="584" y="421" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">ZS B</text>
+<text x="24" y="527" font-size="32" font-weight="700" text-anchor="start" fill="#EDF4FA">Diffusion d’alarme (ZA)</text>
+<rect x="24" y="549" width="672" height="112" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="616.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">ZA de l’étage fictif</text>
+<rect x="24" y="687" width="672" height="80" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="738.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Si ZD2 détecte…</text>
+<path d="M360 767 L360 798" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 783.0 L360 798 L369.0 783.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="798" width="672" height="188" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="808" width="652" height="59" rx="14" fill="#4B3427"/>
+<text x="46" y="841" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Corrélation fictive</text>
+<text x="46" y="904" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Mise en sécurité ZS A · diffusion</text>
+<text x="46" y="945" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">d’alarme selon le scénario validé.</text>
+<text x="360" y="1034" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Exemple fictif · pas un scénario</text>
+<text x="360" y="1075" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">réglementaire (MS 54–55)</text>
+</g></svg>

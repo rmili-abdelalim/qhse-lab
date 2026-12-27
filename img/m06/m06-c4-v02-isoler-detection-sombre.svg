@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1043" viewBox="0 0 720 1043" role="img" aria-labelledby="titre description">
+<title id="titre">Isoler une zone de détection</title><desc id="description">Cadre de gestion d’une indisponibilité autorisée : demande, périmètre strict, durée, surveillance, information et remise en service vérifiée. Aucune manipulation de centrale.</desc>
+<rect width="720" height="1043" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Isoler une zone de détection</text>
+<rect x="24" y="103" width="672" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Demande écrite et autorisée</text>
+<path d="M360.0 181 L360.0 210" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 195.0 L360.0 210 L369.0 195.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="212" width="672" height="75" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="260.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Périmètre strictement nécessaire</text>
+<path d="M360.0 290 L360.0 319" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 304.0 L360.0 319 L369.0 304.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="321" width="672" height="75" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="369.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Durée définie</text>
+<path d="M360.0 399 L360.0 428" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 413.0 L360.0 428 L369.0 413.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="430" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="478.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Surveillance compensatoire</text>
+<text x="360.0" y="519.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">désignée</text>
+<path d="M360.0 549 L360.0 578" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 563.0 L360.0 578 L369.0 563.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="580" width="672" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="628.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Poste de sécurité informé</text>
+<path d="M360.0 658 L360.0 687" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 672.0 L360.0 687 L369.0 672.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="689" width="672" height="116" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="737.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Remise en service vérifiée et</text>
+<text x="360.0" y="778.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">signée</text>
+<rect x="24" y="839" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="887.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Si protection non compensable :</text>
+<text x="360.0" y="928.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">alerter et réévaluer l’activité.</text>
+<text x="360" y="1003" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Principe · aucune manipulation du SSI</text>
+</g></svg>

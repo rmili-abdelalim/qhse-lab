@@ -82,3 +82,4 @@ progress{width:100%;accent-color:var(--bleu)}
 dialog{width:100%;max-width:100%;height:100%;max-height:100%;border:0;padding:0;background:var(--papier);color:var(--encre)}dialog .z{overflow:auto;height:calc(100% - 60px)}dialog .z img{max-width:none;height:auto;display:block;margin:auto}dialog button{margin:8px}
 body.fige{overflow:hidden}
 @media print{.visuel img{max-height:110mm;width:auto;max-width:100%;margin:auto}}
+@media(max-width:359px){.visuel .zoom::after{content:"Toucher pour agrandir";display:block;padding:8px;font-size:14px;font-weight:700;color:var(--bleu)}}

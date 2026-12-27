@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1212" viewBox="0 0 720 1212" role="img" aria-labelledby="titre description">
+<title id="titre">Bureaux en IGH</title><desc id="description">Coupe fictive avec compartiments, évacuation par zones, accès des secours et poste central ; classes GHW1 et GHW2 selon hauteur du plancher bas du dernier niveau.</desc>
+<rect width="720" height="1212" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Bureaux en IGH</text>
+<rect x="24" y="103" width="672" height="560" rx="18" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="120" y="143" width="326" height="64" rx="0" fill="#173D4D" stroke="#EDF4FA" stroke-width="3"/>
+<rect x="357" y="143" width="89" height="64" rx="0" fill="#1D433A" stroke="#EDF4FA" stroke-width="2"/>
+<rect x="120" y="207" width="326" height="64" rx="0" fill="#173D4D" stroke="#EDF4FA" stroke-width="3"/>
+<rect x="357" y="207" width="89" height="64" rx="0" fill="#1D433A" stroke="#EDF4FA" stroke-width="2"/>
+<rect x="120" y="271" width="326" height="64" rx="0" fill="#4B3427" stroke="#EDF4FA" stroke-width="3"/>
+<rect x="357" y="271" width="89" height="64" rx="0" fill="#1D433A" stroke="#EDF4FA" stroke-width="2"/>
+<text x="234" y="314" font-size="32" font-weight="700" text-anchor="middle" fill="#FFC083">ZONE</text>
+<path d="M285 302 L400 302" fill="none" stroke="#88DBAE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M385.0 311.0 L400 302 L385.0 293.0" fill="none" stroke="#88DBAE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="120" y="335" width="326" height="64" rx="0" fill="#173D4D" stroke="#EDF4FA" stroke-width="3"/>
+<rect x="357" y="335" width="89" height="64" rx="0" fill="#1D433A" stroke="#EDF4FA" stroke-width="2"/>
+<rect x="120" y="399" width="326" height="64" rx="0" fill="#173D4D" stroke="#EDF4FA" stroke-width="3"/>
+<rect x="357" y="399" width="89" height="64" rx="0" fill="#1D433A" stroke="#EDF4FA" stroke-width="2"/>
+<rect x="120" y="463" width="326" height="57" rx="0" fill="#352B50" stroke="#EDF4FA" stroke-width="2"/>
+<text x="283" y="503" font-size="32" font-weight="700" text-anchor="middle" fill="#C3ABFA">Poste central</text>
+<path d="M70 520 H650" fill="none" stroke="#EDF4FA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M610 545 L446 545" fill="none" stroke="#75D1EC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M461.0 536.0 L446 545 L461.0 554.0" fill="none" stroke="#75D1EC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="670" y="579" font-size="32" font-weight="700" text-anchor="end" fill="#75D1EC">Accès secours</text>
+<path d="M85 520 V207" fill="none" stroke="#FFC083" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M85 520 L85 207" fill="none" stroke="#FFC083" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M94.0 222.0 L85 207 L76.0 222.0" fill="none" stroke="#FFC083" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M85 207 H120" fill="none" stroke="#FFC083" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="463" y="173" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Plancher</text>
+<text x="463" y="210" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">bas du</text>
+<text x="463" y="247" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">dernier</text>
+<text x="463" y="284" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">niveau</text>
+<path d="M456 207 H445" fill="none" stroke="#FFC083" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="462" y="331" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">Évacuation</text>
+<text x="462" y="368" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">par zones</text>
+<text x="360" y="635" font-size="32" font-weight="700" text-anchor="middle" fill="#B9CAD9">Compartiments fictifs</text>
+<rect x="24" y="683" width="672" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="693" width="652" height="59" rx="14" fill="#173D4D"/>
+<text x="46" y="726" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">GHW1</text>
+<text x="46" y="789" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Plus de 28 m, jusqu’à 50 m inclus.</text>
+<rect x="24" y="845" width="672" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="855" width="652" height="59" rx="14" fill="#352B50"/>
+<text x="46" y="888" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">GHW2</text>
+<text x="46" y="951" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Plus de 50 m.</text>
+<rect x="24" y="1008" width="672" height="116" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="1056.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Mesure depuis le sol utilisable le</text>
+<text x="360.0" y="1097.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">plus haut pour les secours.</text>
+<text x="360" y="1172" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Principe · R146-3 et R146-4 · tour fictive</text>
+</g></svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1064" viewBox="0 0 720 1064" role="img" aria-labelledby="titre description">
+<title id="titre">Les seuils du bruit</title><desc id="description">Trois valeurs quotidiennes sur huit heures et valeurs de crête : 80/135, 85/137, 87/140. Les protecteurs sont pris en compte uniquement pour la limite.</desc>
+<rect width="720" height="1064" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Les seuils du bruit</text>
+<rect x="24" y="103" width="672" height="142" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360" y="145" font-size="32" font-weight="700" text-anchor="middle" fill="#FFC083">Limite</text>
+<text x="192" y="198" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">87 dB(A)</text>
+<text x="528" y="198" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">140 dB(C)</text>
+<text x="192" y="233" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Sur 8 h</text>
+<text x="528" y="233" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Crête</text>
+<rect x="24" y="260" width="672" height="142" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360" y="302" font-size="32" font-weight="700" text-anchor="middle" fill="#C3ABFA">Action supérieure</text>
+<text x="192" y="355" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">85 dB(A)</text>
+<text x="528" y="355" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">137 dB(C)</text>
+<text x="192" y="390" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Sur 8 h</text>
+<text x="528" y="390" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Crête</text>
+<rect x="24" y="417" width="672" height="142" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360" y="459" font-size="32" font-weight="700" text-anchor="middle" fill="#75D1EC">Action inférieure</text>
+<text x="192" y="512" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">80 dB(A)</text>
+<text x="528" y="512" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">135 dB(C)</text>
+<text x="192" y="547" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Sur 8 h</text>
+<text x="528" y="547" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Crête</text>
+<rect x="24" y="574" width="672" height="229" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="584" width="652" height="59" rx="14" fill="#173D4D"/>
+<text x="46" y="617" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">Protecteurs si risque résiduel</text>
+<text x="46" y="680" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Au-dessus de 80 dB(A) OU 135 dB(C) :</text>
+<text x="46" y="721" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">mise à disposition. Dès 85 dB(A) OU</text>
+<text x="46" y="762" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">137 dB(C) : port effectif vérifié.</text>
+<rect x="24" y="819" width="672" height="157" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="867.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Atténuation des protecteurs :</text>
+<text x="360.0" y="908.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">limite seulement, pas les valeurs</text>
+<text x="360.0" y="949.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">d’action.</text>
+<text x="360" y="1024" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">R4431-2, R4431-3 et R4434-7</text>
+</g></svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="975" viewBox="0 0 720 975" role="img" aria-labelledby="titre description">
+<title id="titre">Consignation électrique</title><desc id="description">Cinq opérations de principe : séparation, condamnation, identification, vérification d’absence de tension, mise à la terre et en court-circuit lorsque requise. Réservé aux personnes habilitées.</desc>
+<rect width="720" height="975" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Consignation électrique</text>
+<rect x="24" y="103" width="672" height="116" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Séparer (installation déjà</text>
+<text x="360.0" y="192.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">identifiée)</text>
+<path d="M360.0 222 L360.0 251" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 236.0 L360.0 251 L369.0 236.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="253" width="672" height="75" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="360.0" y="301.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Condamner</text>
+<path d="M360.0 331 L360.0 360" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 345.0 L360.0 360 L369.0 345.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="362" width="672" height="75" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="360.0" y="410.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Identifier sur le lieu de travail</text>
+<path d="M360.0 440 L360.0 469" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 454.0 L360.0 469 L369.0 454.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="471" width="672" height="75" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="519.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Vérifier l’absence de tension</text>
+<path d="M360.0 549 L360.0 578" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 563.0 L360.0 578 L369.0 563.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="580" width="672" height="116" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="360.0" y="628.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Mettre à la terre et en court-circuit</text>
+<text x="360.0" y="669.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">si requis</text>
+<rect x="24" y="730" width="672" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="778.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Personnes habilitées uniquement.</text>
+<text x="360.0" y="819.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">SSIAP ≠ habilitation électrique.</text>
+<text x="360" y="894" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Principe INRS · pas une procédure</text>
+<text x="360" y="935" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">d’exécution</text>
+</g></svg>

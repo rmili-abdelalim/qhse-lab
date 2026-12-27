@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="961" viewBox="0 0 720 961" role="img" aria-labelledby="titre description">
+<title id="titre">Lire une FDS</title><desc id="description">Fiche de données de sécurité en 16 rubriques ; repères 2, 4, 5, 6, 7, 8 et 10 utiles pour l’action.</desc>
+<rect width="720" height="961" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Lire une FDS</text>
+<rect x="24" y="103" width="672" height="116" rx="22" fill="#DCECF8"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#142D42">16 rubriques · lire la fiche</text>
+<text x="360.0" y="192.7" font-size="32" font-weight="700" text-anchor="middle" fill="#142D42">complète</text>
+<rect x="24" y="241" width="146" height="83" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="97.0" y="293.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">2</text>
+<rect x="186" y="241" width="510" height="83" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="441.0" y="293.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Dangers</text>
+<rect x="24" y="336" width="146" height="83" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="97.0" y="388.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">4</text>
+<rect x="186" y="336" width="510" height="83" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="441.0" y="388.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Premiers secours</text>
+<rect x="24" y="431" width="146" height="83" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="97.0" y="483.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">5</text>
+<rect x="186" y="431" width="510" height="83" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="441.0" y="483.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Incendie</text>
+<rect x="24" y="526" width="146" height="83" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="97.0" y="578.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">6</text>
+<rect x="186" y="526" width="510" height="83" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="441.0" y="578.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Dispersion accidentelle</text>
+<rect x="24" y="621" width="146" height="116" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="97.0" y="669.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">7 +</text>
+<text x="97.0" y="710.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">10</text>
+<rect x="186" y="621" width="510" height="116" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="441.0" y="669.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Manipulation, stockage et</text>
+<text x="441.0" y="710.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">incompatibilités</text>
+<rect x="24" y="749" width="146" height="83" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="97.0" y="801.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">8</text>
+<rect x="186" y="749" width="510" height="83" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="441.0" y="801.7" font-size="32" font-weight="400" text-anchor="middle" fill="#EDF4FA">Exposition et protections</text>
+<text x="360" y="880" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Format : REACH, annexe II (CLP pour les</text>
+<text x="360" y="921" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">dangers).</text>
+</g></svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1070" viewBox="0 0 720 1070" role="img" aria-labelledby="titre description">
+<title id="titre">Lire un essai jusqu’au bout</title><desc id="description">Contrôle d’un essai autorisé depuis la sollicitation jusqu’au réarmement ; relever chaque état et noter les éléments non essayés.</desc>
+<rect width="720" height="1070" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">Lire un essai jusqu’au bout</text>
+<rect x="24" y="103" width="672" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Détection sollicitée</text>
+<path d="M360.0 181 L360.0 210" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 195.0 L360.0 210 L369.0 195.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="212" width="672" height="75" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="260.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Information au tableau</text>
+<path d="M360.0 290 L360.0 319" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 304.0 L360.0 319 L369.0 304.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="321" width="672" height="75" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="369.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Commande transmise</text>
+<path d="M360.0 399 L360.0 428" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 413.0 L360.0 428 L369.0 413.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="430" width="672" height="75" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="478.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Mouvement de chaque dispositif</text>
+<path d="M360.0 508 L360.0 537" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 522.0 L360.0 537 L369.0 522.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="539" width="672" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="360.0" y="587.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Position confirmée</text>
+<path d="M360.0 617 L360.0 646" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 631.0 L360.0 646 L369.0 631.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="648" width="672" height="116" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="696.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Débit si prévu par l’essai</text>
+<text x="360.0" y="737.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">mécanique</text>
+<path d="M360.0 767 L360.0 796" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 781.0 L360.0 796 L369.0 781.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="798" width="672" height="75" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="846.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Réarmement et retour normal</text>
+<rect x="24" y="907" width="672" height="75" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="955.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Noter ce qui n’a pas été essayé.</text>
+<text x="360" y="1030" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Principe · essai autorisé selon procédure</text>
+</g></svg>

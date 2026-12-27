@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1151" viewBox="0 0 720 1151" role="img" aria-labelledby="titre description">
+<title id="titre">La chaîne du SSI</title><desc id="description">Exemple de SSI complet : détecteurs et déclencheurs manuels alimentent la chaîne de signalisation, de décision et de commandes ; DAS et alarme sont deux fonctions de sortie.</desc>
+<rect width="720" height="1151" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">La chaîne du SSI</text>
+<rect x="24" y="103" width="322" height="115" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="185.0" y="151.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Détecteurs</text>
+<text x="185.0" y="192.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">automatiques</text>
+<rect x="374" y="103" width="322" height="115" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="535.0" y="151.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Déclencheurs</text>
+<text x="535.0" y="192.2" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">manuels</text>
+<path d="M185 218 V240 H535 V218" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360 240 L360 269" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 254.0 L360 269 L369.0 254.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="269" width="672" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="279" width="652" height="59" rx="14" fill="#173D4D"/>
+<text x="46" y="312" font-size="32" font-weight="700" text-anchor="start" fill="#75D1EC">ECS · contrôle et signalisation</text>
+<text x="46" y="375" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Localiser et informer.</text>
+<path d="M360 417 L360 448" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 433.0 L360 448 L369.0 433.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="450" width="672" height="147" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="460" width="652" height="59" rx="14" fill="#352B50"/>
+<text x="46" y="493" font-size="32" font-weight="700" text-anchor="start" fill="#C3ABFA">CMSI · mise en sécurité</text>
+<text x="46" y="556" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Traiter et commander.</text>
+<path d="M360 597 V621 H185 V657" fill="none" stroke="#88DBAE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360 621 H535 V657" fill="none" stroke="#FFC083" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="657" width="322" height="229" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="34" y="667" width="302" height="59" rx="14" fill="#1D433A"/>
+<text x="46" y="700" font-size="32" font-weight="700" text-anchor="start" fill="#88DBAE">DAS</text>
+<text x="46" y="763" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Portes, clapets,</text>
+<text x="46" y="804" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">volets.</text>
+<rect x="374" y="657" width="322" height="229" rx="22" fill="#1A2A39" stroke="#34495B" stroke-width="2"/>
+<rect x="384" y="667" width="302" height="59" rx="14" fill="#4B3427"/>
+<text x="396" y="700" font-size="32" font-weight="700" text-anchor="start" fill="#FFC083">Alarme</text>
+<text x="396" y="763" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">Déclencher le</text>
+<text x="396" y="804" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">signal</text>
+<text x="396" y="845" font-size="32" font-weight="400" text-anchor="start" fill="#B9CAD9">d’évacuation.</text>
+<rect x="24" y="906" width="672" height="116" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="360.0" y="954.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Composition et liaisons selon le</text>
+<text x="360.0" y="995.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">SSI (catégories A à E).</text>
+<text x="360" y="1070" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Principe d’un SSI complet · architecture</text>
+<text x="360" y="1111" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">illustrative</text>
+</g></svg>

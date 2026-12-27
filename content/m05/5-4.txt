@@ -20,6 +20,8 @@ Un titre SSIAP n'est pas une habilitation électrique.
 ## La consignation
 Avant une intervention hors tension : séparer, condamner, identifier, vérifier l'absence de tension, puis mettre à la terre et en court-circuit lorsque c'est requis. La même logique vaut pour les autres énergies (hydraulique, air comprimé, gravité, mécanique) : on parle de condamnation et de dissipation de l'énergie.
 
+La consignation électrique est réservée aux personnes compétentes et habilitées, sur une installation repérée au préalable.
+
 ## Les machines
 Une machine doit être conforme et maintenue en état. Protecteurs fixes, carters, dispositifs d'arrêt d'urgence et cellules ne se neutralisent pas. L'arrêt d'urgence ne remplace ni la consignation ni le protecteur. Les opérateurs sont formés ; certains équipements sont soumis à des vérifications périodiques.
 

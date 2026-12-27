@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="893" viewBox="0 0 720 893" role="img" aria-labelledby="titre description">
+<title id="titre">Cycle d’une réserve</title><desc id="description">Exemple de suivi : ouverte, compensée, commandée, réparée, levée avec contrôle ou essai et validation nominative.</desc>
+<rect width="720" height="893" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">Cycle d’une réserve</text>
+<rect x="24" y="103" width="672" height="75" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Ouverte</text>
+<path d="M360.0 181 L360.0 210" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 195.0 L360.0 210 L369.0 195.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="212" width="672" height="75" rx="22" fill="#F2EBFA" stroke="#6C48A2" stroke-width="2"/>
+<text x="360.0" y="260.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Compensée</text>
+<path d="M360.0 290 L360.0 319" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 304.0 L360.0 319 L369.0 304.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="321" width="672" height="75" rx="22" fill="#FFF0E1" stroke="#A34E14" stroke-width="2"/>
+<text x="360.0" y="369.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Commandée</text>
+<path d="M360.0 399 L360.0 428" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 413.0 L360.0 428 L369.0 413.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="430" width="672" height="75" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="478.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Réparée</text>
+<path d="M360.0 508 L360.0 537" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.0 522.0 L360.0 537 L369.0 522.0" fill="none" stroke="#465B6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="539" width="672" height="116" rx="22" fill="#E5F4F8" stroke="#006886" stroke-width="2"/>
+<text x="360.0" y="587.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Levée : contrôle, preuve, nom et</text>
+<text x="360.0" y="628.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">date</text>
+<rect x="24" y="689" width="672" height="116" rx="22" fill="#E5F3EA" stroke="#206B4B" stroke-width="2"/>
+<text x="360.0" y="737.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">Seule la levée validée ferme la</text>
+<text x="360.0" y="778.7" font-size="32" font-weight="700" text-anchor="middle" fill="#172F43">ligne.</text>
+<text x="360" y="853" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Exemple fictif de suivi</text>
+</g></svg>

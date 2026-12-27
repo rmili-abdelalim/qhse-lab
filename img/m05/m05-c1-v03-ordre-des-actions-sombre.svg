@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1110" viewBox="0 0 720 1110" role="img" aria-labelledby="titre description">
+<title id="titre">L’ordre des actions</title><desc id="description">Priorité à suppression et substitution, confinement, captage, limitation de l’exposition, protections individuelles et formation/contrôle.</desc>
+<rect width="720" height="1110" rx="28" fill="#101C29"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#EDF4FA">L’ordre des actions</text>
+<rect x="24" y="103" width="672" height="75" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Supprimer</text>
+<path d="M364.5 180 L364.5 204" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.5 189.0 L364.5 204 L373.5 189.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="33" y="206" width="663" height="75" rx="22" fill="#1D433A" stroke="#88DBAE" stroke-width="2"/>
+<text x="364.5" y="254.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Substituer</text>
+<path d="M369.0 283 L369.0 307" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360.0 292.0 L369.0 307 L378.0 292.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="42" y="309" width="654" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="369.0" y="357.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Système clos</text>
+<path d="M373.5 386 L373.5 410" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M364.5 395.0 L373.5 410 L382.5 395.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="51" y="412" width="645" height="75" rx="22" fill="#173D4D" stroke="#75D1EC" stroke-width="2"/>
+<text x="373.5" y="460.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Capter à la source et ventiler</text>
+<path d="M378.0 489 L378.0 513" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M369.0 498.0 L378.0 513 L387.0 498.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="515" width="636" height="116" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="378.0" y="563.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Réduire personnes, durée,</text>
+<text x="378.0" y="604.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">quantités</text>
+<path d="M382.5 633 L382.5 657" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M373.5 642.0 L382.5 657 L391.5 642.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="69" y="659" width="627" height="75" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="382.5" y="707.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Équiper avec des EPI adaptés</text>
+<path d="M387.0 736 L387.0 760" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M378.0 745.0 L387.0 760 L396.0 745.0" fill="none" stroke="#B9CAD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="78" y="762" width="618" height="75" rx="22" fill="#352B50" stroke="#C3ABFA" stroke-width="2"/>
+<text x="387.0" y="810.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">Former et vérifier</text>
+<rect x="24" y="865" width="672" height="116" rx="22" fill="#4B3427" stroke="#FFC083" stroke-width="2"/>
+<text x="360.0" y="913.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">CMR : substitution obligatoire si</text>
+<text x="360.0" y="954.7" font-size="32" font-weight="700" text-anchor="middle" fill="#EDF4FA">techniquement possible.</text>
+<text x="360" y="1029" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">Former et vérifier tout au long de la</text>
+<text x="360" y="1070" font-size="32" font-weight="400" text-anchor="middle" fill="#B9CAD9">démarche.</text>
+</g></svg>

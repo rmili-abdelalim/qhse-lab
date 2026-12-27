@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1081" viewBox="0 0 720 1081" role="img" aria-labelledby="titre description">
+<title id="titre">La cellule de crise</title><desc id="description">Organigramme de principe : direction et coordination, main courante, technique et sécurité, RH, communication, logistique.</desc>
+<rect width="720" height="1081" rx="28" fill="#F2F5F8"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="360" y="51" font-size="38" font-weight="700" text-anchor="middle" fill="#172F43">La cellule de crise</text>
+<rect x="24" y="103" width="672" height="75" rx="22" fill="#17344B"/>
+<text x="360.0" y="151.7" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">Directeur · coordinateur</text>
+<path d="M42 254 H80" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="254" r="7" fill="#006886"/>
+<rect x="80" y="206" width="616" height="147" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="216" width="596" height="59" rx="14" fill="#E5F4F8"/>
+<text x="102" y="249" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Main courante</text>
+<text x="102" y="312" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Tracer faits, décisions, échéances.</text>
+<path d="M42 414 H80" fill="none" stroke="#6C48A2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="414" r="7" fill="#6C48A2"/>
+<rect x="80" y="366" width="616" height="147" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="376" width="596" height="59" rx="14" fill="#F2EBFA"/>
+<text x="102" y="409" font-size="32" font-weight="700" text-anchor="start" fill="#6C48A2">Technique et sécurité</text>
+<text x="102" y="472" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Situation, risques, moyens.</text>
+<path d="M42 574 H80" fill="none" stroke="#A34E14" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="574" r="7" fill="#A34E14"/>
+<rect x="80" y="526" width="616" height="147" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="536" width="596" height="59" rx="14" fill="#FFF0E1"/>
+<text x="102" y="569" font-size="32" font-weight="700" text-anchor="start" fill="#A34E14">Ressources humaines</text>
+<text x="102" y="632" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Personnes, effectifs.</text>
+<path d="M42 734 H80" fill="none" stroke="#206B4B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="734" r="7" fill="#206B4B"/>
+<rect x="80" y="686" width="616" height="147" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="696" width="596" height="59" rx="14" fill="#E5F3EA"/>
+<text x="102" y="729" font-size="32" font-weight="700" text-anchor="start" fill="#206B4B">Communication</text>
+<text x="102" y="792" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Messages validés.</text>
+<path d="M42 894 H80" fill="none" stroke="#006886" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="894" r="7" fill="#006886"/>
+<rect x="80" y="846" width="616" height="147" rx="22" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+<rect x="90" y="856" width="596" height="59" rx="14" fill="#E5F4F8"/>
+<text x="102" y="889" font-size="32" font-weight="700" text-anchor="start" fill="#006886">Logistique</text>
+<text x="102" y="952" font-size="32" font-weight="400" text-anchor="start" fill="#465B6C">Ressources et continuité.</text>
+<path d="M42 178 V894" fill="none" stroke="#465B6C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="1041" font-size="32" font-weight="400" text-anchor="middle" fill="#465B6C">Principe · rôles à adapter</text>
+</g></svg>

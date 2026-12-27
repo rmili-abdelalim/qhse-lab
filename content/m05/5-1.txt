@@ -6,7 +6,7 @@ Un produit chimique peut blesser en une seconde ou rendre malade vingt ans plus 
 Le danger est la propriété du produit. L'exposition décrit la façon dont une personne le rencontre : inhalation, contact avec la peau ou les yeux, ingestion. Le risque combine les deux. Un produit très dangereux enfermé dans un circuit étanche expose peu en marche normale, mais beaucoup lors d'une fuite ou d'une maintenance. Il faut donc évaluer les situations normales, les opérations particulières et les incidents.
 
 ## Lire l'étiquette et la fiche de données de sécurité
-L'étiquette suit le règlement européen CLP : pictogrammes, mention d'avertissement « Danger » ou « Attention », mentions de danger H et conseils de prudence P. La fiche de données de sécurité (FDS) comporte 16 rubriques. Le fournisseur la transmet ; l'employeur la tient à disposition et la traduit en consignes courtes au poste.
+L'étiquette suit le règlement européen CLP : pictogrammes, mention d'avertissement « Danger » ou « Attention », mentions de danger H et conseils de prudence P. La fiche de données de sécurité (FDS) comporte 16 rubriques, fixées par l’annexe II du règlement REACH. Le fournisseur la transmet ; l'employeur la tient à disposition et la traduit en consignes courtes au poste.
 
 @tab Rubriques de la FDS à ouvrir en premier.
 Rubrique | Ce que tu y cherches

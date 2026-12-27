@@ -15,7 +15,7 @@
    "CMR : liste des travailleurs exposés, conservée au moins 40 ans par le service de santé.",
    "Amiante : vigilance si le permis de construire est antérieur au 1er juillet 1997 ; repérage avant travaux, 10 fibres par litre sur 8 heures."
   ],
-  "refs": "l4121-2 r4412-93-1 r4412-93-3 r4412-149 l4412-2 r4412-100 r4412-60 arrcmr r4412-77 dta chimie amiante",
+  "refs": "l4121-2 r4412-93-1 r4412-93-3 r4412-149 l4412-2 r4412-100 r4412-60 arrcmr r4412-77 dta chimie amiante reach",
   "duree": "3 h 30",
   "temps": [
    [
@@ -95,6 +95,11 @@
     "titre": "INRS, prévention du risque amiante",
     "url": "https://www.inrs.fr/risques/amiante/prevention-risque-amiante",
     "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "Règlement (UE) 2020/878 : fiche de données de sécurité",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32020R0878",
+    "date": "consulté le 27/12/2026"
    }
   ],
   "blocs": [
@@ -122,7 +127,7 @@
    },
    {
     "t": "p",
-    "x": "L'étiquette suit le règlement européen CLP : pictogrammes, mention d'avertissement « Danger » ou « Attention », mentions de danger H et conseils de prudence P. La fiche de données de sécurité (FDS) comporte 16 rubriques. Le fournisseur la transmet ; l'employeur la tient à disposition et la traduit en consignes courtes au poste."
+    "x": "L'étiquette suit le règlement européen CLP : pictogrammes, mention d'avertissement « Danger » ou « Attention », mentions de danger H et conseils de prudence P. La fiche de données de sécurité (FDS) comporte 16 rubriques, fixées par l’annexe II du règlement REACH. Le fournisseur la transmet ; l'employeur la tient à disposition et la traduit en consignes courtes au poste."
    },
    {
     "t": "tableau",
@@ -792,7 +797,7 @@
    "Eau chaude : au moins 50 °C dans la distribution de plus de 3 L ; 50 °C au maximum aux points de toilette.",
    "Aucun statut vaccinal collecté par le préventeur."
   ],
-  "refs": "r4421-3 r4121-2 bio legio art36 has eficatt",
+  "refs": "r4421-3 r4121-2 bio legio art36 has eficatt aes",
   "duree": "3 h 30",
   "temps": [
    [
@@ -847,6 +852,11 @@
     "titre": "INRS, EFICATT, infection à VIH",
     "url": "https://www.inrs.fr/dam/eficatt/FicheEficatt/EFICATT_Infection-%C3%A0-VIH-3.pdf",
     "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, accidents avec exposition au sang",
+    "url": "https://www.inrs.fr/risques/biologiques/accidents-exposition-sang.html",
+    "date": "consulté le 27/12/2026"
    }
   ],
   "blocs": [
@@ -1035,7 +1045,7 @@
    },
    {
     "t": "p",
-    "x": "Après un contact avec du sang (piqûre, coupure, projection) : ne pas faire saigner, nettoyer à l'eau et au savon puis désinfecter la plaie ; rincer abondamment les yeux ou la bouche. Obtenir un avis médical en urgence. Le médecin évalue le risque (VIH, hépatites B et C) et décide d'un traitement post-exposition lorsqu'il est indiqué : idéalement dans les 4 heures, et au plus tard dans les 48 heures pour le VIH. Passé ce délai, on consulte quand même pour le suivi."
+    "x": "Après un contact avec du sang (piqûre, coupure, projection) : ne pas faire saigner, sur la peau lésée, nettoyer immédiatement à l'eau et au savon, rincer, puis désinfecter selon le protocole pendant au moins 5 minutes ; sur une muqueuse (yeux, bouche), rincer abondamment au sérum physiologique ou à l'eau pendant au moins 5 minutes, sans désinfectant cutané. Obtenir un avis médical en urgence, sans attendre. Le médecin évalue le risque (VIH, hépatites B et C) et décide d'un traitement post-exposition lorsqu'il est indiqué : idéalement dans les 4 heures, et au plus tard dans les 48 heures pour le VIH. Passé ce délai, on consulte quand même pour le suivi."
    },
    {
     "t": "h",
@@ -1057,7 +1067,7 @@
     "lignes": [
      [
       "Soins immédiats",
-      "Sans faire saigner : eau et savon, puis désinfection ; yeux ou bouche : rincer abondamment",
+      "Sans faire saigner : peau, eau et savon, rinçage, désinfection 5 min au moins ; yeux ou bouche : rinçage 5 min au moins, sans désinfectant cutané",
       "La personne exposée",
       "Tout de suite"
      ],
@@ -1155,7 +1165,7 @@
    "CACES et autorisation de conduite sont deux choses.",
    "Consigner avant d’intervenir."
   ],
-  "refs": "r4544-10 r4323-58 r4323-63 r4323-55 r4323-56 elec h0v",
+  "refs": "r4544-10 r4323-58 r4323-63 r4323-55 r4323-56 elec h0v ed6187",
   "duree": "3 h 30",
   "temps": [
    [
@@ -1210,6 +1220,11 @@
     "titre": "INRS, ED 6127, l’habilitation électrique",
     "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6127.pdf",
     "date": "consulté le 26/12/2026"
+   },
+   {
+    "titre": "INRS, ED 6187 (consignation)",
+    "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6187.pdf",
+    "date": "consulté le 27/12/2026"
    }
   ],
   "blocs": [
@@ -1276,6 +1291,10 @@
    {
     "t": "p",
     "x": "Avant une intervention hors tension : séparer, condamner, identifier, vérifier l'absence de tension, puis mettre à la terre et en court-circuit lorsque c'est requis. La même logique vaut pour les autres énergies (hydraulique, air comprimé, gravité, mécanique) : on parle de condamnation et de dissipation de l'énergie."
+   },
+   {
+    "t": "p",
+    "x": "La consignation électrique est réservée aux personnes compétentes et habilitées, sur une installation repérée au préalable."
    },
    {
     "t": "h",
